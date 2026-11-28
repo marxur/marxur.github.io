@@ -1,6 +1,39 @@
 {
-  "generated": "2026-11-27T20:52:51.271Z",
+  "generated": "2026-11-28T20:53:17.045Z",
   "items": [
+    {
+      "title": "Neptune estrena grafos por agente que suspenden el cómputo y conservan los datos",
+      "summary": "AWS presenta Graph Sessions para mantener un grafo separado por usuario, conversación o tarea, con capacidad que se adapta al uso.",
+      "url": "/noticias/aws-neptune-grafos-sesiones-agentes-20261127.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-27",
+      "type": "noticia",
+      "source": "Amazon Web Services",
+      "slug": "aws-neptune-grafos-sesiones-agentes-20261127"
+    },
+    {
+      "title": "VS Code permite mantener despierto el equipo mientras trabaja un agente",
+      "summary": "La versión 1.148 añade una opción en vista previa para evitar que la suspensión interrumpa tareas largas.",
+      "url": "/noticias/vscode-1148-agentes-evitar-reposo-20261125.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-25",
+      "type": "noticia",
+      "source": "Microsoft",
+      "slug": "vscode-1148-agentes-evitar-reposo-20261125"
+    },
+    {
+      "title": "Antigravity incorpora aplicaciones MCP con paneles y controles interactivos",
+      "summary": "Las herramientas conectadas pueden mostrar interfaces dentro del chat y del entorno de trabajo, además de devolver texto.",
+      "url": "/noticias/google-antigravity-mcp-apps-interactivas-20261120.html",
+      "category": "Herramientas",
+      "topic": "Google",
+      "date": "2026-11-20",
+      "type": "noticia",
+      "source": "Google",
+      "slug": "google-antigravity-mcp-apps-interactivas-20261120"
+    },
     {
       "title": "Cognition presenta SWE-2.1 para programación y tareas largas en Devin",
       "summary": "La actualización mejora sobre SWE-2 según las pruebas del proveedor y amplía su trabajo en seguridad defensiva.",

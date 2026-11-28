@@ -854,6 +854,42 @@
       "provenance": "Ilustración conceptual generada y revisada visualmente el 27 de noviembre de 2026. No es una fotografía documental, captura del producto ni ejemplo real de una evaluación.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
       "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-498dc933-2c5b-4299-add7-e719bb7b6251.png"
+    },
+    {
+      "slug": "google-antigravity-mcp-apps-interactivas-20261120",
+      "key": "google-antigravity-mcp-apps-interactivas-20261120",
+      "src": "/assets/news-visuals/google-antigravity-mcp-apps-interactivas-20261120.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 contemporary editorial conceptual illustration for interactive MCP Apps inside Google Antigravity: an elegant floating workspace made of overlapping flat translucent white and lilac application panels, central conversation bubbles without letters joined directly to a deployment preview card, a detailed line chart, and a colored kanban board. A single human hand reaching to interact with one panel. Architectural studio background in warm off-white, lavender and bright vermilion accents, soft daylight and crisp premium 3D composition. The panels are invented conceptual UI, not a Google screenshot. No readable words, numbers, logos, robots, spheres or generic processor chips.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-b0809c77-1850-4ffa-9228-d9484d7167c0.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 28 de noviembre de 2026. No es una fotografía, captura ni diagrama del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-28T20:53:17.045Z"
+    },
+    {
+      "slug": "vscode-1148-agentes-evitar-reposo-20261125",
+      "key": "vscode-1148-agentes-evitar-reposo-20261125",
+      "src": "/assets/news-visuals/vscode-1148-agentes-evitar-reposo-20261125.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 editorial conceptual photograph for Visual Studio Code's new option keeping the agent host awake during active work. An open thin laptop at a carefully designed blue-hour desk beside a large analog clock with no numerals, its vivid blue screen casting light on the keyboard while an organized flow of tiny amber task tiles moves toward completion in a subtle translucent layer above it. Outside window night sky. Human absent. Strong cinematic cobalt and warm coral palette. Realistic materials, clear laptop subject, quiet autonomous overnight work. Not a product screenshot; no readable text, brands, humanoids or spherical objects.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-345bf1cb-887b-48e7-9d87-2158b0e6bf64.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 28 de noviembre de 2026. No es una fotografía, captura ni diagrama del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-28T20:53:17.045Z"
+    },
+    {
+      "slug": "aws-neptune-grafos-sesiones-agentes-20261127",
+      "key": "aws-neptune-grafos-sesiones-agentes-20261127",
+      "src": "/assets/news-visuals/aws-neptune-grafos-sesiones-agentes-20261127.webp",
+      "position": "50% 50%",
+      "prompt": "Create a striking modern editorial illustration, landscape 3:2, for news: Amazon Neptune introduces small per-agent graph sessions that suspend computation while retaining graph data, then resume. Conceptual scientific visualization, not an actual AWS screenshot. Several separate intricate networks of pearl nodes and thin luminous turquoise edges contained inside transparent frosted glass rectangular volumes; one network brightly active, neighboring network dormant but visibly intact. Deep midnight indigo backdrop, high-end macro 3D render, emerald/cyan accents, generous visual clarity, beautiful depth. No words, numbers, logos, gold spheres, robots or generic circuitry.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-c4a83dd9-d77d-4993-a256-9102bf4dd544.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 28 de noviembre de 2026. No es una fotografía, captura ni diagrama del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-28T20:53:17.045Z"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."
