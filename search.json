@@ -1,6 +1,50 @@
 {
-  "generated": "2026-11-28T20:53:17.045Z",
+  "generated": "2026-11-29T20:53:16.761Z",
   "items": [
+    {
+      "title": "Robots’ Last Exam muestra la distancia entre una acción y un trabajo completo",
+      "summary": "En la evaluación inicial, ninguno de nueve modelos terminó un trabajo al controlar un robot con restricciones físicas en simulación.",
+      "url": "/noticias/robots-last-exam-trabajos-completos-20261128.html",
+      "category": "Análisis",
+      "topic": "Investigación",
+      "date": "2026-11-28",
+      "type": "noticia",
+      "source": "Robots’ Last Exam",
+      "slug": "robots-last-exam-trabajos-completos-20261128"
+    },
+    {
+      "title": "Qwen Code 0.29 recupera tareas alojadas tras un fallo del intermediario",
+      "summary": "La actualización añade reanudación desde un punto comprobado y conserva la memoria del proyecto al cambiar de árbol de trabajo.",
+      "url": "/noticias/qwen-code-0290-recuperacion-tareas-20261128.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-28",
+      "type": "noticia",
+      "source": "Qwen",
+      "slug": "qwen-code-0290-recuperacion-tareas-20261128"
+    },
+    {
+      "title": "GigaAM renueva la transcripción local y añade reconocimiento en directo",
+      "summary": "Sber publica GigaAM v4 para ruso e inglés y una variante multilingüe con 21 idiomas, incluido el español.",
+      "url": "/noticias/sber-gigaam-v4-multilingual-v2-20261127.html",
+      "category": "Modelos",
+      "topic": "Voz y teclado",
+      "date": "2026-11-27",
+      "type": "noticia",
+      "source": "Sber / Salute Developers",
+      "slug": "sber-gigaam-v4-multilingual-v2-20261127"
+    },
+    {
+      "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
+      "summary": "La beta convierte una herramienta creada en una conversación en una aplicación con ventana e icono propios en Mac y Windows.",
+      "url": "/noticias/anthropic-artefactos-aplicaciones-escritorio-20261124.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-24",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-artefactos-aplicaciones-escritorio-20261124"
+    },
     {
       "title": "Neptune estrena grafos por agente que suspenden el cómputo y conservan los datos",
       "summary": "AWS presenta Graph Sessions para mantener un grafo separado por usuario, conversación o tarea, con capacidad que se adapta al uso.",

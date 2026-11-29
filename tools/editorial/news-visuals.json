@@ -890,6 +890,54 @@
       "provenance": "Ilustración conceptual generada y revisada visualmente el 28 de noviembre de 2026. No es una fotografía, captura ni diagrama del producto.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
       "reviewedAt": "2026-11-28T20:53:17.045Z"
+    },
+    {
+      "slug": "anthropic-artefactos-aplicaciones-escritorio-20261124",
+      "key": "anthropic-artefactos-aplicaciones-escritorio-20261124",
+      "src": "/assets/news-visuals/anthropic-artefactos-aplicaciones-escritorio-20261124.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 refined editorial conceptual illustration for installing Claude artifacts as desktop applications on Mac and Windows. A single luminous terracotta application window with a tasteful simple timer dial moves out of a pale conversation panel and settles above a desktop dock as its own square app icon; multiple flat layers convey one chat-made utility becoming a separate desktop window. Warm ivory desk, muted peach and burgundy accents, soft sun through blinds, sculptural digital paper panels, high-end detailed 3D rendering, restrained modern composition. Conceptual invented interface, no brand logos, no text, no actual Claude screenshot, no robots or spheres.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-c6943cfc-af45-4789-8a3a-78c2a953e16f.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 29 de noviembre de 2026. No es fotografía, captura ni representación técnica del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-29T20:53:16.761Z"
+    },
+    {
+      "slug": "sber-gigaam-v4-multilingual-v2-20261127",
+      "key": "sber-gigaam-v4-multilingual-v2-20261127",
+      "src": "/assets/news-visuals/sber-gigaam-v4-multilingual-v2-20261127.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 editorial photograph-like conceptual artwork about GigaAM multilingual streaming speech recognition with downloadable models. A beautiful sculptural studio microphone on the left of a dark forest-green acoustic studio, warm cream sound waves split into three thin streams of evenly segmented audio blocks, reaching a local compact silver computer on the right. Small blank transcription strips hover discretely beside computer, no readable letters. Rich emerald and coral palette, physically realistic materials, sophisticated album-cover composition, no logos, no brain, no generic circuitry, no claim of actual product equipment.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-a0ab9666-b7da-473d-900e-d47a0ff346f8.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 29 de noviembre de 2026. No es fotografía, captura ni representación técnica del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-29T20:53:16.761Z"
+    },
+    {
+      "slug": "qwen-code-0290-recuperacion-tareas-20261128",
+      "key": "qwen-code-0290-recuperacion-tareas-20261128",
+      "src": "/assets/news-visuals/qwen-code-0290-recuperacion-tareas-20261128.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 premium modern editorial conceptual illustration for Qwen Code 0.29 recovering an interrupted hosted coding task from a verified checkpoint. A sweeping precise chain of translucent mint and blue rectangular task modules running left to right through an architectural white studio; one broken bridge segment crossed by a vivid green return arc that reconnects exactly to a preserved amber checkpoint tile. Tiny abstract brackets on some modules, no words or numbers. Tactile matte porcelain, clear linear visual story, macro depth, sharp graphic lighting, no robots, gold spheres, logos, fake product screenshot or text.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-2ae2d676-3214-4d9d-a2f3-1d3407376f5a.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 29 de noviembre de 2026. No es fotografía, captura ni representación técnica del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-29T20:53:16.761Z"
+    },
+    {
+      "slug": "robots-last-exam-trabajos-completos-20261128",
+      "key": "robots-last-exam-trabajos-completos-20261128",
+      "src": "/assets/news-visuals/robots-last-exam-trabajos-completos-20261128.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 modern editorial illustration about Robots' Last Exam testing whether AI-controlled simulated robots can complete an entire cafe workflow. A stylized but mechanically believable mobile dual-arm robot behind a pastel blue espresso counter attempting to position a ceramic cup beneath a coffee spout; another empty cup and milk pitcher remain waiting on the counter, unfinished work clearly visible. Unfinished simulation wireframe visible only along far edge of the cafe, signaling a virtual test. Bright daylight, coral and ice-blue colors, isometric cinematic 3D realism, robot is invented not an Astribot product replica. No words, scores, logos, humanoid face or claims of real photograph.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-e3f28bed-54b5-47f5-a587-5b6a44fdc850.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada y revisada visualmente el 29 de noviembre de 2026. No es fotografía, captura ni representación técnica del producto.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-11-29T20:53:16.761Z"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."

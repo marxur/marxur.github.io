@@ -1,7 +1,182 @@
 {
-  "edition": "2026-11-28T20:53:17.045Z",
-  "reviewedAt": "2026-11-28T20:53:17.045Z",
+  "edition": "2026-11-29T20:53:16.761Z",
+  "reviewedAt": "2026-11-29T20:53:16.761Z",
   "articles": [
+    {
+      "slug": "robots-last-exam-trabajos-completos-20261128",
+      "date": "2026-11-28",
+      "source": "Robots’ Last Exam",
+      "topic": "Investigación",
+      "category": "Análisis",
+      "title": "Robots’ Last Exam muestra la distancia entre una acción y un trabajo completo",
+      "summary": "En la evaluación inicial, ninguno de nueve modelos terminó un trabajo al controlar un robot con restricciones físicas en simulación.",
+      "sourceUrl": "https://robots-last-exam.com/blog/from-robot-skills-to-real-work/",
+      "body": [
+        "La prueba compara dieciséis trabajos completos en ocho entornos con ochenta subtareas independientes. En el modo con pinzas y cámara de movimiento libre, Claude Fable 5.2 terminó cinco trabajos; con el cuerpo y los límites del Astribot S1 simulado, todos quedaron en cero.",
+        "El resultado señala la dificultad de encadenar acciones, revisar sus efectos y corregir errores hasta entregar un resultado. El original está fechado en noviembre; la presentación pública fue recogida el día 28."
+      ],
+      "takeaway": "Completar una maniobra aislada no demuestra que un agente pueda gestionar todo el proceso de una cafetería, almacén u otro puesto.",
+      "caveat": "Es un piloto de los autores, con una ejecución por combinación de modelo, tarea y modo. El cero corresponde a trabajos completos en simulación: no a todos los robots reales ni a toda capacidad física.",
+      "dateBasis": "Mes del original y fecha de presentación pública contrastada con cobertura del 28",
+      "dedup_key": "robots-last-exam-trabajos-completos-20261128",
+      "sourceTitle": "Robots’ Last Exam muestra la distancia entre una acción y un trabajo completo",
+      "company": "Robots’ Last Exam",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-11-29T20:53:16.761Z",
+      "modifiedAt": "2026-11-29T20:53:16.761Z",
+      "detectedAt": "2026-11-29",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Robots’ Last Exam",
+        "Investigación"
+      ],
+      "sources": [
+        {
+          "name": "Robots’ Last Exam",
+          "title": "Robots’ Last Exam muestra la distancia entre una acción y un trabajo completo",
+          "url": "https://robots-last-exam.com/blog/from-robot-skills-to-real-work/"
+        }
+      ]
+    },
+    {
+      "slug": "qwen-code-0290-recuperacion-tareas-20261128",
+      "date": "2026-11-28",
+      "source": "Qwen",
+      "topic": "Agentes IA",
+      "category": "Herramientas",
+      "title": "Qwen Code 0.29 recupera tareas alojadas tras un fallo del intermediario",
+      "summary": "La actualización añade reanudación desde un punto comprobado y conserva la memoria del proyecto al cambiar de árbol de trabajo.",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "body": [
+        "El sistema alojado puede continuar el turno original tras la recuperación del intermediario, una vez verificados su resultado y el punto de guardado. Las notas del 28 de noviembre también describen memoria persistente entre árboles de trabajo de Git.",
+        "La interfaz web incorpora búsqueda y filtros para conversaciones archivadas, además de controles para tareas programadas. La configuración de proveedores compatibles puede localizar modelos disponibles."
+      ],
+      "takeaway": "Se centra en que las sesiones largas sobrevivan a interrupciones y en recuperar su contexto al trabajar en copias aisladas de un proyecto.",
+      "caveat": "Son funciones documentadas para entornos y sesiones compatibles. No hemos probado su recuperación ante fallos reales; actualizar el cliente no garantiza que cualquier infraestructura disponga de todas ellas.",
+      "dedup_key": "qwen-code-0290-recuperacion-tareas-20261128",
+      "sourceTitle": "Qwen Code 0.29 recupera tareas alojadas tras un fallo del intermediario",
+      "company": "Qwen",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-29T20:53:16.761Z",
+      "modifiedAt": "2026-11-29T20:53:16.761Z",
+      "detectedAt": "2026-11-29",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Qwen",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "Qwen",
+          "title": "Qwen Code 0.29 recupera tareas alojadas tras un fallo del intermediario",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+        }
+      ]
+    },
+    {
+      "slug": "sber-gigaam-v4-multilingual-v2-20261127",
+      "date": "2026-11-27",
+      "source": "Sber / Salute Developers",
+      "topic": "Voz y teclado",
+      "category": "Modelos",
+      "title": "GigaAM renueva la transcripción local y añade reconocimiento en directo",
+      "summary": "Sber publica GigaAM v4 para ruso e inglés y una variante multilingüe con 21 idiomas, incluido el español.",
+      "sourceUrl": "https://github.com/salute-developers/GigaAM/",
+      "body": [
+        "Los nuevos modelos admiten reconocimiento continuo con tamaños de fragmento de 160, 320 o 640 milisegundos. La variante multilingüe ofrece transcripciones en bruto o con formato y dispone de pesos descargables bajo licencia MIT.",
+        "El equipo presentó ambas versiones el 27 de noviembre. Pueden servir para probar subtítulos o transcripción de reuniones en las lenguas cubiertas, procesando el audio en infraestructura propia."
+      ],
+      "takeaway": "Amplía las opciones abiertas para aplicaciones de voz que necesitan reconocer audio mientras llega.",
+      "caveat": "El tamaño del fragmento no es la latencia total de una aplicación. Las cifras de precisión son del equipo; no hemos medido errores con ruido, acentos o varias voces a la vez.",
+      "dedup_key": "sber-gigaam-v4-multilingual-v2-20261127",
+      "sourceTitle": "GigaAM renueva la transcripción local y añade reconocimiento en directo",
+      "company": "Sber / Salute Developers",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-29T20:53:16.761Z",
+      "modifiedAt": "2026-11-29T20:53:16.761Z",
+      "detectedAt": "2026-11-29",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Sber / Salute Developers",
+        "Voz y teclado"
+      ],
+      "sources": [
+        {
+          "name": "Sber / Salute Developers",
+          "title": "GigaAM renueva la transcripción local y añade reconocimiento en directo",
+          "url": "https://github.com/salute-developers/GigaAM/"
+        },
+        {
+          "name": "Sber",
+          "title": "Presentación técnica del equipo, 27 de noviembre",
+          "url": "https://habr.com/ru/companies/sberbank/articles/1112846/"
+        },
+        {
+          "name": "ai-sage",
+          "title": "Ficha GigaAM Multilingual v2",
+          "url": "https://huggingface.co/ai-sage/GigaAM-Multilingual-v2"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-artefactos-aplicaciones-escritorio-20261124",
+      "date": "2026-11-24",
+      "source": "Anthropic",
+      "topic": "Agentes IA",
+      "category": "Herramientas",
+      "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
+      "summary": "La beta convierte una herramienta creada en una conversación en una aplicación con ventana e icono propios en Mac y Windows.",
+      "sourceUrl": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+      "body": [
+        "La aplicación sigue siendo el mismo artefacto: si se modifica el original, también cambia la versión instalada. Puede usar Claude, conectores y funciones del sistema que el usuario permita expresamente.",
+        "La función requiere Claude Desktop actualizado. Recuperamos el anuncio del 24 de noviembre, confirmado en sus notas de versión. En las organizaciones, el acceso depende de la configuración del administrador."
+      ],
+      "takeaway": "Permite abrir una utilidad habitual desde el escritorio sin buscar cada vez la conversación donde se creó.",
+      "caveat": "Sigue necesitando conexión e inicio de sesión en Claude Desktop. Está en beta y no equivale a exportar un programa independiente. Los permisos amplios permiten ejecutar programas y modificar archivos.",
+      "dedup_key": "anthropic-artefactos-aplicaciones-escritorio-20261124",
+      "sourceTitle": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
+      "company": "Anthropic",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-29T20:53:16.761Z",
+      "modifiedAt": "2026-11-29T20:53:16.761Z",
+      "detectedAt": "2026-11-29",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anthropic",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
+          "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Notas del 24 de noviembre",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ]
+    },
     {
       "slug": "aws-neptune-grafos-sesiones-agentes-20261127",
       "date": "2026-11-27",
@@ -10348,6 +10523,10 @@
     }
   ],
   "selectedSlugs": [
+    "anthropic-artefactos-aplicaciones-escritorio-20261124",
+    "sber-gigaam-v4-multilingual-v2-20261127",
+    "qwen-code-0290-recuperacion-tareas-20261128",
+    "robots-last-exam-trabajos-completos-20261128",
     "google-antigravity-mcp-apps-interactivas-20261120",
     "vscode-1148-agentes-evitar-reposo-20261125",
     "aws-neptune-grafos-sesiones-agentes-20261127",
