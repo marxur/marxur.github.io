@@ -9627,6 +9627,19 @@
   ],
   "xPosts": [
     {
+      "name": "Demis Hassabis",
+      "handle": "@demishassabis",
+      "title": "Hassabis plantea una IA supervisora para vigilar grupos de agentes",
+      "summary": "Hassabis considera útil incorporar una IA que supervise un grupo de sistemas de IA y compruebe que se mantiene dentro de sus límites. Es una opinión sobre supervisión, publicada el 28 de noviembre; no anuncia una herramienta ni aporta pruebas de su eficacia.",
+      "url": "https://x.com/demishassabis/status/2126802664591958209",
+      "date": "2026-11-28",
+      "type": "Opinión",
+      "sourceUrl": "https://x.com/demishassabis/status/2126802664591958209",
+      "dateBasis": "Fecha del oEmbed oficial de X, contrastada con el perfil público",
+      "access": "Autor, texto completo y fecha confirmados mediante oEmbed oficial de X (HTTP 200); original individual inaccesible desde el buscador (403).",
+      "checkedAt": "2026-11-29T19:52:32.962Z"
+    },
+    {
       "name": "Google DeepMind",
       "handle": "@GoogleDeepMind",
       "title": "Google DeepMind muestra un globo 3D que convierte rayos en música con Hydrogen",
@@ -10619,7 +10632,7 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-11-26T21:17:42.915Z",
-    "coverage": "Siete perfiles públicos revisados, búsquedas por cuenta/fecha48h y ampliación7d para huecos, pistas de radares autorizados; acceso parcial, sin cronologías completas."
+    "checkedAt": "2026-11-29T19:52:32.962Z",
+    "coverage": "Revisión parcial de siete cuentas y cuatro radares del 29 de noviembre. Se añade una opinión de Demis Hassabis del 28, verificada mediante oEmbed oficial; se conservan las entradas anteriores."
   }
 }
