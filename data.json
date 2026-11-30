@@ -1,7 +1,247 @@
 {
-  "edition": "2026-11-29T20:53:16.761Z",
-  "reviewedAt": "2026-11-29T20:53:16.761Z",
+  "edition": "2026-11-30T20:50:42.414Z",
+  "reviewedAt": "2026-11-30T20:50:42.414Z",
   "articles": [
+    {
+      "slug": "mistral-multimodal-embed-busqueda-visual-20261130",
+      "date": "2026-11-30",
+      "source": "Mistral AI",
+      "topic": "Mistral",
+      "category": "Modelos",
+      "title": "Mistral abre un modelo para buscar imágenes y vídeos mediante texto",
+      "summary": "Multimodal Embed reúne texto multilingüe, imágenes y clips en una representación común, con pesos y código bajo Apache 2.0.",
+      "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "body": [
+        "El modelo, también llamado Clipstral, tiene unos 1.200 millones de parámetros. Permite buscar por contenido en colecciones audiovisuales, clasificar elementos por similitud y localizar duplicados.",
+        "Mistral publica el código de inferencia y los pesos. Su anuncio compara el modelo con otros encoders abiertos en 37 pruebas de recuperación y clasificación."
+      ],
+      "takeaway": "Permite plantear un buscador de fotos o clips que acepte consultas escritas en distintos idiomas sin depender solo de etiquetas manuales.",
+      "caveat": "Las comparativas proceden de Mistral. No hemos probado consultas en español ni medido precisión y velocidad con un archivo propio; publicar los pesos no elimina los requisitos de instalación y cómputo.",
+      "dedup_key": "mistral-multimodal-embed-busqueda-visual-20261130",
+      "sourceTitle": "Mistral abre un modelo para buscar imágenes y vídeos mediante texto",
+      "company": "Mistral AI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Mistral AI",
+        "Mistral"
+      ],
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "title": "Mistral abre un modelo para buscar imágenes y vídeos mediante texto",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        }
+      ]
+    },
+    {
+      "slug": "bytedance-seed-audio15-video-pistas-20261130",
+      "date": "2026-11-30",
+      "source": "ByteDance Seed",
+      "topic": "China",
+      "category": "Modelos",
+      "title": "Seed Audio 1.5 genera sonido desde vídeo y separa voces, efectos y ambiente",
+      "summary": "ByteDance amplía la duración máxima declarada a seis minutos por generación y añade más control por pistas y referencias.",
+      "sourceUrl": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "body": [
+        "El modelo combina texto, muestras de audio y vídeo para producir una banda sonora ajustada a una escena. El equipo anuncia doblaje en más de treinta idiomas y separación de elementos para facilitar la edición posterior.",
+        "La duración máxima comunicada pasa de dos a seis minutos. También se amplía el control temporal a música, efectos y ambiente, además del diálogo."
+      ],
+      "takeaway": "Puede resultar útil para evaluar sincronía y mezclar por separado los componentes sonoros de una secuencia.",
+      "caveat": "Las prestaciones y demostraciones son del proveedor. Anuncia disponibilidad en Dreamina y otras plataformas, pero no hemos comprobado acceso desde España, precios, sincronía real o separación efectiva de pistas.",
+      "dedup_key": "bytedance-seed-audio15-video-pistas-20261130",
+      "sourceTitle": "Seed Audio 1.5 genera sonido desde vídeo y separa voces, efectos y ambiente",
+      "company": "ByteDance Seed",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "ByteDance Seed",
+        "China"
+      ],
+      "sources": [
+        {
+          "name": "ByteDance Seed",
+          "title": "Seed Audio 1.5 genera sonido desde vídeo y separa voces, efectos y ambiente",
+          "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+        }
+      ]
+    },
+    {
+      "slug": "aws-quick-docs-sheets-slides-20261130",
+      "date": "2026-11-30",
+      "source": "Amazon Web Services",
+      "topic": "Agentes IA",
+      "category": "Herramientas",
+      "title": "AWS anuncia documentos, hojas de cálculo y presentaciones con agentes en Quick",
+      "summary": "Quick Docs, Sheets y Slides conectarán el trabajo editable con agentes y datos de empresa; las vistas previas están previstas para diciembre y enero.",
+      "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "body": [
+        "AWS propone que personas y agentes revisen el mismo documento, con comentarios, cambios registrados y sugerencias vinculadas a sus fuentes. La conexión con datos permite plantear actualizaciones cuando cambia la información de origen.",
+        "Quick Docs tiene prevista una vista previa en diciembre de 2026. Quick Sheets y Quick Slides la tendrán en enero de 2027, según el calendario publicado por la compañía."
+      ],
+      "takeaway": "Busca reducir el traslado manual de cambios entre fuentes de trabajo, informes y presentaciones.",
+      "caveat": "Es un anuncio de funciones y fechas previstas, no disponibilidad general de las tres herramientas. No hemos probado exactitud, permisos de acceso a datos ni funcionamiento de las actualizaciones.",
+      "dedup_key": "aws-quick-docs-sheets-slides-20261130",
+      "sourceTitle": "AWS anuncia documentos, hojas de cálculo y presentaciones con agentes en Quick",
+      "company": "Amazon Web Services",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Amazon Web Services",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "Amazon Web Services",
+          "title": "AWS anuncia documentos, hojas de cálculo y presentaciones con agentes en Quick",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-espera-modelos-sucesores-14-dias-20261130",
+      "date": "2026-11-30",
+      "source": "Dario Amodei / Anthropic",
+      "topic": "Investigación",
+      "category": "Análisis",
+      "title": "Anthropic declara una espera de 14 días antes de usar nuevos modelos para mejorar sus sucesores",
+      "summary": "Amodei presenta la medida como un experimento interno para espaciar el ciclo de mejora de los modelos más capaces.",
+      "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "body": [
+        "Durante los primeros catorce días tras entrenar un modelo que amplíe la frontera de capacidades, Anthropic se compromete a no emplearlo en investigación destinada a mejorar las capacidades de modelos posteriores. El texto distingue ese trabajo del dirigido a seguridad y alineamiento.",
+        "Amodei también declara que el preentrenamiento del próximo modelo se ha aplazado al menos seis semanas, de noviembre a enero, para reforzar protección de pesos y alineamiento."
+      ],
+      "takeaway": "Concreta un cambio declarado en el ritmo de investigación interna; el calendario de entrenamiento no es una fecha de lanzamiento comercial.",
+      "caveat": "Es un compromiso voluntario comunicado por el consejero delegado, sin verificación independiente de su cumplimiento. No se identifica el siguiente modelo y el aplazamiento puede ampliarse.",
+      "dedup_key": "anthropic-espera-modelos-sucesores-14-dias-20261130",
+      "sourceTitle": "Anthropic declara una espera de 14 días antes de usar nuevos modelos para mejorar sus sucesores",
+      "company": "Dario Amodei / Anthropic",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Dario Amodei / Anthropic",
+        "Investigación"
+      ],
+      "sources": [
+        {
+          "name": "Dario Amodei / Anthropic",
+          "title": "Anthropic declara una espera de 14 días antes de usar nuevos modelos para mejorar sus sucesores",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ]
+    },
+    {
+      "slug": "google-historial-busquedas-control-entrenamiento-20261130",
+      "date": "2026-11-30",
+      "source": "Google",
+      "topic": "Google",
+      "category": "Herramientas",
+      "title": "Google permitirá conservar el historial y excluir actividad futura del entrenamiento de IA",
+      "summary": "Un nuevo ajuste separa el historial de los servicios de búsqueda de su uso para entrenar modelos generativos.",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "body": [
+        "Google anuncia que se podrá mantener activo Search Services History y rechazar que la actividad futura en Search, Maps y Shopping se utilice para entrenar IA generativa.",
+        "La empresa sitúa el despliegue mundial a lo largo de los próximos meses y remite a la página del historial para gestionar las preferencias."
+      ],
+      "takeaway": "Ofrece una decisión más específica sobre el uso de la actividad sin exigir desactivar el historial.",
+      "caveat": "Es un despliegue gradual, no una opción confirmada hoy en todas las cuentas. El anuncio habla de actividad futura; no afirma borrar datos anteriores ni deshacer entrenamiento ya realizado.",
+      "dedup_key": "google-historial-busquedas-control-entrenamiento-20261130",
+      "sourceTitle": "Google permitirá conservar el historial y excluir actividad futura del entrenamiento de IA",
+      "company": "Google",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google",
+        "Google"
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Google permitirá conservar el historial y excluir actividad futura del entrenamiento de IA",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      ]
+    },
+    {
+      "slug": "amd-gaia-027-agente-local-ligero-20261129",
+      "date": "2026-11-29",
+      "source": "AMD",
+      "topic": "Agentes IA",
+      "category": "Herramientas",
+      "title": "GAIA 0.27 añade un agente nativo más ligero para ordenadores personales",
+      "summary": "AMD incorpora una opción en beta y ajusta el modelo inicial para equipos con 16 GB de memoria o menos.",
+      "sourceUrl": "https://github.com/amd/gaia/releases/tag/v0.27.0",
+      "body": [
+        "La opción «Fast and light» ejecuta gaiacpp, una versión nativa del agente. En equipos con hasta 16 GB de RAM, el valor por defecto pasa a Qwen3.5-2B; una instalación que ya utiliza otro modelo puede conservarlo si cabe.",
+        "La versión del 29 de noviembre también integra el correo en el agente principal, permite varias cuentas por proveedor y reúne credenciales en un almacén cifrado."
+      ],
+      "takeaway": "Amplía las opciones para probar agentes en el propio ordenador con un modelo pequeño.",
+      "caveat": "La ejecución nativa sigue en beta y no hemos medido consumo o calidad. La actualización retira el agente de correo separado: sus envíos programados pendientes no se enviarán y deben revisarse.",
+      "dedup_key": "amd-gaia-027-agente-local-ligero-20261129",
+      "sourceTitle": "GAIA 0.27 añade un agente nativo más ligero para ordenadores personales",
+      "company": "AMD",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-11-30T20:50:42.414Z",
+      "modifiedAt": "2026-11-30T20:50:42.414Z",
+      "detectedAt": "2026-11-30",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "AMD",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "AMD",
+          "title": "GAIA 0.27 añade un agente nativo más ligero para ordenadores personales",
+          "url": "https://github.com/amd/gaia/releases/tag/v0.27.0"
+        }
+      ]
+    },
     {
       "slug": "robots-last-exam-trabajos-completos-20261128",
       "date": "2026-11-28",
@@ -10536,6 +10776,12 @@
     }
   ],
   "selectedSlugs": [
+    "amd-gaia-027-agente-local-ligero-20261129",
+    "google-historial-busquedas-control-entrenamiento-20261130",
+    "anthropic-espera-modelos-sucesores-14-dias-20261130",
+    "aws-quick-docs-sheets-slides-20261130",
+    "bytedance-seed-audio15-video-pistas-20261130",
+    "mistral-multimodal-embed-busqueda-visual-20261130",
     "anthropic-artefactos-aplicaciones-escritorio-20261124",
     "sber-gigaam-v4-multilingual-v2-20261127",
     "qwen-code-0290-recuperacion-tareas-20261128",

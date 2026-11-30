@@ -1,6 +1,72 @@
 {
-  "generated": "2026-11-29T20:53:16.761Z",
+  "generated": "2026-11-30T20:50:42.414Z",
   "items": [
+    {
+      "title": "Mistral abre un modelo para buscar imágenes y vídeos mediante texto",
+      "summary": "Multimodal Embed reúne texto multilingüe, imágenes y clips en una representación común, con pesos y código bajo Apache 2.0.",
+      "url": "/noticias/mistral-multimodal-embed-busqueda-visual-20261130.html",
+      "category": "Modelos",
+      "topic": "Mistral",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Mistral AI",
+      "slug": "mistral-multimodal-embed-busqueda-visual-20261130"
+    },
+    {
+      "title": "Seed Audio 1.5 genera sonido desde vídeo y separa voces, efectos y ambiente",
+      "summary": "ByteDance amplía la duración máxima declarada a seis minutos por generación y añade más control por pistas y referencias.",
+      "url": "/noticias/bytedance-seed-audio15-video-pistas-20261130.html",
+      "category": "Modelos",
+      "topic": "China",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "ByteDance Seed",
+      "slug": "bytedance-seed-audio15-video-pistas-20261130"
+    },
+    {
+      "title": "AWS anuncia documentos, hojas de cálculo y presentaciones con agentes en Quick",
+      "summary": "Quick Docs, Sheets y Slides conectarán el trabajo editable con agentes y datos de empresa; las vistas previas están previstas para diciembre y enero.",
+      "url": "/noticias/aws-quick-docs-sheets-slides-20261130.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Amazon Web Services",
+      "slug": "aws-quick-docs-sheets-slides-20261130"
+    },
+    {
+      "title": "Anthropic declara una espera de 14 días antes de usar nuevos modelos para mejorar sus sucesores",
+      "summary": "Amodei presenta la medida como un experimento interno para espaciar el ciclo de mejora de los modelos más capaces.",
+      "url": "/noticias/anthropic-espera-modelos-sucesores-14-dias-20261130.html",
+      "category": "Análisis",
+      "topic": "Investigación",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Dario Amodei / Anthropic",
+      "slug": "anthropic-espera-modelos-sucesores-14-dias-20261130"
+    },
+    {
+      "title": "Google permitirá conservar el historial y excluir actividad futura del entrenamiento de IA",
+      "summary": "Un nuevo ajuste separa el historial de los servicios de búsqueda de su uso para entrenar modelos generativos.",
+      "url": "/noticias/google-historial-busquedas-control-entrenamiento-20261130.html",
+      "category": "Herramientas",
+      "topic": "Google",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Google",
+      "slug": "google-historial-busquedas-control-entrenamiento-20261130"
+    },
+    {
+      "title": "GAIA 0.27 añade un agente nativo más ligero para ordenadores personales",
+      "summary": "AMD incorpora una opción en beta y ajusta el modelo inicial para equipos con 16 GB de memoria o menos.",
+      "url": "/noticias/amd-gaia-027-agente-local-ligero-20261129.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-11-29",
+      "type": "noticia",
+      "source": "AMD",
+      "slug": "amd-gaia-027-agente-local-ligero-20261129"
+    },
     {
       "title": "Robots’ Last Exam muestra la distancia entre una acción y un trabajo completo",
       "summary": "En la evaluación inicial, ninguno de nueve modelos terminó un trabajo al controlar un robot con restricciones físicas en simulación.",
