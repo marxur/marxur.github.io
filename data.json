@@ -9802,6 +9802,19 @@
   ],
   "xPosts": [
     {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "title": "OpenAI propone límites de capacidad y salvaguardas para preservar el control humano",
+      "summary": "La compañía plantea límites revisables a la capacidad de la superinteligencia y demostrar salvaguardas antes de superar nuevos umbrales. El mensaje enlaza su propuesta del 30 de noviembre. Es una posición de OpenAI, no un estándar acordado ni una prueba de seguridad.",
+      "url": "https://x.com/OpenAI/status/2127474840118702200",
+      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "date": "2026-11-30",
+      "type": "Propuesta",
+      "dateBasis": "Fecha del oEmbed oficial y del artículo original de OpenAI",
+      "access": "Autor, fecha e inicio del texto confirmados por oEmbed oficial HTTP 200; texto del post leído en perfil público. El oEmbed trunca el mensaje. Propuesta completa contrastada en el artículo original.",
+      "checkedAt": "2026-11-30T19:43:17.536Z"
+    },
+    {
       "name": "Demis Hassabis",
       "handle": "@demishassabis",
       "title": "Hassabis plantea una IA supervisora para vigilar grupos de agentes",
@@ -10811,7 +10824,7 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-11-29T19:52:32.962Z",
-    "coverage": "Revisión parcial de siete cuentas y cuatro radares del 29 de noviembre. Se añade una opinión de Demis Hassabis del 28, verificada mediante oEmbed oficial; se conservan las entradas anteriores."
+    "checkedAt": "2026-11-30T19:43:17.536Z",
+    "coverage": "Revisión parcial de siete cuentas y cinco radares del 30. Una propuesta original de OpenAI verificada mediante oEmbed y artículo oficial; mensajes relacionados de Altman agrupados. Se conservan las entradas anteriores."
   }
 }
