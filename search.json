@@ -1,6 +1,72 @@
 {
-  "generated": "2026-11-30T20:50:42.414Z",
+  "generated": "2026-12-01T20:52:18.758Z",
   "items": [
+    {
+      "title": "NVIDIA y Cerebras unirán sus sistemas para acelerar la respuesta de los agentes",
+      "summary": "El diseño divide la inferencia: NVIDIA GB300 procesa el contexto y Cerebras CS-3 genera los tokens de salida.",
+      "url": "/noticias/nvidia-cerebras-inferencia-combinada-20261201.html",
+      "category": "Tecnología",
+      "topic": "Infraestructura",
+      "date": "2026-12-01",
+      "type": "noticia",
+      "source": "NVIDIA y Cerebras",
+      "slug": "nvidia-cerebras-inferencia-combinada-20261201"
+    },
+    {
+      "title": "NVIDIA anuncia Nemotron 4 Super para principios de 2027",
+      "summary": "La próxima familia multimodal se orienta a agentes de programación y trabajo documental prolongado; Super llegará antes que Ultra y Lightning.",
+      "url": "/noticias/nvidia-nemotron4-super-anuncio-20261201.html",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "date": "2026-12-01",
+      "type": "noticia",
+      "source": "NVIDIA",
+      "slug": "nvidia-nemotron4-super-anuncio-20261201"
+    },
+    {
+      "title": "OpenAI y AWS conectan revisión de vulnerabilidades y pruebas de parches",
+      "summary": "La ampliación de su alianza combina Daybreak, Bedrock y evidencias del entorno del cliente, manteniendo la decisión humana.",
+      "url": "/noticias/openai-aws-daybreak-continuum-20261201.html",
+      "category": "Herramientas",
+      "topic": "OpenAI",
+      "date": "2026-12-01",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-aws-daybreak-continuum-20261201"
+    },
+    {
+      "title": "METR compara Fable 5 y Opus 4.6: una señal favorable, todavía no concluyente",
+      "summary": "Un piloto mide trabajo humano con IA sobre una misma tarea de optimización; sus intervalos de confianza incluyen la ausencia de ventaja.",
+      "url": "/noticias/metr-piloto-fable5-opus46-20261130.html",
+      "category": "Investigación",
+      "topic": "Evaluaciones",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "METR",
+      "slug": "metr-piloto-fable5-opus46-20261130"
+    },
+    {
+      "title": "IBM publica modelos abiertos para convertir, leer y buscar documentos",
+      "summary": "Granite Docling V2, Vision 5.0 y Embedding Vision R2 separan tres tareas documentales bajo licencia Apache 2.0.",
+      "url": "/noticias/ibm-granite-docling-v2-documentos-20261130.html",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "IBM Research",
+      "slug": "ibm-granite-docling-v2-documentos-20261130"
+    },
+    {
+      "title": "Claude abre proyectos con hilos paralelos en Team y Enterprise",
+      "summary": "La beta añade una conversación coordinadora que reparte el trabajo y conserva el contexto del proyecto.",
+      "url": "/noticias/claude-proyectos-team-enterprise-beta-20261130.html",
+      "category": "Herramientas",
+      "topic": "Anthropic",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "claude-proyectos-team-enterprise-beta-20261130"
+    },
     {
       "title": "Mistral abre un modelo para buscar imágenes y vídeos mediante texto",
       "summary": "Multimodal Embed reúne texto multilingüe, imágenes y clips en una representación común, con pesos y código bajo Apache 2.0.",

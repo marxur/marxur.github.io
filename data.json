@@ -1,7 +1,247 @@
 {
-  "edition": "2026-11-30T20:50:42.414Z",
-  "reviewedAt": "2026-11-30T20:50:42.414Z",
+  "edition": "2026-12-01T20:52:18.758Z",
+  "reviewedAt": "2026-12-01T20:52:18.758Z",
   "articles": [
+    {
+      "slug": "nvidia-cerebras-inferencia-combinada-20261201",
+      "date": "2026-12-01",
+      "source": "NVIDIA y Cerebras",
+      "topic": "Infraestructura",
+      "category": "Tecnología",
+      "title": "NVIDIA y Cerebras unirán sus sistemas para acelerar la respuesta de los agentes",
+      "summary": "El diseño divide la inferencia: NVIDIA GB300 procesa el contexto y Cerebras CS-3 genera los tokens de salida.",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "body": [
+        "NVIDIA Dynamo coordina las peticiones y el intercambio de la memoria intermedia entre ambas arquitecturas. Separar la lectura inicial de la generación permite ajustar los recursos de cada fase, especialmente en agentes con mucho contexto y tareas de varios pasos.",
+        "Las compañías indican que han comenzado despliegues en centros de clientes y prevén ofrecer la solución en Cerebras Cloud este año. Su hoja de ruta de 2027 incorpora Vera Rubin y los futuros CS-4 y CS-5."
+      ],
+      "takeaway": "La colaboración permite explorar servicios que combinen dos tipos de aceleradores dentro del mismo flujo de respuesta.",
+      "caveat": "La disponibilidad en la nube sigue siendo una previsión. No se aportan aquí precios ni mediciones independientes que demuestren la ventaja total frente a otra configuración, incluido el coste de transferir el contexto.",
+      "dedup_key": "nvidia-cerebras-inferencia-combinada-20261201",
+      "sourceTitle": "NVIDIA y Cerebras unirán sus sistemas para acelerar la respuesta de los agentes",
+      "company": "NVIDIA y Cerebras",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "NVIDIA y Cerebras",
+        "Infraestructura"
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA y Cerebras",
+          "title": "NVIDIA y Cerebras unirán sus sistemas para acelerar la respuesta de los agentes",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-nemotron4-super-anuncio-20261201",
+      "date": "2026-12-01",
+      "source": "NVIDIA",
+      "topic": "Modelos abiertos",
+      "category": "Modelos",
+      "title": "NVIDIA anuncia Nemotron 4 Super para principios de 2027",
+      "summary": "La próxima familia multimodal se orienta a agentes de programación y trabajo documental prolongado; Super llegará antes que Ultra y Lightning.",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "body": [
+        "NVIDIA plantea una arquitectura que mantenga el rendimiento al crecer el contexto y permita atender a más usuarios por GPU. Atribuye a Super hasta cinco veces más rendimiento en determinadas pruebas; falta contrastarlo cuando se publique.",
+        "El mismo anuncio anticipa Nemotron 3.5 Decision, un modelo de 8.000 millones de parámetros para elegir entre opciones delimitadas: clasificar, seleccionar herramientas o escalar una decisión. Su lanzamiento está previsto para mediados de diciembre."
+      ],
+      "takeaway": "Son dos propuestas distintas: una familia para trabajos largos y un modelo compacto para decisiones acotadas dentro de un sistema de agentes.",
+      "caveat": "Se trata de anuncios, no de descargas disponibles hoy. Super está previsto para principios de 2027. Las cifras son del fabricante y quedan pendientes los artefactos, sus condiciones definitivas y evaluaciones independientes.",
+      "dedup_key": "nvidia-nemotron4-super-anuncio-20261201",
+      "sourceTitle": "NVIDIA anuncia Nemotron 4 Super para principios de 2027",
+      "company": "NVIDIA",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "NVIDIA",
+        "Modelos abiertos"
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA",
+          "title": "NVIDIA anuncia Nemotron 4 Super para principios de 2027",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        }
+      ]
+    },
+    {
+      "slug": "openai-aws-daybreak-continuum-20261201",
+      "date": "2026-12-01",
+      "source": "OpenAI",
+      "topic": "OpenAI",
+      "category": "Herramientas",
+      "title": "OpenAI y AWS conectan revisión de vulnerabilidades y pruebas de parches",
+      "summary": "La ampliación de su alianza combina Daybreak, Bedrock y evidencias del entorno del cliente, manteniendo la decisión humana.",
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "body": [
+        "OpenAI anuncia acceso para clientes elegibles de AWS a GPT-6 Cyber mediante Daybreak Red, y a GPT-6 Sol y Luna mediante Daybreak Blue. GPT-6.2 Cyber llegará próximamente a Bedrock; no se presenta como disponible hoy.",
+        "La integración prevista con AWS Continuum utiliza rutas de red y permisos para priorizar fallos explotables. El desarrollador puede llevar los hallazgos a Codex, adaptar un parche y comprobarlo antes de decidir si lo incorpora. Las compañías también anuncian un programa conjunto de ingeniería en entornos de clientes."
+      ],
+      "takeaway": "La propuesta enlaza detectar una vulnerabilidad con justificar su prioridad y probar una corrección sobre el código afectado.",
+      "caveat": "El acceso depende de elegibilidad y disponibilidad de los servicios. Las capacidades y los ejemplos son del proveedor; no hemos probado la integración ni verificado sus resultados en un sistema propio.",
+      "dedup_key": "openai-aws-daybreak-continuum-20261201",
+      "sourceTitle": "OpenAI y AWS conectan revisión de vulnerabilidades y pruebas de parches",
+      "company": "OpenAI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI y AWS conectan revisión de vulnerabilidades y pruebas de parches",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "metr-piloto-fable5-opus46-20261130",
+      "date": "2026-11-30",
+      "source": "METR",
+      "topic": "Evaluaciones",
+      "category": "Investigación",
+      "title": "METR compara Fable 5 y Opus 4.6: una señal favorable, todavía no concluyente",
+      "summary": "Un piloto mide trabajo humano con IA sobre una misma tarea de optimización; sus intervalos de confianza incluyen la ausencia de ventaja.",
+      "sourceUrl": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+      "body": [
+        "METR asignó aleatoriamente 17 desarrolladores a los dos modelos y analizó finalmente a catorce, siete por grupo. Disponían de ocho horas de trabajo activo para acelerar un script sin alterar sus resultados.",
+        "La estimación central sitúa en 4,4 horas el tiempo con Fable 5 para alcanzar el rendimiento obtenido con Opus 4.6 en ocho. Al terminar, sus scripts se ejecutaban aproximadamente el doble de rápido, pero ninguna diferencia alcanzó significación estadística."
+      ],
+      "takeaway": "El experimento muestra cómo comparar asistentes midiendo el trabajo conjunto de persona y modelo, con una tarea y un presupuesto humano fijados.",
+      "caveat": "Es una nota preliminar, una sola tarea y una muestra pequeña; hubo exclusiones. Compara Fable 5, no Fable 5.2, y no demuestra superioridad general. Los resultados por coste de cómputo son más parecidos.",
+      "dedup_key": "metr-piloto-fable5-opus46-20261130",
+      "sourceTitle": "METR compara Fable 5 y Opus 4.6: una señal favorable, todavía no concluyente",
+      "company": "METR",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "METR",
+        "Evaluaciones"
+      ],
+      "sources": [
+        {
+          "name": "METR",
+          "title": "METR compara Fable 5 y Opus 4.6: una señal favorable, todavía no concluyente",
+          "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
+        }
+      ]
+    },
+    {
+      "slug": "ibm-granite-docling-v2-documentos-20261130",
+      "date": "2026-11-30",
+      "source": "IBM Research",
+      "topic": "Modelos abiertos",
+      "category": "Modelos",
+      "title": "IBM publica modelos abiertos para convertir, leer y buscar documentos",
+      "summary": "Granite Docling V2, Vision 5.0 y Embedding Vision R2 separan tres tareas documentales bajo licencia Apache 2.0.",
+      "sourceUrl": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "body": [
+        "Docling V2, con variantes de 500 millones y 2.000 millones de parámetros, transforma páginas en DocLang: conserva tipos de elementos, posiciones y orden de lectura. Puede convertir el resultado a formatos como JSON o Markdown.",
+        "Vision 5.0 4B extrae datos de gráficos, tablas y formularios. Embedding 748M Vision R2 permite recuperar páginas directamente desde sus imágenes, sin exigir un OCR previo. IBM indica que los tres modelos ya están en Hugging Face."
+      ],
+      "takeaway": "Un archivo de documentos puede evaluar por separado conversión, extracción visual y búsqueda, según lo que necesite.",
+      "caveat": "Las comparativas de precisión y velocidad son de IBM y dependen de sus pruebas y equipos. No hemos medido el rendimiento en documentos propios; los pesos abiertos requieren instalación y recursos de cómputo.",
+      "dedup_key": "ibm-granite-docling-v2-documentos-20261130",
+      "sourceTitle": "IBM publica modelos abiertos para convertir, leer y buscar documentos",
+      "company": "IBM Research",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "IBM Research",
+        "Modelos abiertos"
+      ],
+      "sources": [
+        {
+          "name": "IBM Research",
+          "title": "IBM publica modelos abiertos para convertir, leer y buscar documentos",
+          "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+        }
+      ]
+    },
+    {
+      "slug": "claude-proyectos-team-enterprise-beta-20261130",
+      "date": "2026-11-30",
+      "source": "Anthropic",
+      "topic": "Anthropic",
+      "category": "Herramientas",
+      "title": "Claude abre proyectos con hilos paralelos en Team y Enterprise",
+      "summary": "La beta añade una conversación coordinadora que reparte el trabajo y conserva el contexto del proyecto.",
+      "sourceUrl": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "body": [
+        "Los proyectos rediseñados pueden organizar peticiones en hilos que avanzan en paralelo. Los clásicos siguen funcionando y migrarlos es opcional; el original se archiva y puede restaurarse, aunque el trabajo nuevo no vuelve a él.",
+        "El administrador debe habilitar la función. Anthropic prevé activarla por defecto desde el 9 de diciembre en organizaciones Team elegibles; en Enterprise permanece desactivada hasta que su propietario intervenga."
+      ],
+      "takeaway": "Permite reunir investigación, documentos y código bajo una misma coordinación, con seguimiento desde web, ordenador o móvil.",
+      "caveat": "Durante la beta, cada proyecto nuevo no se comparte con otros miembros. Hay restricciones de retención y configuración, y los proyectos consumen los límites del plan más rápido que una conversación.",
+      "dedup_key": "claude-proyectos-team-enterprise-beta-20261130",
+      "sourceTitle": "Claude abre proyectos con hilos paralelos en Team y Enterprise",
+      "company": "Anthropic",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-01T20:52:18.758Z",
+      "modifiedAt": "2026-12-01T20:52:18.758Z",
+      "detectedAt": "2026-12-01",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anthropic",
+        "Anthropic"
+      ],
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Claude abre proyectos con hilos paralelos en Team y Enterprise",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        }
+      ]
+    },
     {
       "slug": "mistral-multimodal-embed-busqueda-visual-20261130",
       "date": "2026-11-30",
@@ -10789,6 +11029,12 @@
     }
   ],
   "selectedSlugs": [
+    "claude-proyectos-team-enterprise-beta-20261130",
+    "ibm-granite-docling-v2-documentos-20261130",
+    "metr-piloto-fable5-opus46-20261130",
+    "openai-aws-daybreak-continuum-20261201",
+    "nvidia-nemotron4-super-anuncio-20261201",
+    "nvidia-cerebras-inferencia-combinada-20261201",
     "amd-gaia-027-agente-local-ligero-20261129",
     "google-historial-busquedas-control-entrenamiento-20261130",
     "anthropic-espera-modelos-sucesores-14-dias-20261130",

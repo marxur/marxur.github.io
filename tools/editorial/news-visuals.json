@@ -1010,6 +1010,78 @@
       "provenance": "Ilustración conceptual generada y revisada visualmente el 30 de noviembre de 2026. No es fotografía, captura ni representación técnica de los productos.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
       "reviewedAt": "2026-11-30T20:50:42.414Z"
+    },
+    {
+      "slug": "nvidia-cerebras-inferencia-combinada-20261201",
+      "key": "nvidia-cerebras-inferencia-combinada-20261201",
+      "src": "/assets/news-visuals/nvidia-cerebras-inferencia-combinada-20261201.webp",
+      "position": "50% 50%",
+      "prompt": "Use case: stylized-concept. A landscape 3:2 sophisticated editorial illustration for news about NVIDIA GB300 processing incoming prompts and Cerebras CS-3 generating tokens, coordinated as disaggregated inference. Show two visibly different server architectures linked by a thick braided optical cable: one tall row of narrow dark GPU blades, one broad square wafer-scale compute module, clearly separated but connected across a data-center aisle. Low-angle close perspective, turquoise light on left, warm copper on right, realistic metal and glass, cinematic deep navy background. No text, numbers, logos or brands; no invented product replica. Clearly conceptual, not documentary. Strong central composition safe for cropped news cards.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-fcdcf69d-4455-4a6c-9aa5-ec1291c051af.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "nvidia-nemotron4-super-anuncio-20261201",
+      "key": "nvidia-nemotron4-super-anuncio-20261201",
+      "src": "/assets/news-visuals/nvidia-nemotron4-super-anuncio-20261201.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 premium editorial conceptual illustration about NVIDIA announcing Nemotron 4 Super, a future multimodal open model for long-running agents, release planned for early 2027. Visual metaphor: a luminous lime-green layered architectural computational engine under construction on a graphite platform, open panels exposing many interlocking transparent computational blocks, thin translucent strips carrying tiny abstract image and document patterns into it. No sphere, no robot face, no brains, no labels, no writing or numbers, no brand logos. Architectural macro rendering, high contrast graphite and chartreuse with soft white studio rim light, modern intricate real materials. Distinct from server-rack photography; no claim to depict actual hardware.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-e4f584f5-4e17-4c07-910f-f259d8fcd14e.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "openai-aws-daybreak-continuum-20261201",
+      "key": "openai-aws-daybreak-continuum-20261201",
+      "src": "/assets/news-visuals/openai-aws-daybreak-continuum-20261201.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 contemporary editorial conceptual illustration about OpenAI and AWS connecting cloud vulnerability evidence to defensive code review and patch testing, human approval remains required. Close overhead view of a human hand positioning a small transparent protective plate over an exposed gap in a precise amber and indigo modular cloud-computing structure on a clean workbench. Nearby three miniature clear panes show abstract code-like fine lines and testing check shapes without any readable text. Restrained stylish tactile 3D still life with bright warm ivory background and vivid orange/indigo contrast. No hacker, hood, locks, globes or generic brain; no logos, labels or text. An illustration, not a product screenshot.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-c3eec430-22a5-4159-af5b-d4867bd93188.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "ibm-granite-docling-v2-documentos-20261130",
+      "key": "ibm-granite-docling-v2-documentos-20261130",
+      "src": "/assets/news-visuals/ibm-granite-docling-v2-documentos-20261130.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 stylish editorial conceptual illustration of IBM open Granite Docling V2, Vision and visual embeddings converting, reading and searching document pages. Strong close-up perspective: a curved fan of beautiful ivory paper pages with visually distinct non-readable tables, violet bar charts and teal document blocks, flowing through a thin illuminated scanning frame into neat floating structured tiles. Luminous pale lilac background, rich violet and mint accents, realistic paper fibers and frosted glass, polished editorial still life. No brand logos, readable words, numbers, UI or watermark, no robot or sphere. Must clearly suggest document layout preservation and visual retrieval, not generic AI.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-69682c87-eab6-4570-88a8-fd90f8288b58.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "claude-proyectos-team-enterprise-beta-20261130",
+      "key": "claude-proyectos-team-enterprise-beta-20261130",
+      "src": "/assets/news-visuals/claude-proyectos-team-enterprise-beta-20261130.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 high-end editorial conceptual illustration for Claude redesigned projects beta for Team and Enterprise: one coordinator conversation organizes several parallel work threads while preserving project context. A tactile terracotta and peach sculptural central folio on an ivory desk branches via four flowing salmon ribbons into four different work stations: folded document sheets, a tiny code block assembly, a sketch board and a miniature task organizer. Isometric composition, generous breathing room, detailed paper and clay textures, soft natural sunlight, strong warm coral/cream palette. No text, logos, invented UI, human faces, neural brains or globes. Explicit visual metaphor of coordinated parallel project work.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-9bda2a1d-4821-4d57-b085-60ca4f1ea62e.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "metr-piloto-fable5-opus46-20261130",
+      "key": "metr-piloto-fable5-opus46-20261130",
+      "src": "/assets/news-visuals/metr-piloto-fable5-opus46-20261130.webp",
+      "position": "50% 50%",
+      "prompt": "Landscape 3:2 modern editorial conceptual illustration for an independent small-sample experiment comparing human developers using two different AI assistants on the same optimization task. Show two side-by-side identical laboratory workstations with unbranded laptops and matching physical stopwatch instruments, each with a human hand adjusting small algorithm-like modular components; both lanes balanced in size and brightness, neither a winning trophy. Dark teal laboratory, vibrant electric blue and muted magenta accents, elegant cinematic realistic still life, focus on controlled comparison and measuring time. No readable code, text, numbers, logos, graphs implying definitive superiority or robot heads. Clearly a conceptual illustration, not a real METR lab photo.",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-008e2004-33e4-41d2-95f6-2a0c6e8498d4.png",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
+      "rights": "Recurso generado para uso editorial de Noticias IA",
+      "reviewedAt": "2026-12-01T20:52:18.758Z"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."
