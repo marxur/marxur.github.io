@@ -1,5 +1,57 @@
 [
   {
+    "name": "OpenAI",
+    "handle": "@OpenAI",
+    "title": "OpenAI amplía dots a Plus y a Europa",
+    "summary": "OpenAI anuncia dots en Plus, Pro, Business y Enterprise a escala mundial, incluida la UE. Es una ampliación de planes y regiones respecto al lanzamiento de septiembre; el despliegue está en curso y las funciones concretas pueden tener requisitos distintos.",
+    "url": "https://x.com/OpenAI/status/2128136924430991456",
+    "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "date": "2026-12-02",
+    "type": "Disponibilidad",
+    "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200; anuncio completo de OpenAI leído. No se ha comprobado el acceso de una cuenta ni visualizado el vídeo.",
+    "dateBasis": "Fecha del oEmbed oficial de X",
+    "checkedAt": "2026-12-02T19:43:32.003Z"
+  },
+  {
+    "name": "OpenAI",
+    "handle": "@OpenAI",
+    "title": "OpenAI anuncia sus modelos en centros de datos de clientes con AWS AI Factories",
+    "summary": "El anuncio describe infraestructura dedicada construida y operada por AWS, con inferencia dentro del perímetro de seguridad del cliente y acceso mediante las API de Bedrock. Son condiciones descritas por el proveedor; no se ha auditado una instalación.",
+    "url": "https://x.com/OpenAI/status/2128193948124619259",
+    "sourceUrl": "https://x.com/OpenAI/status/2128193948124619259",
+    "date": "2026-12-02",
+    "type": "Infraestructura",
+    "access": "Autor y fecha confirmados por oEmbed oficial HTTP 200, cuyo texto está truncado. Texto completo de esta publicación leído en el perfil público de OpenAI, separando el post citado sobre Cyber.",
+    "dateBasis": "Fecha del oEmbed oficial de X",
+    "checkedAt": "2026-12-02T19:43:32.003Z"
+  },
+  {
+    "name": "Google DeepMind",
+    "handle": "@GoogleDeepMind",
+    "title": "Google DeepMind presenta Gemini 4 Live y Live Translate",
+    "summary": "La cuenta anuncia dos modelos de audio: conversaciones de voz con razonamiento opcional y traducción oral en más de 70 idiomas. Las mejoras de rapidez y precisión son afirmaciones de Google; no hemos probado los modelos ni analizado el vídeo.",
+    "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+    "sourceUrl": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+    "date": "2026-12-02",
+    "type": "Anuncio",
+    "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200 y perfil público. El anuncio equivalente de @Google se agrupa en esta única tarjeta.",
+    "dateBasis": "Fecha del oEmbed oficial de X",
+    "checkedAt": "2026-12-02T19:43:32.003Z"
+  },
+  {
+    "name": "Google",
+    "handle": "@Google",
+    "title": "Google muestra el nuevo creador de vídeos de Photos",
+    "summary": "Google presenta «video maker» en la pestaña Crear para montar vídeos a partir de clips del carrete. La publicación muestra una demostración; no hemos comprobado la disponibilidad por cuenta o región ni visualizado el vídeo completo.",
+    "url": "https://x.com/Google/status/2127868395315921332",
+    "sourceUrl": "https://x.com/Google/status/2127868395315921332",
+    "date": "2026-12-01",
+    "type": "Demostración",
+    "access": "Autor, fecha e inicio del texto confirmados por oEmbed oficial HTTP 200 y perfil público; ambos truncan la parte final. El resumen se limita a la función y acceso descritos en el fragmento legible.",
+    "dateBasis": "Fecha del oEmbed oficial de X",
+    "checkedAt": "2026-12-02T19:43:32.003Z"
+  },
+  {
     "name": "Anthropic",
     "handle": "@AnthropicAI",
     "title": "Anthropic comparte trabajos teóricos sobre criptografía poscuántica",
