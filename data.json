@@ -1,7 +1,252 @@
 {
-  "edition": "2026-12-02T17:09:55.771Z",
-  "reviewedAt": "2026-12-02T17:09:55.771Z",
+  "edition": "2026-12-02T20:49:08.261Z",
+  "reviewedAt": "2026-12-02T20:49:08.261Z",
   "articles": [
+    {
+      "slug": "nvidia-groot2-habilidades-robots-20261201",
+      "date": "2026-12-01",
+      "source": "NVIDIA",
+      "topic": "Robótica",
+      "category": "Modelos",
+      "title": "GR00T 2 conecta demostraciones humanas y tareas robóticas de varios pasos",
+      "summary": "NVIDIA detalla cómo su modelo transfiere habilidades entre cuerpos robóticos y se combina con un agente que supervisa el avance.",
+      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "body": [
+        "El comunicado del 1 de diciembre recoge un modelo que aprende de vídeo humano y demostraciones con dispositivos manuales. Su ficha de investigación, fechada en noviembre, describe predicción conjunta de vídeo futuro y acciones del robot.",
+        "Un agente de razonamiento puede dividir un encargo, comprobar el progreso y recuperar errores. NVIDIA comunica al menos un 97 % de éxito al montar cada uno de tres juguetes en sus pruebas con ese control."
+      ],
+      "takeaway": "Recuperamos este anuncio pendiente del radar: interesa por el paso desde acciones aisladas hacia manipulación coordinada y recuperación de fallos.",
+      "caveat": "Son pruebas de NVIDIA sobre tareas y robots concretos. Los pilotos industriales citados no demuestran fiabilidad general en fábrica. El comunicado anuncia acceso anticipado próximo; no acredita una descarga pública disponible hoy.",
+      "dedup_key": "nvidia-groot2-habilidades-robots-20261201",
+      "sourceTitle": "GR00T 2 conecta demostraciones humanas y tareas robóticas de varios pasos",
+      "company": "NVIDIA",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Fecha del comunicado del 1 de diciembre; ficha de investigación de noviembre sin día preciso",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "NVIDIA",
+        "Robótica"
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA",
+          "title": "GR00T 2 conecta demostraciones humanas y tareas robóticas de varios pasos",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+        },
+        {
+          "name": "NVIDIA Research",
+          "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+          "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+        }
+      ]
+    },
+    {
+      "slug": "google-antigravity-datos-citas-20261201",
+      "date": "2026-12-01",
+      "source": "Google DeepMind",
+      "topic": "Agentes IA",
+      "category": "Herramientas",
+      "title": "Antigravity añade extracción de datos y comprobación de citas científicas",
+      "summary": "Dataset Curator y Citation Checker buscan mantener el vínculo entre los resultados de una revisión bibliográfica y sus fuentes.",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "body": [
+        "Dataset Curator extrae y combina información de artículos, figuras y archivos suplementarios. Su visor permite volver desde una celda al pasaje de origen para revisar unidades, contexto y procedencia.",
+        "Citation Checker comprueba entradas bibliográficas y analiza si el texto citado respalda la afirmación que lo referencia. Google presenta ambas funciones dentro del complemento de literatura científica de Antigravity y amplía la recuperación de materiales de acceso abierto."
+      ],
+      "takeaway": "El cambio intenta que una tabla extraída o una cita tengan una ruta de comprobación visible para la persona que revisa el trabajo.",
+      "caveat": "Las evaluaciones son del equipo de Google. El acceso a los textos y suplementos condiciona el resultado; verificar una referencia no garantiza la verdad de toda una conclusión científica. No hemos auditado sus pruebas ni ensayado una revisión propia.",
+      "dedup_key": "google-antigravity-datos-citas-20261201",
+      "sourceTitle": "Antigravity añade extracción de datos y comprobación de citas científicas",
+      "company": "Google DeepMind",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google DeepMind",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "Antigravity añade extracción de datos y comprobación de citas científicas",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ]
+    },
+    {
+      "slug": "google-search-console-clics-ia-20261201",
+      "date": "2026-12-01",
+      "source": "Google Search Central",
+      "topic": "Google",
+      "category": "Herramientas",
+      "title": "Search Console añade clics y CTR de las respuestas generativas de Google",
+      "summary": "Los informes de búsqueda con IA permiten relacionar apariciones y visitas, también en propiedades sociales y de vídeo verificadas.",
+      "sourceUrl": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "body": [
+        "Los informes, inicialmente centrados en impresiones, incorporan clics y porcentaje medio de clics para funciones generativas de Search y Discover. Google amplía la medición a propiedades verificadas de plataformas como YouTube, Instagram, TikTok y X.",
+        "Insights añade grupos de consultas similares y una cuota de impresiones por intervalos cuando se supera el umbral correspondiente. Los grupos de propiedades reunirán información de una web y sus canales relacionados."
+      ],
+      "takeaway": "Para un editor, la mejora permite distinguir visibilidad dentro de una respuesta con IA de las visitas que esa aparición genera.",
+      "caveat": "Las tarjetas de consultas y los grupos de propiedades se despliegan gradualmente. No se muestran todas las consultas individuales y existen umbrales de privacidad. El anuncio no acredita que estas vistas estén ya activas en la cuenta de Noticias IA.",
+      "dedup_key": "google-search-console-clics-ia-20261201",
+      "sourceTitle": "Search Console añade clics y CTR de las respuestas generativas de Google",
+      "company": "Google Search Central",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google Search Central",
+        "Google"
+      ],
+      "sources": [
+        {
+          "name": "Google Search Central",
+          "title": "Search Console añade clics y CTR de las respuestas generativas de Google",
+          "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+        }
+      ]
+    },
+    {
+      "slug": "ai2-dr-tulu2-investigacion-abierta-20261201",
+      "date": "2026-12-01",
+      "source": "Ai2",
+      "topic": "Agentes IA",
+      "category": "Modelos",
+      "title": "Ai2 abre DR Tulu 2 y un entorno para entrenar agentes de investigación",
+      "summary": "El modelo de 4.000 millones de parámetros se acompaña de DR-Anything, que construye entornos de búsqueda reproducibles a partir de documentos.",
+      "sourceUrl": "https://allenai.org/blog/dr-tulu2",
+      "body": [
+        "El entrenamiento de agentes que consultan la web puede depender de API externas, sus costes y sus límites. DR-Anything recopila páginas y sirve la búsqueda localmente durante el entrenamiento, con preguntas y criterios de evaluación construidos a partir de la colección.",
+        "Ai2 publica pesos, infraestructura, metodología y entornos simulados. DR Tulu 2 se entrenó con una ventana de 128.000 tokens y hasta 150 llamadas a herramientas por intento."
+      ],
+      "takeaway": "La apertura permite estudiar cómo influye el entorno de entrenamiento en un agente que busca, lee y sintetiza fuentes.",
+      "caveat": "Los resultados y la transferencia a búsquedas en la web son pruebas de Ai2. No hemos reproducido sus evaluaciones. Entrenar con búsqueda local no acredita que un agente pueda resolver cualquier investigación ni elimina la necesidad de verificar sus fuentes.",
+      "dedup_key": "ai2-dr-tulu2-investigacion-abierta-20261201",
+      "sourceTitle": "Ai2 abre DR Tulu 2 y un entorno para entrenar agentes de investigación",
+      "company": "Ai2",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Ai2",
+        "Agentes IA"
+      ],
+      "sources": [
+        {
+          "name": "Ai2",
+          "title": "Ai2 abre DR Tulu 2 y un entorno para entrenar agentes de investigación",
+          "url": "https://allenai.org/blog/dr-tulu2"
+        }
+      ]
+    },
+    {
+      "slug": "google-gemini4-live-traduccion-20261202",
+      "date": "2026-12-02",
+      "source": "Google",
+      "topic": "Google",
+      "category": "Modelos",
+      "title": "Gemini 4 Live renueva la conversación por voz y la traducción en directo",
+      "summary": "Google presenta dos modelos de audio con razonamiento opcional y traducción oral en más de 70 idiomas.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "body": [
+        "Gemini 4 Live reduce el tiempo hasta el primer audio, según Google, y permite elevar el esfuerzo de razonamiento para tareas complejas. Live Translate busca reducir la espera al traducir conversaciones. Para desarrolladores se añaden más de 2.000 voces predefinidas.",
+        "Google indica que Live ya está en la aplicación Gemini y Antigravity. Ambos modelos se despliegan en AI Studio y la API Live; Translate llega progresivamente a Google Translate y a usuarios elegibles de Meet."
+      ],
+      "takeaway": "La actualización conecta conversación y traducción con opciones para integrar voz en aplicaciones y asistentes.",
+      "caveat": "Las mejoras de velocidad y precisión proceden del anuncio del proveedor. Algunas funciones siguen en vista previa o dependen de cuenta, servicio y región. No hemos medido latencia ni calidad en español.",
+      "dedup_key": "google-gemini4-live-traduccion-20261202",
+      "sourceTitle": "Gemini 4 Live renueva la conversación por voz y la traducción en directo",
+      "company": "Google",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google",
+        "Google"
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Gemini 4 Live renueva la conversación por voz y la traducción en directo",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-dots-plus-europa-20261202",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "topic": "OpenAI",
+      "category": "Herramientas",
+      "title": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
+      "summary": "OpenAI extiende sus asistentes persistentes a más planes y regiones, incluida España, dentro del despliegue anunciado hoy.",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "body": [
+        "Dots ya se había presentado en septiembre. La novedad es su incorporación a Plus y la ampliación al Espacio Económico Europeo, Reino Unido y Suiza. OpenAI lo sitúa también en Pro y Business y lo activa por defecto en Enterprise.",
+        "El anuncio describe un asistente que mantiene encargos, utiliza aplicaciones conectadas y muestra el trabajo pendiente. También incorpora cambios en la navegación móvil para acceder a las funciones de ChatGPT."
+      ],
+      "takeaway": "La ampliación abre la opción de probar responsabilidades continuadas desde una suscripción Plus, sin confundir este cambio con el estreno original de dots.",
+      "caveat": "El despliegue está en curso y las funciones tienen condiciones distintas. Por ejemplo, Wallet sigue limitado a determinados usuarios de Estados Unidos. No hemos comprobado la disponibilidad en una cuenta española ni probado sus tareas.",
+      "dedup_key": "openai-dots-plus-europa-20261202",
+      "sourceTitle": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
+      "company": "OpenAI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "detectedAt": "2026-12-02",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "OpenAI"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        }
+      ]
+    },
     {
       "slug": "warren-buffett-carta-de-despedida-20261202",
       "dedup_key": "warren-buffett-fallecimiento-20261201",
@@ -11144,6 +11389,12 @@
     }
   ],
   "selectedSlugs": [
+    "openai-dots-plus-europa-20261202",
+    "google-gemini4-live-traduccion-20261202",
+    "ai2-dr-tulu2-investigacion-abierta-20261201",
+    "google-search-console-clics-ia-20261201",
+    "google-antigravity-datos-citas-20261201",
+    "nvidia-groot2-habilidades-robots-20261201",
     "warren-buffett-carta-de-despedida-20261202",
     "claude-proyectos-team-enterprise-beta-20261130",
     "ibm-granite-docling-v2-documentos-20261130",
