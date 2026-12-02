@@ -1,0 +1,32 @@
+{
+  "reviewedAt": "2026-12-02T17:09:55.771Z",
+  "scope": "Edición extraordinaria de homenaje a Warren Buffett por encargo del editor.",
+  "sources": [
+    {
+      "name": "Berkshire Hathaway",
+      "title": "Comunicado oficial y homenaje de Greg Abel",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+    },
+    {
+      "name": "Reuters",
+      "title": "Obituario de Warren Buffett",
+      "url": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/"
+    },
+    {
+      "name": "Berkshire Hathaway",
+      "title": "Archivo de cartas a los accionistas",
+      "url": "https://www.berkshirehathaway.com/letters/letters.html"
+    }
+  ],
+  "newArticles": [
+    "warren-buffett-carta-de-despedida-20261202"
+  ],
+  "visuals": [
+    {
+      "slug": "warren-buffett-carta-de-despedida-20261202",
+      "source": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reviewed": true
+    }
+  ]
+}

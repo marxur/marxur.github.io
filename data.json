@@ -1,7 +1,70 @@
 {
-  "edition": "2026-12-01T20:52:18.758Z",
-  "reviewedAt": "2026-12-01T20:52:18.758Z",
+  "edition": "2026-12-02T17:09:55.771Z",
+  "reviewedAt": "2026-12-02T17:09:55.771Z",
   "articles": [
+    {
+      "slug": "warren-buffett-carta-de-despedida-20261202",
+      "dedup_key": "warren-buffett-fallecimiento-20261201",
+      "date": "2026-12-01",
+      "detectedAt": "2026-12-02",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-02T17:09:55.771Z",
+      "modifiedAt": "2026-12-02T17:09:55.771Z",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "source": "Berkshire Hathaway",
+      "sourceUrl": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "sourceTitle": "Comunicado oficial sobre el fallecimiento de Warren Buffett",
+      "topic": "Legado empresarial",
+      "category": "Economía",
+      "company": "Berkshire Hathaway",
+      "title": "Adiós, Warren Buffett",
+      "summary": "Berkshire Hathaway confirmó que el inversor falleció el 1 de diciembre a los 96 años. Le despedimos recordando su manera de explicar las decisiones difíciles.",
+      "label": "HOMENAJE",
+      "art": "general",
+      "editionFeature": true,
+      "body": [
+        "Warren Buffett falleció el 1 de diciembre de 2026 a los 96 años, según confirmó Berkshire Hathaway. Durante seis décadas transformó una empresa textil en dificultades en un grupo con negocios en seguros, ferrocarriles y energía. Greg Abel asumió la dirección ejecutiva en enero de 2026. Buffett dejó la presidencia del consejo en septiembre y pasó a ser presidente emérito.",
+        "Su forma de invertir consistía en entender cómo ganaba dinero una empresa, valorar cuánto tenía sentido pagar por ella y darle tiempo. Sus cartas a los accionistas explicaban con palabras corrientes decisiones que podían mover miles de millones. Berkshire y su familia han anunciado un homenaje en la próxima junta anual."
+      ],
+      "sections": [
+        {
+          "heading": "Carta de despedida",
+          "body": "Querido Warren: en una época en la que podemos obtener una respuesta en segundos, tus cartas nos recuerdan cuánto vale detenerse a hacer una buena pregunta. ¿Entendemos lo que estamos comprando? ¿Qué pasaría si nos equivocamos? ¿Seguiríamos pensando lo mismo si nadie nos estuviera mirando?"
+        },
+        {
+          "heading": "Gracias por enseñar",
+          "body": "Nos queda tu costumbre de explicar por qué tomabas una decisión y de contar cuándo te habías equivocado. Preferimos quedarnos con esa lección: aprender lleva tiempo, y compartir lo aprendido lo hace más valioso."
+        },
+        {
+          "heading": "Descansa en paz, Warren",
+          "body": "Desde Noticias IA enviamos nuestro cariño a tu familia y a quienes hoy te echan de menos."
+        }
+      ],
+      "tags": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "Obituario"
+      ],
+      "sources": [
+        {
+          "name": "Berkshire Hathaway",
+          "title": "Comunicado oficial y homenaje de Greg Abel",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+        },
+        {
+          "name": "Reuters",
+          "title": "Obituario de Warren Buffett",
+          "url": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/"
+        },
+        {
+          "name": "Berkshire Hathaway",
+          "title": "Archivo de cartas a los accionistas",
+          "url": "https://www.berkshirehathaway.com/letters/letters.html"
+        }
+      ]
+    },
     {
       "slug": "nvidia-cerebras-inferencia-combinada-20261201",
       "date": "2026-12-01",
@@ -11029,6 +11092,7 @@
     }
   ],
   "selectedSlugs": [
+    "warren-buffett-carta-de-despedida-20261202",
     "claude-proyectos-team-enterprise-beta-20261130",
     "ibm-granite-docling-v2-documentos-20261130",
     "metr-piloto-fable5-opus46-20261130",

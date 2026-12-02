@@ -1082,6 +1082,23 @@
       "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía, captura de producto ni representación técnica de equipos reales.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
       "reviewedAt": "2026-12-01T20:52:18.758Z"
+    },
+    {
+      "slug": "warren-buffett-carta-de-despedida-20261202",
+      "key": "warren-buffett-carta-de-despedida-20261202",
+      "src": "/assets/news-visuals/warren-buffett-2015.webp",
+      "kind": "photograph",
+      "position": "50% 34%",
+      "alt": "Warren Buffett en el encuentro SelectUSA de 2015",
+      "width": 1281,
+      "height": 1090,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "US International Trade Administration / Wikimedia Commons",
+      "credit": "Foto de archivo, 2015",
+      "rights": "Dominio público (Creative Commons Public Domain Mark 1.0)",
+      "provenance": "Retrato original del encuentro SelectUSA de 2015. Conversión a WebP sin recorte adicional.",
+      "reviewedAt": "2026-12-02T17:09:55.771Z"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."
