@@ -52,3 +52,6 @@ for(const slug of added){const a=bySlug.get(slug);if(!list.some(i=>i.url==='/not
 if(!Array.isArray(search))search.generated=draft.approvedAt;
 fs.writeFileSync('search.json',JSON.stringify(search,null,2)+'\n');
 console.log(JSON.stringify({newArticles:added,preservedArticles:before.size,xPosts:data.xPosts?.length,updatedPages:updates.length}));
+
+// Refresh the feed after an approved edition without changing article dates.
+await import("../generate-rss.mjs");

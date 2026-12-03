@@ -13,3 +13,6 @@ updateSitemap(paths,data.reviewedAt);
 console.log('Rendered',paths.length,'pages;',changed.length,'new/corrected articles');
 
 await import('./review-archived-pages.mjs');
+
+// Refresh the feed after an approved edition without changing article dates.
+await import("./generate-rss.mjs");

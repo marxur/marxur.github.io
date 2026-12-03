@@ -3,7 +3,7 @@ import {newsImage,newsVisual} from './news-visuals.mjs';
 import {renderMosaic} from './mosaic.mjs';
 import {companyOf,topicsOf} from './topics.mjs';
 import {shortsSection,sourcesSection,newsletterBlock,contactContent,assistantUi} from './sections.mjs';
-export function renderSite(view,pathname,origin) {
+function renderSiteContent(view,pathname,origin) {
 const {articles:sourceArticles,edition,reviewedAt,tools=[],videos=[]}=view;
 // Recover descriptions from the article's own published text when an imported label replaced its summary.
 const articles=sourceArticles.map(a=>{
@@ -140,3 +140,5 @@ return frame('Página no encontrada · Noticias IA','Vuelve a la selección de N
 
 }
 
+
+export function renderSite(...args) {return renderSiteContent(...args).replace("</head>",'<link rel="alternate" type="application/rss+xml" title="Noticias IA · RSS" href="/rss.xml"></head>');}
