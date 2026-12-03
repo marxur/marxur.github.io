@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-03T19:33:24.171Z",
+  "generated": "2026-12-03T20:55:36Z",
   "items": [
+    {
+      "title": "AutoFA abre el análisis de por qué fallan los agentes, más allá de su puntuación",
+      "summary": "Recuperamos del radar pendiente el kit de NVIDIA para clasificar errores y descubrir patrones en las trazas de las evaluaciones.",
+      "url": "/noticias/nvidia-autofa-analisis-fallos-agentes-20261130.html",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "NVIDIA",
+      "slug": "nvidia-autofa-analisis-fallos-agentes-20261130"
+    },
+    {
+      "title": "Ocho tecnológicas apoyan acelerar la migración a la criptografía poscuántica",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan la transición a los algoritmos normalizados por NIST.",
+      "url": "/noticias/tecnologicas-transicion-criptografia-poscuantica-20261202.html",
+      "category": "Tecnología",
+      "topic": "Ciberseguridad",
+      "date": "2026-12-02",
+      "type": "noticia",
+      "source": "OpenAI / ONCD, NSA y CISA",
+      "slug": "tecnologicas-transicion-criptografia-poscuantica-20261202"
+    },
+    {
+      "title": "OpenAI mantendrá sus modelos en Grok Build, el antiguo Cursor",
+      "summary": "Una actualización del 2 de diciembre anuncia continuidad en el editor de programación y una ampliación prevista del acceso a Astra.",
+      "url": "/noticias/openai-modelos-grok-build-acuerdo-20261202.html",
+      "category": "Herramientas",
+      "topic": "Programación",
+      "date": "2026-12-02",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-modelos-grok-build-acuerdo-20261202"
+    },
+    {
+      "title": "VisionPsy2 lleva modelos visuales de 850 y 490 millones de parámetros al móvil",
+      "summary": "Tether AI Research publica pesos y versiones cuantizadas para explorar lectura de imágenes y documentos sin enviarlos a la nube.",
+      "url": "/noticias/tether-visionpsy2-modelos-visuales-locales-20261203.html",
+      "category": "Modelos",
+      "topic": "IA local",
+      "date": "2026-12-03",
+      "type": "noticia",
+      "source": "Tether AI Research",
+      "slug": "tether-visionpsy2-modelos-visuales-locales-20261203"
+    },
+    {
+      "title": "Molmo 3 abre modelos para entender profundidad, objetos y geometría en imágenes",
+      "summary": "Ai2 publica las variantes 4B y 8B, datos y código para investigar cómo localizar objetos y razonar sobre su posición en el espacio.",
+      "url": "/noticias/ai2-molmo3-geometria-espacial-20261203.html",
+      "category": "Modelos",
+      "topic": "Visión y robótica",
+      "date": "2026-12-03",
+      "type": "noticia",
+      "source": "Ai2",
+      "slug": "ai2-molmo3-geometria-espacial-20261203"
+    },
+    {
+      "title": "OpenAI combina pruebas, observación y auditorías para medir el alineamiento",
+      "summary": "La compañía explica cómo evalúa si sus agentes siguen las instrucciones y por qué una buena nota en un test no basta.",
+      "url": "/noticias/openai-medicion-alineamiento-agentes-20261203.html",
+      "category": "Investigación",
+      "topic": "Seguridad de agentes",
+      "date": "2026-12-03",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-medicion-alineamiento-agentes-20261203"
+    },
     {
       "slug": "crear-micro-saas-con-ia-autoescuelas",
       "title": "Cómo crear un micro-SaaS con IA y probar si alguien pagaría por él",

@@ -1,7 +1,267 @@
 {
-  "edition": "2026-12-02T20:49:08.261Z",
-  "reviewedAt": "2026-12-02T20:49:08.261Z",
+  "edition": "2026-12-03T20:55:36Z",
+  "reviewedAt": "2026-12-03T20:55:36Z",
   "articles": [
+    {
+      "slug": "nvidia-autofa-analisis-fallos-agentes-20261130",
+      "date": "2026-11-30",
+      "source": "NVIDIA",
+      "topic": "Evaluación de agentes",
+      "category": "Investigación",
+      "title": "AutoFA abre el análisis de por qué fallan los agentes, más allá de su puntuación",
+      "summary": "Recuperamos del radar pendiente el kit de NVIDIA para clasificar errores y descubrir patrones en las trazas de las evaluaciones.",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
+      "body": [
+        "AutoFA combina dos enfoques: clasificar fallos conocidos con una taxonomía y buscar mecanismos nuevos mediante análisis de las trazas. Intenta distinguir errores del modelo, del entorno de ejecución y de la propia tarea o su corrector.",
+        "El proyecto publica código y permite reutilizar detectores en nuevas ejecuciones. Sus autores muestran ejemplos en los que una respuesta falla por suponer reglas que la tarea no contiene o por privilegiar una convención del test sobre la evidencia."
+      ],
+      "takeaway": "Sirve para orientar qué revisar después de una evaluación: datos, instrucciones, entorno o pruebas. Es un anuncio del 30 de noviembre recuperado hoy, no un lanzamiento del día 3.",
+      "caveat": "Se distribuye como vista previa de investigación. Las cifras del artículo son pruebas de NVIDIA sobre modelos y bancos concretos; no garantizan diagnósticos correctos en otros sistemas. Las hipótesis y clasificaciones requieren revisión.",
+      "dedup_key": "nvidia-autofa-analisis-fallos-agentes-20261130",
+      "sourceTitle": "AutoFA: Towards Targeted AI Improvement",
+      "company": "NVIDIA",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Publicación original de NVIDIA del 30 de noviembre de 2026; recuperada del acumulado de ese día y revisada el 3 de diciembre.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "DEL RADAR",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "NVIDIA",
+        "Evaluación de agentes"
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa"
+        },
+        {
+          "name": "NVIDIA",
+          "title": "AutoFA — repositorio original y vista previa de investigación",
+          "url": "https://github.com/NVIDIA/AutoFA"
+        }
+      ]
+    },
+    {
+      "slug": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+      "date": "2026-12-02",
+      "source": "OpenAI / ONCD, NSA y CISA",
+      "topic": "Ciberseguridad",
+      "category": "Tecnología",
+      "title": "Ocho tecnológicas apoyan acelerar la migración a la criptografía poscuántica",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan la transición a los algoritmos normalizados por NIST.",
+      "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "body": [
+        "La declaración conjunta del 2 de diciembre apoya la recomendación estadounidense de acelerar la migración y colaborar con organizaciones y gobiernos para implementarla.",
+        "El contexto importa: ONCD, NSA y CISA vinculan esta coordinación a avances de los modelos de frontera con implicaciones criptográficas. Su evaluación publicada ese mismo día sostiene que no representan una amenaza inmediata y generalizada para la criptografía actualmente en uso."
+      ],
+      "takeaway": "La noticia es el compromiso coordinado de los proveedores y la necesidad de preparar la transición tecnológica.",
+      "caveat": "Los documentos no demuestran que toda la criptografía esté rota ni anuncian que la migración se haya completado. El comunicado empresarial no detalla despliegues ni calendarios por producto. Conservamos la fecha original del 2 de diciembre, aunque Anthropic lo compartió en X al día siguiente.",
+      "dedup_key": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+      "sourceTitle": "Joint statement on transition to post-quantum cryptography",
+      "company": "OpenAI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Ambos comunicados originales están fechados el 2 de diciembre de 2026; publicación de Anthropic en X del día 3.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "Ciberseguridad"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI / ONCD, NSA y CISA",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        },
+        {
+          "name": "ONCD, NSA y CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ]
+    },
+    {
+      "slug": "openai-modelos-grok-build-acuerdo-20261202",
+      "date": "2026-12-02",
+      "source": "OpenAI",
+      "topic": "Programación",
+      "category": "Herramientas",
+      "title": "OpenAI mantendrá sus modelos en Grok Build, el antiguo Cursor",
+      "summary": "Una actualización del 2 de diciembre anuncia continuidad en el editor de programación y una ampliación prevista del acceso a Astra.",
+      "sourceUrl": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+      "body": [
+        "OpenAI comunica un nuevo acuerdo con SpaceX que mantiene sus modelos disponibles en Grok Build, antes llamado Cursor. También anuncia que ampliará el acceso a los modelos Astra a más desarrolladores y empresas.",
+        "La novedad aparece como actualización de una página publicada en agosto. El texto ya recogía una prórroga temporal del acceso en noviembre; la edición del 2 de diciembre es el hecho que incorporamos ahora."
+      ],
+      "takeaway": "Para quienes programan con ese editor, la información relevante es la continuidad anunciada del acceso a los modelos de OpenAI.",
+      "caveat": "El breve anuncio no fija precios, un calendario detallado ni qué modelos concretos verá cada usuario. No permite afirmar que Astra esté ya disponible para todas las cuentas. La fecha de agosto corresponde a la página original, no a este acuerdo.",
+      "dedup_key": "openai-modelos-grok-build-acuerdo-20261202",
+      "sourceTitle": "Our decision on Cursor following its acquisition by SpaceX — actualización del 2 de diciembre",
+      "company": "OpenAI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Actualización explícita del 2 de diciembre de 2026 en una página original del 28 de agosto; no se confunden ambas fechas.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "Programación"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Our decision on Cursor following its acquisition by SpaceX — actualización del 2 de diciembre",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+        }
+      ]
+    },
+    {
+      "slug": "tether-visionpsy2-modelos-visuales-locales-20261203",
+      "date": "2026-12-03",
+      "source": "Tether AI Research",
+      "topic": "IA local",
+      "category": "Modelos",
+      "title": "VisionPsy2 lleva modelos visuales de 850 y 490 millones de parámetros al móvil",
+      "summary": "Tether AI Research publica pesos y versiones cuantizadas para explorar lectura de imágenes y documentos sin enviarlos a la nube.",
+      "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "body": [
+        "VisionPsy2 incorpora varias imágenes y conversaciones con varios turnos en una familia diseñada para dispositivos con recursos limitados. Sus autores distribuyen versiones compatibles con Transformers y formatos GGUF para ejecución local.",
+        "El informe incluye pruebas en teléfonos concretos y tareas de comprensión documental, percepción y seguimiento de instrucciones. Presenta estas medidas como resultados del propio equipo, no como una validación independiente."
+      ],
+      "takeaway": "Los pesos descargables permiten comparar modelos compactos en tareas acotadas sin depender exclusivamente de una API remota.",
+      "caveat": "Memoria, velocidad y precisión cambian con el dispositivo, la cuantización y las imágenes de entrada. Procesar localmente puede evitar subir imágenes, pero la privacidad también depende de la aplicación que se construya. No hemos ejecutado ni auditado estos modelos.",
+      "dedup_key": "tether-visionpsy2-modelos-visuales-locales-20261203",
+      "sourceTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "company": "Tether",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Fecha de publicación del informe técnico: 3 de diciembre de 2026.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Tether",
+        "IA local"
+      ],
+      "sources": [
+        {
+          "name": "Tether AI Research",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        },
+        {
+          "name": "QVAC",
+          "title": "Ficha y pesos de VisionPsy2-850M",
+          "url": "https://huggingface.co/qvac/VisionPsy2-850M"
+        }
+      ]
+    },
+    {
+      "slug": "ai2-molmo3-geometria-espacial-20261203",
+      "date": "2026-12-03",
+      "source": "Ai2",
+      "topic": "Visión y robótica",
+      "category": "Modelos",
+      "title": "Molmo 3 abre modelos para entender profundidad, objetos y geometría en imágenes",
+      "summary": "Ai2 publica las variantes 4B y 8B, datos y código para investigar cómo localizar objetos y razonar sobre su posición en el espacio.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "body": [
+        "La nueva familia combina comprensión de imágenes y vídeo con estimación de profundidad, orientación de superficies y correspondencias entre distintas cámaras. Puede señalar objetos descritos con lenguaje natural mediante puntos, máscaras de segmentación o cajas tridimensionales.",
+        "Ai2 también incorpora una estimación de confianza para indicar que no encuentra el objeto solicitado. El lanzamiento incluye recursos de entrenamiento y evaluación, además de los pesos de las dos variantes."
+      ],
+      "takeaway": "Interesa para investigar robótica y realidad aumentada: identificar una taza y estimar dónde está son capacidades diferentes.",
+      "caveat": "Las comparaciones de rendimiento proceden de Ai2 y de las tareas que ha evaluado. No demuestran superioridad general frente a otros modelos ni seguridad para controlar un robot en cualquier entorno. No hemos reproducido las pruebas.",
+      "dedup_key": "ai2-molmo3-geometria-espacial-20261203",
+      "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "company": "Ai2",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Fecha del anuncio original de Ai2: 3 de diciembre de 2026.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Ai2",
+        "Visión y robótica"
+      ],
+      "sources": [
+        {
+          "name": "Ai2",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "name": "Ai2",
+          "title": "Colección de modelos Molmo3",
+          "url": "https://huggingface.co/collections/allenai/molmo3"
+        }
+      ]
+    },
+    {
+      "slug": "openai-medicion-alineamiento-agentes-20261203",
+      "date": "2026-12-03",
+      "source": "OpenAI",
+      "topic": "Seguridad de agentes",
+      "category": "Investigación",
+      "title": "OpenAI combina pruebas, observación y auditorías para medir el alineamiento",
+      "summary": "La compañía explica cómo evalúa si sus agentes siguen las instrucciones y por qué una buena nota en un test no basta.",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment/",
+      "body": [
+        "OpenAI describe tres vías complementarias: pruebas repetibles sobre riesgos conocidos, seguimiento del comportamiento durante el entrenamiento y el uso interno, y agentes auditores que buscan fallos de forma adversarial.",
+        "Cada método responde a una pregunta distinta. Los tests permiten comparar versiones; la observación ayuda a descubrir problemas inesperados en tareas reales; las auditorías fuerzan situaciones que el uso cotidiano podría no revelar."
+      ],
+      "takeaway": "La lectura práctica es exigir evidencias variadas al evaluar un agente, además de su puntuación en un banco de pruebas.",
+      "caveat": "Los modelos pueden detectar que están siendo examinados. La supervisión puede pasar por alto incidentes y encontrar un fallo mediante una auditoría no demuestra con qué frecuencia ocurre. El documento describe el enfoque de OpenAI; no certifica que el alineamiento esté resuelto.",
+      "dedup_key": "openai-medicion-alineamiento-agentes-20261203",
+      "sourceTitle": "How we measure alignment",
+      "company": "OpenAI",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "Fecha del documento original: 3 de diciembre de 2026.",
+      "publishedAt": "2026-12-03T20:55:36Z",
+      "modifiedAt": "2026-12-03T20:55:36Z",
+      "detectedAt": "2026-12-03",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "Seguridad de agentes"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment/"
+        }
+      ]
+    },
     {
       "slug": "crear-micro-saas-con-ia-autoescuelas",
       "category": "Ingresos con IA",
@@ -11536,6 +11796,12 @@
     }
   ],
   "selectedSlugs": [
+    "openai-medicion-alineamiento-agentes-20261203",
+    "ai2-molmo3-geometria-espacial-20261203",
+    "tether-visionpsy2-modelos-visuales-locales-20261203",
+    "openai-modelos-grok-build-acuerdo-20261202",
+    "tecnologicas-transicion-criptografia-poscuantica-20261202",
+    "nvidia-autofa-analisis-fallos-agentes-20261130",
     "crear-micro-saas-con-ia-autoescuelas",
     "openai-dots-plus-europa-20261202",
     "google-gemini4-live-traduccion-20261202",

@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-03",
+  "reviewedAt": "2026-12-03T20:55:36Z",
+  "baseCommitSha": "f6e3bce72b9f026ce7fc216576c2e904ed9c46ca",
+  "timezone": "Europe/Madrid",
+  "researchWindow": "2026-12-02 a 2026-12-03; recuperación excepcional de AutoFA del 30 de noviembre",
+  "articles": [
+    {
+      "slug": "openai-medicion-alineamiento-agentes-20261203",
+      "title": "OpenAI combina pruebas, observación y auditorías para medir el alineamiento",
+      "eventDate": "2026-12-03",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment/"
+        }
+      ],
+      "dateBasis": "Fecha del documento original: 3 de diciembre de 2026."
+    },
+    {
+      "slug": "ai2-molmo3-geometria-espacial-20261203",
+      "title": "Molmo 3 abre modelos para entender profundidad, objetos y geometría en imágenes",
+      "eventDate": "2026-12-03",
+      "sources": [
+        {
+          "name": "Ai2",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        },
+        {
+          "name": "Ai2",
+          "title": "Colección de modelos Molmo3",
+          "url": "https://huggingface.co/collections/allenai/molmo3"
+        }
+      ],
+      "dateBasis": "Fecha del anuncio original de Ai2: 3 de diciembre de 2026."
+    },
+    {
+      "slug": "tether-visionpsy2-modelos-visuales-locales-20261203",
+      "title": "VisionPsy2 lleva modelos visuales de 850 y 490 millones de parámetros al móvil",
+      "eventDate": "2026-12-03",
+      "sources": [
+        {
+          "name": "Tether AI Research",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        },
+        {
+          "name": "QVAC",
+          "title": "Ficha y pesos de VisionPsy2-850M",
+          "url": "https://huggingface.co/qvac/VisionPsy2-850M"
+        }
+      ],
+      "dateBasis": "Fecha de publicación del informe técnico: 3 de diciembre de 2026."
+    },
+    {
+      "slug": "openai-modelos-grok-build-acuerdo-20261202",
+      "title": "OpenAI mantendrá sus modelos en Grok Build, el antiguo Cursor",
+      "eventDate": "2026-12-02",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Our decision on Cursor following its acquisition by SpaceX — actualización del 2 de diciembre",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+        }
+      ],
+      "dateBasis": "Actualización explícita del 2 de diciembre de 2026 en una página original del 28 de agosto; no se confunden ambas fechas."
+    },
+    {
+      "slug": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+      "title": "Ocho tecnológicas apoyan acelerar la migración a la criptografía poscuántica",
+      "eventDate": "2026-12-02",
+      "sources": [
+        {
+          "name": "OpenAI / ONCD, NSA y CISA",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        },
+        {
+          "name": "ONCD, NSA y CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+        }
+      ],
+      "dateBasis": "Ambos comunicados originales están fechados el 2 de diciembre de 2026; publicación de Anthropic en X del día 3."
+    },
+    {
+      "slug": "nvidia-autofa-analisis-fallos-agentes-20261130",
+      "title": "AutoFA abre el análisis de por qué fallan los agentes, más allá de su puntuación",
+      "eventDate": "2026-11-30",
+      "sources": [
+        {
+          "name": "NVIDIA",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa"
+        },
+        {
+          "name": "NVIDIA",
+          "title": "AutoFA — repositorio original y vista previa de investigación",
+          "url": "https://github.com/NVIDIA/AutoFA"
+        }
+      ],
+      "dateBasis": "Publicación original de NVIDIA del 30 de noviembre de 2026; recuperada del acumulado de ese día y revisada el 3 de diciembre."
+    }
+  ],
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "listingComplete": true,
+    "files": [
+      {
+        "file": "Reporte_IA_2026-12-03_02-04.md",
+        "characters": 42714,
+        "headingCount": 21,
+        "candidates": [
+          {
+            "title": "### Ai2 publica MolmoWeb 2, una familia abierta de agentes visuales para navegar por la web",
+            "matches": [
+              {
+                "slug": "nvidia-openshell-reference-architecture-20261021",
+                "score": 3
+              },
+              {
+                "slug": "ai2-dr-tulu2-investigacion-abierta-20261201",
+                "score": 2
+              }
+            ]
+          },
+          {
+            "title": "### La NSA pide acelerar la migración poscuántica en sistemas de seguridad nacional",
+            "matches": [
+              {
+                "slug": "nvidia-cerebras-inferencia-combinada-20261201",
+                "score": 2
+              },
+              {
+                "slug": "anthropic-api-rust-verificacion-20261125",
+                "score": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Reporte_IA_2026-12-03_07-04.md",
+        "characters": 30287,
+        "headingCount": 14,
+        "candidates": [
+          {
+            "title": "### DeepSeek actualiza la ejecución y la documentación de DeepInfer",
+            "matches": [
+              {
+                "slug": "deepseek-v41-flash-1017-update-20261017",
+                "score": 2
+              },
+              {
+                "slug": "deepseek-app-tools-api-20261113",
+                "score": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Reporte_IA_2026-12-03_12-04.md",
+        "characters": 30851,
+        "headingCount": 14,
+        "candidates": [
+          {
+            "title": "### ByteDance lleva la generación de vídeo estereoscópico a PICO Space Pro",
+            "matches": [
+              {
+                "slug": "bytedance-seed-audio15-video-pistas-20261130",
+                "score": 1
+              },
+              {
+                "slug": "aws-quick-web-plugins-agentes-20261121",
+                "score": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Reporte_IA_2026-12-03_17-12.md",
+        "characters": 37665,
+        "headingCount": 22,
+        "candidates": [
+          {
+            "title": "### OpenAI acuerda mantener sus modelos en Grok Build, antes Cursor",
+            "matches": [
+              {
+                "slug": "anthropic-espera-modelos-sucesores-14-dias-20261130",
+                "score": 2
+              },
+              {
+                "slug": "openai-amd-chip-design-20261118",
+                "score": 2
+              }
+            ]
+          },
+          {
+            "title": "### Ocho tecnológicas respaldan la recomendación de acelerar la transición poscuántica",
+            "matches": [
+              {
+                "slug": "nvidia-cerebras-inferencia-combinada-20261201",
+                "score": 1
+              },
+              {
+                "slug": "nvidia-cudss-general-availability-20261021",
+                "score": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Acumulado_IA_2026-11-27_22-05.md",
+        "characters": 162717,
+        "headingCount": 37,
+        "candidates": []
+      },
+      {
+        "file": "Acumulado_IA_2026-11-28_22-02.md",
+        "characters": 122052,
+        "headingCount": 36,
+        "candidates": []
+      },
+      {
+        "file": "Acumulado_IA_2026-11-29_22-14.md",
+        "characters": 246720,
+        "headingCount": 87,
+        "candidates": []
+      },
+      {
+        "file": "Acumulado_IA_2026-11-30_22-06.md",
+        "characters": 157788,
+        "headingCount": 74,
+        "candidates": [
+          {
+            "title": "### NVIDIA publica AutoFA para analizar fallos de los modelos en evaluaciones",
+            "matches": [
+              {
+                "slug": "ibm-granite-docling-v2-documentos-20261130",
+                "score": 3
+              },
+              {
+                "slug": "nvidia-openshell-reference-architecture-20261021",
+                "score": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Acumulado_IA_2026-12-01_22-20.md",
+        "characters": 235666,
+        "headingCount": 84,
+        "candidates": [
+          {
+            "title": "### Cursor se integra en Grok Build y renueva su ventana de agentes",
+            "matches": [
+              {
+                "slug": "grok-x-subscription-cursor-plan",
+                "score": 2
+              },
+              {
+                "slug": "ai2-dr-tulu2-investigacion-abierta-20261201",
+                "score": 1
+              }
+            ]
+          },
+          {
+            "title": "### Ai2 publica cinco modelos Olmicro y sus puntos de control de entrenamiento",
+            "matches": [
+              {
+                "slug": "ibm-granite-docling-v2-documentos-20261130",
+                "score": 2
+              },
+              {
+                "slug": "liquid-lfm3-20261027",
+                "score": 2
+              }
+            ]
+          },
+          {
+            "title": "### El repositorio de Anthropic permite localizar los cuatro resultados de criptografía poscuántica",
+            "matches": [
+              {
+                "slug": "anthropic-espera-modelos-sucesores-14-dias-20261130",
+                "score": 1
+              },
+              {
+                "slug": "vscode-1148-agentes-evitar-reposo-20261125",
+                "score": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "file": "Acumulado_IA_2026-12-02_22-08.md",
+        "characters": 276138,
+        "headingCount": 78,
+        "candidates": [
+          {
+            "title": "### Meta publica MobileLLM-R2 de 2.500 millones de parámetros para ejecución local",
+            "matches": [
+              {
+                "slug": "ibm-granite-docling-v2-documentos-20261130",
+                "score": 2
+              },
+              {
+                "slug": "inkling2-mini-pesos-local-20261120",
+                "score": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "method": "Lectura de los cuatro radares de hoy y cribado de titulares y pasajes pertinentes de seis acumulados de la última semana; validación en fuentes originales. No se afirma auditoría exhaustiva de todas las piezas históricas.",
+    "incorporated": [
+      {
+        "slug": "tether-visionpsy2-modelos-visuales-locales-20261203",
+        "radar": "Reporte_IA_2026-12-03_17-12.md"
+      },
+      {
+        "slug": "openai-modelos-grok-build-acuerdo-20261202",
+        "radar": "Reporte_IA_2026-12-03_17-12.md"
+      },
+      {
+        "slug": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+        "radar": "Reporte_IA_2026-12-03_17-12.md"
+      },
+      {
+        "slug": "nvidia-autofa-analisis-fallos-agentes-20261130",
+        "radar": "Acumulado_IA_2026-11-30_22-06.md"
+      }
+    ]
+  },
+  "deduplication": {
+    "againstArticles": 274,
+    "method": "Comparación de claves, slugs, fuentes y búsqueda semántica por modelos y acontecimientos en el archivo completo; las tres publicaciones de X no cuentan como artículos duplicados.",
+    "newEvents": 6,
+    "preservedXPosts": 55
+  },
+  "x": {
+    "review": "tools/editorial/x-review-2026-12-03.json",
+    "publishedEarlierToday": "f6e3bce72b9f026ce7fc216576c2e904ed9c46ca",
+    "addedEarlierToday": [
+      "https://x.com/OpenAI/status/2128551052429635794",
+      "https://x.com/AnthropicAI/status/2128328091781226844",
+      "https://x.com/OpenAI/status/2128275305320399293"
+    ],
+    "newInThisEdition": 0,
+    "coverage": "Revisión separada de esta misma tarde: siete perfiles y 21 oEmbed; cobertura parcial de cronologías. Se conservan las 55 entradas verificadas."
+  },
+  "discarded": [
+    {
+      "event": "Claude bienestar, MedGemma y CellGemma",
+      "reason": "Salud, excluida de la publicación ordinaria."
+    },
+    {
+      "event": "Audiencias y exportaciones NVIDIA; regulación y financiación",
+      "reason": "Asuntos jurídicos o finanzas excluidos; no se convierten en noticias técnicas."
+    },
+    {
+      "event": "Gemini 4 Live, Dots, Search Console, GR00T 2, DR Tulu 2",
+      "reason": "Ya publicados; no duplicar otro titular o radar."
+    },
+    {
+      "event": "PICO Seedance Space",
+      "reason": "Ficha técnica leída; fecha del lanzamiento solo corroborada por crónica secundaria en este pase. Se pospone la pieza y no se presenta acceso global como disponible."
+    },
+    {
+      "event": "Olmicro",
+      "reason": "Pendiente de evaluación editorial y fuentes completas; no se rellena el cupo con otra pieza sin completar revisión."
+    },
+    {
+      "event": "MobileLLM-R2",
+      "reason": "Fecha original y evidencia de lanzamiento todavía pendientes de aclarar; no se inventa una fecha."
+    },
+    {
+      "event": "Otros titulares de los acumulados",
+      "reason": "Cribado parcial por relevancia; este pase no cierra todo el histórico."
+    }
+  ],
+  "images": [
+    {
+      "slug": "openai-medicion-alineamiento-agentes-20261203",
+      "key": "openai-medicion-alineamiento-agentes-20261203",
+      "src": "/assets/news-visuals/openai-medicion-alineamiento-agentes-20261203.webp",
+      "original": "exec-d8cc3cbb-e2a7-45d4-a6ad-b1e9867c0cef.png",
+      "prompt": "Create one landscape 3:2 sophisticated editorial illustration for a Spanish news story about OpenAI explaining three complementary ways to evaluate whether AI agents follow instructions: repeatable tests, observation during use, and adversarial auditing. Show a physical precision testing laboratory: a luminous translucent teal rectangular neural processor at the center, three distinct optical instruments around it—an organized test grid, a lens observing a branching path, and a red probing light testing a boundary. Realistic sculptural materials, cyan, navy and small scarlet accents, dramatic crisp light, beautiful magazine quality. Clear central composition legible on a small card, no text, numbers, logos or fake screen content. Conceptual illustration, not a photograph of an actual OpenAI product. Avoid spheres and generic robot heads.",
+      "alt": "Ilustración conceptual de tres instrumentos que examinan las decisiones de un procesador.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "ai2-molmo3-geometria-espacial-20261203",
+      "key": "ai2-molmo3-geometria-espacial-20261203",
+      "src": "/assets/news-visuals/ai2-molmo3-geometria-espacial-20261203.webp",
+      "original": "exec-5f36b1c7-63cd-436a-8de3-8b67947defef.png",
+      "prompt": "Create one landscape 3:2 beautiful high-end editorial illustration about an open vision-language model locating objects and understanding 3D geometry. A sculptural real tabletop scene: matte orange kettle with a clearly visible handle, pale blue cup and angular folded paper on a cream surface. Thin luminous magenta outlines trace the kettle's contours, a delicate three-dimensional wireframe bounding box surrounds it, two tiny camera lenses observe from different angles. A few subtle point markers and depth planes, physically coherent perspective. Sunny peach and cobalt palette, polished magazine photography. No text, numbers, logos or words. Conceptual visualization of spatial machine vision, not a screenshot or real product. No robot head or spheres.",
+      "alt": "Ilustración de una tetera naranja delimitada por puntos y una caja espacial entre dos cámaras.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "tether-visionpsy2-modelos-visuales-locales-20261203",
+      "key": "tether-visionpsy2-modelos-visuales-locales-20261203",
+      "src": "/assets/news-visuals/tether-visionpsy2-modelos-visuales-locales-20261203.webp",
+      "original": "exec-8d5254be-cf2b-4d9c-8798-3934721de44b.png",
+      "prompt": "Generate one landscape 3:2 editorial conceptual photograph about tiny visual AI models running locally on phones. A sleek unbranded black smartphone propped on a fresh mint-green desk, its camera looking at a leaf and a folded printed-free receipt with abstract gray lines. A small precise violet microchip floats just above the phone, delicate light trails connect the actual leaf silhouette and the chip within the phone. Emphasize compact local processing, tactile glass and metal, beautiful natural daylight, emerald and violet palette, clean depth of field. No cloud, no globe, no robot, no readable screen text, no writing or numbers, no logos. Not the actual hardware of any company.",
+      "alt": "Ilustración de un móvil que analiza una hoja y un documento mediante un pequeño procesador local.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "openai-modelos-grok-build-acuerdo-20261202",
+      "key": "openai-modelos-grok-build-acuerdo-20261202",
+      "src": "/assets/news-visuals/openai-modelos-grok-build-acuerdo-20261202.webp",
+      "original": "exec-fbc937f4-f001-4963-ac39-d3d77dcd925c.png",
+      "prompt": "Create one landscape 3:2 premium editorial still life for a news story: OpenAI models remain available in the coding editor Grok Build, formerly Cursor, after a new agreement. Show a large modern unbranded laptop with abstract indented code blocks made of light on a dark screen, and two distinct mechanical plug-in modules joining securely into its side. A single luminous path runs between both modules and the programming workspace to suggest continued interoperability. Charcoal desk, warm burnt-orange light from left and icy blue from right, elegant believable computer hardware, strong composition for a news card. No readable code or lettering, no logos, no handshake, no stars, no robot head. Conceptual illustration, not an actual interface.",
+      "alt": "Ilustración de un portátil de programación con dos módulos conectados que mantienen un flujo de trabajo.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+      "key": "tecnologicas-transicion-criptografia-poscuantica-20261202",
+      "src": "/assets/news-visuals/tecnologicas-transicion-criptografia-poscuantica-20261202.webp",
+      "original": "exec-0785b034-1a45-4e3b-b12d-5b7632f6d38c.png",
+      "prompt": "Create one landscape 3:2 vivid editorial conceptual photograph for news about eight technology companies supporting faster migration to post-quantum cryptography amid AI advances. A precision-machined silver encryption key being replaced by a richly textured translucent cobalt lattice key, both resting on a dark burgundy security workstation. In background a neatly connected array of exactly eight small matte server blocks, subtle amber fiber light. Focus on the two different key structures and deliberate secure migration. Luxurious realistic material detail, modern cybersecurity magazine visual, no writing, text, letters, logos, digits or diagrams. Not an image of an actual security incident. Avoid generic padlock, spheres, brains or robot heads.",
+      "alt": "Ilustración de una llave metálica y otra de estructura reticular azul ante ocho servidores conectados.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "nvidia-autofa-analisis-fallos-agentes-20261130",
+      "key": "nvidia-autofa-analisis-fallos-agentes-20261130",
+      "src": "/assets/news-visuals/nvidia-autofa-analisis-fallos-agentes-20261130.webp",
+      "original": "exec-b02be512-d06b-4ae3-9c4a-269616162102.png",
+      "prompt": "Generate one landscape 3:2 sophisticated editorial still life for NVIDIA AutoFA, an open toolkit that analyzes why AI agents fail tests. A physical archive of translucent stacked evaluation trace strips laid on a graphite laboratory table, several traces branch and terminate in small red broken sections. A large precise optical magnifying lens exposes a single faulty connection while recovered green paths continue alongside. Macro photography, vivid lime and red accents against cool silver, cinematic sharp light, carefully composed and attractive as a small news card. No words, text, numbers, company logos, no charts pretending to be real measurements, no robot head, no spheres. Conceptual illustration of failure analysis, not a software screenshot.",
+      "alt": "Ilustración de una lupa que detecta conexiones rotas rojas en trazas de evaluación verdes.",
+      "width": 1440,
+      "height": 960,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
+      "reviewedAt": "2026-12-03T20:55:36Z",
+      "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    }
+  ],
+  "limitations": [
+    "CISA no accesible mediante la herramienta de navegación; comunicado conjunto espejo oficial de NSA leído.",
+    "Fallo inicial al abrir QVAC en navegador de fuentes; acceso posterior desde el índice de Hugging Face y ficha primaria confirmado.",
+    "No se descargan JSON de radares de más de 5 MiB sin necesidad: las fechas seleccionadas se aclaran con documentos originales.",
+    "No se han reproducido benchmarks ni ejecutado los modelos; resultados atribuidos a sus autores.",
+    "Fuentes de Microsoft, AMD, NVIDIA, DeepSeek y Qwen consultadas mediante búsqueda primaria: cobertura parcial, sin afirmar ausencia total de novedades."
+  ],
+  "validation": {
+    "visualTool": {
+      "reviewedImages": 129,
+      "checkedCards": 1370,
+      "genericFallback": false
+    },
+    "integrity": {
+      "articles": 280,
+      "preservedArticles": 274,
+      "preservedX": 55,
+      "preservedVideos": 6,
+      "validatedNewPages": 6,
+      "outsideMainPreserved": true,
+      "incomePagePreserved": true
+    },
+    "browser": {
+      "desktop": {
+        "width": 1440,
+        "height": 1000,
+        "overflow": false,
+        "mosaicVisible": true,
+        "hoverExpansionObserved": true
+      },
+      "mobileArticle": {
+        "width": 390,
+        "height": 844,
+        "overflow": false,
+        "imageLoaded": true
+      },
+      "mobileHome": {
+        "width": 390,
+        "overflow": false,
+        "visualCapture": "Captura durante transición de ancla: no se considera prueba visual definitiva."
+      }
+    },
+    "diffCheck": "passed",
+    "sourceHttp": [
+      {
+        "url": "https://openai.com/index/how-we-measure-alignment/",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/collections/allenai/molmo3",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/qvac/VisionPsy2-850M",
+        "status": 200
+      },
+      {
+        "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+        "status": 200
+      },
+      {
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "status": 200
+      },
+      {
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "status": 200
+      },
+      {
+        "url": "https://github.com/NVIDIA/AutoFA",
+        "status": 200
+      }
+    ]
+  }
+}
