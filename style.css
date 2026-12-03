@@ -61,3 +61,30 @@ html{scroll-padding-top:24px}.wrap{max-width:1260px;width:calc(100% - 72px)}
 .story-card--text .card-save{top:0;right:0}
 
 .article-videos{margin:2rem 0}.article-video{margin-bottom:1.5rem}.article-video .video-play,.article-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:7px}.article-video>a{display:inline-block;margin-top:.4rem;font-size:.875rem}
+
+/* Portada editorial y utilidades */
+.primary-news{margin:clamp(20px,4vw,48px) 0}
+.featured--wide .feature-info h2{max-width:23ch;font-size:clamp(36px,6.1vw,80px);letter-spacing:-.045em}
+.featured--wide .feature-picture{aspect-ratio:2.65}
+.featured--wide .feature-info>p{font-size:clamp(18px,2.1vw,24px)}
+.article-cover--panoramic img{width:100%;height:auto;aspect-ratio:2.1;object-fit:cover}
+.utilities-page{padding-bottom:clamp(48px,8vw,95px)}
+.shot-planner{max-width:960px;margin:0 auto;border:1px solid var(--line);padding:clamp(16px,4vw,45px);font-size:1rem}
+.shot-intro p{max-width:60ch;margin:12px 0 25px;line-height:1.55}
+.shot-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.shot-wide{grid-column:1/-1}
+.shot-planner label{display:grid;gap:7px;align-content:start;font-weight:650}
+.shot-planner label span{font-size:.875rem;font-weight:400;color:var(--muted)}
+.shot-planner input,.shot-planner select,.shot-planner textarea{width:100%;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--text);padding:10px;font:inherit;font-weight:400}
+.shot-planner textarea{resize:vertical}
+.shot-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:18px}
+.shot-actions .text-link{padding:8px 0;background:none;font-size:1rem}
+#shot-status{margin:12px 0 0}
+#shot-result{margin-top:20px;border-top:1px solid var(--line);padding-top:20px}
+#shot-result ol{padding-inline-start:24px;margin:12px 0;overflow-wrap:anywhere;line-height:1.6}
+#shot-output{margin:8px 0}
+.desktop-nav a[aria-current="page"]{color:var(--rust)}
+@media(max-width:600px){
+  .featured--wide .feature-picture{aspect-ratio:1.65}
+  .shot-fields{grid-template-columns:1fr}
+}

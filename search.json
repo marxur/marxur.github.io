@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:49:08.261Z",
+  "generated": "2026-12-03T19:19:43.968Z",
   "items": [
     {
       "title": "GR00T 2 conecta demostraciones humanas y tareas robóticas de varios pasos",
@@ -57,8 +57,8 @@
       "slug": "google-gemini4-live-traduccion-20261202"
     },
     {
-      "title": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
-      "summary": "OpenAI extiende sus asistentes persistentes a más planes y regiones, incluida España, dentro del despliegue anunciado hoy.",
+      "title": "Dots llega a España y Europa: así funciona el asistente de ChatGPT Plus",
+      "summary": "OpenAI amplía a España, al resto del Espacio Económico Europeo, al Reino Unido y a Suiza el acceso a su asistente proactivo. Puede seguir encargos en segundo plano y avisarte cuando haya novedades.",
       "url": "/noticias/openai-dots-plus-europa-20261202.html",
       "category": "Herramientas",
       "topic": "OpenAI",
@@ -245,8 +245,8 @@
     },
     {
       "slug": "anthropic-artefactos-aplicaciones-escritorio-20261124",
-      "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
-      "summary": "La beta convierte una herramienta creada en una conversación en una aplicación con ventana e icono propios en Mac y Windows.",
+      "title": "Claude Apps: cómo instalar un artefacto de Claude en Mac o Windows",
+      "summary": "Anthropic lanzó el 24 de noviembre una beta para convertir herramientas creadas en Claude en aplicaciones de escritorio con ventana e icono propios. Así se instalan y se controlan sus permisos.",
       "category": "Herramientas",
       "topic": "Agentes IA",
       "source": "Anthropic",

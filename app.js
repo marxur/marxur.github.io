@@ -28,6 +28,16 @@
   document.addEventListener('click', event => { const save = event.target.closest('[data-save]'); if (save) { event.preventDefault(); toggleSaved(save.dataset.save); } const preferences = event.target.closest('[data-preferences]'); if (preferences) openDialog('#preferences-dialog'); });
   const syncTheme = () => { $$('.theme-toggle').forEach(button => { const dark = document.body.classList.contains('dark'); button.setAttribute('aria-label', dark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'); button.setAttribute('aria-pressed', String(dark)); }); };
   $$('.theme-toggle').forEach(button => button.addEventListener('click', () => { document.body.classList.toggle('dark'); try { localStorage.setItem('noticias-ia-theme', document.body.classList.contains('dark') ? 'dark' : 'light'); } catch {} syncTheme(); }));
+  // Earlier static pages use the same site-wide navigation.
+  const navigation = document.querySelector('#main-nav');
+  if (navigation && !navigation.querySelector('a[href="/utilidades.html"]')) {
+    const link = document.createElement('a');
+    link.href = '/utilidades.html';
+    link.textContent = 'Utilidades';
+    const toolsLink = navigation.querySelector('a[href$="#herramientas"]');
+    if (toolsLink) toolsLink.after(link);
+    else navigation.append(link);
+  }
   $('.mobile-toggle')?.addEventListener('click', event => { const open = $('.header').classList.toggle('menu-open'); event.currentTarget.setAttribute('aria-expanded', String(open)); event.currentTarget.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); });
   $$('.desktop-nav a').forEach(link => link.addEventListener('click', () => { $('.header').classList.remove('menu-open'); $('.mobile-toggle')?.setAttribute('aria-expanded','false'); $('.mobile-toggle')?.setAttribute('aria-label','Abrir menú'); }));
   let activeCategory = 'Todas', activeTopic = '', visibleLimit = 9;

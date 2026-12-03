@@ -213,15 +213,15 @@
       "source": "OpenAI",
       "topic": "OpenAI",
       "category": "Herramientas",
-      "title": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
-      "summary": "OpenAI extiende sus asistentes persistentes a más planes y regiones, incluida España, dentro del despliegue anunciado hoy.",
+      "title": "Dots llega a España y Europa: así funciona el asistente de ChatGPT Plus",
+      "summary": "OpenAI amplía a España, al resto del Espacio Económico Europeo, al Reino Unido y a Suiza el acceso a su asistente proactivo. Puede seguir encargos en segundo plano y avisarte cuando haya novedades.",
       "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
       "body": [
-        "Dots ya se había presentado en septiembre. La novedad es su incorporación a Plus y la ampliación al Espacio Económico Europeo, Reino Unido y Suiza. OpenAI lo sitúa también en Pro y Business y lo activa por defecto en Enterprise.",
-        "El anuncio describe un asistente que mantiene encargos, utiliza aplicaciones conectadas y muestra el trabajo pendiente. También incorpora cambios en la navegación móvil para acceder a las funciones de ChatGPT."
+        "OpenAI anunció el 2 de diciembre de 2026 la llegada de Dots al Espacio Económico Europeo, incluida España, al Reino Unido y a Suiza. La ampliación coincide con la incorporación del asistente a ChatGPT Plus en todo el mundo. Presentado inicialmente en septiembre, Dots también está disponible en Pro y en los planes Business Standard y Premium. En Enterprise, OpenAI lo activa por defecto.",
+        "Un dot puede seguir un encargo después de que cierres ChatGPT. Le das un objetivo, indicas cada cuánto quieres que revise la situación y defines cuándo debe avisarte. Por ejemplo, puede detectar una cita que se solapa con otra o vigilar el plazo de una devolución si tiene acceso a los mensajes pertinentes."
       ],
-      "takeaway": "La ampliación abre la opción de probar responsabilidades continuadas desde una suscripción Plus, sin confundir este cambio con el estreno original de dots.",
-      "caveat": "El despliegue está en curso y las funciones tienen condiciones distintas. Por ejemplo, Wallet sigue limitado a determinados usuarios de Estados Unidos. No hemos comprobado la disponibilidad en una cuenta española ni probado sus tareas.",
+      "takeaway": "Puedes delegar una revisión periódica y recibir el resultado cuando haya algo que requiera tu atención. Un encargo concreto con permisos limitados facilita comprobar qué hace el asistente.",
+      "caveat": "La llegada a España no implica que todas las funciones estén disponibles. OpenAI limita ChatGPT Wallet a usuarios elegibles de Plus y Pro en Estados Unidos. Los ejemplos de uso descritos aquí se basan en el anuncio y la documentación.",
       "dedup_key": "openai-dots-plus-europa-20261202",
       "sourceTitle": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
       "company": "OpenAI",
@@ -229,12 +229,25 @@
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-12-02T20:49:08.261Z",
-      "modifiedAt": "2026-12-02T20:49:08.261Z",
+      "modifiedAt": "2026-12-03T19:19:43.968Z",
       "detectedAt": "2026-12-02",
-      "format": "brief",
+      "format": "detailed",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Qué puede hacer con tu correo y calendario",
+          "body": "Si conectas las aplicaciones compatibles que te interesen, el asistente puede usar esos datos para preparar un resumen de la mañana, avisarte si cambia una reunión o dejar listo un borrador de seguimiento. OpenAI menciona correo y calendarios de Google, Microsoft o iCloud, además de archivos en Google Drive. Desde el perfil del dot puedes revisar encargos activos, resultados y tareas que quieres retirar."
+        },
+        {
+          "heading": "Cómo empezar en España",
+          "body": "Si Dots aparece en tu cuenta, abre su perfil y prueba con un encargo acotado. Por ejemplo, pídele que revise el calendario cada mañana laborable y te avise si hay citas solapadas, con la hora y el evento afectados. Puedes darle acceso solo al calendario y pedirle que se limite a avisarte. El despliegue es gradual y la opción puede tardar en aparecer según la cuenta."
+        },
+        {
+          "heading": "Qué incluye Plus y qué depende del plan",
+          "body": "OpenAI incluye Dots en Plus, Pro y Business con límites de uso ampliados temporalmente. Si el asistente inicia trabajo en Codex o ChatGPT Work, ese trabajo cuenta dentro de los límites habituales del plan. El anuncio también recoge llamadas desde ChatGPT y Apple CarPlay, y reserva los mensajes por iMessage o RCS a usuarios de Pro elegibles. La dirección de correo propia del dot se anunció para más adelante."
+        }
+      ],
       "tags": [
         "OpenAI",
         "OpenAI"
@@ -245,7 +258,8 @@
           "title": "Dots llega a ChatGPT Plus y amplía su disponibilidad a Europa",
           "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
         }
-      ]
+      ],
+      "attributionOnly": true
     },
     {
       "slug": "warren-buffett-carta-de-despedida-20261202",
@@ -926,33 +940,55 @@
       "source": "Anthropic",
       "topic": "Agentes IA",
       "category": "Herramientas",
-      "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
-      "summary": "La beta convierte una herramienta creada en una conversación en una aplicación con ventana e icono propios en Mac y Windows.",
-      "sourceUrl": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+      "title": "Claude Apps: cómo instalar un artefacto de Claude en Mac o Windows",
+      "summary": "Anthropic lanzó el 24 de noviembre una beta para convertir herramientas creadas en Claude en aplicaciones de escritorio con ventana e icono propios. Así se instalan y se controlan sus permisos.",
+      "sourceUrl": "https://claude.com/resources/articles/install-as-app",
       "body": [
-        "La aplicación sigue siendo el mismo artefacto: si se modifica el original, también cambia la versión instalada. Puede usar Claude, conectores y funciones del sistema que el usuario permita expresamente.",
-        "La función requiere Claude Desktop actualizado. Recuperamos el anuncio del 24 de noviembre, confirmado en sus notas de versión. En las organizaciones, el acceso depende de la configuración del administrador."
+        "Un artefacto es una pieza interactiva que Claude crea junto a una conversación. Puede ser un temporizador, un formulario o un panel para seguir pedidos. Con la opción «Install as app», puedes abrir ese mismo artefacto desde su propio icono y utilizarlo en una ventana separada de Claude Desktop.",
+        "La beta, anunciada por Anthropic el 24 de noviembre de 2026, se despliega en las versiones de Claude para Mac y Windows. La aplicación instalada sigue vinculada al artefacto original. Si alguien con permiso de edición lo cambia, la aplicación también se actualiza."
       ],
-      "takeaway": "Permite abrir una utilidad habitual desde el escritorio sin buscar cada vez la conversación donde se creó.",
-      "caveat": "Sigue necesitando conexión e inicio de sesión en Claude Desktop. Está en beta y no equivale a exportar un programa independiente. Los permisos amplios permiten ejecutar programas y modificar archivos.",
+      "takeaway": "Si repites una tarea en Claude, puedes probar si te conviene abrir el artefacto desde el escritorio. El temporizador es un ejemplo que permite comprobar la instalación antes de conectar cuentas o dar acceso a archivos.",
+      "caveat": "Anthropic indica que no revisa las aplicaciones antes de instalarlas. Claude vuelve a solicitar permisos tras cada actualización del artefacto. El contenido alojado en un sitio externo puede cambiar sin generar otro aviso.",
       "dedup_key": "anthropic-artefactos-aplicaciones-escritorio-20261124",
-      "sourceTitle": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
+      "sourceTitle": "Turn artifacts into Mac and Windows apps",
       "company": "Anthropic",
       "kind": "news",
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-11-29T20:53:16.761Z",
-      "modifiedAt": "2026-11-29T20:53:16.761Z",
+      "modifiedAt": "2026-12-03T19:19:43.968Z",
       "detectedAt": "2026-11-29",
-      "format": "brief",
+      "format": "detailed",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Cómo instalar tu primera aplicación",
+          "body": "Actualiza Claude Desktop, describe una tarea concreta en el chat y prueba el artefacto que se genera. En el menú del artefacto o en Compartir, elige «Install as app» y confirma. Para un primer ejercicio, puedes pedir un temporizador con intervalos configurables. Una versión más elaborada podría solicitar permiso para avisarte cuando termine cada intervalo."
+        },
+        {
+          "heading": "Qué puede hacer en tu ordenador",
+          "body": "Por defecto, una app instalada tiene capacidades similares a las de un navegador. Puede solicitar permisos específicos para mostrar notificaciones, mantener una ventana visible o usar atajos globales. El acceso completo es un permiso aparte que puede permitir leer, modificar o borrar archivos y ejecutar programas. Anthropic limita ese nivel a apps propias y, en Team o Enterprise, a las creadas dentro de una organización que lo permita."
+        },
+        {
+          "heading": "Qué planes y equipos pueden usarla",
+          "body": "Anthropic está desplegando la beta en todos los planes, incluido Free. En Team la instalación está habilitada por defecto, con el acceso completo desactivado. En Enterprise el propietario tiene que habilitarla. Abrir una app requiere conexión y una sesión de Claude Desktop. Las consultas a Claude consumen el cupo del plan. La instalación no está disponible en Linux, la web ni el móvil, y quedan fuera artefactos como los basados en las plantillas de Docs, Slides o Sheets."
+        },
+        {
+          "heading": "Qué enseñan las demos",
+          "body": "El creador Alejavi Rivera muestra cómo probar una idea en el artefacto y añadir funciones antes de instalarla. Los ejemplos ilustran lo que puede hacerse con herramientas pequeñas y específicas. Sus comparaciones con aplicaciones comerciales son valoraciones del creador y dependen de qué funciones necesite cada persona."
+        }
+      ],
       "tags": [
         "Anthropic",
         "Agentes IA"
       ],
       "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Turn artifacts into Mac and Windows apps",
+          "url": "https://claude.com/resources/articles/install-as-app"
+        },
         {
           "name": "Anthropic",
           "title": "Claude permite instalar sus artefactos como aplicaciones de escritorio",
@@ -963,7 +999,8 @@
           "title": "Notas del 24 de noviembre",
           "url": "https://support.claude.com/en/articles/12138966-release-notes"
         }
-      ]
+      ],
+      "attributionOnly": true
     },
     {
       "slug": "aws-neptune-grafos-sesiones-agentes-20261127",
@@ -11698,5 +11735,9 @@
   "xModule": {
     "checkedAt": "2026-12-02T19:43:32.003Z",
     "coverage": "Revisión de siete perfiles públicos, búsquedas por cuenta y fecha, fuentes oficiales y cinco radares del 2 de diciembre. Cronologías parciales; no se ha visualizado el contenido completo de los vídeos."
-  }
+  },
+  "frontPageFeatures": [
+    "openai-dots-plus-europa-20261202",
+    "anthropic-artefactos-aplicaciones-escritorio-20261124"
+  ]
 }
