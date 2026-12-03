@@ -120,7 +120,7 @@ for (const a of articles) {
 if (pathname === utilitiesPath) {
   return frame('Utilidades · Noticias IA', utilitiesDescription, utilitiesPath,
     utilitiesPage)
-    .replace('</head>', '<script defer src="/utilidades.js?v=20261203-2"></script></head>')
+    .replace('</head>', '<script defer src="/utilidades.js?v=20261203-3"></script></head>')
     .replace(utilitiesNav, utilitiesNav.replace('<a ', '<a aria-current="page" '));
 }
 const topicNames={'openai':'OpenAI','anthropic':'Anthropic','google':'Google','xai':'xAI','agentes-ia':'Agentes IA','china':'China','deepseek':'DeepSeek','qwen':'Qwen','kimi':'Kimi','voz-y-teclado':'Voz y teclado'};

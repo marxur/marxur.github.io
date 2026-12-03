@@ -12,7 +12,7 @@ export const utilitiesPage = `<main id="main" class="wrap utilities-page">
       <h2 id="shot-planner-title">Planificador de planos y cámara</h2>
       <p>El modo Director de OpenArt permite construir una escena con referencias de cámara y personajes antes de generar vídeo. Aquí puedes preparar el guion técnico y descargar las instrucciones. Todo se procesa en tu navegador. La herramienta entrega texto y el vídeo se genera por separado.</p>
     </div>
-    <form id="shot-form">
+    <form id="shot-form" method="dialog">
       <div class="shot-fields">
         <label>Escena <input name="title" type="text" required maxlength="100" placeholder="Regreso al taller"></label>
         <label>Formato
