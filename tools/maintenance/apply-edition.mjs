@@ -33,6 +33,7 @@ for(const [slug,bytes] of before)assert.equal(JSON.stringify(data.articles.find(
 const bySlug=new Map(data.articles.map(a=>[a.slug,a]));
 const selected=data.selectedSlugs.map(s=>bySlug.get(s)).filter(Boolean);
 const paths=['/','/archivo.html',...fs.readdirSync('temas').filter(f=>f.endsWith('.html')).map(f=>'/temas/'+f),...added.map(s=>'/noticias/'+s+'.html')];
+if (added.some(slug => bySlug.get(slug)?.category === 'Ingresos con IA')) paths.push('/ingresos-con-ia.html');
 const updates=[];
 for(const path of paths){const target=path==='/'?'index.html':path.slice(1);let html=renderSite({...data,articles:path==='/'?selected:data.articles},path,'https://www.ianoticias.org');
   // Retain the existing page shell, social links, video enhancements and metadata.

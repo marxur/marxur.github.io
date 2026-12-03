@@ -1179,6 +1179,33 @@
       "provenance": "Ilustración conceptual generada para este artículo y revisada visualmente. No es una fotografía del anuncio, captura de producto ni prueba documental de resultados.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
       "reviewedAt": "2026-12-02T20:49:08.261Z"
+    },
+    {
+      "original": "exec-da4203ed-55a8-4e23-93b0-8ceb5f874884.png",
+      "src": "/assets/news-visuals/micro-saas-autoescuela.webp",
+      "alt": "Ilustración del interior de un coche de autoescuela con un calendario digital en la pantalla.",
+      "width": 1440,
+      "height": 760,
+      "prompt": "Interior de un coche de autoescuela aparcado, con un calendario abstracto en una tableta y fachadas españolas iluminadas por el sol.",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Imagen original generada para uso editorial de Noticias IA, sin recursos de terceros incorporados.",
+      "reviewedAt": "2026-12-03T19:33:24.171Z",
+      "slug": "crear-micro-saas-con-ia-autoescuelas",
+      "key": "crear-micro-saas-con-ia-autoescuelas",
+      "position": "50% 50%",
+      "panoramic": true,
+      "detail": {
+        "original": "exec-c2e2a2ba-7194-4694-a11f-6c910b9dca32.png",
+        "src": "/assets/news-visuals/micro-saas-autoescuela-agenda.webp",
+        "alt": "Ilustración de una agenda de papel y su versión digital junto a unas llaves de coche.",
+        "width": 1080,
+        "height": 660,
+        "prompt": "Vista cenital de una agenda de papel, su versión digital en un teléfono, unas llaves y un pequeño cono de prácticas.",
+        "caption": "Ilustración editorial de una agenda de clases en papel y su versión digital.",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Imagen original generada para uso editorial de Noticias IA, sin recursos de terceros incorporados.",
+        "reviewedAt": "2026-12-03T19:33:24.171Z"
+      }
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."

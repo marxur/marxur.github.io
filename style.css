@@ -88,3 +88,20 @@ html{scroll-padding-top:24px}.wrap{max-width:1260px;width:calc(100% - 72px)}
   .featured--wide .feature-picture{aspect-ratio:1.65}
   .shot-fields{grid-template-columns:1fr}
 }
+
+/* Ingresos con IA */
+.income-page{padding-bottom:clamp(48px,8vw,95px)}
+.income-guide{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line)}
+.income-guide-picture{display:block;min-width:0}
+.income-guide-picture img{display:block;width:100%;height:100%;object-fit:cover}
+.income-guide-copy{align-self:center;padding:clamp(20px,4vw,48px)}
+.income-guide-copy time{color:var(--muted);font-size:.875rem}
+.income-guide-copy h2{font:700 clamp(28px,3.8vw,53px)/1.08 var(--serif);margin:10px 0 15px}
+.income-guide-copy p{font-size:1rem;line-height:1.55;margin-bottom:20px;max-width:48ch}
+.article-detail{margin:28px 0}
+.article-detail img{display:block;width:100%;height:auto}
+.article-detail .image-caption{margin-top:8px}
+@media(max-width:720px){
+  .income-guide{grid-template-columns:1fr}
+  .income-guide-picture img{height:auto;aspect-ratio:1.7;object-fit:cover}
+}

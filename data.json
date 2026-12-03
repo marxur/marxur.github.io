@@ -3,6 +3,74 @@
   "reviewedAt": "2026-12-02T20:49:08.261Z",
   "articles": [
     {
+      "slug": "crear-micro-saas-con-ia-autoescuelas",
+      "category": "Ingresos con IA",
+      "topic": "Micro-SaaS",
+      "kind": "guide",
+      "format": "detailed",
+      "verification": "attributed",
+      "dateBasis": "publication",
+      "label": "GUÍA PRÁCTICA",
+      "art": "general",
+      "attributionOnly": true,
+      "title": "Cómo crear un micro-SaaS con IA y probar si alguien pagaría por él",
+      "summary": "Una aplicación para organizar clases de autoescuela sirve de ejemplo. Así puedes prototiparla con IA, probarla con clientes y calcular la facturación de una cuota mensual.",
+      "source": "Mark Tilbury",
+      "sourceTitle": "7 Passive Income Ideas for 2027 (Up to $1,000/Day)",
+      "sourceUrl": "https://www.youtube.com/watch?v=uy2JLqwiZpU&t=1084s",
+      "sources": [
+        {
+          "name": "Mark Tilbury",
+          "title": "Demostración con Base44 (18:04–22:15)",
+          "url": "https://www.youtube.com/watch?v=uy2JLqwiZpU&t=1084s"
+        },
+        {
+          "name": "Base44",
+          "title": "Qué incluye el plan gratuito",
+          "url": "https://base44.com/guides/is-base44-free"
+        },
+        {
+          "name": "Banco Central Europeo",
+          "title": "Tipos de cambio de referencia del 2 de diciembre de 2026",
+          "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261202.pdf"
+        }
+      ],
+      "body": [
+        "Cada cambio de hora de una clase práctica puede acabar repartido entre mensajes, una agenda y las notas del instructor. ¿Pagaría una autoescuela por concentrar esas tareas en una sola herramienta? Mark Tilbury plantea esa pregunta con Clutch, un prototipo que muestra en un vídeo sobre ideas de ingresos. Es un ejemplo de micro-SaaS, un programa en línea pensado para resolver una tarea concreta de un grupo pequeño de clientes.",
+        "Tilbury usa ChatGPT para preparar las especificaciones y Base44 para montar una primera versión. Enseña un panel de alumnos activos, con fichas que muestran su progreso. Luego pide que se añada un calendario donde los alumnos puedan reservar clases. La demostración ilustra cómo se pasa de una descripción a una interfaz que se puede probar."
+      ],
+      "sections": [
+        {
+          "heading": "Empieza por la parte de la agenda que más trabajo da",
+          "body": "Pide a dos o tres instructores que te expliquen cómo organizan una semana real. Pregunta cuántos cambios tramitan, qué anotan después de una clase y dónde consultan los huecos. Si todos pierden tiempo coordinando cambios de hora, el primer prototipo puede limitarse a ver disponibilidad y confirmar, mover o cancelar una reserva."
+        },
+        {
+          "heading": "Da a la IA reglas que puedas comprobar",
+          "body": "Describe qué puede hacer cada perfil. Por ejemplo, cada instructor ve sus propias clases y cada alumno solo ve las suyas. Evita que dos personas ocupen el mismo hueco y decide qué ocurre al cancelar. Prueba en móvil con fichas ficticias: reserva una hora, intenta reservarla por segunda vez, cancela y comprueba que se libera. Base44 ofrece un plan gratuito con cupos para empezar a prototipar. Revisa las condiciones y límites antes de usarlo con clientes."
+        },
+        {
+          "heading": "Qué significan 15 suscripciones en euros",
+          "body": "La cuota hipotética que plantea Tilbury equivale a unos 26,71 € al mes por suscriptor. Con 15 clientes activos durante todo el mes, serían unos 400,70 € de facturación mensual bruta al convertir el total antes de redondear. La conversión usa el tipo de referencia del Banco Central Europeo del 2 de diciembre de 2026. El ejemplo no acredita ventas del prototipo ni fija un precio para el mercado español."
+        },
+        {
+          "heading": "Qué conviene medir antes de cobrar",
+          "body": "Prueba el calendario durante una semana con un instructor. Anota cuánto tiempo tarda en gestionar cambios, si hay reservas duplicadas y si sigue usando la herramienta cuando termina la prueba. Pregúntale qué función justificaría una cuota y cuánto pagaría. Para estimar el margen, cuenta el coste de la plataforma, las comisiones de cobro y el tiempo de atender incidencias y mantener la aplicación."
+        }
+      ],
+      "takeaway": "Empieza con un calendario que resuelva un problema frecuente. Si un instructor lo incorpora a su semana y está dispuesto a pagar tras probarlo, tendrás una señal para decidir qué construir después.",
+      "caveat": "Antes de usar fichas reales, comprueba qué puede ver y editar cada cuenta. El servicio seguirá necesitando mantenimiento y atención, aunque la primera versión se haya hecho con IA.",
+      "dedup_key": "ingresos-ia-micro-saas-autoescuela-uy2jlqwizpu",
+      "tags": [
+        "Emprendimiento",
+        "Base44",
+        "Micro-SaaS"
+      ],
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:33:24.171Z",
+      "modifiedAt": "2026-12-03T19:33:24.171Z",
+      "detectedAt": "2026-12-03"
+    },
+    {
       "slug": "nvidia-groot2-habilidades-robots-20261201",
       "date": "2026-12-01",
       "source": "NVIDIA",
@@ -11426,6 +11494,7 @@
     }
   ],
   "selectedSlugs": [
+    "crear-micro-saas-con-ia-autoescuelas",
     "openai-dots-plus-europa-20261202",
     "google-gemini4-live-traduccion-20261202",
     "ai2-dr-tulu2-investigacion-abierta-20261201",

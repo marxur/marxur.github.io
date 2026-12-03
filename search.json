@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-03T19:19:43.968Z",
+  "generated": "2026-12-03T19:33:24.171Z",
   "items": [
+    {
+      "slug": "crear-micro-saas-con-ia-autoescuelas",
+      "title": "Cómo crear un micro-SaaS con IA y probar si alguien pagaría por él",
+      "summary": "Una aplicación para organizar clases de autoescuela sirve de ejemplo. Así puedes prototiparla con IA, probarla con clientes y calcular la facturación de una cuota mensual.",
+      "category": "Ingresos con IA",
+      "topic": "Micro-SaaS",
+      "date": "2026-12-03",
+      "source": "Mark Tilbury",
+      "url": "/noticias/crear-micro-saas-con-ia-autoescuelas.html",
+      "type": "noticia"
+    },
     {
       "title": "GR00T 2 conecta demostraciones humanas y tareas robóticas de varios pasos",
       "summary": "NVIDIA detalla cómo su modelo transfiere habilidades entre cuerpos robóticos y se combina con un agente que supervisa el avance.",
