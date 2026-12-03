@@ -20,6 +20,7 @@
   form.addEventListener('input', resetResult);
 
   document.querySelector('#shot-example').addEventListener('click', () => {
+    resetResult();
     fields.title.value = 'Regreso al taller';
     fields.setting.value = 'Una ceramista con delantal azul. Taller de barro iluminado por la luz del amanecer.';
     fields.camera.value = 'Seguimiento a la altura de los hombros, con un acercamiento lento al torno.';
