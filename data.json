@@ -1,7 +1,272 @@
 {
-  "edition": "2026-12-03T20:55:36Z",
-  "reviewedAt": "2026-12-03T20:55:36Z",
+  "edition": "2026-12-04T20:50:37Z",
+  "reviewedAt": "2026-12-04T20:50:37Z",
   "articles": [
+    {
+      "slug": "ai2-olmicro-checkpoints-abiertos-20261130",
+      "date": "2026-11-30",
+      "company": "Ai2",
+      "source": "Ai2",
+      "category": "Investigación",
+      "topic": "Modelos abiertos",
+      "title": "Olmicro abre cinco modelos y sus etapas intermedias para estudiar cómo aprende una IA",
+      "summary": "Recuperamos de los acumulados de Dropbox la familia de Ai2, con datos, código y puntos de control del entrenamiento.",
+      "sourceUrl": "https://allenai.org/blog/olmicro",
+      "sourceTitle": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "body": [
+        "La serie incluye cinco modelos base, desde 275 millones hasta 2.700 millones de parámetros, entrenados con una receta común y contexto de hasta 64.000 tokens.",
+        "Ai2 publica 1.707 puntos de control intermedios junto con los modelos y materiales de entrenamiento. Esto permite investigar cuándo aparecen capacidades y comparar cambios desde etapas equivalentes, en lugar de examinar únicamente los pesos finales."
+      ],
+      "takeaway": "La apertura del proceso facilita experimentos reproducibles. Es una noticia del 30 de noviembre recuperada hoy del acumulado pendiente, no un lanzamiento del 4 de diciembre.",
+      "caveat": "Son modelos base para investigación y adaptación, no asistentes terminados. Reproducir su entrenamiento completo sigue exigiendo infraestructura, almacenamiento y tiempo. Las comparativas de rendimiento pertenecen a Ai2; no hemos ejecutado los modelos ni reproducido sus resultados.",
+      "dateBasis": "Fecha visible del anuncio original: 30 de noviembre de 2026. Omisión detectada en Acumulado_IA_2026-12-01_22-20.md y validada hoy.",
+      "dedup_key": "ai2-olmicro-checkpoints-abiertos-20261130",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "DEL RADAR",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Ai2",
+        "Modelos abiertos"
+      ],
+      "sources": [
+        {
+          "name": "Ai2",
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://allenai.org/blog/olmicro"
+        },
+        {
+          "name": "Ai2",
+          "title": "Código y recursos originales de Olmicro",
+          "url": "https://github.com/allenai/olmicro"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-perdida-preentrenamiento-capacidades-20261204",
+      "date": "2026-12-04",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Investigación",
+      "topic": "Evaluación de modelos",
+      "title": "Anthropic publica su curva de preentrenamiento y cuestiona medir el progreso con una sola cifra",
+      "summary": "Jared Kaplan comparte datos y propone combinar la pérdida de preentrenamiento con pruebas de capacidades, supervisión y riesgo.",
+      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "sourceTitle": "Measuring model capabilities for pacing the frontier",
+      "body": [
+        "Kaplan responde a la propuesta de OpenAI sobre cómo acompasar el avance de los modelos con sus salvaguardas. Explica que la pérdida de preentrenamiento es útil, pero no recoge por sí sola las mejoras posteriores del aprendizaje por refuerzo.",
+        "También advierte de que convertir esa cifra en un límite puede incentivar cambios de entrenamiento que alteren la medición sin reducir las capacidades reales. Propone combinar varias medidas y evaluadores con acceso suficiente."
+      ],
+      "takeaway": "Para comparar modelos, importa qué mide cada indicador y qué parte de sus capacidades deja fuera.",
+      "caveat": "Las curvas de pérdida de Anthropic y OpenAI usan conjuntos y escalas diferentes: sus alturas no son comparables. Los resultados internos de Anthropic tampoco equivalen a una comparación independiente con idénticas condiciones. Es una propuesta argumentada de su responsable científico, no un consenso ni una demostración de que un modelo sea el mejor en todo.",
+      "dateBasis": "Fecha visible del documento original y publicación oficial de X: 4 de diciembre de 2026.",
+      "dedup_key": "anthropic-perdida-preentrenamiento-capacidades-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anthropic",
+        "Evaluación de modelos"
+      ],
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Publicación original de la cuenta oficial",
+          "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+        }
+      ]
+    },
+    {
+      "slug": "bfl-flux31-edicion-mascaras-20261203",
+      "date": "2026-12-03",
+      "company": "Black Forest Labs",
+      "source": "Black Forest Labs",
+      "category": "Herramientas",
+      "topic": "Imagen y diseño",
+      "title": "FLUX 3.1 Image añade edición con máscaras y varias imágenes de referencia",
+      "summary": "Black Forest Labs presenta una versión orientada a modificar zonas concretas y mantener la consistencia en sesiones de edición.",
+      "sourceUrl": "https://bfl.ai/blog/flux-3-1",
+      "sourceTitle": "Introducing FLUX 3.1 Image",
+      "body": [
+        "El nuevo flujo permite marcar la región que se quiere cambiar y describir la modificación. El proveedor muestra ejemplos de cambios de color, ropa y colocación de objetos que conservan el resto de la escena.",
+        "También incorpora referencias múltiples para combinar sujetos, materiales y estilos. La versión se ofrece en Image Studio y mediante la API de Black Forest Labs."
+      ],
+      "takeaway": "El cambio apunta a revisar una imagen aprobada sin tener que regenerar toda la composición, algo útil en catálogos y proyectos visuales.",
+      "caveat": "La conservación exacta de detalles y las cifras de rapidez son afirmaciones del fabricante; los ejemplos publicados no son una evaluación propia. El anuncio distingue el servicio comercial de la posibilidad de licenciar pesos. No acredita una descarga libre de esos pesos ni hemos probado las ediciones.",
+      "dateBasis": "Fecha visible del anuncio original: 3 de diciembre de 2026.",
+      "dedup_key": "bfl-flux31-edicion-mascaras-20261203",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Black Forest Labs",
+        "Imagen y diseño"
+      ],
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "title": "Introducing FLUX 3.1 Image",
+          "url": "https://bfl.ai/blog/flux-3-1"
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-mai-transcribe25-voz-20261203",
+      "date": "2026-12-03",
+      "company": "Microsoft",
+      "source": "Microsoft",
+      "category": "Herramientas",
+      "topic": "Voz y teclado",
+      "title": "MAI-Transcribe-2.5 llega en vista previa con 65 idiomas y separación de hablantes",
+      "summary": "Microsoft actualiza su reconocimiento de voz con marcas de tiempo por palabra y listas de vocabulario para adaptar la transcripción.",
+      "sourceUrl": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746",
+      "sourceTitle": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+      "body": [
+        "La nueva versión admite hasta 10.000 términos de referencia para reconocer vocabulario especializado. La separación de hablantes permite atribuir intervenciones, mientras que las marcas por palabra facilitan búsquedas, revisión y subtítulos.",
+        "El anuncio del 3 de diciembre sitúa la vista previa en Azure Speech dentro de Microsoft Foundry, OpenRouter y Vercel. Microsoft publica pruebas de precisión con varios idiomas y condiciones acústicas."
+      ],
+      "takeaway": "Puede resultar útil para entrevistas, reuniones y archivos audiovisuales donde importa saber qué se dijo y quién habló.",
+      "caveat": "La afirmación de transcribir una hora en menos de seis segundos corresponde a mediciones del proveedor. No garantiza ese tiempo contando subida, colas y descarga, ni precisión equivalente con cualquier acento o grabación. No hemos enviado audio ni probado el servicio.",
+      "dateBasis": "Fecha visible y actualización del anuncio de Microsoft: 3 de diciembre de 2026; la ficha técnica tiene una fecha anterior.",
+      "dedup_key": "microsoft-mai-transcribe25-voz-20261203",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Microsoft",
+        "Voz y teclado"
+      ],
+      "sources": [
+        {
+          "name": "Microsoft",
+          "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+        },
+        {
+          "name": "Microsoft",
+          "title": "Ficha de producto y condiciones de la demostración",
+          "url": "https://microsoft.ai/models/mai-transcribe-2-5/"
+        }
+      ]
+    },
+    {
+      "slug": "minimax-m4-documentacion-contexto-largo-20261204",
+      "date": "2026-12-04",
+      "company": "MiniMax",
+      "source": "MiniMax",
+      "category": "Modelos",
+      "topic": "Programación y agentes",
+      "title": "MiniMax documenta M4: contexto largo y nuevas técnicas para reducir el uso de memoria",
+      "summary": "La ficha describe un modelo multimodal con un millón de tokens de contexto y acceso por sus servicios; los pesos siguen anunciados para más adelante.",
+      "sourceUrl": "https://www.minimax.io/blog/m4",
+      "sourceTitle": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+      "body": [
+        "MiniMax presenta una arquitectura de mezcla de expertos con 2,74 billones de parámetros totales y 66.000 millones activos por token. El documento explica MSA2 y MFlashKV, que combinan atención dispersa y traslado de parte de la caché a unidades SSD.",
+        "La compañía muestra aplicaciones de programación y creación audiovisual, y enlaza su API y MiniMax Code. Son demostraciones y mediciones del proveedor."
+      ],
+      "takeaway": "El interés técnico está en cómo intenta sostener tareas largas con menos presión sobre la memoria de los aceleradores.",
+      "caveat": "La ficha fechada el 4 de diciembre no prueba un estreno ese mismo día: los radares sitúan el anuncio inicial el día 3. El repositorio original indica que los pesos se publicarán próximamente. No se debe presentar M4 como una descarga abierta ya disponible ni asumir que sus comparativas se reproducirán en otros equipos.",
+      "dateBasis": "datePublished y dateModified del documento oficial: 4 de diciembre de 2026. El estreno en MiniMax Code del día 3 solo consta en cobertura secundaria; aquí se informa de la documentación oficial del día 4.",
+      "dedup_key": "minimax-m4-documentacion-contexto-largo-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "MiniMax",
+        "Programación y agentes"
+      ],
+      "sources": [
+        {
+          "name": "MiniMax",
+          "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "name": "MiniMax",
+          "title": "Repositorio e informe técnico; estado de los pesos",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ]
+    },
+    {
+      "slug": "qwen4-35b-a3b-pesos-abiertos-20261204",
+      "date": "2026-12-04",
+      "company": "Qwen",
+      "source": "Qwen / Hugging Face",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "title": "Qwen4-35B-A3B abre sus pesos con visión, vídeo y contexto de un millón de tokens",
+      "summary": "Alibaba publica un modelo multimodal bajo Apache 2.0 y Hugging Face documenta su ejecución en varios entornos locales y de servidor.",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "body": [
+        "Qwen4-35B-A3B admite texto, imágenes y vídeo como entrada, y genera texto. Su arquitectura combina capas recurrentes y atención dispersa con una mezcla de expertos que activa solo una parte del modelo en cada paso.",
+        "La publicación incluye pesos y formatos cuantizados, además de recetas para Transformers, llama.cpp y servidores de inferencia. El contexto nativo anunciado llega al millón de tokens."
+      ],
+      "takeaway": "La novedad es una distribución descargable y adaptable, distinta de la vista previa de Qwen4-Max que ya recogimos en noviembre.",
+      "caveat": "El nombre 35B-A3B no describe toda la memoria necesaria: el informe añade unos 20.500 millones de parámetros de embeddings por capa a los aproximadamente 35.000 millones principales. El consumo real depende del formato, del contexto y del equipo. No hemos descargado ni probado el modelo.",
+      "dateBasis": "Fecha del anuncio de Hugging Face: 4 de diciembre de 2026; no se usa la creación del repositorio como fecha de disponibilidad pública.",
+      "dedup_key": "qwen4-35b-a3b-pesos-abiertos-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-04T20:50:37Z",
+      "modifiedAt": "2026-12-04T20:50:37Z",
+      "detectedAt": "2026-12-04",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Qwen",
+        "Modelos abiertos"
+      ],
+      "sources": [
+        {
+          "name": "Qwen / Hugging Face",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4"
+        },
+        {
+          "name": "Qwen",
+          "title": "Ficha y archivos originales",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
     {
       "slug": "amazon-ergo-pesos-abiertos-20261201",
       "date": "2026-12-01",
@@ -11948,6 +12213,12 @@
     }
   ],
   "selectedSlugs": [
+    "qwen4-35b-a3b-pesos-abiertos-20261204",
+    "minimax-m4-documentacion-contexto-largo-20261204",
+    "microsoft-mai-transcribe25-voz-20261203",
+    "bfl-flux31-edicion-mascaras-20261203",
+    "anthropic-perdida-preentrenamiento-capacidades-20261204",
+    "ai2-olmicro-checkpoints-abiertos-20261130",
     "amazon-ergo-pesos-abiertos-20261201",
     "openai-medicion-alineamiento-agentes-20261203",
     "ai2-molmo3-geometria-espacial-20261203",

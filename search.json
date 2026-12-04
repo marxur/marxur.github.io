@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-04T17:47:56.827Z",
+  "generated": "2026-12-04T20:50:37Z",
   "items": [
+    {
+      "title": "Olmicro abre cinco modelos y sus etapas intermedias para estudiar cómo aprende una IA",
+      "summary": "Recuperamos de los acumulados de Dropbox la familia de Ai2, con datos, código y puntos de control del entrenamiento.",
+      "url": "/noticias/ai2-olmicro-checkpoints-abiertos-20261130.html",
+      "category": "Investigación",
+      "topic": "Modelos abiertos",
+      "date": "2026-11-30",
+      "type": "noticia",
+      "source": "Ai2",
+      "slug": "ai2-olmicro-checkpoints-abiertos-20261130"
+    },
+    {
+      "title": "Anthropic publica su curva de preentrenamiento y cuestiona medir el progreso con una sola cifra",
+      "summary": "Jared Kaplan comparte datos y propone combinar la pérdida de preentrenamiento con pruebas de capacidades, supervisión y riesgo.",
+      "url": "/noticias/anthropic-perdida-preentrenamiento-capacidades-20261204.html",
+      "category": "Investigación",
+      "topic": "Evaluación de modelos",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-perdida-preentrenamiento-capacidades-20261204"
+    },
+    {
+      "title": "FLUX 3.1 Image añade edición con máscaras y varias imágenes de referencia",
+      "summary": "Black Forest Labs presenta una versión orientada a modificar zonas concretas y mantener la consistencia en sesiones de edición.",
+      "url": "/noticias/bfl-flux31-edicion-mascaras-20261203.html",
+      "category": "Herramientas",
+      "topic": "Imagen y diseño",
+      "date": "2026-12-03",
+      "type": "noticia",
+      "source": "Black Forest Labs",
+      "slug": "bfl-flux31-edicion-mascaras-20261203"
+    },
+    {
+      "title": "MAI-Transcribe-2.5 llega en vista previa con 65 idiomas y separación de hablantes",
+      "summary": "Microsoft actualiza su reconocimiento de voz con marcas de tiempo por palabra y listas de vocabulario para adaptar la transcripción.",
+      "url": "/noticias/microsoft-mai-transcribe25-voz-20261203.html",
+      "category": "Herramientas",
+      "topic": "Voz y teclado",
+      "date": "2026-12-03",
+      "type": "noticia",
+      "source": "Microsoft",
+      "slug": "microsoft-mai-transcribe25-voz-20261203"
+    },
+    {
+      "title": "MiniMax documenta M4: contexto largo y nuevas técnicas para reducir el uso de memoria",
+      "summary": "La ficha describe un modelo multimodal con un millón de tokens de contexto y acceso por sus servicios; los pesos siguen anunciados para más adelante.",
+      "url": "/noticias/minimax-m4-documentacion-contexto-largo-20261204.html",
+      "category": "Modelos",
+      "topic": "Programación y agentes",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "MiniMax",
+      "slug": "minimax-m4-documentacion-contexto-largo-20261204"
+    },
+    {
+      "title": "Qwen4-35B-A3B abre sus pesos con visión, vídeo y contexto de un millón de tokens",
+      "summary": "Alibaba publica un modelo multimodal bajo Apache 2.0 y Hugging Face documenta su ejecución en varios entornos locales y de servidor.",
+      "url": "/noticias/qwen4-35b-a3b-pesos-abiertos-20261204.html",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "Qwen / Hugging Face",
+      "slug": "qwen4-35b-a3b-pesos-abiertos-20261204"
+    },
     {
       "slug": "amazon-ergo-pesos-abiertos-20261201",
       "title": "Amazon lanza Ergo, un modelo de pesos abiertos para programar y trabajar con agentes",
