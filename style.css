@@ -105,3 +105,7 @@ html{scroll-padding-top:24px}.wrap{max-width:1260px;width:calc(100% - 72px)}
   .income-guide{grid-template-columns:1fr}
   .income-guide-picture img{height:auto;aspect-ratio:1.7;object-fit:cover}
 }
+
+.lead-stories{display:grid;align-content:start;gap:clamp(28px,5vw,56px);min-width:0}
+.lead-stories .feature-picture{aspect-ratio:2.1}
+@media(max-width:600px){.lead-stories .feature-picture{aspect-ratio:1.75}}

@@ -2733,29 +2733,46 @@
       "source": "Google",
       "topic": "Gemini",
       "category": "Modelos",
-      "title": "Google lanza Gemini 4 Neon para programación y análisis de documentos",
-      "summary": "El modelo admite un millón de tokens de contexto y llega a la API, Gemini y Antigravity.",
+      "title": "Gemini 4 Neon y Antigravity: cómo Google lleva el control de cámara a las escenas 3D",
+      "summary": "El modelo que Google presentó el 18 de noviembre permite programar maquetas con movimientos de cámara y físicas precisas. Un vídeo de Xavier Mitjana muestra cómo usarlas como referencia para producir imágenes y clips.",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "body": [
-        "Google presentó Gemini 4 Neon el 18 de noviembre. El modelo combina entradas de documentos, gráficos, audio y vídeo, y está orientado a programación, análisis y tareas científicas.",
-        "La API cuesta 3 dólares por millón de tokens de entrada y 15 por millón de salida. El despliegue incluye AI Studio, Gemini para empresas y los planes Pro y Ultra de Gemini y Antigravity."
+        "Google presentó Gemini 4 Neon el 18 de noviembre de 2026 como un modelo para programación, análisis y tareas con herramientas. En Antigravity, su entorno de desarrollo con agentes, el modelo puede escribir código, usar el navegador para revisar resultados y trabajar con aplicaciones compatibles. Un vídeo de Xavier Mitjana publicado el 3 de diciembre muestra qué aporta ese conjunto a la producción visual.",
+        "El flujo comienza con una maqueta. En lugar de intentar describir cada curva del movimiento al generador de vídeo, el creador usa Neon para programar una escena sencilla, fija la posición de los objetos y prueba el recorrido de la cámara. Después usa esa animación como referencia para generar el acabado visual por separado. La maqueta permite comprobar el movimiento antes de dedicar tiempo a iluminar, texturizar o renderizar."
       ],
-      "takeaway": "Una nueva opción de contexto largo para trabajar con repositorios y documentación extensa.",
-      "caveat": "Las comparaciones de rendimiento proceden del anuncio de Google. No hemos reproducido sus pruebas; la disponibilidad depende del producto y del plan.",
+      "takeaway": "La combinación resulta útil cuando la posición de un objeto, el tiempo de una caída o el recorrido de la cámara importan tanto como el aspecto final.",
+      "caveat": "Las pruebas de Mitjana y las demostraciones de Google se atribuyen a sus autores. Los generadores que reciban la referencia pueden variar el encuadre, los tiempos o la continuidad.",
       "dedup_key": "gemini4-neon-lanzamiento-20261118",
       "date": "2026-11-18",
-      "sourceTitle": "Google lanza Gemini 4 Neon para programación y análisis de documentos",
+      "sourceTitle": "Introducing Gemini 4 Neon",
       "company": "Google",
       "kind": "news",
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-11-19T20:53:44.903Z",
-      "modifiedAt": "2026-11-19T20:53:44.903Z",
+      "modifiedAt": "2026-12-04T17:33:49.986Z",
       "detectedAt": "2026-11-19",
-      "format": "brief",
+      "format": "detailed",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Del taxi a la locomotora",
+          "body": "Mitjana empieza con una cámara que baja desde una azotea en dirección a un taxi. Utiliza Three.js para previsualizar la escena en el navegador. También muestra cómo calcular la posición de las agujas de un reloj y simular una caída en cadena. En el caso más complejo, conecta Blender y plantea un recorrido que sigue un tren, desciende a la altura de sus ruedas y vuelve a elevarse. La comprobación de fotogramas intermedios ayuda a detectar saltos y cruces con los objetos."
+        },
+        {
+          "heading": "Qué confirma Google sobre Antigravity",
+          "body": "Google mostró a Neon trabajando con Blender mediante MCP, el protocolo que permite conectar el agente con otras herramientas. En su demostración, el modo /swarm repartió el trabajo de construir una escena de laboratorio entre subagentes. Orchestrator cumple otra función: coordina dos modelos en una misma tarea. En una configuración documentada, Neon planifica y revisa y Gemini 4 Hydrogen se encarga de pasos más mecánicos, como editar archivos y ejecutar pruebas."
+        },
+        {
+          "heading": "Dónde está disponible Gemini 4 Neon",
+          "body": "En Antigravity, Google lo documenta para Google AI Pro de pago, algunas pruebas con dispositivos elegibles, Google AI Ultra y Gemini Enterprise. Free y Google AI Plus usan otras opciones. Neon también se distribuye en la app de Gemini, AI Studio y la API, con acceso según el canal y el plan. El contexto anunciado puede llegar al millón de tokens en la API. La documentación de Antigravity indica hasta 512.000 tokens para su selector."
+        },
+        {
+          "heading": "Qué puedes comprobar en una primera prueba",
+          "body": "Una maqueta simple basta para comprobar si la cámara empieza y termina donde debe, si la velocidad cambia de forma brusca o si algún objeto tapa el encuadre. Esas comprobaciones tienen más valor para el montaje que el grado de realismo de la primera versión. La demostración ilustra usos concretos y las pruebas de rendimiento publicadas por Google dependen de la tarea, las herramientas y la configuración."
+        }
+      ],
       "tags": [
         "Google",
         "Gemini"
@@ -2763,10 +2780,31 @@
       "sources": [
         {
           "name": "Google",
-          "title": "Google lanza Gemini 4 Neon para programación y análisis de documentos",
+          "title": "Introducing Gemini 4 Neon",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Google Antigravity",
+          "title": "Gemini 4 Neon in Google Antigravity",
+          "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+        },
+        {
+          "name": "Google Antigravity",
+          "title": "Choose a model",
+          "url": "https://antigravity.google/docs/models"
+        },
+        {
+          "name": "Google DeepMind",
+          "title": "Gemini 4 Neon model card",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Xavier Mitjana",
+          "title": "Neon + el nuevo Antigravity",
+          "url": "https://www.youtube.com/watch?v=IWJuRRzOphk"
         }
-      ]
+      ],
+      "attributionOnly": true
     },
     {
       "slug": "heygen-avatar6-20261117",
@@ -12115,6 +12153,7 @@
   },
   "frontPageFeatures": [
     "openai-dots-plus-europa-20261202",
+    "gemini4-neon-lanzamiento-20261118",
     "anthropic-artefactos-aplicaciones-escritorio-20261124"
   ]
 }

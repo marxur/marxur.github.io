@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:55:36Z",
+  "generated": "2026-12-04T17:33:49.986Z",
   "items": [
     {
       "title": "AutoFA abre el análisis de por qué fallan los agentes, más allá de su puntuación",
@@ -707,8 +707,8 @@
     },
     {
       "slug": "gemini4-neon-lanzamiento-20261118",
-      "title": "Google lanza Gemini 4 Neon para programación y análisis de documentos",
-      "summary": "El modelo admite un millón de tokens de contexto y llega a la API, Gemini y Antigravity.",
+      "title": "Gemini 4 Neon y Antigravity: cómo Google lleva el control de cámara a las escenas 3D",
+      "summary": "El modelo que Google presentó el 18 de noviembre permite programar maquetas con movimientos de cámara y físicas precisas. Un vídeo de Xavier Mitjana muestra cómo usarlas como referencia para producir imágenes y clips.",
       "category": "Modelos",
       "topic": "Gemini",
       "source": "Google",
