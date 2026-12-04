@@ -11077,6 +11077,36 @@
   ],
   "xPosts": [
     {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "date": "2026-12-04",
+      "type": "Investigación",
+      "eventKey": "anthropic-loss-pacing-frontier-20261204",
+      "title": "Anthropic comparte su curva de preentrenamiento y los límites de usarla para medir capacidades",
+      "summary": "Jared Kaplan publica la tendencia de pérdida de Anthropic y propone combinarla con otras medidas. Advierte de que no recoge todo el progreso del aprendizaje por refuerzo. Las curvas de pérdida de Anthropic y OpenAI usan datos y escalas diferentes: sus alturas no son comparables.",
+      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial de X HTTP 200 y perfil público; artículo original completo leído. No se han auditado las mediciones ni reproducido las evaluaciones.",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "checkedAt": "2026-12-04T19:44:52.343Z",
+      "sourceDate": "2026-12-04",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
+      "name": "Google",
+      "handle": "@Google",
+      "date": "2026-12-04",
+      "type": "Disponibilidad",
+      "eventKey": "gemini4-neon-search-ai-mode-20261204",
+      "title": "Google anuncia el despliegue de Gemini 4 Neon en AI Mode de Search",
+      "summary": "La cuenta oficial anuncia un despliegue global para suscriptores de Google AI Pro y Ultra, con selección desde el menú de modelos de AI Mode. Es una ampliación a Search, distinta del lanzamiento de Neon en noviembre. El mensaje no concreta cuándo llegará a cada cuenta ni sus límites de uso.",
+      "sourceUrl": "https://x.com/Google/status/2128672364518887798",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial de X HTTP 200 y perfil público. No se ha comprobado el acceso de una cuenta ni analizado el recurso visual.",
+      "url": "https://x.com/Google/status/2128672364518887798",
+      "checkedAt": "2026-12-04T19:44:53.230Z",
+      "sourceDate": "2026-12-04",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
       "name": "OpenAI",
       "handle": "@OpenAI",
       "title": "OpenAI explica cómo combina evaluaciones, seguimiento y auditorías para medir el alineamiento",
@@ -12233,8 +12263,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-03T19:45:53.165Z",
-    "coverage": "Siete cuentas: perfiles públicos parciales, búsqueda por cuenta y fecha, ampliación a siete días y cuatro radares de Dropbox del 3/12. No cronologías completas."
+    "checkedAt": "2026-12-04T19:46:16.895Z",
+    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
   },
   "frontPageFeatures": [
     "openai-dots-plus-europa-20261202",
