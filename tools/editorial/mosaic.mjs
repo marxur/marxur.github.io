@@ -11,6 +11,6 @@ export function renderMosaic(articles) {
       const image = newsImage(a);
       return `<article class="mosaic-tile mosaic-shape-${i%5}" style="--tile-index:${i}"><a class="mosaic-open" href="/noticias/${esc(a.slug)}.html" data-mosaic-item data-source="${esc(a.source)}" data-source-url="${esc(a.sourceUrl)}"><img src="${esc(image)}" alt="" width="800" height="460" loading="lazy" decoding="async"><span class="mosaic-tile-top"><span>${esc(a.topic)}</span><span class="mosaic-expand" aria-hidden="true">↗</span></span><div class="mosaic-tile-caption"><span class="mosaic-date"><time datetime="${esc(a.date)}">${esc(date(a.date))}</time></span><h3>${esc(a.title)}</h3></div><p class="mosaic-summary" hidden>${esc(a.summary)}</p></a></article>`;
     }).join('')}</div>
-    <div class="mosaic-foot"><span>Ilustraciones generadas con IA · Fechas de las fuentes originales</span><a href="/archivo.html">Todas las noticias, en el archivo ↗</a></div>
+    <div class="mosaic-foot"><span>Imágenes editoriales · Fechas de las fuentes originales</span><a href="/archivo.html">Todas las noticias, en el archivo ↗</a></div>
   </section>`;
 }
