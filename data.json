@@ -3,6 +3,90 @@
   "reviewedAt": "2026-12-03T20:55:36Z",
   "articles": [
     {
+      "slug": "amazon-ergo-pesos-abiertos-20261201",
+      "date": "2026-12-01",
+      "source": "Amazon Web Services",
+      "sourceTitle": "Introducing Amazon Ergo",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "company": "Amazon Web Services",
+      "topic": "Agentes IA",
+      "category": "Modelos",
+      "kind": "news",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "format": "detailed",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "attributionOnly": true,
+      "dedup_key": "amazon-ergo-lanzamiento-pesos-abiertos-20261201",
+      "title": "Amazon lanza Ergo, un modelo de pesos abiertos para programar y trabajar con agentes",
+      "summary": "Ergo-1.0 se puede usar en Amazon Bedrock o descargar para ejecutarlo en infraestructura propia. Amazon publica sus tarifas y pruebas de rendimiento, y un vídeo pone a prueba cuatro prototipos.",
+      "body": [
+        "Amazon presentó Ergo-1.0 el 1 de diciembre de 2026 en AWS re:Invent. Lo diseñó para tareas como modificar un repositorio, depurar código o completar un encargo empresarial en varios pasos. El modelo está disponible en Amazon Bedrock y sus pesos se pueden descargar desde Hugging Face.",
+        "Ergo utiliza una arquitectura de mezcla de expertos. Tiene 1,1 billones de parámetros en total y activa 55.000 millones para procesar cada token, un fragmento de texto. Admite hasta un millón de tokens de contexto y trabaja con texto tanto a la entrada como a la salida. Puede escribir el código de una animación o una página web, aunque esta versión no admite capturas ni imágenes como entrada."
+      ],
+      "sections": [
+        {
+          "heading": "Qué significa que los pesos estén abiertos",
+          "body": "Amazon publica los pesos bajo su propia licencia, que permite descargar, ejecutar, adaptar y usar comercialmente el modelo conforme a sus condiciones. La variante de descarga más ligera que enumera la ficha, MXFP4, ocupa 626 GB. Ese dato se refiere al almacenamiento de los archivos. Ejecutarlos exige memoria y capacidad de cómputo, así que la descarga está pensada para equipos con infraestructura adecuada."
+        },
+        {
+          "heading": "Velocidad y coste en Amazon Bedrock",
+          "body": "AWS declara más de 400 tokens de salida por segundo sobre Trainium3. Sus tarifas de referencia equivalen aproximadamente a 0,93 € por millón de tokens de entrada y 2,78 € por millón de salida, al cambio del Banco Central Europeo del 4 de diciembre de 2026. Son conversiones orientativas de la tarifa anunciada. El modo Turbo de hasta 2.200 tokens por segundo está en acceso limitado y usa una configuración específica. Amazon todavía no había anunciado su precio."
+        },
+        {
+          "heading": "Qué muestran las pruebas de Migue Baena",
+          "body": "En su vídeo, Baena encargó a Ergo desde OpenRouter una animación de un descenso lunar, una página para una cámara ficticia, un juego 3D y un simulador de negocio. Destacó la web de la cámara porque pudo abrir el prototipo en el navegador y usar sus controles. El simulador, por su parte, permitía cambiar costes y ver cuántas ventas exigiría cada hipótesis. Las cuatro demostraciones enseñan cómo responde a encargos acotados, sin medir la fiabilidad de un proyecto mantenido durante semanas."
+        },
+        {
+          "heading": "Cómo leer las comparativas y la disponibilidad",
+          "body": "En DeepSWE, Amazon publicó un 74,2 % para Ergo, frente al 71,3 % de Claude Opus 5.5 y el 77,9 % de Kimi K3.1 Pro. La clasificación cambia según la tarea. AWS documenta acceso en Bedrock mediante perfiles de inferencia entre regiones, con opciones de Estados Unidos y global. Si importa dónde se procesa la información, conviene comprobar las regiones del perfil aplicable antes de integrar el modelo."
+        }
+      ],
+      "takeaway": "Ergo amplía las opciones para equipos que quieren probar un modelo de programación con coste por uso o desplegar los pesos en su propia infraestructura.",
+      "caveat": "La velocidad anunciada corresponde a la infraestructura de AWS. Los resultados del vídeo corresponden a OpenRouter y los porcentajes de DeepSWE son los publicados por Amazon. Sirven para evaluar preguntas distintas.",
+      "tags": [
+        "Amazon Web Services",
+        "Agentes IA",
+        "Programación"
+      ],
+      "sources": [
+        {
+          "name": "Amazon Frontier Model Research",
+          "title": "Introducing Amazon Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AWS",
+          "title": "Amazon Ergo-1.0 en Bedrock",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+        },
+        {
+          "name": "Amazon Frontier Model Research",
+          "title": "Pesos y ficha de Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
+        {
+          "name": "AWS",
+          "title": "Amazon Ergo License FAQs",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+        },
+        {
+          "name": "Banco Central Europeo",
+          "title": "Tipo de cambio de referencia del 4 de diciembre de 2026",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html"
+        },
+        {
+          "name": "Migue Baena IA",
+          "title": "Amazon lanza ERGO: una IA rápida, abierta y muy barata",
+          "url": "https://www.youtube.com/watch?v=fgaAJORSxF8"
+        }
+      ],
+      "publishedAt": "2026-12-04T17:47:56.827Z",
+      "modifiedAt": "2026-12-04T17:47:56.827Z",
+      "detectedAt": "2026-12-04"
+    },
+    {
       "slug": "nvidia-autofa-analisis-fallos-agentes-20261130",
       "date": "2026-11-30",
       "source": "NVIDIA",
@@ -11834,6 +11918,7 @@
     }
   ],
   "selectedSlugs": [
+    "amazon-ergo-pesos-abiertos-20261201",
     "openai-medicion-alineamiento-agentes-20261203",
     "ai2-molmo3-geometria-espacial-20261203",
     "tether-visionpsy2-modelos-visuales-locales-20261203",
@@ -12153,6 +12238,7 @@
   },
   "frontPageFeatures": [
     "openai-dots-plus-europa-20261202",
+    "amazon-ergo-pesos-abiertos-20261201",
     "gemini4-neon-lanzamiento-20261118",
     "anthropic-artefactos-aplicaciones-escritorio-20261124"
   ]

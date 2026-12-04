@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-04T17:33:49.986Z",
+  "generated": "2026-12-04T17:47:56.827Z",
   "items": [
+    {
+      "slug": "amazon-ergo-pesos-abiertos-20261201",
+      "title": "Amazon lanza Ergo, un modelo de pesos abiertos para programar y trabajar con agentes",
+      "summary": "Ergo-1.0 se puede usar en Amazon Bedrock o descargar para ejecutarlo en infraestructura propia. Amazon publica sus tarifas y pruebas de rendimiento, y un vídeo pone a prueba cuatro prototipos.",
+      "source": "Amazon Web Services",
+      "topic": "Agentes IA",
+      "category": "Modelos",
+      "date": "2026-12-01",
+      "type": "noticia",
+      "url": "/noticias/amazon-ergo-pesos-abiertos-20261201.html"
+    },
     {
       "title": "AutoFA abre el análisis de por qué fallan los agentes, más allá de su puntuación",
       "summary": "Recuperamos del radar pendiente el kit de NVIDIA para clasificar errores y descubrir patrones en las trazas de las evaluaciones.",

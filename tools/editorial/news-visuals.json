@@ -1307,6 +1307,22 @@
       "rights": "Ilustración original generada con la herramienta integrada para este artículo; no incorpora fotografías de terceros. No es una captura ni una fotografía del producto.",
       "reviewedAt": "2026-12-03T20:55:36Z",
       "review": "Inspección visual individual: sujeto relacionado con el artículo, composición legible, sin textos ni logotipos; seis recursos diferentes."
+    },
+    {
+      "slug": "amazon-ergo-pesos-abiertos-20261201",
+      "key": "amazon-ergo-pesos-abiertos-20261201",
+      "src": "/assets/news-visuals/amazon-ergo-pesos-abiertos-20261201.webp",
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a23d52-dfa3-72a3-9e41-169c93a1cf43\\exec-ea15f3d4-4f38-4cac-b537-9def7538a589.png",
+      "width": 1600,
+      "height": 640,
+      "panoramic": true,
+      "position": "48% 50%",
+      "alt": "Ilustración de un módulo informático abierto con disipadores de cobre en un centro de datos.",
+      "prompt": "Vista panorámica conceptual de un centro de datos, con un módulo industrial de aceleradores abierto y luces de cobre.",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "provenance": "Ilustración editorial original revisada el 4 de diciembre de 2026.",
+      "rights": "Recurso original generado para uso editorial de Noticias IA, sin imágenes de terceros incorporadas.",
+      "reviewedAt": "2026-12-04T17:47:56.827Z"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."
