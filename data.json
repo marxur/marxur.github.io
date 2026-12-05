@@ -1,7 +1,182 @@
 {
-  "edition": "2026-12-05T17:22:40+01:00",
-  "reviewedAt": "2026-12-05T17:22:40+01:00",
+  "edition": "2026-12-05T20:50:56.199Z",
+  "reviewedAt": "2026-12-05T20:50:56.199Z",
   "articles": [
+    {
+      "slug": "ai2-molmoweb2-agentes-visuales-abiertos-20261202",
+      "date": "2026-12-02",
+      "company": "Ai2",
+      "source": "Ai2 / Hugging Face",
+      "category": "Agentes",
+      "topic": "Programación y agentes",
+      "title": "MolmoWeb 2 abre modelos, datos y entrenamiento para agentes que navegan por la web",
+      "summary": "Ai2 publica agentes visuales de 4.000, 9.000 y 27.000 millones de parámetros con aprendizaje por refuerzo y una receta reproducible.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourceTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "body": [
+        "MolmoWeb 2 opera sobre las páginas y controles del navegador mediante acciones como pulsar, escribir y desplazarse. Ai2 publica pesos, datos, código de entrenamiento y evaluación para adaptar los agentes a otros flujos.",
+        "El modelo de 27.000 millones completa perfectamente el 46 % de las tareas largas de Odysseys, según el equipo. La propuesta combina entrenamiento supervisado, aprendizaje por refuerzo sobre sitios vivos y ejemplos para aprender cuándo rechazar una petición."
+      ],
+      "takeaway": "Recuperamos del acumulado del 3 de diciembre un anuncio del día 2 que faltaba en el archivo. Es distinto de Molmo 3, dedicado a geometría visual.",
+      "caveat": "Las cifras son de los autores y dependen de la prueba, del evaluador y de unas webs cambiantes. No garantizan autonomía fiable en cualquier sitio. No hemos desplegado ni probado los agentes.",
+      "dateBasis": "Fecha visible de la publicación de Ai2 en Hugging Face: 2 de diciembre de 2026; incorporación al archivo el día 5.",
+      "sources": [
+        {
+          "name": "Ai2",
+          "title": "Publicación original y enlaces a modelos, datos y código",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+        },
+        {
+          "name": "Ai2",
+          "title": "Informe técnico original",
+          "url": "https://allenai.org/papers/molmoweb2"
+        }
+      ],
+      "dedup_key": "ai2-molmoweb2-agentes-visuales-abiertos-20261202",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T20:50:56.199Z",
+      "modifiedAt": "2026-12-05T20:50:56.199Z",
+      "detectedAt": "2026-12-05",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Ai2",
+        "Programación y agentes"
+      ]
+    },
+    {
+      "slug": "mcp-servidores-referencia-270-seguridad-20261205",
+      "date": "2026-12-05",
+      "company": "Model Context Protocol",
+      "source": "Model Context Protocol / GitHub",
+      "category": "Seguridad",
+      "topic": "Programación y agentes",
+      "title": "Los servidores de referencia de MCP corrigen 32 avisos de seguridad",
+      "summary": "La versión 2.7.0 reúne actualizaciones de siete paquetes de ejemplo. Los mantenedores clasifican cinco avisos como críticos.",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+      "sourceTitle": "Release v2.7.0 · modelcontextprotocol/servers",
+      "body": [
+        "El registro oficial publica nuevas versiones de los servidores Everything, Filesystem, Memory y Sequential Thinking de npm, y Fetch, Git y Time de PyPI. El balance de los mantenedores incluye cinco avisos críticos, once altos, nueve medios y siete bajos.",
+        "Para quienes integran estos ejemplos en sus herramientas, la medida práctica es identificar qué paquetes y versiones utilizan y contrastarlos con la tabla de la publicación y los avisos correspondientes."
+      ],
+      "takeaway": "La actualización afecta a componentes concretos que conectan asistentes con herramientas y archivos.",
+      "caveat": "No es una vulnerabilidad universal del protocolo MCP ni prueba que todos sus clientes estén afectados. El número de avisos y su clasificación proceden del proyecto; no hemos auditado ni reproducido las vulnerabilidades.",
+      "dateBasis": "Publicación de la release oficial: 5 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Model Context Protocol",
+          "title": "Paquetes, versiones corregidas y avisos originales",
+          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+        }
+      ],
+      "dedup_key": "mcp-servidores-referencia-270-seguridad-20261205",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T20:50:56.199Z",
+      "modifiedAt": "2026-12-05T20:50:56.199Z",
+      "detectedAt": "2026-12-05",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Model Context Protocol",
+        "Programación y agentes"
+      ]
+    },
+    {
+      "slug": "amazon-chronos3-previsiones-contexto-texto-20261204",
+      "date": "2026-12-04",
+      "company": "Amazon",
+      "source": "Amazon Science",
+      "category": "Modelos",
+      "topic": "IA aplicada",
+      "title": "Chronos-3 incorpora contexto escrito a las previsiones de demanda y energía",
+      "summary": "Amazon presenta cinco tamaños de su modelo de series temporales y una capa para estimar totales, máximos o mínimos de un periodo.",
+      "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "sourceTitle": "Introducing Chronos-3: Steering forecasts with natural language",
+      "body": [
+        "Chronos-3 permite acompañar los datos históricos con información que cuesta representar solo con números: un festivo, un cierre previsto o un cambio de calendario. Un codificador integra ese contexto escrito en la previsión.",
+        "La familia incluye Tiny, Mini, Small, Base y Large. También añade predicciones agregadas para un intervalo, en lugar de limitarse a cada instante de la serie. Amazon publica el anuncio técnico y la versión 3.0.0 de su repositorio."
+      ],
+      "takeaway": "Ofrece una vía para contrastar escenarios de demanda, inventario o consumo incorporando hipótesis expresadas en lenguaje natural.",
+      "caveat": "Las mejoras de precisión proceden de las evaluaciones de Amazon. No hemos ejecutado los modelos ni comprobado su rendimiento en datos propios; una previsión sigue siendo una estimación, no una garantía.",
+      "dateBasis": "Fecha visible del anuncio de Amazon Science: 4 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Amazon Science",
+          "title": "Anuncio técnico original",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+        },
+        {
+          "name": "Amazon Science",
+          "title": "Versiones del repositorio original",
+          "url": "https://github.com/amazon-science/chronos-forecasting/releases"
+        }
+      ],
+      "dedup_key": "amazon-chronos3-previsiones-contexto-texto-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T20:50:56.199Z",
+      "modifiedAt": "2026-12-05T20:50:56.199Z",
+      "detectedAt": "2026-12-05",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Amazon",
+        "IA aplicada"
+      ]
+    },
+    {
+      "slug": "openai-anthropic-debilidades-criptografia-20261205",
+      "date": "2026-12-05",
+      "company": "OpenAI / Anthropic",
+      "source": "OpenAI y Anthropic",
+      "category": "Seguridad",
+      "topic": "Ciberseguridad",
+      "title": "OpenAI y Anthropic comunican debilidades criptográficas y adelantan su migración a 2027",
+      "summary": "Ambos laboratorios atribuyen los hallazgos a pruebas con modelos inéditos. Afirman que no afectan a los estándares poscuánticos del NIST ni suponen una amenaza inmediata.",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "sourceTitle": "Joint statement on recent advances in cryptography",
+      "body": [
+        "OpenAI y Anthropic explican que encontraron por separado debilidades matemáticas en parte de la criptografía que protege internet y las comunicaron al Gobierno estadounidense. No publican los métodos ni el calendario exacto de los descubrimientos.",
+        "El comunicado del 5 de diciembre añade información al respaldo conjunto a la transición poscuántica del día 2. Ambas compañías adelantan la migración de sus propios sistemas al primer semestre de 2027, con los críticos antes."
+      ],
+      "takeaway": "La novedad es la confirmación conjunta de hallazgos y un calendario de migración propio más próximo.",
+      "caveat": "Son declaraciones de los laboratorios: no permiten evaluar de forma independiente los ataques. El comunicado excluye los estándares poscuánticos del NIST y desvincula estos resultados de los artículos recientes de Anthropic sobre retículos. No significa que todo el cifrado esté roto.",
+      "dateBasis": "Fecha visible en los dos comunicados originales: 5 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Comunicado original del 5 de diciembre",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Comunicado coincidente",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "dedup_key": "openai-anthropic-debilidades-criptografia-20261205",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T20:50:56.199Z",
+      "modifiedAt": "2026-12-05T20:50:56.199Z",
+      "detectedAt": "2026-12-05",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI / Anthropic",
+        "Ciberseguridad"
+      ]
+    },
     {
       "slug": "clay-riemann-seguimiento-prueba-20261204",
       "date": "2026-12-04",
@@ -11478,6 +11653,21 @@
   ],
   "xPosts": [
     {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "title": "OpenAI y Anthropic informan de hallazgos criptográficos y adelantan su migración",
+      "summary": "Comunicado conjunto del 5 de diciembre. Los laboratorios afirman que los estándares poscuánticos del NIST no están afectados y sitúan su propia migración en el primer semestre de 2027.",
+      "date": "2026-12-05",
+      "type": "Comunicado conjunto",
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "checkedAt": "2026-12-05T20:50:56.199Z",
+      "access": "Perfil público y oEmbed oficial HTTP 200; autor, texto y fecha verificados. Comunicado original leído.",
+      "dateBasis": "Fecha del enlace de publicación en el oEmbed oficial: December 5, 2026.",
+      "sourceDate": "2026-12-05",
+      "eventKey": "openai-anthropic-cryptography-discoveries-20261205"
+    },
+    {
       "name": "Anthropic",
       "handle": "@AnthropicAI",
       "date": "2026-12-04",
@@ -12349,6 +12539,10 @@
     }
   ],
   "selectedSlugs": [
+    "openai-anthropic-debilidades-criptografia-20261205",
+    "amazon-chronos3-previsiones-contexto-texto-20261204",
+    "mcp-servidores-referencia-270-seguridad-20261205",
+    "ai2-molmoweb2-agentes-visuales-abiertos-20261202",
     "claude-enterprise-control-archivos-20261204",
     "andon-labs-mmm-bench-agentes-20261205",
     "clay-riemann-seguimiento-prueba-20261204",
@@ -12673,8 +12867,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-04T19:46:16.895Z",
-    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
+    "checkedAt": "2026-12-05T20:50:56.199Z",
+    "coverage": "Revisión de los siete perfiles públicos configurados. Lectura parcial de sus cronologías, cuatro oEmbeds oficiales verificados y contraste con fuentes originales y radares. Un comunicado seleccionado por acontecimiento; la publicación equivalente de Anthropic no se duplica. Grok no ofrece cobertura reciente completa en el HTML accesible."
   },
   "frontPageFeatures": [
     "openai-dots-plus-europa-20261202",

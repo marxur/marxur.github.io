@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-05T17:22:40+01:00",
+  "generated": "2026-12-05T20:50:56.199Z",
   "items": [
+    {
+      "title": "MolmoWeb 2 abre modelos, datos y entrenamiento para agentes que navegan por la web",
+      "summary": "Ai2 publica agentes visuales de 4.000, 9.000 y 27.000 millones de parámetros con aprendizaje por refuerzo y una receta reproducible.",
+      "url": "/noticias/ai2-molmoweb2-agentes-visuales-abiertos-20261202.html",
+      "category": "Agentes",
+      "topic": "Programación y agentes",
+      "date": "2026-12-02",
+      "type": "noticia",
+      "source": "Ai2 / Hugging Face",
+      "slug": "ai2-molmoweb2-agentes-visuales-abiertos-20261202"
+    },
+    {
+      "title": "Los servidores de referencia de MCP corrigen 32 avisos de seguridad",
+      "summary": "La versión 2.7.0 reúne actualizaciones de siete paquetes de ejemplo. Los mantenedores clasifican cinco avisos como críticos.",
+      "url": "/noticias/mcp-servidores-referencia-270-seguridad-20261205.html",
+      "category": "Seguridad",
+      "topic": "Programación y agentes",
+      "date": "2026-12-05",
+      "type": "noticia",
+      "source": "Model Context Protocol / GitHub",
+      "slug": "mcp-servidores-referencia-270-seguridad-20261205"
+    },
+    {
+      "title": "Chronos-3 incorpora contexto escrito a las previsiones de demanda y energía",
+      "summary": "Amazon presenta cinco tamaños de su modelo de series temporales y una capa para estimar totales, máximos o mínimos de un periodo.",
+      "url": "/noticias/amazon-chronos3-previsiones-contexto-texto-20261204.html",
+      "category": "Modelos",
+      "topic": "IA aplicada",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "Amazon Science",
+      "slug": "amazon-chronos3-previsiones-contexto-texto-20261204"
+    },
+    {
+      "title": "OpenAI y Anthropic comunican debilidades criptográficas y adelantan su migración a 2027",
+      "summary": "Ambos laboratorios atribuyen los hallazgos a pruebas con modelos inéditos. Afirman que no afectan a los estándares poscuánticos del NIST ni suponen una amenaza inmediata.",
+      "url": "/noticias/openai-anthropic-debilidades-criptografia-20261205.html",
+      "category": "Seguridad",
+      "topic": "Ciberseguridad",
+      "date": "2026-12-05",
+      "type": "noticia",
+      "source": "OpenAI y Anthropic",
+      "slug": "openai-anthropic-debilidades-criptografia-20261205"
+    },
     {
       "title": "El Clay Institute seguirá la revisión de la prueba anunciada de la hipótesis de Riemann",
       "summary": "El instituto publicó su posición tras el anuncio de Levent Alpöge. Su comunicado destaca la verificación formal comunicada y el trabajo de comprensión matemática que queda por delante.",

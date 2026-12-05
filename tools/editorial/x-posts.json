@@ -1,5 +1,20 @@
 [
   {
+    "name": "OpenAI",
+    "handle": "@OpenAI",
+    "title": "OpenAI y Anthropic informan de hallazgos criptográficos y adelantan su migración",
+    "summary": "Comunicado conjunto del 5 de diciembre. Los laboratorios afirman que los estándares poscuánticos del NIST no están afectados y sitúan su propia migración en el primer semestre de 2027.",
+    "date": "2026-12-05",
+    "type": "Comunicado conjunto",
+    "url": "https://x.com/OpenAI/status/2129265016436334731",
+    "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "checkedAt": "2026-12-05T20:50:56.199Z",
+    "access": "Perfil público y oEmbed oficial HTTP 200; autor, texto y fecha verificados. Comunicado original leído.",
+    "dateBasis": "Fecha del enlace de publicación en el oEmbed oficial: December 5, 2026.",
+    "sourceDate": "2026-12-05",
+    "eventKey": "openai-anthropic-cryptography-discoveries-20261205"
+  },
+  {
     "name": "Anthropic",
     "handle": "@AnthropicAI",
     "date": "2026-12-04",
