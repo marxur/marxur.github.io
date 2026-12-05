@@ -1,0 +1,90 @@
+{
+  "reviewedAt": "2026-12-05T17:22:40+01:00",
+  "baseCommitSha": "865cff5d79c6b2aca8b2f8098c68a27391b7982d",
+  "coverage": {
+    "x": "Sin modificaciones. Se conserva la selección previamente verificada.",
+    "youtube": "Hallazgos del radar privado con cobertura parcial. Sin transcripciones completas en esta edición."
+  },
+  "checks": [
+    {
+      "slug": "claude-enterprise-control-archivos-20261204",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Registro oficial de la beta de comprobación de archivos",
+          "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Documentación de la beta y su alcance",
+          "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+        }
+      ],
+      "dateBasis": "Fecha visible del changelog de Claude, 4 de diciembre de 2026."
+    },
+    {
+      "slug": "andon-labs-mmm-bench-agentes-20261205",
+      "sources": [
+        {
+          "name": "Andon Labs",
+          "title": "MMM-Bench, informe y resultados originales",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ],
+      "dateBasis": "5 de diciembre de 2026 es la fecha de detección y revisión editorial. No se encontró una fecha editorial inequívoca en la página original."
+    },
+    {
+      "slug": "clay-riemann-seguimiento-prueba-20261204",
+      "sources": [
+        {
+          "name": "Clay Mathematics Institute",
+          "title": "Comunicado institucional del 4 de diciembre",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        },
+        {
+          "name": "Clay Mathematics Institute",
+          "title": "Contexto matemático y manuscrito de Riemann",
+          "url": "https://www.claymath.org/collections/riemanns-1859-manuscript/"
+        }
+      ],
+      "dateBasis": "Fecha visible del comunicado de Clay, 4 de diciembre de 2026. El anuncio de Alpöge que cita Clay es del 20 de noviembre."
+    }
+  ],
+  "images": [
+    {
+      "slug": "claude-enterprise-control-archivos-20261204",
+      "key": "claude-enterprise-control-archivos",
+      "src": "/assets/news-visuals/claude-enterprise-control-archivos.webp",
+      "sourceUrl": "https://www.anthropic.com/press-kit",
+      "license": "Logotipo del kit oficial de prensa de Anthropic, usado para identificar el producto. Gráfico original de Noticias IA.",
+      "caption": "Logotipo de Claude, cortesía de Anthropic. Ilustración de Noticias IA.",
+      "alt": "Logotipo original de Claude junto a un diagrama de un documento y un candado",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "andon-labs-mmm-bench-agentes-20261205",
+      "key": "mmm-bench-ventas-agentes",
+      "src": "/assets/news-visuals/mmm-bench-ventas-agentes.webp",
+      "sourceUrl": "https://andonlabs.com/evals/mmm-bench",
+      "license": "Visualización original de Noticias IA a partir de los datos factuales de Andon Labs.",
+      "caption": "Gráfico de Noticias IA con datos de Andon Labs.",
+      "alt": "Gráfico de ventas de MMM-Bench: 11 para Claude Fable, 0 para GPT Astra y 1 para Gemini Neon",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "clay-riemann-seguimiento-prueba-20261204",
+      "key": "riemann-retrato-smithsonian",
+      "src": "/assets/news-visuals/riemann-retrato-smithsonian.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Bernhard_Riemann_%281826-1866%29%2C_Mathematician_%282551069295%29.jpg",
+      "license": "Smithsonian Institution Libraries, 1863. Sin restricciones de copyright conocidas según Smithsonian y Wikimedia Commons. Composición original Noticias IA.",
+      "caption": "Bernhard Riemann, 1863. Smithsonian Institution Libraries, vía Wikimedia Commons.",
+      "alt": "Retrato histórico de Bernhard Riemann de 1863 junto a una representación esquemática de la línea crítica",
+      "position": "50% 50%"
+    }
+  ],
+  "limitations": [
+    "El radar privado de Dropbox a las 17:07 se usó para descubrir candidatos. Su informe y su estado acumulado se preservan.",
+    "En esta integración se conservó el módulo existente de X. La cobertura de YouTube y X sigue siendo la parcial descrita en el radar recuperado.",
+    "No se verificó independientemente el experimento de Andon ni la demostración en cuestión. Se publican el informe del organizador y la posición institucional, respectivamente."
+  ]
+}

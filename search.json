@@ -1,6 +1,39 @@
 {
-  "generated": "2026-12-04T20:50:37Z",
+  "generated": "2026-12-05T17:22:40+01:00",
   "items": [
+    {
+      "title": "El Clay Institute seguirá la revisión de la prueba anunciada de la hipótesis de Riemann",
+      "summary": "El instituto publicó su posición tras el anuncio de Levent Alpöge. Su comunicado destaca la verificación formal comunicada y el trabajo de comprensión matemática que queda por delante.",
+      "url": "/noticias/clay-riemann-seguimiento-prueba-20261204.html",
+      "category": "Investigación",
+      "topic": "Investigación",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "Clay Mathematics Institute",
+      "slug": "clay-riemann-seguimiento-prueba-20261204"
+    },
+    {
+      "title": "Tres agentes de IA montan 15 negocios y todos los modelos cierran con pérdidas de media",
+      "summary": "La prueba de Andon Labs dio 77 horas a Claude Fable, GPT Astra y Gemini Neon para idear, lanzar y vender. Los tres registraron pérdidas en promedio.",
+      "url": "/noticias/andon-labs-mmm-bench-agentes-20261205.html",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "date": "2026-12-05",
+      "type": "noticia",
+      "source": "Andon Labs",
+      "slug": "andon-labs-mmm-bench-agentes-20261205"
+    },
+    {
+      "title": "Claude Enterprise permite bloquear archivos antes de guardarlos",
+      "summary": "Anthropic abre una beta para que las empresas comprueben los archivos que sus equipos suben a Claude y apliquen sus propias reglas.",
+      "url": "/noticias/claude-enterprise-control-archivos-20261204.html",
+      "category": "Productos",
+      "topic": "Claude",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "claude-enterprise-control-archivos-20261204"
+    },
     {
       "title": "Olmicro abre cinco modelos y sus etapas intermedias para estudiar cómo aprende una IA",
       "summary": "Recuperamos de los acumulados de Dropbox la familia de Ai2, con datos, código y puntos de control del entrenamiento.",

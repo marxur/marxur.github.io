@@ -1,8 +1,5 @@
 [
-  "qwen4-35b-a3b-pesos-abiertos-20261204",
-  "minimax-m4-documentacion-contexto-largo-20261204",
-  "microsoft-mai-transcribe25-voz-20261203",
-  "bfl-flux31-edicion-mascaras-20261203",
-  "anthropic-perdida-preentrenamiento-capacidades-20261204",
-  "ai2-olmicro-checkpoints-abiertos-20261130"
+  "claude-enterprise-control-archivos-20261204",
+  "andon-labs-mmm-bench-agentes-20261205",
+  "clay-riemann-seguimiento-prueba-20261204"
 ]

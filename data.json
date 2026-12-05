@@ -1,7 +1,143 @@
 {
-  "edition": "2026-12-04T20:50:37Z",
-  "reviewedAt": "2026-12-04T20:50:37Z",
+  "edition": "2026-12-05T17:22:40+01:00",
+  "reviewedAt": "2026-12-05T17:22:40+01:00",
   "articles": [
+    {
+      "slug": "clay-riemann-seguimiento-prueba-20261204",
+      "date": "2026-12-04",
+      "company": "Clay Mathematics Institute",
+      "source": "Clay Mathematics Institute",
+      "category": "Investigación",
+      "topic": "Investigación",
+      "title": "El Clay Institute seguirá la revisión de la prueba anunciada de la hipótesis de Riemann",
+      "summary": "El instituto publicó su posición tras el anuncio de Levent Alpöge. Su comunicado destaca la verificación formal comunicada y el trabajo de comprensión matemática que queda por delante.",
+      "sourceUrl": "https://www.claymath.org/news/millennium-prize-problems-update/",
+      "sourceTitle": "Comunicado institucional del 4 de diciembre",
+      "body": [
+        "El Clay Mathematics Institute publicó el 4 de diciembre una actualización sobre sus Problemas del Milenio. El comunicado recoge que Levent Alpöge anunció el 20 de noviembre que se había encontrado y verificado formalmente una prueba de la hipótesis de Riemann. El instituto dice que seguirá de cerca el examen y la comprensión del resultado.",
+        "La hipótesis, formulada en 1859, afirma que los ceros no triviales de la función zeta de Riemann tienen todos parte real igual a un medio. Su vínculo con los números primos explica la relevancia de la noticia. La posición de esos ceros está ligada a cuánto se desvía la distribución de los primos de sus estimaciones habituales.",
+        "El comunicado sitúa el debate en una época marcada por la IA y la comprobación informática de demostraciones. Clay subraya el interés de que los matemáticos puedan entender las ideas de una prueba y alcanzar una aceptación amplia del resultado. Esa labor también ayuda a explicar qué métodos podrían trasladarse a otros problemas."
+      ],
+      "takeaway": "La novedad del 4 de diciembre es la reacción pública de la institución responsable de los Problemas del Milenio y su compromiso de seguir el examen del resultado.",
+      "caveat": "El comunicado atribuye el anuncio de la demostración a Alpöge y habla de seguimiento. El texto no comunica la concesión del premio ni fija un calendario.",
+      "dateBasis": "Fecha visible del comunicado de Clay, 4 de diciembre de 2026. El anuncio de Alpöge que cita Clay es del 20 de noviembre.",
+      "dedup_key": "clay-riemann-seguimiento-prueba-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T17:22:40+01:00",
+      "modifiedAt": "2026-12-05T17:22:40+01:00",
+      "detectedAt": "2026-12-05",
+      "format": "feature",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Clay Mathematics Institute",
+        "Investigación"
+      ],
+      "attributionOnly": true,
+      "sources": [
+        {
+          "name": "Clay Mathematics Institute",
+          "title": "Comunicado institucional del 4 de diciembre",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+        },
+        {
+          "name": "Clay Mathematics Institute",
+          "title": "Contexto matemático y manuscrito de Riemann",
+          "url": "https://www.claymath.org/collections/riemanns-1859-manuscript/"
+        }
+      ]
+    },
+    {
+      "slug": "andon-labs-mmm-bench-agentes-20261205",
+      "date": "2026-12-05",
+      "company": "Andon Labs",
+      "source": "Andon Labs",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "title": "Tres agentes de IA montan 15 negocios y todos los modelos cierran con pérdidas de media",
+      "summary": "La prueba de Andon Labs dio 77 horas a Claude Fable, GPT Astra y Gemini Neon para idear, lanzar y vender. Los tres registraron pérdidas en promedio.",
+      "sourceUrl": "https://andonlabs.com/evals/mmm-bench",
+      "sourceTitle": "MMM-Bench, informe y resultados originales",
+      "body": [
+        "Andon Labs puso a prueba a Claude Fable 5.2, GPT-6.2 Astra y Gemini 4 Neon en MMM-Bench. Cada modelo lanzó cinco negocios a través de Pion con el mismo capital inicial. Podía elegir qué ofrecer, construir el producto y tratar de venderlo a clientes reales durante 77 horas.",
+        "El informe registra 11 ventas para los negocios de Claude Fable, una para Gemini Neon y ninguna para GPT Astra. Astra terminó con la menor pérdida media por negocio de los tres modelos. El resultado muestra que el volumen de ventas y el balance económico cuentan historias distintas cuando se incluye el gasto de adquirir clientes.",
+        "La evaluación reunió tareas que suelen medirse por separado: crear una oferta, publicarla, atraer visitas y convertirlas en ventas. La velocidad para cambiar una página o lanzar un anuncio solo cubre una parte de ese recorrido. En este experimento el equipo organizador también documenta algunas consultas de los agentes a personas, junto con las respuestas que recibieron."
+      ],
+      "takeaway": "Para evaluar un agente comercial conviene mirar el balance junto con las ventas. En MMM-Bench, el modelo que más vendió y el que menos perdió fueron distintos.",
+      "caveat": "Los resultados son de Andon Labs. Cada modelo tuvo cinco ejecuciones en la misma plataforma y una ventana de 77 horas. Ese diseño limita las conclusiones sobre otros productos, plazos o mercados.",
+      "dateBasis": "5 de diciembre de 2026 es la fecha de detección y revisión editorial. No se encontró una fecha editorial inequívoca en la página original.",
+      "dedup_key": "andon-labs-mmm-bench-agentes-20261205",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T17:22:40+01:00",
+      "modifiedAt": "2026-12-05T17:22:40+01:00",
+      "detectedAt": "2026-12-05",
+      "format": "feature",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Andon Labs",
+        "Evaluación de agentes"
+      ],
+      "attributionOnly": true,
+      "sources": [
+        {
+          "name": "Andon Labs",
+          "title": "MMM-Bench, informe y resultados originales",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ]
+    },
+    {
+      "slug": "claude-enterprise-control-archivos-20261204",
+      "date": "2026-12-04",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Productos",
+      "topic": "Claude",
+      "title": "Claude Enterprise permite bloquear archivos antes de guardarlos",
+      "summary": "Anthropic abre una beta para que las empresas comprueben los archivos que sus equipos suben a Claude y apliquen sus propias reglas.",
+      "sourceUrl": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "sourceTitle": "Registro oficial de la beta de comprobación de archivos",
+      "body": [
+        "Anthropic anunció el 4 de diciembre un control para las subidas de archivos en Claude Enterprise. Cuando está activo y la subida entra en su ámbito, Claude consulta un servicio de la organización antes de guardar el documento. Ese servicio puede autorizar la subida o rechazarla según la política interna.",
+        "Una empresa podría usar el control para aplicar reglas a documentos marcados como confidenciales. La documentación describe comprobaciones con datos sobre el archivo y la posibilidad de consultar su contenido si la organización habilita esa opción. El archivo completo no se incluye de forma predeterminada en la petición de comprobación.",
+        "La función forma parte de Inference hooks y está desactivada por defecto. Un propietario de la organización debe habilitarla. Anthropic documenta un modo de observación para evaluar decisiones antes de aplicar el bloqueo, lo que permite detectar archivos de trabajo que una regla podría rechazar por error."
+      ],
+      "takeaway": "El cambio sitúa la decisión de admitir un archivo antes del almacenamiento y la vincula a las reglas de cada organización.",
+      "caveat": "Es una beta para las superficies y configuraciones documentadas de Claude Enterprise. La documentación identifica exclusiones, entre ellas determinadas organizaciones de Enterprise con HIPAA. Cada empresa sigue siendo responsable de las reglas que aplica.",
+      "dateBasis": "Fecha visible del changelog de Claude, 4 de diciembre de 2026.",
+      "dedup_key": "claude-enterprise-control-archivos-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-05T17:22:40+01:00",
+      "modifiedAt": "2026-12-05T17:22:40+01:00",
+      "detectedAt": "2026-12-05",
+      "format": "feature",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anthropic",
+        "Claude"
+      ],
+      "attributionOnly": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Registro oficial de la beta de comprobación de archivos",
+          "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Documentación de la beta y su alcance",
+          "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+        }
+      ]
+    },
     {
       "slug": "ai2-olmicro-checkpoints-abiertos-20261130",
       "date": "2026-11-30",
@@ -12213,6 +12349,9 @@
     }
   ],
   "selectedSlugs": [
+    "claude-enterprise-control-archivos-20261204",
+    "andon-labs-mmm-bench-agentes-20261205",
+    "clay-riemann-seguimiento-prueba-20261204",
     "qwen4-35b-a3b-pesos-abiertos-20261204",
     "minimax-m4-documentacion-contexto-largo-20261204",
     "microsoft-mai-transcribe25-voz-20261203",
