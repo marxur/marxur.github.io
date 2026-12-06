@@ -1,7 +1,142 @@
 {
-  "edition": "2026-12-05T20:50:56.199Z",
-  "reviewedAt": "2026-12-05T20:50:56.199Z",
+  "edition": "2026-12-06T20:50:11.913Z",
+  "reviewedAt": "2026-12-06T20:50:11.913Z",
   "articles": [
+    {
+      "slug": "google-antigravity-extension-eclipse-20261203",
+      "date": "2026-12-03",
+      "company": "Google",
+      "source": "Google Developers",
+      "category": "Herramientas",
+      "topic": "Programación y agentes",
+      "title": "Antigravity llega a Eclipse con agentes y revisión de cambios dentro del editor",
+      "summary": "Google publica una extensión para trabajar con sus agentes desde Eclipse. La documentación exige Eclipse 2026-06 o posterior y una cuenta con acceso a Antigravity.",
+      "sourceUrl": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/",
+      "sourceTitle": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "body": [
+        "La extensión incorpora el panel de Antigravity al entorno de Eclipse, con planes de implementación y revisión de sugerencias en su comparador nativo. Google describe controles para aceptar o rechazar cambios y deshacerlos.",
+        "La documentación incluye macOS, Linux y Windows. Admite cuentas personales con un plan de Antigravity, incluido el nivel gratuito, o una cuenta empresarial habilitada. La instalación se distribuye desde Eclipse Marketplace."
+      ],
+      "takeaway": "Quienes mantienen proyectos en Eclipse pueden explorar la asistencia de agentes desde su editor habitual. Recuperamos el anuncio original del día 3, sin cambiar su fecha.",
+      "caveat": "No hemos instalado ni probado la extensión. La existencia de un nivel gratuito no implica cuota ilimitada: el acceso y los límites dependen del plan y la cuenta. Las funciones de integración aquí descritas son las anunciadas por Google.",
+      "dateBasis": "Fecha visible en Google Developers: 3 de diciembre de 2026. Requisitos contrastados con la documentación oficial al revisar el 6.",
+      "sources": [
+        {
+          "name": "Google Developers",
+          "title": "Anuncio original del 3 de diciembre",
+          "url": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/"
+        },
+        {
+          "name": "Google Antigravity",
+          "title": "Requisitos e instalación en Eclipse",
+          "url": "https://antigravity.google/docs/ide/extensions/eclipse/"
+        },
+        {
+          "name": "Eclipse Foundation",
+          "title": "Ficha en el catálogo oficial",
+          "url": "https://marketplace.eclipse.org/content/google-antigravity"
+        }
+      ],
+      "dedup_key": "google-antigravity-extension-eclipse-20261203",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-06T20:50:11.913Z",
+      "modifiedAt": "2026-12-06T20:50:11.913Z",
+      "detectedAt": "2026-12-06",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google",
+        "Programación y agentes"
+      ]
+    },
+    {
+      "slug": "bair-fantasticml-evaluacion-investigacion-20261205",
+      "date": "2026-12-05",
+      "company": "Berkeley AI Research",
+      "source": "Berkeley AI Research y colaboradores",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "title": "FantasticML pone 48 preguntas de investigación ante los agentes de IA",
+      "summary": "El proyecto compara métodos bajo condiciones revisadas por especialistas y separa los datos que ve el agente de los que utiliza el evaluador.",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "sourceTitle": "Fantastic ML Discoveries and Where to Find Them",
+      "body": [
+        "FantasticML reúne 48 tareas sobre cuestiones activas de aprendizaje automático. Al menos dos especialistas de cada área participan en el diseño y la revisión de cada tarea, que contrasta varios métodos de referencia en condiciones comunes.",
+        "Los autores observan mejoras en sus evaluaciones, pero también soluciones que reutilizan técnicas existentes y escasez de diagnósticos profundos. Un verificador separado vuelve a ejecutar el código del agente con datos reservados para puntuarlo."
+      ],
+      "takeaway": "Recuperamos un candidato pendiente del radar: una prueba para distinguir investigación útil de la mera reproducción de un artículo.",
+      "caveat": "Los resultados pertenecen al equipo y requieren réplica independiente. Evaluar un modelo en las 48 tareas exige unas 3.000 horas de GPU H100 según sus estimaciones. El preprint apareció el 2 de diciembre; la presentación de BAIR es del día 5.",
+      "dateBasis": "Publicación del blog de BAIR: 5 de diciembre de 2026. Primera versión del preprint: 2 de diciembre, 07:38 UTC.",
+      "sources": [
+        {
+          "name": "Berkeley AI Research",
+          "title": "Presentación y metodología originales",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+        },
+        {
+          "name": "Autores / arXiv",
+          "title": "Prepublicación y fecha de primera versión",
+          "url": "https://arxiv.org/abs/2612.03329"
+        }
+      ],
+      "dedup_key": "bair-fantasticml-evaluacion-investigacion-20261205",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-06T20:50:11.913Z",
+      "modifiedAt": "2026-12-06T20:50:11.913Z",
+      "detectedAt": "2026-12-06",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Berkeley AI Research",
+        "Evaluación de agentes"
+      ]
+    },
+    {
+      "slug": "metr-perplejidad-tokens-capacidad-agentes-20261205",
+      "date": "2026-12-05",
+      "company": "METR",
+      "source": "METR",
+      "category": "Investigación",
+      "topic": "Evaluación de modelos",
+      "title": "METR explora por qué la perplejidad y las pruebas de agentes cuentan historias distintas",
+      "summary": "Una nota de investigación propone separar la calidad del cálculo por token de la capacidad de aprovechar varios tokens. Es una explicación provisional, no una prueba causal.",
+      "sourceUrl": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+      "sourceTitle": "Possible explanation for trend-break discrepancies",
+      "body": [
+        "Investigadores de METR estudian por qué la reciente mejora en la perplejidad de modelos base de OpenAI no aparece con el mismo salto en los índices agregados ECI y MCI. Proponen que ambas medidas captan componentes distintos del rendimiento.",
+        "Su ajuste combina la perplejidad con la cantidad habitual de tokens de salida en pruebas de agentes. La hipótesis es que mejorar la predicción de texto y aprovechar el razonamiento en varios pasos pueden avanzar a ritmos diferentes."
+      ],
+      "takeaway": "Complementa los datos de OpenAI y la curva de Anthropic con una lectura externa: conviene contrastar varias métricas antes de deducir una aceleración general.",
+      "caveat": "METR etiqueta el texto como una nota con menos revisión que sus artículos de investigación. Contar tokens es una aproximación imperfecta a la calidad del razonamiento. El ajuste no demuestra causalidad ni predice que las tendencias futuras se mantendrán.",
+      "dateBasis": "Fecha visible en la nota original de METR: 5 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "METR",
+          "title": "Nota original y limitaciones del análisis",
+          "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+        }
+      ],
+      "dedup_key": "metr-perplejidad-tokens-capacidad-agentes-20261205",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-06T20:50:11.913Z",
+      "modifiedAt": "2026-12-06T20:50:11.913Z",
+      "detectedAt": "2026-12-06",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "METR",
+        "Evaluación de modelos"
+      ]
+    },
     {
       "slug": "ai2-molmoweb2-agentes-visuales-abiertos-20261202",
       "date": "2026-12-02",
@@ -12539,6 +12674,9 @@
     }
   ],
   "selectedSlugs": [
+    "metr-perplejidad-tokens-capacidad-agentes-20261205",
+    "bair-fantasticml-evaluacion-investigacion-20261205",
+    "google-antigravity-extension-eclipse-20261203",
     "openai-anthropic-debilidades-criptografia-20261205",
     "amazon-chronos3-previsiones-contexto-texto-20261204",
     "mcp-servidores-referencia-270-seguridad-20261205",
