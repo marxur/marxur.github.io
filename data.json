@@ -1,7 +1,172 @@
 {
-  "edition": "2026-12-06T20:50:11.913Z",
-  "reviewedAt": "2026-12-06T20:50:11.913Z",
+  "edition": "2026-12-07T20:53:58.570Z",
+  "reviewedAt": "2026-12-07T20:53:58.570Z",
   "articles": [
+    {
+      "slug": "elevenlabs-flows-editor-studio-integrado-20261207",
+      "date": "2026-12-07",
+      "company": "ElevenLabs",
+      "source": "ElevenLabs",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "title": "ElevenLabs lleva el editor de vídeo de Studio al lienzo de Flows",
+      "summary": "Un nodo de Studio reúne vídeo, imágenes, audio y texto en una línea de tiempo multipista sin salir del flujo de trabajo.",
+      "sourceUrl": "https://elevenlabs.io/blog/whats-new-in-flows",
+      "sourceTitle": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
+      "body": [
+        "La actualización permite conectar los recursos generados a un nodo de Studio, recortar y ordenar clips, superponer pistas y exportar desde Flows. El proveedor también describe un agente capaz de construir y editar el montaje a partir de una petición.",
+        "El diseño de voz entra en el flujo con voces reutilizables entre escenas. Las preferencias de modelos, proporciones y resoluciones pueden compartirse con colaboradores y con el agente; el nodo de Studio también se integra en plantillas y aplicaciones."
+      ],
+      "takeaway": "Acerca la generación y el montaje a un mismo espacio, una mejora práctica para producir piezas audiovisuales con varias herramientas.",
+      "caveat": "No hemos realizado una exportación ni comprobado la calidad de un montaje automático. El anuncio no acredita ahorros de tiempo medidos ni acceso gratuito a todos los modelos y funciones. Conviene revisar disponibilidad y límites del plan antes de ejecutar trabajos.",
+      "dateBasis": "Fecha visible en la nota de producto de ElevenLabs: 7 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "ElevenLabs",
+          "title": "Nota original de producto y alcance de la actualización",
+          "url": "https://elevenlabs.io/blog/whats-new-in-flows"
+        }
+      ],
+      "dedup_key": "elevenlabs-flows-editor-studio-integrado-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-07T20:53:58.570Z",
+      "modifiedAt": "2026-12-07T20:53:58.570Z",
+      "detectedAt": "2026-12-07",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "ElevenLabs",
+        "Creación audiovisual"
+      ]
+    },
+    {
+      "slug": "arc-prize-2026-resultados-evaluaciones-20261204",
+      "date": "2026-12-04",
+      "company": "ARC Prize",
+      "source": "ARC Prize Foundation",
+      "category": "Investigación",
+      "topic": "Evaluación de modelos",
+      "title": "ARC Prize 2026 publica sus ganadores y explica los límites de las puntuaciones",
+      "summary": "Cuatro equipos superan el 85 % en la evaluación privada de ARC-AGI-2. El organizador distingue el concurso de una prueba definitiva de inteligencia general.",
+      "sourceUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "sourceTitle": "ARC Prize 2026 Results & Analysis",
+      "body": [
+        "Yi-Chia Chen obtiene el primer puesto de ARC-AGI-2 con un 91,25 % en la tabla privada del concurso. En ARC-AGI-3 gana Tufa Labs con 72,56. El organizador enlaza las soluciones y las explicaciones de los equipos.",
+        "Las pruebas tienen formatos distintos: las primeras versiones piden completar patrones de cuadrículas; ARC-AGI-3 plantea entornos interactivos cuyas reglas hay que explorar. Su puntuación compara la eficiencia al completar niveles con la de jugadores humanos."
+      ],
+      "takeaway": "Recuperamos el balance publicado el día 4 que faltaba en el archivo, con enlaces para estudiar los métodos premiados.",
+      "caveat": "Las cifras corresponden a reglas, evaluaciones y presupuestos concretos. Los resultados del concurso no se equiparan sin más a otras clasificaciones de modelos. El propio organizador advierte de que ninguna versión de ARC constituye por sí sola una prueba definitiva de AGI.",
+      "dateBasis": "Fecha visible del análisis oficial de ARC Prize: 4 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "ARC Prize",
+          "title": "Resultados privados, metodología y código de los ganadores",
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+        }
+      ],
+      "dedup_key": "arc-prize-2026-resultados-evaluaciones-20261204",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-07T20:53:58.570Z",
+      "modifiedAt": "2026-12-07T20:53:58.570Z",
+      "detectedAt": "2026-12-07",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "ARC Prize",
+        "Evaluación de modelos"
+      ]
+    },
+    {
+      "slug": "grok-build-cursor-agentes-colaborativos-20261207",
+      "date": "2026-12-07",
+      "company": "Grok Build / Cursor",
+      "source": "Grok Build / Cursor",
+      "category": "Herramientas",
+      "topic": "Programación y agentes",
+      "title": "Grok Build añade colaboración para dirigir un mismo agente desde el equipo",
+      "summary": "El registro de Cursor describe agentes compartidos en Slack, Teams, Linear, GitHub y Jira, con autorización, atribución y facturación por participante.",
+      "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+      "sourceTitle": "Multiplayer Agents Everywhere you Work",
+      "body": [
+        "Los compañeros pueden aportar contexto o redirigir un agente en ejecución dentro de un hilo compartido. El servicio utiliza cuentas de servicio del equipo y atribuye el trabajo a quien lo dirige en cada momento, según el proveedor.",
+        "Para participar es necesario pertenecer al mismo equipo y tener acceso propio al repositorio. La configuración Team Followups debe permitir los seguimientos compartidos; las dependencias de archivos y secretos personales requieren revisar la configuración común."
+      ],
+      "takeaway": "La colaboración cambia quién puede intervenir y con qué permisos, además de dónde se conversa con el agente.",
+      "caveat": "No hemos probado el flujo ni auditado su aislamiento. El anuncio contempla excepciones con ejecución bajo cuentas personales en ciertos entornos propios o restringidos. No es una autorización automática para compartir credenciales ni un cambio universal de todos los agentes.",
+      "dateBasis": "Fecha visible en el changelog oficial alojado en cursor.com: 7 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Grok Build / Cursor",
+          "title": "Funciones, permisos y excepciones del cambio",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ],
+      "dedup_key": "grok-build-cursor-agentes-colaborativos-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-07T20:53:58.570Z",
+      "modifiedAt": "2026-12-07T20:53:58.570Z",
+      "detectedAt": "2026-12-07",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Grok Build / Cursor",
+        "Programación y agentes"
+      ]
+    },
+    {
+      "slug": "meta-muse-espana-union-europea-20261207",
+      "date": "2026-12-07",
+      "company": "Meta",
+      "source": "Meta España",
+      "category": "Herramientas",
+      "topic": "Agentes personales",
+      "title": "Muse llega a España: el agente de Meta abre acceso en la Unión Europea",
+      "summary": "Meta anuncia disponibilidad para mayores de 18 años desde iOS, Android, la web y WhatsApp, con uso gratuito y opciones de pago.",
+      "sourceUrl": "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/",
+      "sourceTitle": "Llega a España Muse: el agente personal de IA que tú controlas",
+      "body": [
+        "Muse permite encargar tareas que combinan aplicaciones y páginas web, como organizar un viaje o preparar un calendario. Meta presenta el estreno en España junto con conectores globales y colaboraciones locales con eDreams ODIGEO, Fotocasa, idealista y Mango.",
+        "Según la compañía, el usuario decide los permisos y las acciones importantes requieren aprobación. También puede controlar la memoria del agente y desconectar servicios desde los ajustes."
+      ],
+      "takeaway": "La novedad es el acceso en España y la UE, distinto de los anuncios anteriores del modelo Muse Spark y de sus integraciones.",
+      "caveat": "No hemos probado una cuenta española ni cada conector. Las garantías de control y privacidad aquí descritas proceden de Meta. El anuncio no implica acceso ilimitado ni que todas las funciones estén disponibles a la vez para cada usuario.",
+      "dateBasis": "Fecha visible en el comunicado de Meta España: 7 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Meta España",
+          "title": "Disponibilidad, conectores y controles anunciados",
+          "url": "https://about.fb.com/es/news/2026/12/llega-a-espana-muse-el-agente-personal-de-ia-que-tu-controlas/"
+        },
+        {
+          "name": "Meta",
+          "title": "Anuncio para la Unión Europea",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        }
+      ],
+      "dedup_key": "meta-muse-espana-union-europea-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-07T20:53:58.570Z",
+      "modifiedAt": "2026-12-07T20:53:58.570Z",
+      "detectedAt": "2026-12-07",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Meta",
+        "Agentes personales"
+      ]
+    },
     {
       "slug": "google-antigravity-extension-eclipse-20261203",
       "date": "2026-12-03",
@@ -12674,6 +12839,10 @@
     }
   ],
   "selectedSlugs": [
+    "meta-muse-espana-union-europea-20261207",
+    "grok-build-cursor-agentes-colaborativos-20261207",
+    "arc-prize-2026-resultados-evaluaciones-20261204",
+    "elevenlabs-flows-editor-studio-integrado-20261207",
     "metr-perplejidad-tokens-capacidad-agentes-20261205",
     "bair-fantasticml-evaluacion-investigacion-20261205",
     "google-antigravity-extension-eclipse-20261203",

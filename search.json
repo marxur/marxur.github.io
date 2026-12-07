@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-06T20:50:11.913Z",
+  "generated": "2026-12-07T20:53:58.570Z",
   "items": [
+    {
+      "title": "ElevenLabs lleva el editor de vídeo de Studio al lienzo de Flows",
+      "summary": "Un nodo de Studio reúne vídeo, imágenes, audio y texto en una línea de tiempo multipista sin salir del flujo de trabajo.",
+      "url": "/noticias/elevenlabs-flows-editor-studio-integrado-20261207.html",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "date": "2026-12-07",
+      "type": "noticia",
+      "source": "ElevenLabs",
+      "slug": "elevenlabs-flows-editor-studio-integrado-20261207"
+    },
+    {
+      "title": "ARC Prize 2026 publica sus ganadores y explica los límites de las puntuaciones",
+      "summary": "Cuatro equipos superan el 85 % en la evaluación privada de ARC-AGI-2. El organizador distingue el concurso de una prueba definitiva de inteligencia general.",
+      "url": "/noticias/arc-prize-2026-resultados-evaluaciones-20261204.html",
+      "category": "Investigación",
+      "topic": "Evaluación de modelos",
+      "date": "2026-12-04",
+      "type": "noticia",
+      "source": "ARC Prize Foundation",
+      "slug": "arc-prize-2026-resultados-evaluaciones-20261204"
+    },
+    {
+      "title": "Grok Build añade colaboración para dirigir un mismo agente desde el equipo",
+      "summary": "El registro de Cursor describe agentes compartidos en Slack, Teams, Linear, GitHub y Jira, con autorización, atribución y facturación por participante.",
+      "url": "/noticias/grok-build-cursor-agentes-colaborativos-20261207.html",
+      "category": "Herramientas",
+      "topic": "Programación y agentes",
+      "date": "2026-12-07",
+      "type": "noticia",
+      "source": "Grok Build / Cursor",
+      "slug": "grok-build-cursor-agentes-colaborativos-20261207"
+    },
+    {
+      "title": "Muse llega a España: el agente de Meta abre acceso en la Unión Europea",
+      "summary": "Meta anuncia disponibilidad para mayores de 18 años desde iOS, Android, la web y WhatsApp, con uso gratuito y opciones de pago.",
+      "url": "/noticias/meta-muse-espana-union-europea-20261207.html",
+      "category": "Herramientas",
+      "topic": "Agentes personales",
+      "date": "2026-12-07",
+      "type": "noticia",
+      "source": "Meta España",
+      "slug": "meta-muse-espana-union-europea-20261207"
+    },
     {
       "title": "Antigravity llega a Eclipse con agentes y revisión de cambios dentro del editor",
       "summary": "Google publica una extensión para trabajar con sus agentes desde Eclipse. La documentación exige Eclipse 2026-06 o posterior y una cuenta con acceso a Antigravity.",
