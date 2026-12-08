@@ -12177,6 +12177,36 @@
   ],
   "xPosts": [
     {
+      "name": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "date": "2026-12-08",
+      "type": "Anuncio de producto",
+      "eventKey": "google-nano-banana-3-20261208",
+      "title": "Google DeepMind presenta Nano Banana 3 para editar imágenes por pasos",
+      "summary": "La cuenta oficial anuncia controles para separar objetos, trabajar por capas y crear fondos transparentes. La mayor precisión es una afirmación del proveedor; no hemos probado el modelo.",
+      "sourceUrl": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial de X HTTP 200 y perfil público. No se han probado las funciones ni analizado el vídeo. Los posts de Google y Demis Hassabis sobre el mismo lanzamiento se agrupan como un solo acontecimiento.",
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "checkedAt": "2026-12-08T19:51:10.946Z",
+      "sourceDate": "2026-12-08",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "date": "2026-12-08",
+      "type": "Aplicación científica atribuida",
+      "eventKey": "anthropic-claude-dwarf-planet-candidate-20261208",
+      "title": "Anthropic relata la localización de un candidato a planeta enano con ayuda de Claude",
+      "summary": "Según Anthropic, el doctorando Nolan Koblischke identificó un candidato en datos públicos de telescopios usando Claude. El post no acredita por sí solo un descubrimiento confirmado ni su clasificación definitiva.",
+      "sourceUrl": "https://x.com/AnthropicAI/status/2130380794904317956",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial de X HTTP 200 y perfil público. No se han revisado el vídeo, los datos astronómicos ni una validación independiente; se presenta como candidato y relato del proveedor.",
+      "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+      "checkedAt": "2026-12-08T19:51:10.484Z",
+      "sourceDate": "2026-12-08",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
       "name": "Sam Altman",
       "handle": "@sama",
       "title": "Altman plantea usar Dots para revisar gastos de suscripción",
@@ -13415,8 +13445,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-08T05:25:51.100Z",
-    "coverage": "Las siete cronologías no estuvieron disponibles en la consulta directa. Una publicación de Sam Altman, del 6 de diciembre, se verificó con el oEmbed oficial de X."
+    "checkedAt": "2026-12-08T19:52:16.147Z",
+    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
   },
   "frontPageFeatures": [
     "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
