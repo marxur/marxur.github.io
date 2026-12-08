@@ -1,7 +1,262 @@
 {
-  "edition": "2026-12-08T05:25:51.100Z",
-  "reviewedAt": "2026-12-08T05:25:51.100Z",
+  "edition": "2026-12-08T20:57:20.241503+00:00",
+  "reviewedAt": "2026-12-08T20:57:20.241503+00:00",
   "articles": [
+    {
+      "slug": "anything-cierre-editor-alojamiento-exportacion-20261206",
+      "date": "2026-12-06",
+      "company": "Anything",
+      "source": "Anything",
+      "category": "Herramientas",
+      "topic": "Creación de aplicaciones",
+      "title": "Anything cerrará su editor el 11 de diciembre y el alojamiento el 4 de enero",
+      "summary": "El proveedor publica un calendario de retirada y permite exportar los proyectos antes de eliminar los datos restantes en marzo.",
+      "sourceUrl": "https://www.anything.com/docs/closure",
+      "sourceTitle": "Anything is closing",
+      "body": [
+        "El aviso mantiene las aplicaciones publicadas hasta el apagado del alojamiento del 4 de enero de 2027, pero impide editar o crear proyectos desde el 11 de diciembre. Las altas nuevas ya están cerradas.",
+        "La documentación ofrece exportación o traslado a Replit para cuentas gratuitas y de pago. El 4 de marzo está prevista la eliminación de los proyectos, bases de datos, recursos y secretos que no se hayan conservado."
+      ],
+      "takeaway": "Recuperamos este aviso del acumulado porque el primer cierre está próximo y faltaba en el archivo.",
+      "caveat": "El calendario procede de Anything y no hemos probado una exportación. La página no muestra fecha original de publicación; el aviso ya estaba documentado el 6 de diciembre. Conservar un archivo no garantiza que la aplicación funcione en otro alojamiento.",
+      "dateBasis": "Aviso documentado el 6 de diciembre de 2026; cobertura fechada de TechCrunch usada únicamente para establecer esa referencia temporal. Calendario comprobado en el aviso original sin fecha visible.",
+      "sources": [
+        {
+          "name": "Anything",
+          "title": "Calendario de cierre y opciones de conservación",
+          "url": "https://www.anything.com/docs/closure"
+        }
+      ],
+      "dedup_key": "anything-cierre-editor-alojamiento-exportacion-20261206",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anything",
+        "Creación de aplicaciones"
+      ]
+    },
+    {
+      "slug": "elevenlabs-sdk-seis-lenguajes-depurador-20261207",
+      "date": "2026-12-07",
+      "company": "ElevenLabs",
+      "source": "ElevenLabs",
+      "category": "Herramientas",
+      "topic": "Voz y agentes",
+      "title": "ElevenLabs amplía sus SDK a seis lenguajes y añade un depurador de conversaciones",
+      "summary": "Go, Java, C#, Ruby, PHP y Rust se suman a Python y JavaScript. ElevenAgents permite inspeccionar llamadas y eventos en una conversación de prueba.",
+      "sourceUrl": "https://elevenlabs.io/docs/changelog#december-7-2026",
+      "sourceTitle": "ElevenLabs changelog · December 7, 2026",
+      "body": [
+        "Las nuevas bibliotecas proceden de una definición común de la API y ofrecen peticiones tipadas, audio en streaming, WebSocket y configuración de agentes. La documentación especifica versiones mínimas y opciones para reintentos y tiempos de espera.",
+        "El depurador de ElevenAgents muestra eventos, peticiones al modelo, llamadas a herramientas y la pila de ejecución desde la vista de prueba. En agentes con flujos también permite inspeccionar el recorrido seguido."
+      ],
+      "takeaway": "Facilita integrar voz en aplicaciones con otros lenguajes y entender dónde se atasca una conversación.",
+      "caveat": "No hemos instalado las bibliotecas ni probado el depurador. Que los SDK estén disponibles no implica que la API carezca de coste. Se omiten las funciones médicas de esa misma actualización, ajenas a esta selección.",
+      "dateBasis": "Registro oficial de cambios del 7 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "ElevenLabs",
+          "title": "SDK oficiales y Conversation debugger",
+          "url": "https://elevenlabs.io/docs/changelog#december-7-2026"
+        }
+      ],
+      "dedup_key": "elevenlabs-sdk-seis-lenguajes-depurador-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "ElevenLabs",
+        "Voz y agentes"
+      ]
+    },
+    {
+      "slug": "nvidia-halos-safety-reasoner-simulacion-20261207",
+      "date": "2026-12-07",
+      "company": "NVIDIA",
+      "source": "NVIDIA",
+      "category": "Investigación",
+      "topic": "Simulación y robótica",
+      "title": "Halos Safety Reasoner revisa evidencias de simulaciones de conducción",
+      "summary": "NVIDIA publica pesos y documentación de un modelo que examina posibles colisiones y salidas de la calzada después de una simulación.",
+      "sourceUrl": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+      "sourceTitle": "Halos Safety Reasoner",
+      "body": [
+        "El modelo ajustado sobre Qwen3.5-9B recibe imágenes de cámara, vistas cenitales y datos estructurados de una simulación. Devuelve un informe con veredictos y referencias a las observaciones que puede comprobar un revisor.",
+        "Su tarea está acotada a dos eventos: colisión atribuible al vehículo evaluado y salida de la carretera. NVIDIA publica un ejemplo de ejecución y distribuye los pesos bajo OpenMDW-1.1; el código de ejemplo usa Apache-2.0."
+      ],
+      "takeaway": "Puede ayudar a seleccionar grabaciones que merecen inspección humana y a contrastar alertas del simulador.",
+      "caveat": "La evaluación es fuera de línea y sobre simulaciones. No certifica conducción real ni controla un vehículo. NVIDIA advierte de posibles desacuerdos entre etiquetas y explicaciones; no hemos ejecutado ni reproducido sus pruebas.",
+      "dateBasis": "La ficha oficial indica Release Date: Hugging Face 12/07/2026. La fecha de creación del repositorio no se confunde con la publicación del modelo.",
+      "sources": [
+        {
+          "name": "NVIDIA en Hugging Face",
+          "title": "Ficha, licencias y límites del modelo",
+          "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner"
+        },
+        {
+          "name": "NVIDIA",
+          "title": "Texto original de la ficha consultado directamente",
+          "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner/raw/main/README.md"
+        }
+      ],
+      "dedup_key": "nvidia-halos-safety-reasoner-simulacion-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "NVIDIA",
+        "Simulación y robótica"
+      ]
+    },
+    {
+      "slug": "open-webui-0140-equipos-automatizaciones-20261207",
+      "date": "2026-12-07",
+      "company": "Open WebUI",
+      "source": "Open WebUI",
+      "category": "Herramientas",
+      "topic": "Agentes y colaboración",
+      "title": "Open WebUI 0.14.0 añade equipos y automatizaciones que comprueban cambios",
+      "summary": "La versión permite compartir recursos de un proyecto y ejecutar comprobaciones programadas que llaman al modelo cuando hay una novedad.",
+      "sourceUrl": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+      "sourceTitle": "Open WebUI v0.14.0",
+      "body": [
+        "Las notas de versión describen equipos públicos o por invitación para compartir carpetas, modelos y bases de conocimiento. Su creación depende de que el administrador habilite la función y conceda permisos.",
+        "Las automatizaciones pueden leer datos con herramientas aprobadas, comparar con la ejecución anterior y guardar estado. La versión también incorpora sincronización bidireccional de calendarios y memorias personales por proyecto que siguen siendo privadas dentro de una carpeta compartida."
+      ],
+      "takeaway": "Reúne organización colectiva y tareas periódicas sin que cada comprobación tenga que invocar al modelo.",
+      "caveat": "No hemos desplegado esta versión. Los disparadores externos usan el acceso del propietario: hay que revisar permisos, herramientas y datos compartidos. Las funciones dependen de la configuración de cada instancia.",
+      "dateBasis": "Publicación de la versión: 7 de diciembre de 2026 a las 23:23 UTC, según el registro original de GitHub.",
+      "sources": [
+        {
+          "name": "Open WebUI",
+          "title": "Notas oficiales de v0.14.0",
+          "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0"
+        }
+      ],
+      "dedup_key": "open-webui-0140-equipos-automatizaciones-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Open WebUI",
+        "Agentes y colaboración"
+      ]
+    },
+    {
+      "slug": "openai-codex-nemesiis-respuesta-vulnerabilidades-20261208",
+      "date": "2026-12-08",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Herramientas",
+      "topic": "Ciberseguridad",
+      "title": "OpenAI describe cómo Codex ayudó a revisar el alcance de NemesIIS",
+      "summary": "El caso distingue las condiciones de exposición de Exchange y SharePoint y la coordinación con Searchlight Cyber y Microsoft.",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai/",
+      "sourceTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "body": [
+        "Según OpenAI, Searchlight Cyber localizó con Codex y Daybreak una vulnerabilidad en .NET sobre Windows. Los equipos analizaron componentes compartidos y verificaron el comportamiento en entornos propios de investigación.",
+        "En los sistemas probados, Exchange permitía ejecución sin iniciar sesión, mientras SharePoint exigía permisos para añadir o editar contenido. OpenAI relata pruebas de protecciones temporales y una notificación conjunta a Microsoft y CISA."
+      ],
+      "takeaway": "El caso muestra por qué un fallo compartido exige revisar por separado cada producto y configuración.",
+      "caveat": "La fuente es el relato de OpenAI, no una auditoría nuestra. Su actualización remite al parche de Microsoft y advierte de un alcance mayor dentro de .NET Framework. La página de MSRC requiere JavaScript y no pudimos leer aquí su detalle técnico; no se reproduce una guía de explotación.",
+      "dateBasis": "Fecha visible del artículo original: 8 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Caso, verificación en laboratorio y nota sobre el parche",
+          "url": "https://openai.com/index/vulnerability-response-with-ai/"
+        },
+        {
+          "name": "Microsoft MSRC",
+          "title": "Aviso oficial enlazado por OpenAI; detalle no accesible en esta lectura",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        }
+      ],
+      "dedup_key": "openai-codex-nemesiis-respuesta-vulnerabilidades-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "Ciberseguridad"
+      ]
+    },
+    {
+      "slug": "google-nano-banana-3-edicion-capas-20261208",
+      "date": "2026-12-08",
+      "company": "Google",
+      "source": "Google DeepMind",
+      "category": "Herramientas",
+      "topic": "Imagen y diseño",
+      "title": "Nano Banana 3 permite separar una imagen en capas y editar sus elementos",
+      "summary": "Google presenta edición por objetos, fondos transparentes y controles de color y tipografía. Las mejoras de precisión son afirmaciones del proveedor.",
+      "sourceUrl": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "sourceTitle": "Nano Banana 3",
+      "body": [
+        "La nueva versión puede aislar partes de una imagen mediante selección, trazos o instrucciones y separar fondo, objetos y texto. Google describe exportaciones con transparencia y cambios sucesivos sobre un elemento manteniendo el resto de la escena.",
+        "La documentación también contempla SVG en la API y Google Flow, con texto editable y efectos vinculados a la escena. La ficha enlaza el acceso desde Gemini y las herramientas para desarrolladores."
+      ],
+      "takeaway": "La novedad acerca la generación de imágenes a una edición por piezas que se pueden reutilizar.",
+      "caveat": "No hemos probado el modelo ni comparado sus resultados. La ficha no acredita acceso gratuito o inmediato a todas las funciones para cualquier cuenta; disponibilidad y límites dependen del producto.",
+      "dateBasis": "Anuncio original de Google DeepMind del 8 de diciembre confirmado mediante oEmbed oficial de X; ficha de producto original leída.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "Funciones y superficies de acceso de Nano Banana 3",
+          "url": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+        },
+        {
+          "name": "Google DeepMind en X",
+          "title": "Anuncio fechado del lanzamiento",
+          "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+        }
+      ],
+      "dedup_key": "google-nano-banana-3-edicion-capas-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-08T20:57:20.241503+00:00",
+      "modifiedAt": "2026-12-08T20:57:20.241503+00:00",
+      "detectedAt": "2026-12-08",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google",
+        "Imagen y diseño"
+      ]
+    },
     {
       "slug": "alibaba-happywan-video-fal-20261207",
       "date": "2026-12-07",
@@ -13105,6 +13360,12 @@
     }
   ],
   "selectedSlugs": [
+    "google-nano-banana-3-edicion-capas-20261208",
+    "openai-codex-nemesiis-respuesta-vulnerabilidades-20261208",
+    "open-webui-0140-equipos-automatizaciones-20261207",
+    "nvidia-halos-safety-reasoner-simulacion-20261207",
+    "elevenlabs-sdk-seis-lenguajes-depurador-20261207",
+    "anything-cierre-editor-alojamiento-exportacion-20261206",
     "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
     "reflection-beam-2-preentrenamiento-20261208",
     "cohere-transcribe-2-nano-voz-20261207",
