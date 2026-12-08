@@ -1,0 +1,96 @@
+{
+  "reviewedAt": "2026-12-08T05:25:51.100Z",
+  "baseCommitSha": "7d84dcce5ef482bee0526183e6cc54c22412a6b4",
+  "checks": [
+    {
+      "slug": "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+      "sources": [
+        {
+          "name": "Anthropic Institute",
+          "title": "Documento de trabajo y metodología",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03"
+        },
+        {
+          "name": "Autores",
+          "title": "Resultados y tablas del ensayo",
+          "url": "https://www.anthropic.com/research/social-science-rct"
+        }
+      ],
+      "caveat": "Es un documento de trabajo. MIT Sloan financió el estudio y Anthropic aportó las cuentas y tokens. La calidad de los artículos se evaluó con un sistema automático."
+    },
+    {
+      "slug": "reflection-beam-2-preentrenamiento-20261208",
+      "sources": [
+        {
+          "name": "Reflection",
+          "title": "Informe técnico del preentrenamiento",
+          "url": "https://reflection.ai/blog/pretraining-beam2"
+        }
+      ],
+      "caveat": "Los resultados de eficiencia proceden de Reflection. La publicación describe la base y deja pendiente la evaluación del modelo final."
+    },
+    {
+      "slug": "cohere-transcribe-2-nano-voz-20261207",
+      "sources": [
+        {
+          "name": "Cohere",
+          "title": "Modelos, lenguas y condiciones de acceso",
+          "url": "https://docs.cohere.com/v2/changelog/transcribe-2"
+        },
+        {
+          "name": "Cohere Labs",
+          "title": "Ficha y pesos de Transcribe 2 Nano",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+        }
+      ],
+      "caveat": "Las comparaciones de precisión son del fabricante. Para un archivo propio conviene comprobar voces solapadas, ruido de sala y nombres propios."
+    },
+    {
+      "slug": "interoperable-context-carta-agentes-20261207",
+      "sources": [
+        {
+          "name": "Interoperable Context",
+          "title": "Carta conjunta de los cuatro firmantes",
+          "url": "https://interoperable-context.org/letter"
+        }
+      ],
+      "caveat": "Se trata de un compromiso público. La carta no fija un calendario de compatibilidad ni acredita que esté disponible una migración entre esos productos."
+    },
+    {
+      "slug": "alibaba-happywan-video-fal-20261207",
+      "sources": [
+        {
+          "name": "fal",
+          "title": "Ficha del producto y condiciones de lanzamiento",
+          "url": "https://fal.ai/happy-wan"
+        }
+      ],
+      "caveat": "Los máximos corresponden a la ficha de fal. La continuidad de personajes y la calidad del sonido dependen del material de entrada y no se han probado en esta edición."
+    }
+  ],
+  "dropbox": {
+    "entriesListed": 667,
+    "parsedReports": [
+      "Reporte_IA_2026-12-07_22-11.json",
+      "Acumulado_IA_2026-12-07_22-11.json",
+      "Reporte_IA_2026-12-08_02-17.json"
+    ],
+    "cutoff": "2026-12-07T20:53:58.570Z"
+  },
+  "visuals": {
+    "charts": [
+      "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+      "reflection-beam-2-preentrenamiento-20261208",
+      "cohere-transcribe-2-nano-voz-20261207"
+    ],
+    "requested": [
+      "interoperable-context-carta-agentes-20261207",
+      "alibaba-happywan-video-fal-20261207"
+    ]
+  },
+  "coverageX": "Las siete cronologías no estuvieron disponibles en la consulta directa. Una publicación de Sam Altman, del 6 de diciembre, se verificó con el oEmbed oficial de X.",
+  "selectionNotes": [
+    "26 novedades de los dos pases. Se eligieron cinco hechos de investigación, voz, agentes y vídeo.",
+    "Se excluyeron los temas de salud y finanzas según la política editorial. Se conservaron las señales con evidencia insuficiente en el radar."
+  ]
+}

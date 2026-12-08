@@ -1,7 +1,231 @@
 {
-  "edition": "2026-12-07T20:53:58.570Z",
-  "reviewedAt": "2026-12-07T20:53:58.570Z",
+  "edition": "2026-12-08T05:25:51.100Z",
+  "reviewedAt": "2026-12-08T05:25:51.100Z",
   "articles": [
+    {
+      "slug": "alibaba-happywan-video-fal-20261207",
+      "date": "2026-12-07",
+      "company": "Alibaba y fal",
+      "source": "Alibaba y fal",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "title": "HappyWan llega a fal con generación de vídeo de hasta 45 segundos",
+      "summary": "El modelo de Alibaba admite texto, imágenes y clips de referencia. Se puede usar desde el editor web de fal y a través de su API.",
+      "body": [
+        "Según fal, HappyWan genera en una sola pasada secuencias de hasta 45 segundos y admite hasta 70 referencias. La ficha incluye modos para crear a partir de texto o imagen, así como para editar y prolongar un vídeo previo.",
+        "Un creador puede así describir varios planos y aportar referencias de personajes y objetos de la misma escena. El proveedor muestra ejemplos con sonido, diálogo y música."
+      ],
+      "takeaway": "Los formatos más largos permiten probar una escena completa antes de decidir qué planos conviene generar y montar por separado.",
+      "caveat": "Los máximos corresponden a la ficha de fal. La continuidad de personajes y la calidad del sonido dependen del material de entrada y no se han probado en esta edición.",
+      "sourceUrl": "https://fal.ai/happy-wan",
+      "sourceTitle": "Ficha del producto y condiciones de lanzamiento",
+      "sources": [
+        {
+          "name": "fal",
+          "title": "Ficha del producto y condiciones de lanzamiento",
+          "url": "https://fal.ai/happy-wan"
+        }
+      ],
+      "dateBasis": "Fecha de publicación indicada por la fuente original.",
+      "publishedAt": "2026-12-08T05:25:51.100Z",
+      "modifiedAt": "2026-12-08T05:25:51.100Z",
+      "detectedAt": "2026-12-08",
+      "dedup_key": "alibaba-happywan-video-fal-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Alibaba y fal",
+        "Creación audiovisual",
+        "China",
+        "Alibaba",
+        "fal"
+      ]
+    },
+    {
+      "slug": "interoperable-context-carta-agentes-20261207",
+      "date": "2026-12-07",
+      "company": "OpenAI, Microsoft, NVIDIA y Notion",
+      "source": "OpenAI, Microsoft, NVIDIA y Notion",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "title": "Cuatro compañías proponen reutilizar instrucciones y documentos entre agentes",
+      "summary": "Una carta conjunta de OpenAI, Microsoft, NVIDIA y Notion propone que el usuario pueda llevar parte del contexto de un proyecto al cambiar de asistente.",
+      "body": [
+        "Los firmantes citan ejemplos concretos. Un equipo de desarrollo podría conservar sus instrucciones al cambiar de agente. Un equipo de soporte podría dar acceso a varias herramientas a una misma base de conocimiento.",
+        "La carta apunta a estándares existentes como MCP y AGENTS.md. También contempla que el historial de una conversación, la memoria o las preferencias privadas permanezcan dentro del servicio que las guarda."
+      ],
+      "takeaway": "Quien trabaja con varias herramientas puede distinguir ya qué materiales mantiene en documentos reutilizables y qué información queda ligada a una cuenta.",
+      "caveat": "Se trata de un compromiso público. La carta no fija un calendario de compatibilidad ni acredita que esté disponible una migración entre esos productos.",
+      "sourceUrl": "https://interoperable-context.org/letter",
+      "sourceTitle": "Carta conjunta de los cuatro firmantes",
+      "sources": [
+        {
+          "name": "Interoperable Context",
+          "title": "Carta conjunta de los cuatro firmantes",
+          "url": "https://interoperable-context.org/letter"
+        }
+      ],
+      "dateBasis": "Fecha de publicación indicada por la fuente original.",
+      "publishedAt": "2026-12-08T05:25:51.100Z",
+      "modifiedAt": "2026-12-08T05:25:51.100Z",
+      "detectedAt": "2026-12-08",
+      "dedup_key": "interoperable-context-carta-agentes-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI, Microsoft, NVIDIA y Notion",
+        "Agentes IA",
+        "OpenAI",
+        "Microsoft",
+        "NVIDIA",
+        "Notion"
+      ]
+    },
+    {
+      "slug": "cohere-transcribe-2-nano-voz-20261207",
+      "date": "2026-12-07",
+      "company": "Cohere",
+      "source": "Cohere",
+      "category": "Modelos",
+      "topic": "Voz",
+      "title": "Cohere publica dos transcriptores que marcan cuándo empieza y termina cada palabra",
+      "summary": "Transcribe 2 y su versión Nano reconocen automáticamente el idioma del audio. Ambos cubren 14 lenguas, entre ellas el castellano, y permiten descargar los pesos con licencia Apache 2.0.",
+      "body": [
+        "El modelo principal tiene 2.000 millones de parámetros y Nano, 450 millones. Además de indicar el intervalo de cada palabra, los dos pueden devolver una transcripción literal o una versión que omite muletillas y repeticiones.",
+        "Los modelos están disponibles en la API de Cohere. La variante pequeña ofrece otra opción a los equipos que transcriben grabaciones en una máquina con recursos limitados."
+      ],
+      "takeaway": "Las marcas de tiempo facilitan corregir un subtítulo o volver al fragmento exacto de una entrevista.",
+      "caveat": "Las comparaciones de precisión son del fabricante. Para un archivo propio conviene comprobar voces solapadas, ruido de sala y nombres propios.",
+      "sourceUrl": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "sourceTitle": "Modelos, lenguas y condiciones de acceso",
+      "sources": [
+        {
+          "name": "Cohere",
+          "title": "Modelos, lenguas y condiciones de acceso",
+          "url": "https://docs.cohere.com/v2/changelog/transcribe-2"
+        },
+        {
+          "name": "Cohere Labs",
+          "title": "Ficha y pesos de Transcribe 2 Nano",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+        }
+      ],
+      "dateBasis": "Fecha de publicación indicada por la fuente original.",
+      "publishedAt": "2026-12-08T05:25:51.100Z",
+      "modifiedAt": "2026-12-08T05:25:51.100Z",
+      "detectedAt": "2026-12-08",
+      "dedup_key": "cohere-transcribe-2-nano-voz-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Cohere",
+        "Voz",
+        "Voz y teclado"
+      ]
+    },
+    {
+      "slug": "reflection-beam-2-preentrenamiento-20261208",
+      "date": "2026-12-08",
+      "company": "Reflection",
+      "source": "Reflection",
+      "category": "Modelos",
+      "topic": "Investigación",
+      "title": "Reflection termina el preentrenamiento de Beam 2 y publica cómo lo evaluó",
+      "summary": "La nueva base tiene 839.000 millones de parámetros totales y activa 39.000 millones por token. Reflection todavía está desarrollando el modelo final.",
+      "body": [
+        "El equipo entrenó Beam 2 Base con 30,7 billones de tokens. En octubre, su primer Beam había utilizado 23,8 billones. Ambos emplean una arquitectura que selecciona una parte de los parámetros al procesar cada token.",
+        "Reflection explica que la elección de las muestras y su formato pueden alterar el orden de los modelos en las pruebas de predicción de texto. Publica detalles del método y pide criterios comparables entre laboratorios."
+      ],
+      "takeaway": "El informe permite examinar qué gana una nueva base durante el entrenamiento antes de medir cómo responde a instrucciones.",
+      "caveat": "Los resultados de eficiencia proceden de Reflection. La publicación describe la base y deja pendiente la evaluación del modelo final.",
+      "sourceUrl": "https://reflection.ai/blog/pretraining-beam2",
+      "sourceTitle": "Informe técnico del preentrenamiento",
+      "sources": [
+        {
+          "name": "Reflection",
+          "title": "Informe técnico del preentrenamiento",
+          "url": "https://reflection.ai/blog/pretraining-beam2"
+        }
+      ],
+      "dateBasis": "Fecha de publicación indicada por la fuente original.",
+      "publishedAt": "2026-12-08T05:25:51.100Z",
+      "modifiedAt": "2026-12-08T05:25:51.100Z",
+      "detectedAt": "2026-12-08",
+      "dedup_key": "reflection-beam-2-preentrenamiento-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Reflection",
+        "Investigación"
+      ]
+    },
+    {
+      "slug": "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+      "date": "2026-12-07",
+      "company": "Anthropic Institute",
+      "source": "Anthropic Institute",
+      "category": "Investigación",
+      "topic": "Agentes IA",
+      "title": "Quienes recibieron Claude Code iniciaron un 14 % más de proyectos en un ensayo con investigadores",
+      "summary": "Al cabo de seis meses, el grupo que recibió acceso había empezado más estudios empíricos. Los autores no encontraron una diferencia en el número de trabajos enviados o difundidos.",
+      "body": [
+        "Thomas Lyttelton, Maxim Massenkoff y Nathan Wilmers asignaron al azar 400 cuentas con dos meses de Claude Code entre investigadores de ciencias sociales que todavía no usaban agentes de programación para investigar. Siguieron tanto a los beneficiarios como al grupo de control durante seis meses.",
+        "Los investigadores que recibieron el acceso recurrieron más a la herramienta para limpiar y analizar datos. Cuando se les preguntó qué les impedía completar más trabajos, señalaron sobre todo la disponibilidad de los datos y la escritura."
+      ],
+      "takeaway": "Para valorar un asistente en investigación conviene medir por separado los proyectos que se empiezan, los que llegan a enviarse y el tiempo que requieren.",
+      "caveat": "Es un documento de trabajo. MIT Sloan financió el estudio y Anthropic aportó las cuentas y tokens. La calidad de los artículos se evaluó con un sistema automático.",
+      "sourceUrl": "https://www.anthropic.com/research/working-papers/2026-03",
+      "sourceTitle": "Documento de trabajo y metodología",
+      "sources": [
+        {
+          "name": "Anthropic Institute",
+          "title": "Documento de trabajo y metodología",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03"
+        },
+        {
+          "name": "Autores",
+          "title": "Resultados y tablas del ensayo",
+          "url": "https://www.anthropic.com/research/social-science-rct"
+        }
+      ],
+      "dateBasis": "Fecha de publicación indicada por la fuente original.",
+      "publishedAt": "2026-12-08T05:25:51.100Z",
+      "modifiedAt": "2026-12-08T05:25:51.100Z",
+      "detectedAt": "2026-12-08",
+      "dedup_key": "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+      "kind": "news",
+      "verification": "confirmed",
+      "format": "detailed",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [
+        {
+          "heading": "Qué cambió en el uso cotidiano",
+          "body": "El 34 % del grupo con acceso usó la herramienta en la limpieza de datos, frente al 25 % del grupo de control. En las comprobaciones de robustez, las proporciones fueron del 39 % y del 28 %. Son resultados sobre tareas concretas dentro del trabajo científico."
+        }
+      ],
+      "tags": [
+        "Anthropic Institute",
+        "Agentes IA",
+        "Anthropic"
+      ]
+    },
     {
       "slug": "elevenlabs-flows-editor-studio-integrado-20261207",
       "date": "2026-12-07",
@@ -11953,6 +12177,18 @@
   ],
   "xPosts": [
     {
+      "name": "Sam Altman",
+      "handle": "@sama",
+      "title": "Altman plantea usar Dots para revisar gastos de suscripción",
+      "summary": "El directivo sugiere pedir al asistente que busque suscripciones sin uso y reembolsos posibles. El ahorro que anticipa es una opinión suya.",
+      "date": "2026-12-06",
+      "type": "Opinión del autor",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "sourceUrl": "https://x.com/sama/status/2129644484980085159",
+      "checkedAt": "2026-12-08T05:25:51.100Z",
+      "access": "Texto del post verificado con oEmbed oficial de X."
+    },
+    {
       "name": "OpenAI",
       "handle": "@OpenAI",
       "title": "OpenAI y Anthropic informan de hallazgos criptográficos y adelantan su migración",
@@ -12839,6 +13075,11 @@
     }
   ],
   "selectedSlugs": [
+    "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+    "reflection-beam-2-preentrenamiento-20261208",
+    "cohere-transcribe-2-nano-voz-20261207",
+    "interoperable-context-carta-agentes-20261207",
+    "alibaba-happywan-video-fal-20261207",
     "meta-muse-espana-union-europea-20261207",
     "grok-build-cursor-agentes-colaborativos-20261207",
     "arc-prize-2026-resultados-evaluaciones-20261204",
@@ -13174,13 +13415,13 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-05T20:50:56.199Z",
-    "coverage": "Revisión de los siete perfiles públicos configurados. Lectura parcial de sus cronologías, cuatro oEmbeds oficiales verificados y contraste con fuentes originales y radares. Un comunicado seleccionado por acontecimiento; la publicación equivalente de Anthropic no se duplica. Grok no ofrece cobertura reciente completa en el HTML accesible."
+    "checkedAt": "2026-12-08T05:25:51.100Z",
+    "coverage": "Las siete cronologías no estuvieron disponibles en la consulta directa. Una publicación de Sam Altman, del 6 de diciembre, se verificó con el oEmbed oficial de X."
   },
   "frontPageFeatures": [
+    "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
+    "reflection-beam-2-preentrenamiento-20261208",
     "openai-dots-plus-europa-20261202",
-    "amazon-ergo-pesos-abiertos-20261201",
-    "gemini4-neon-lanzamiento-20261118",
-    "anthropic-artefactos-aplicaciones-escritorio-20261124"
+    "amazon-ergo-pesos-abiertos-20261201"
   ]
 }

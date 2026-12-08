@@ -1,5 +1,17 @@
 [
   {
+    "name": "Sam Altman",
+    "handle": "@sama",
+    "title": "Altman plantea usar Dots para revisar gastos de suscripción",
+    "summary": "El directivo sugiere pedir al asistente que busque suscripciones sin uso y reembolsos posibles. El ahorro que anticipa es una opinión suya.",
+    "date": "2026-12-06",
+    "type": "Opinión del autor",
+    "url": "https://x.com/sama/status/2129644484980085159",
+    "sourceUrl": "https://x.com/sama/status/2129644484980085159",
+    "checkedAt": "2026-12-08T05:25:51.100Z",
+    "access": "Texto del post verificado con oEmbed oficial de X."
+  },
+  {
     "name": "OpenAI",
     "handle": "@OpenAI",
     "title": "OpenAI y Anthropic informan de hallazgos criptográficos y adelantan su migración",
