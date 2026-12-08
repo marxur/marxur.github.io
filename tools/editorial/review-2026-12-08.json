@@ -83,10 +83,12 @@
       "reflection-beam-2-preentrenamiento-20261208",
       "cohere-transcribe-2-nano-voz-20261207"
     ],
-    "requested": [
+    "requested": [],
+    "completedGraphics": [
       "interoperable-context-carta-agentes-20261207",
       "alibaba-happywan-video-fal-20261207"
-    ]
+    ],
+    "verifiedAt": "2026-12-08T05:33:48.661916+00:00"
   },
   "coverageX": "Las siete cronologías no estuvieron disponibles en la consulta directa. Una publicación de Sam Altman, del 6 de diciembre, se verificó con el oEmbed oficial de X.",
   "selectionNotes": [

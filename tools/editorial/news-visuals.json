@@ -1686,6 +1686,38 @@
       "caption": "Millones de parámetros. Transcribe 2 2000, Transcribe 2 Nano 450.",
       "reviewedAt": "2026-12-08T05:25:51.100Z",
       "review": "Valores, unidad y escala comparados con la fuente original."
+    },
+    {
+      "slug": "interoperable-context-carta-agentes-20261207",
+      "key": "interoperable-context-carta-agentes-20261207",
+      "src": "/assets/news-visuals/interoperable-context-carta-agentes-20261207.webp",
+      "alt": "Esquema de dos agentes que pueden compartir documentos, instrucciones y habilidades.",
+      "width": 1400,
+      "height": 850,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "sourceUrl": "https://interoperable-context.org/letter",
+      "attribution": "Gráfico de Noticias IA",
+      "rights": "Composición gráfica original de Noticias IA creada para esta noticia. Datos y propuesta atribuidos en el artículo.",
+      "caption": "Propuesta de los firmantes para reutilizar documentos, instrucciones y habilidades entre agentes.",
+      "reviewedAt": "2026-12-08T05:33:48.661916+00:00",
+      "review": "Esquema propio elaborado a partir de la fuente primaria. Contraste, texto y escala revisados."
+    },
+    {
+      "slug": "alibaba-happywan-video-fal-20261207",
+      "key": "alibaba-happywan-video-fal-20261207",
+      "src": "/assets/news-visuals/alibaba-happywan-video-fal-20261207.webp",
+      "alt": "Esquema de las referencias de entrada y la escala de duración de cero a 45 segundos.",
+      "width": 1400,
+      "height": 850,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "sourceUrl": "https://fal.ai/happy-wan",
+      "attribution": "Gráfico de Noticias IA",
+      "rights": "Composición gráfica original de Noticias IA creada para esta noticia. Datos y propuesta atribuidos en el artículo.",
+      "caption": "La ficha de fal admite hasta 70 referencias y hasta 45 segundos de vídeo en una generación.",
+      "reviewedAt": "2026-12-08T05:33:48.661916+00:00",
+      "review": "Esquema propio elaborado a partir de la fuente primaria. Contraste, texto y escala revisados."
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."
