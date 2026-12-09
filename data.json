@@ -1,7 +1,258 @@
 {
-  "edition": "2026-12-08T20:57:20.241503+00:00",
-  "reviewedAt": "2026-12-08T20:57:20.241503+00:00",
+  "edition": "2026-12-09T20:53:34.962963+00:00",
+  "reviewedAt": "2026-12-09T20:53:34.962963+00:00",
   "articles": [
+    {
+      "slug": "anthropic-wag-identidad-agentes-beta-20261208",
+      "date": "2026-12-08",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Herramientas",
+      "topic": "Identidad de agentes",
+      "title": "Anthropic añade WAG para autorizar agentes con identidad y permisos propios",
+      "summary": "La propuesta basada en OAuth utiliza credenciales temporales por agente y permite retirar un acceso sin cambiar una clave compartida.",
+      "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+      "sourceTitle": "Workload Authorization Grant: an open standard for secure agent access",
+      "body": [
+        "Workload Authorization Grant vincula las llamadas a un agente concreto. La plataforma emite una credencial de corta duración y el servidor de autorización comprueba su procedencia antes de conceder acceso acotado.",
+        "Anthropic lo ofrece en beta pública en Claude Tag y beta privada en Claude Managed Agents. La especificación está propuesta como borrador en el IETF, no como estándar definitivo ya aprobado."
+      ],
+      "takeaway": "Permite atribuir acciones y revocar permisos de un agente sin afectar a los demás.",
+      "caveat": "Requiere compatibilidad de plataformas, herramientas y proveedores de identidad. No hemos probado una integración ni auditado sus garantías. Las dos betas tienen acceso distinto.",
+      "dateBasis": "Publicación original de Anthropic del 8 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Propuesta, funcionamiento y alcance de las betas",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant"
+        }
+      ],
+      "dedup_key": "anthropic-wag-identidad-agentes-beta-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Anthropic",
+        "Identidad de agentes"
+      ]
+    },
+    {
+      "slug": "canva-cora-disenos-editables-20261208",
+      "date": "2026-12-08",
+      "company": "Canva",
+      "source": "Canva",
+      "category": "Herramientas",
+      "topic": "Diseño y creación",
+      "title": "Canva presenta Cora para crear proyectos con elementos editables",
+      "summary": "El agente trabaja entre formatos de Visual Suite y permite ajustar piezas de un diseño sin regenerarlo entero.",
+      "sourceUrl": "https://www.sttinfo.fi/tiedote/72574730/canva-unveils-cora-a-breakthrough-in-creative-ai?publisherId=58763726",
+      "sourceTitle": "Canva Unveils Cora: A Breakthrough in Creative AI",
+      "body": [
+        "Canva describe un agente capaz de transformar un encargo en presentaciones, documentos, sitios y otras piezas coordinadas. Los elementos siguen siendo editables manualmente o mediante instrucciones.",
+        "El comunicado original anuncia un despliegue mundial por etapas durante las semanas siguientes. Esa formulación no confirma cuándo lo verá una cuenta española ni qué funciones incluirá su plan."
+      ],
+      "takeaway": "Recuperamos el lanzamiento del acumulado: importa la posibilidad de seguir trabajando sobre cada pieza del diseño.",
+      "caveat": "No hemos probado Cora. Las comparaciones de calidad, velocidad y coste son del proveedor y no se presentan como mediciones independientes. La ayuda general de Canva AI puede describir funciones anteriores y no acredita acceso universal a Cora.",
+      "dateBasis": "Comunicado de Canva distribuido por Business Wire el 8 de diciembre de 2026 a las 20:23 EET.",
+      "sources": [
+        {
+          "name": "Canva / Business Wire",
+          "title": "Comunicado original, funciones y despliegue mundial por etapas",
+          "url": "https://www.sttinfo.fi/tiedote/72574730/canva-unveils-cora-a-breakthrough-in-creative-ai?publisherId=58763726"
+        },
+        {
+          "name": "Canva",
+          "title": "Ayuda general de Canva AI y límites por cuenta",
+          "url": "https://www.canva.com/help/using-canva-ai/"
+        }
+      ],
+      "dedup_key": "canva-cora-disenos-editables-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Canva",
+        "Diseño y creación"
+      ]
+    },
+    {
+      "slug": "openai-dots-correo-propio-20261208",
+      "date": "2026-12-08",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Herramientas",
+      "topic": "Asistentes personales",
+      "title": "Los dots de ChatGPT pueden recibir encargos en una dirección de correo propia",
+      "summary": "OpenAI permite reenviar un hilo o adjunto al asistente sin darle acceso al resto del buzón.",
+      "sourceUrl": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "sourceTitle": "Set up and use your dot's email",
+      "body": [
+        "El usuario puede enviar tareas a su dot o incluirlo en una conversación. Darle dirección propia no conecta automáticamente Gmail u Outlook: el asistente recibe lo que se le remite.",
+        "La ayuda indica que solo el propietario puede encargar tareas por correo, pero las respuestas pueden incluir a las personas de Para o CC. Para recibir una respuesta privada, hay que escribir al dot sin otros destinatarios."
+      ],
+      "takeaway": "Añade una entrada por correo distinta del despliegue de Dots en Europa ya publicado.",
+      "caveat": "Disponible en Pro y Business; Plus figura como próximo. En Enterprise está desactivado por defecto durante la vista previa administrativa. No hemos configurado una dirección ni probado envíos.",
+      "dateBasis": "Notas oficiales de ChatGPT del 8 de diciembre de 2026; ayuda de funcionamiento consultada el día 9.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Funcionamiento, destinatarios y acceso por planes",
+          "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Anuncio fechado del 8 de diciembre",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "dedup_key": "openai-dots-correo-propio-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI",
+        "Asistentes personales"
+      ]
+    },
+    {
+      "slug": "microsoft-copilot-cowork-control-herramientas-20261208",
+      "date": "2026-12-08",
+      "company": "Microsoft",
+      "source": "Microsoft",
+      "category": "Herramientas",
+      "topic": "Control de agentes",
+      "title": "Microsoft centraliza el control de herramientas de Copilot y Cowork",
+      "summary": "Agent 365 permite habilitar, bloquear y asignar complementos y habilidades a usuarios o grupos desde la administración.",
+      "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096",
+      "sourceTitle": "Secure and govern Microsoft Copilot and Cowork: Ignite 2026 updates",
+      "body": [
+        "Microsoft declara disponibilidad general para el gobierno de herramientas de Copilot y Cowork. Los administradores pueden decidir qué complementos y habilidades ofrece cada grupo, incluidos recursos propios de la organización.",
+        "La misma comunicación separa ese acceso actual de otras capacidades futuras: las nuevas comprobaciones de datos sensibles en el contexto y en adjuntos entrarán en vista previa en enero de 2027."
+      ],
+      "takeaway": "El control de qué puede ejecutar un agente se administra aparte de los permisos sobre los archivos.",
+      "caveat": "No hemos probado la consola. La disponibilidad general de estas herramientas no significa que todas las funciones de Purview o búsqueda web anunciadas estén listas; dependen de sus calendarios y licencias.",
+      "dateBasis": "Fecha visible y versión 1.0 de la publicación de Microsoft: 8 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "title": "Disponibilidad general y funciones previstas para 2027",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+        }
+      ],
+      "dedup_key": "microsoft-copilot-cowork-control-herramientas-20261208",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Microsoft",
+        "Control de agentes"
+      ]
+    },
+    {
+      "slug": "google-gemini-agent-minis-despliegue-20261209",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "Google Cloud",
+      "category": "Herramientas",
+      "topic": "Agentes para el trabajo",
+      "title": "Google amplía Gemini agent y abre la vista previa de los minis",
+      "summary": "El despliegue anunciado lleva el agente a más organizaciones y añade agentes especializados para tareas individuales o compartidas.",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "sourceTitle": "What's new with the Gemini agent",
+      "body": [
+        "Google anuncia acceso mundial por fases desde Workspace y otras herramientas. El trabajo mantiene contexto y ejecución en la nube entre superficies.",
+        "Los minis de equipo reciben identidad propia y acceso a los materiales compartidos expresamente. La nota sitúa los minis personales y de equipo en vista previa, con despliegue durante diez días.",
+        "Los administradores pueden habilitar Claude Opus 5.5 y Sonnet 5.5; Google prevé modelos de OpenAI en vista previa la semana siguiente."
+      ],
+      "takeaway": "Es una ampliación del agente presentado en octubre, con trabajo compartido y más opciones de modelos.",
+      "caveat": "No hemos probado una cuenta. El calendario es del proveedor; acceso, controles y funciones varían según plan y fase de despliegue.",
+      "dateBasis": "Comunicación original de Google Cloud del 9 de diciembre de 2026; post original fechado verificado por oEmbed.",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "title": "Despliegue, minis y fases de disponibilidad",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        }
+      ],
+      "dedup_key": "google-gemini-agent-minis-despliegue-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "Google",
+        "Agentes para el trabajo"
+      ]
+    },
+    {
+      "slug": "openai-mazda-astra-diseno-simulacion-20261209",
+      "date": "2026-12-09",
+      "company": "OpenAI / Mazda",
+      "source": "OpenAI",
+      "category": "Investigación",
+      "topic": "Ingeniería y agentes",
+      "title": "Astra explora diseños para Mazda, con mejoras y límites medidos en simulación",
+      "summary": "OpenAI describe agentes que modifican piezas y comparan su comportamiento con herramientas de ingeniería.",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "sourceTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "body": [
+        "El trabajo integra instrucciones de Mazda en Codex y utiliza herramientas de diseño, mallado y simulación. Los equipos prueban componentes de absorción de impactos y cambios aerodinámicos.",
+        "Una mejora local en el frontal terminó aumentando la resistencia del vehículo completo. Después, equipos de agentes exploraron cambios conjuntos; una simulación estimó un 9,3 % menos de resistencia frente al diseño de referencia."
+      ],
+      "takeaway": "El caso muestra tanto la búsqueda de alternativas como la necesidad de evaluar las interacciones del sistema completo.",
+      "caveat": "Son resultados publicados por OpenAI en simulaciones concretas, no prestaciones certificadas en vehículos de producción. No hemos reproducido las pruebas. Las aproximaciones rápidas también pueden introducir errores.",
+      "dateBasis": "Artículo original fechado el 9 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Métodos, resultados y limitaciones del trabajo con Mazda",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+        }
+      ],
+      "dedup_key": "openai-mazda-astra-diseno-simulacion-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-09T20:53:34.962963+00:00",
+      "modifiedAt": "2026-12-09T20:53:34.962963+00:00",
+      "detectedAt": "2026-12-09",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [
+        "OpenAI / Mazda",
+        "Ingeniería y agentes"
+      ]
+    },
     {
       "slug": "anything-cierre-editor-alojamiento-exportacion-20261206",
       "date": "2026-12-06",
@@ -13390,6 +13641,12 @@
     }
   ],
   "selectedSlugs": [
+    "openai-mazda-astra-diseno-simulacion-20261209",
+    "google-gemini-agent-minis-despliegue-20261209",
+    "microsoft-copilot-cowork-control-herramientas-20261208",
+    "openai-dots-correo-propio-20261208",
+    "canva-cora-disenos-editables-20261208",
+    "anthropic-wag-identidad-agentes-beta-20261208",
     "google-nano-banana-3-edicion-capas-20261208",
     "openai-codex-nemesiis-respuesta-vulnerabilidades-20261208",
     "open-webui-0140-equipos-automatizaciones-20261207",

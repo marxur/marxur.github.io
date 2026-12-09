@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-08T20:57:20.241503+00:00",
+  "generated": "2026-12-09T20:53:34.962963+00:00",
   "items": [
+    {
+      "title": "Anthropic añade WAG para autorizar agentes con identidad y permisos propios",
+      "summary": "La propuesta basada en OAuth utiliza credenciales temporales por agente y permite retirar un acceso sin cambiar una clave compartida.",
+      "url": "/noticias/anthropic-wag-identidad-agentes-beta-20261208.html",
+      "category": "Herramientas",
+      "topic": "Identidad de agentes",
+      "date": "2026-12-08",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-wag-identidad-agentes-beta-20261208"
+    },
+    {
+      "title": "Canva presenta Cora para crear proyectos con elementos editables",
+      "summary": "El agente trabaja entre formatos de Visual Suite y permite ajustar piezas de un diseño sin regenerarlo entero.",
+      "url": "/noticias/canva-cora-disenos-editables-20261208.html",
+      "category": "Herramientas",
+      "topic": "Diseño y creación",
+      "date": "2026-12-08",
+      "type": "noticia",
+      "source": "Canva",
+      "slug": "canva-cora-disenos-editables-20261208"
+    },
+    {
+      "title": "Los dots de ChatGPT pueden recibir encargos en una dirección de correo propia",
+      "summary": "OpenAI permite reenviar un hilo o adjunto al asistente sin darle acceso al resto del buzón.",
+      "url": "/noticias/openai-dots-correo-propio-20261208.html",
+      "category": "Herramientas",
+      "topic": "Asistentes personales",
+      "date": "2026-12-08",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-dots-correo-propio-20261208"
+    },
+    {
+      "title": "Microsoft centraliza el control de herramientas de Copilot y Cowork",
+      "summary": "Agent 365 permite habilitar, bloquear y asignar complementos y habilidades a usuarios o grupos desde la administración.",
+      "url": "/noticias/microsoft-copilot-cowork-control-herramientas-20261208.html",
+      "category": "Herramientas",
+      "topic": "Control de agentes",
+      "date": "2026-12-08",
+      "type": "noticia",
+      "source": "Microsoft",
+      "slug": "microsoft-copilot-cowork-control-herramientas-20261208"
+    },
+    {
+      "title": "Google amplía Gemini agent y abre la vista previa de los minis",
+      "summary": "El despliegue anunciado lleva el agente a más organizaciones y añade agentes especializados para tareas individuales o compartidas.",
+      "url": "/noticias/google-gemini-agent-minis-despliegue-20261209.html",
+      "category": "Herramientas",
+      "topic": "Agentes para el trabajo",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "Google Cloud",
+      "slug": "google-gemini-agent-minis-despliegue-20261209"
+    },
+    {
+      "title": "Astra explora diseños para Mazda, con mejoras y límites medidos en simulación",
+      "summary": "OpenAI describe agentes que modifican piezas y comparan su comportamiento con herramientas de ingeniería.",
+      "url": "/noticias/openai-mazda-astra-diseno-simulacion-20261209.html",
+      "category": "Investigación",
+      "topic": "Ingeniería y agentes",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-mazda-astra-diseno-simulacion-20261209"
+    },
     {
       "title": "Anything cerrará su editor el 11 de diciembre y el alojamiento el 4 de enero",
       "summary": "El proveedor publica un calendario de retirada y permite exportar los proyectos antes de eliminar los datos restantes en marzo.",
