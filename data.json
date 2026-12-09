@@ -12432,6 +12432,36 @@
   ],
   "xPosts": [
     {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "date": "2026-12-09",
+      "type": "Investigación aplicada",
+      "eventKey": "openai-mazda-astra-design-simulation-20261209",
+      "title": "OpenAI comparte ensayos de diseño de automóviles con Mazda y Astra",
+      "summary": "La colaboración emplea agentes para explorar piezas y aerodinámica en simulación. OpenAI describe mejoras bajo condiciones concretas y también un cambio local que empeoró la resistencia total. No son resultados certificados en vehículos de producción.",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "access": "Autor, fecha e inicio del post confirmados por oEmbed oficial de X HTTP 200; texto del post truncado. Contexto contrastado con el artículo original de OpenAI completo. No se han revisado el vídeo ni reproducido las simulaciones.",
+      "url": "https://x.com/OpenAI/status/2130698932653363576",
+      "checkedAt": "2026-12-09T19:47:34.074Z",
+      "sourceDate": "2026-12-09",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
+      "name": "Google",
+      "handle": "@Google",
+      "date": "2026-12-09",
+      "type": "Despliegue de producto",
+      "eventKey": "google-gemini-agent-workspace-minis-rollout-20261209",
+      "title": "Google amplía el agente de Gemini para el trabajo y presenta minis en vista previa",
+      "summary": "El anuncio inicia una ampliación mundial por fases en Workspace y otras herramientas. Añade agentes especializados llamados minis, elección de modelos y controles de administración. La vista previa se despliega gradualmente; no implica acceso inmediato para todas las cuentas.",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial de X HTTP 200 y perfil público. Artículo original de Google Cloud leído mediante acceso HTTP directo tras fallar el lector web. No se ha probado una cuenta ni el despliegue.",
+      "url": "https://x.com/Google/status/2130720360748220839",
+      "checkedAt": "2026-12-09T19:47:34.737Z",
+      "sourceDate": "2026-12-09",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
       "name": "Google DeepMind",
       "handle": "@GoogleDeepMind",
       "date": "2026-12-08",
@@ -13706,7 +13736,7 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-08T19:52:16.147Z",
+    "checkedAt": "2026-12-09T19:48:56.000Z",
     "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
   },
   "frontPageFeatures": [
