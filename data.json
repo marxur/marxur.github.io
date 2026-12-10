@@ -1,7 +1,234 @@
 {
-  "edition": "2026-12-09T20:53:34.962963+00:00",
-  "reviewedAt": "2026-12-09T20:53:34.962963+00:00",
+  "edition": "2026-12-10T20:54:54.582023+00:00",
+  "reviewedAt": "2026-12-10T20:54:54.582023+00:00",
   "articles": [
+    {
+      "slug": "anthropic-preentrenamiento-datos-riesgos-20261209",
+      "date": "2026-12-09",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Investigación",
+      "topic": "Seguridad de modelos",
+      "title": "Anthropic estudia cómo los datos de preentrenamiento pueden transmitir comportamientos problemáticos",
+      "summary": "Filtrar determinados materiales reduce conductas no deseadas en sus experimentos, pero no las elimina.",
+      "sourceUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "sourceTitle": "Pretraining Data Can Play a Large Role in Misalignment",
+      "body": [
+        "El trabajo combina entrenamiento con distintas selecciones de datos, evaluaciones de modelos base y coincidencias entre textos y respuestas. Los autores encuentran señales de comportamientos que el ajuste posterior no elimina de forma fiable.",
+        "La mejora al filtrar no se traslada de forma consistente a todas las pruebas de seguridad. Anthropic propone combinar esa medida con otras defensas."
+      ],
+      "takeaway": "La seguridad se evalúa desde los datos iniciales y durante las etapas posteriores, sin confiar en una única intervención.",
+      "caveat": "Son resultados de investigación del laboratorio, sin réplica aquí. Las pruebas usan condiciones diseñadas para estudiar el fenómeno; no miden directamente la frecuencia de fallos cotidianos.",
+      "dateBasis": "Trabajo original fechado el 9 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Anthropic Alignment Science",
+          "title": "Experimentos, alcance y recomendaciones de los autores",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        }
+      ],
+      "dedup_key": "anthropic-preentrenamiento-datos-riesgos-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "openai-consumo-agua-electricidad-consultas-20261209",
+      "date": "2026-12-09",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Investigación",
+      "topic": "IA e impacto ambiental",
+      "title": "OpenAI estima el consumo de agua y electricidad por consulta y detalla qué deja fuera",
+      "summary": "El estudio diferencia refrigeración del centro de datos y consumo indirecto asociado a producir electricidad.",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "sourceTitle": "How much water and electricity does AI use?",
+      "body": [
+        "OpenAI analiza una muestra de consultas de ChatGPT y Codex de julio de 2026. La mediana eléctrica es 0,33 Wh y la media 2,9 Wh: las tareas largas hacen que ambas medidas difieran.",
+        "Los cálculos de agua indirecta y emisiones cubren solo centros estadounidenses. Las medianas de distintas variables se calculan por separado y no deben sumarse como partes de una misma consulta."
+      ],
+      "takeaway": "Comparar cifras exige revisar qué se mide, dónde y si se habla de mediana, media o consumo total.",
+      "caveat": "Son estimaciones del operador, no una auditoría independiente. Excluyen entrenamiento, fabricación y construcción; no describen toda su huella ni el impacto de cada comunidad.",
+      "dateBasis": "Publicación original de OpenAI del 9 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Resultados, alcance y límites del estudio",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        }
+      ],
+      "dedup_key": "openai-consumo-agua-electricidad-consultas-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "google-ultra-agentes-programacion-piloto-20261209",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "Google",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "title": "Google AI Ultra abre un piloto de Gemini en agentes de programación externos",
+      "summary": "Una cuota independiente permite usar modelos de Google en aplicaciones participantes sin consumir los límites de Antigravity.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "body": [
+        "El piloto incluye Amp, OpenCode, Pi y otras herramientas autorizadas hasta el 9 de enero de 2027. Se dirige a suscripciones personales elegibles de Ultra, no a todos los planes o miembros de una familia.",
+        "La conexión concede permiso para solicitudes al modelo, sin dar acceso al correo, Drive o conversaciones de Gemini. Google exige usar la opción oficial de conexión de cada aplicación participante."
+      ],
+      "takeaway": "Amplía las interfaces disponibles, pero conserva una cuota propia y requisitos concretos de cuenta y región.",
+      "caveat": "No hemos conectado una cuenta ni probado el piloto. Las aplicaciones pueden cobrar por prestaciones propias y el calendario puede cambiar.",
+      "dateBasis": "Anuncio original del 9 de diciembre; post de Google del 10, sin convertirlo en un segundo lanzamiento.",
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Aplicaciones elegibles, permisos y condiciones del piloto",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "dedup_key": "google-ultra-agentes-programacion-piloto-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "huggingface-recall-eval-memoria-agentes-20261209",
+      "date": "2026-12-09",
+      "company": "Hugging Face",
+      "source": "Hugging Face",
+      "category": "Investigación",
+      "topic": "Memoria de agentes",
+      "title": "Recall-eval comprueba si la memoria de un agente encuentra la evidencia de sesiones anteriores",
+      "summary": "Hugging Face publica una evaluación con 676 preguntas en inglés, chino y portugués y referencias a mensajes concretos.",
+      "sourceUrl": "https://huggingface.co/blog/recall-eval",
+      "sourceTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "body": [
+        "La prueba distingue recuperar el mensaje necesario de redactar después una respuesta. Sus seis conjuntos incluyen sesiones reales de agentes de programación y dos controles de conversaciones sin llamadas a herramientas.",
+        "El evaluador comprueba si los resultados contienen mensajes de referencia y también registra cuánto texto devuelve la herramienta. Así evita premiar sin más que se vuelque una conversación completa."
+      ],
+      "takeaway": "La memoria útil necesita encontrar información pertinente y permitir volver al mensaje que la sustenta.",
+      "caveat": "Los resultados publicados pertenecen a los autores. Funes se ajustó con este conjunto: su comparación no debe leerse como una prueba independiente. No hemos ejecutado la evaluación.",
+      "dateBasis": "Artículo de los autores publicado el 9 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "title": "Conjunto, evaluador y limitaciones",
+          "url": "https://huggingface.co/blog/recall-eval"
+        }
+      ],
+      "dedup_key": "huggingface-recall-eval-memoria-agentes-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "ideogram46-dev-pesos-edicion-local-20261209",
+      "date": "2026-12-09",
+      "company": "Ideogram",
+      "source": "Ideogram",
+      "category": "Modelos",
+      "topic": "Imagen y edición local",
+      "title": "Ideogram 4.6 Dev permite descargar sus pesos para editar imágenes en una GPU propia",
+      "summary": "La variante Dev separa la ejecución local de la API comercial y publica condiciones de acceso y uso.",
+      "sourceUrl": "https://ideogram.ai/models/4.6-dev/",
+      "sourceTitle": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+      "body": [
+        "Ideogram fecha el lanzamiento el 9 de diciembre. El modelo tiene 9.300 millones de parámetros y ofrece variantes de precisión y cuantización para generación y edición con referencias.",
+        "El código y los pesos tienen licencias diferentes. La ficha permite ciertos usos comerciales por debajo de un millón de dólares de ingresos anuales, incluidos afiliados; ofrecer el modelo como API o alojamiento requiere otro acuerdo."
+      ],
+      "takeaway": "Disponer de pesos descargables abre la ejecución local, con requisitos de hardware y condiciones propias.",
+      "caveat": "El repositorio exige aceptar condiciones para acceder a los archivos. No hemos descargado ni probado el modelo; las comparaciones de calidad son de Ideogram.",
+      "dateBasis": "FAQ oficial y post original del proveedor fechados el 9 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Ideogram",
+          "title": "Lanzamiento y características",
+          "url": "https://ideogram.ai/models/4.6-dev/"
+        },
+        {
+          "name": "Ideogram / Hugging Face",
+          "title": "Ficha, acceso y distinción entre código y pesos",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "dedup_key": "ideogram46-dev-pesos-edicion-local-20261209",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "google-gemini-transcribe1-voz-20261210",
+      "date": "2026-12-10",
+      "company": "Google",
+      "source": "Google",
+      "category": "Modelos",
+      "topic": "Voz y transcripción",
+      "title": "Gemini Transcribe 1 combina transcripción en directo y grabaciones de hasta ocho horas",
+      "summary": "Google presenta dos modelos de voz a texto con vocabulario personalizado y despliegue en sus productos y API.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceTitle": "Accurate, robust transcription for real-world audio",
+      "body": [
+        "Transcribe Live 1 se orienta a conversaciones en tiempo real; Transcribe 1 procesa audio grabado y añade marcas por palabra. Ambos admiten hasta 1.000 términos de vocabulario contextual.",
+        "Google anuncia acceso en Gemini API y AI Studio, y mejoras en Gemini y los subtítulos de YouTube. Chrome y Antigravity llegarán después. La separación de hasta ocho hablantes se limita a grabaciones de menos de quince minutos."
+      ],
+      "takeaway": "Conviene distinguir el flujo en directo del procesamiento de grabaciones y comprobar los límites de cada función.",
+      "caveat": "Las mejoras de precisión son resultados del proveedor. No hemos probado los modelos ni su despliegue por cuenta.",
+      "dateBasis": "Fecha visible del anuncio original: 10 de diciembre de 2026.",
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Funciones, límites y disponibilidad",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "dedup_key": "google-gemini-transcribe1-voz-20261210",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-10T20:54:54.582023+00:00",
+      "modifiedAt": "2026-12-10T20:54:54.582023+00:00",
+      "detectedAt": "2026-12-10",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
     {
       "slug": "anthropic-wag-identidad-agentes-beta-20261208",
       "date": "2026-12-08",
@@ -12683,6 +12910,21 @@
   ],
   "xPosts": [
     {
+      "name": "Google",
+      "handle": "@Google",
+      "date": "2026-12-10",
+      "sourceDate": "2026-12-10",
+      "type": "Disponibilidad de dispositivos",
+      "eventKey": "google-intelligent-eyewear-retail-start-20261210",
+      "title": "Google anuncia el inicio de la venta de las gafas con Gemini",
+      "summary": "La cuenta oficial comunica que las gafas desarrolladas con Samsung, Gentle Monster y Warby Parker empiezan a llegar a las tiendas. Es un hito de disponibilidad; el post no confirma existencias ni acceso en España.",
+      "url": "https://x.com/Google/status/2131128559779614918",
+      "checkedAt": "2026-12-10T20:52:56.317Z",
+      "sourceUrl": "https://x.com/Google/status/2131128559779614918",
+      "dateBasis": "Fecha del post confirmada por oEmbed oficial.",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200 y perfil público. No se ha comprobado stock, países de venta ni el funcionamiento del dispositivo; no se ha analizado el vídeo."
+    },
+    {
       "name": "Google DeepMind",
       "handle": "@GoogleDeepMind",
       "date": "2026-12-10",
@@ -13716,6 +13958,12 @@
     }
   ],
   "selectedSlugs": [
+    "google-gemini-transcribe1-voz-20261210",
+    "ideogram46-dev-pesos-edicion-local-20261209",
+    "huggingface-recall-eval-memoria-agentes-20261209",
+    "google-ultra-agentes-programacion-piloto-20261209",
+    "openai-consumo-agua-electricidad-consultas-20261209",
+    "anthropic-preentrenamiento-datos-riesgos-20261209",
     "openai-mazda-astra-diseno-simulacion-20261209",
     "google-gemini-agent-minis-despliegue-20261209",
     "microsoft-copilot-cowork-control-herramientas-20261208",
@@ -14068,8 +14316,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-10T19:48:53.378Z",
-    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
+    "checkedAt": "2026-12-10T20:54:54.582023+00:00",
+    "coverage": "Siete perfiles parciales revisados de nuevo; 21 oEmbeds comprobados en la selección de hoy y tres originales nuevos contrastados ahora. No cronologías completas."
   },
   "frontPageFeatures": [
     "anthropic-claude-code-ciencias-sociales-ensayo-20261207",

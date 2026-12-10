@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-09T20:53:34.962963+00:00",
+  "generated": "2026-12-10T20:54:54.582023+00:00",
   "items": [
+    {
+      "title": "Anthropic estudia cómo los datos de preentrenamiento pueden transmitir comportamientos problemáticos",
+      "summary": "Filtrar determinados materiales reduce conductas no deseadas en sus experimentos, pero no las elimina.",
+      "url": "/noticias/anthropic-preentrenamiento-datos-riesgos-20261209.html",
+      "category": "Investigación",
+      "topic": "Seguridad de modelos",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-preentrenamiento-datos-riesgos-20261209"
+    },
+    {
+      "title": "OpenAI estima el consumo de agua y electricidad por consulta y detalla qué deja fuera",
+      "summary": "El estudio diferencia refrigeración del centro de datos y consumo indirecto asociado a producir electricidad.",
+      "url": "/noticias/openai-consumo-agua-electricidad-consultas-20261209.html",
+      "category": "Investigación",
+      "topic": "IA e impacto ambiental",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-consumo-agua-electricidad-consultas-20261209"
+    },
+    {
+      "title": "Google AI Ultra abre un piloto de Gemini en agentes de programación externos",
+      "summary": "Una cuota independiente permite usar modelos de Google en aplicaciones participantes sin consumir los límites de Antigravity.",
+      "url": "/noticias/google-ultra-agentes-programacion-piloto-20261209.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "Google",
+      "slug": "google-ultra-agentes-programacion-piloto-20261209"
+    },
+    {
+      "title": "Recall-eval comprueba si la memoria de un agente encuentra la evidencia de sesiones anteriores",
+      "summary": "Hugging Face publica una evaluación con 676 preguntas en inglés, chino y portugués y referencias a mensajes concretos.",
+      "url": "/noticias/huggingface-recall-eval-memoria-agentes-20261209.html",
+      "category": "Investigación",
+      "topic": "Memoria de agentes",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "Hugging Face",
+      "slug": "huggingface-recall-eval-memoria-agentes-20261209"
+    },
+    {
+      "title": "Ideogram 4.6 Dev permite descargar sus pesos para editar imágenes en una GPU propia",
+      "summary": "La variante Dev separa la ejecución local de la API comercial y publica condiciones de acceso y uso.",
+      "url": "/noticias/ideogram46-dev-pesos-edicion-local-20261209.html",
+      "category": "Modelos",
+      "topic": "Imagen y edición local",
+      "date": "2026-12-09",
+      "type": "noticia",
+      "source": "Ideogram",
+      "slug": "ideogram46-dev-pesos-edicion-local-20261209"
+    },
+    {
+      "title": "Gemini Transcribe 1 combina transcripción en directo y grabaciones de hasta ocho horas",
+      "summary": "Google presenta dos modelos de voz a texto con vocabulario personalizado y despliegue en sus productos y API.",
+      "url": "/noticias/google-gemini-transcribe1-voz-20261210.html",
+      "category": "Modelos",
+      "topic": "Voz y transcripción",
+      "date": "2026-12-10",
+      "type": "noticia",
+      "source": "Google",
+      "slug": "google-gemini-transcribe1-voz-20261210"
+    },
     {
       "title": "Anthropic añade WAG para autorizar agentes con identidad y permisos propios",
       "summary": "La propuesta basada en OAuth utiliza credenciales temporales por agente y permite retirar un acceso sin cambiar una clave compartida.",

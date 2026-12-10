@@ -1,0 +1,746 @@
+{
+  "automationId": "noticias-ia-im-genes-y-publicaci-n",
+  "triggeredAt": "2026-12-10T20:47:24.538Z",
+  "reviewedAt": "2026-12-10T20:54:54.582023+00:00",
+  "baseCommitSha": "d207d8f05e482b37663fb9ffaeeb181da78a819c",
+  "checks": [
+    {
+      "slug": "google-gemini-transcribe1-voz-20261210",
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Funciones, límites y disponibilidad",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "dateBasis": "Fecha visible del anuncio original: 10 de diciembre de 2026.",
+      "caveat": "Las mejoras de precisión son resultados del proveedor. No hemos probado los modelos ni su despliegue por cuenta."
+    },
+    {
+      "slug": "ideogram46-dev-pesos-edicion-local-20261209",
+      "sources": [
+        {
+          "name": "Ideogram",
+          "title": "Lanzamiento y características",
+          "url": "https://ideogram.ai/models/4.6-dev/"
+        },
+        {
+          "name": "Ideogram / Hugging Face",
+          "title": "Ficha, acceso y distinción entre código y pesos",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+        }
+      ],
+      "dateBasis": "FAQ oficial y post original del proveedor fechados el 9 de diciembre de 2026.",
+      "caveat": "El repositorio exige aceptar condiciones para acceder a los archivos. No hemos descargado ni probado el modelo; las comparaciones de calidad son de Ideogram."
+    },
+    {
+      "slug": "huggingface-recall-eval-memoria-agentes-20261209",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "title": "Conjunto, evaluador y limitaciones",
+          "url": "https://huggingface.co/blog/recall-eval"
+        }
+      ],
+      "dateBasis": "Artículo de los autores publicado el 9 de diciembre de 2026.",
+      "caveat": "Los resultados publicados pertenecen a los autores. Funes se ajustó con este conjunto: su comparación no debe leerse como una prueba independiente. No hemos ejecutado la evaluación."
+    },
+    {
+      "slug": "google-ultra-agentes-programacion-piloto-20261209",
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Aplicaciones elegibles, permisos y condiciones del piloto",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "dateBasis": "Anuncio original del 9 de diciembre; post de Google del 10, sin convertirlo en un segundo lanzamiento.",
+      "caveat": "No hemos conectado una cuenta ni probado el piloto. Las aplicaciones pueden cobrar por prestaciones propias y el calendario puede cambiar."
+    },
+    {
+      "slug": "openai-consumo-agua-electricidad-consultas-20261209",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Resultados, alcance y límites del estudio",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        }
+      ],
+      "dateBasis": "Publicación original de OpenAI del 9 de diciembre de 2026.",
+      "caveat": "Son estimaciones del operador, no una auditoría independiente. Excluyen entrenamiento, fabricación y construcción; no describen toda su huella ni el impacto de cada comunidad."
+    },
+    {
+      "slug": "anthropic-preentrenamiento-datos-riesgos-20261209",
+      "sources": [
+        {
+          "name": "Anthropic Alignment Science",
+          "title": "Experimentos, alcance y recomendaciones de los autores",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        }
+      ],
+      "dateBasis": "Trabajo original fechado el 9 de diciembre de 2026.",
+      "caveat": "Son resultados de investigación del laboratorio, sin réplica aquí. Las pruebas usan condiciones diseñadas para estudiar el fenómeno; no miden directamente la frecuencia de fallos cotidianos."
+    }
+  ],
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "records": [
+      {
+        "file": "Reporte_IA_2026-12-10_12-03.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-10_12-03.md",
+        "modified": "2026-12-10T11:03:39Z",
+        "mode": "Fetched earlier today; current metadata unchanged"
+      },
+      {
+        "file": "Reporte_IA_2026-12-10_07-11.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-10_07-11.md",
+        "modified": "2026-12-10T06:11:48Z",
+        "mode": "Fetched earlier today; current metadata unchanged"
+      },
+      {
+        "file": "Reporte_IA_2026-12-10_17-03.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-10_17-03.md",
+        "modified": "2026-12-10T16:03:28Z",
+        "mode": "Fetched earlier today; current metadata unchanged"
+      },
+      {
+        "file": "Reporte_IA_2026-12-10_02-04.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-10_02-04.md",
+        "modified": "2026-12-10T01:05:12Z",
+        "mode": "Fetched earlier today; current metadata unchanged"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-09_22-09.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-09_22-09.md",
+        "modified": "2026-12-09T21:09:50Z",
+        "mode": "Fresh full-text retrieval"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-07_22-11.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-07_22-11.md",
+        "modified": "2026-12-07T21:12:13Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-08_22-17.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-08_22-17.md",
+        "modified": "2026-12-08T21:18:28Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-06_22-08.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-06_22-08.md",
+        "modified": "2026-12-06T21:09:32Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-05_22-04.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-05_22-04.md",
+        "modified": "2026-12-05T21:04:43Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-04_22-09.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-04_22-09.md",
+        "modified": "2026-12-04T21:09:32Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-03_22-10.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-03_22-10.md",
+        "modified": "2026-12-03T21:10:37Z",
+        "mode": "Unchanged metadata; prior full-text evidence reused"
+      }
+    ],
+    "newlyFetched": [
+      "Acumulado_IA_2026-12-09_22-09.md"
+    ],
+    "reportsReusedFromTodaysXRun": 4,
+    "unchangedAccumulatedReused": 6,
+    "incorporated": [
+      "Hugging Face recall-eval",
+      "Ideogram 4.6 Dev",
+      "Estudio del consumo de OpenAI",
+      "Piloto Ultra en agentes externos",
+      "Estudio de preentrenamiento de Anthropic"
+    ],
+    "note": "11 documentos: cuatro radares de hoy y siete acumulados. Revisión selectiva de omisiones; no se afirma haber resuelto todos los pendientes. Los JSON no eran necesarios para los candidatos seleccionados porque fecha y alcance se confirmaron en originales."
+  },
+  "x": {
+    "earlierRun": "tools/maintenance/runs/x-2026-12-10-1945.json",
+    "profiles": [
+      {
+        "handle": "AnthropicAI",
+        "url": "https://x.com/AnthropicAI",
+        "checkedAt": "2026-12-10T20:52:41.859Z",
+        "posts": [
+          {
+            "id": "2131077830750732795",
+            "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+            "snowflakeDate": "2026-12-10T17:25:23.019Z",
+            "fragment": "=\"_R_\">requestAnimationFrame(function(){$RT=performance.now()}); Anthropic <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_7"
+          },
+          {
+            "id": "2130380794904317956",
+            "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+            "snowflakeDate": "2026-12-08T19:15:36.723Z",
+            "fragment": "ve\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/AnthropicAI/status/2130380794904317956/photo/1\\\",\\\"ext_alt_text\\\":\\\"The dwarf planet candidate during a 50-minute period of archival images taken in 2014. The planet moves between images while the bright star to its right stays still.\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2130379906194264064\\\",\\\"indices\\\":[274,297],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/tweet_video_thumb/HZChPMlW0AAQrpg.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1454,\\\"width\\\":2048},\\\"type\\\":\\\"animated_gif\\\",\\\"video_info\\\":{\\\"variants\\\":[{\\\"bitrate\\\":0,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/tweet_video/HZChPMlW0AAQrpg.mp4\\\"}]}}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2130380794904317956\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"6119309\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2130380794904317956\\\",\\\"sort_index\\\":\\\"2131130004661075966\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMjkyNjQ4OTg5MzI4OTk5ODc=\\\",\\\"rest_id\\\":\\\"2129264898932899987\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"card\\\":{\\\"__typename\\\":\\\"Card\\\",\\\"id\\\":\\\"Q2FyZDpodHRwczovL3QuY28vTExjTFJ6MmdoUQ==\\\",\\\"legacy\\\":{\\\"__typename\\\":\\\"LegacyCard\\\",\\\"binding_values\\\":[{\\\"key\\\":\\\"photo_image_full_size_large\\\",\\\"value\\\":{\\\"image_value\\\":{\\\"alt\\\":\\\"Anthropic logo\\\",\\\"height\\\":419,\\\"url\\\":\\\"https://pbs.twimg.com/card_img/2129427143415484417/H_to16kY?format=jpg&name=800x419\\\",\\\"width\\\":800},\\\"type\\\":\\\"IMAGE\\\"}},{\\\"key\\\":\\\"thumbnail_image\\\",\\\"value\\\":{\\\"image_value\\\":{\\\"alt\\\":\\\"Anthropic logo\\\",\\\"height\\\":147,\\\"url\\\":\\\"https://pbs.twimg.com/card_img/2129427143415484417/H_to16kY?format=jpg&name=280x150\\\",\\\"width\\\":280},\\\"type\\\":\\\"IMAGE\\\"}},{\\\"key\\\":\\\"description\\\",\\\"value\\\":{\\\"string_value\\\":\\\"Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.\\\",\\\"type\\\":\\\"STRING\\\"}},{\\\"key\\\":\\\"domain\\\",\\\"value\\\":{\\\"string_value\\\":\\\"www.anthropic.com\\\",\\\"type\\\":\\\"STRING\\\"}},{\\\"key\\\":\\\"thumbnail_image_large\\\",\\\"value\\\":{\\\"image_value\\\":{\\\"alt\\\":\\\"Anthropic logo\\\",\\\"height\\\":315,\\\"url\\\":\\"
+          },
+          {
+            "id": "2128932614069444731",
+            "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+            "snowflakeDate": "2026-12-04T19:21:03.506Z",
+            "fragment": " Jared Kaplan, is sharing ours.\\\\n\\\\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh\\\",\\\"hashtag_entities\\\":[],\\\"smarttags\\\":[]},\\\"edit_control\\\":{\\\"__typename\\\":\\\"EditControlInitial\\\",\\\"edit_tweet_ids\\\":[\\\"2128932614069444731\\\"]},\\\"grok_translated_post_with_availability\\\":{\\\"__typename\\\":\\\"ApiGrokTranslateResponse\\\",\\\"is_available\\\":false},\\\"id\\\":\\\"VHdlZXQ6MjEyODkzMjYxNDA2OTQ0NDczMQ==\\\",\\\"legacy\\\":{\\\"entities\\\":{\\\"media\\\":[{\\\"expanded_url\\\":\\\"https://x.com/AnthropicAI/status/2128932614069444731/photo/1\\\"}],\\\"urls\\\":[{\\\"expanded_url\\\":\\\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/AnthropicAI/status/2128932614069444731/photo/1\\\",\\\"ext_alt_text\\\":\\\"Pretraining loss over time for Anthropic and OpenAI models. The datasets and units differ, so heights are not comparable between OpenAI and Anthropic. The lowest-loss internal Anthropic model on this plot is our most capable internally deployed model. Note that we measured the losses for Claude 1, Claude 3 Opus, and Claude 3.7 Sonnet on a near-final checkpoint (not the one released). Claude models are dated at internal release, except for Claude 1 and Claude 2, which are dated at public release. Fable 5.1 is dated at an earlier internal version of that model.\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2128932130839523328\\\",\\\"indices\\\":[262,285],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1350,\\\"width\\\":2400},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[{\\\"id_str\\\":\\\"1032406226502479872\\\",\\\"indices\\\":[9,17],\\\"screen_name\\\":\\\"merettm\\\"}],\\\"rest_id\\\":\\\"2128932614069444731\\\",\\\"url_entities\\\":[{\\\"__typename\\\":\\\"UrlsEntity\\\",\\\"display_url\\\":\\\"anthropic.com/research/measu…\\\",\\\"expanded_url\\\":\\\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\\\",\\\"indices\\\":[238,261],\\\"url\\\":\\\"https://t.co/u7jSSrQkbB\\\"}],\\\"views\\\":{\\\"count\\\":\\\"8239118\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2128932614069444731\\\",\\\"sort_index\\\":\\\"2131130004661075964\\\"}]},{\\\"__typename\\\":\\\"TimelineTerminateTimeline\\\",\\\"direction\\\":\\\"TopAndBottom\\\"}]}}}}}}\"}}))($R[\"tsr\"]);document.currentScript.remove() <span class=\"x"
+          },
+          {
+            "id": "2130790798488994004",
+            "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+            "snowflakeDate": "2026-12-09T22:24:49.195Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8r9jlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Anthropic <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_7"
+          },
+          {
+            "id": "2129264898932899987",
+            "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+            "snowflakeDate": "2026-12-05T17:21:26.391Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rbjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Anthropic <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_7"
+          }
+        ],
+        "http": 200,
+        "bytes": 182244,
+        "title": "Anthropic (@AnthropicAI) / X"
+      },
+      {
+        "handle": "OpenAI",
+        "url": "https://x.com/OpenAI",
+        "checkedAt": "2026-12-10T20:52:41.799Z",
+        "posts": [
+          {
+            "id": "2128136924430991456",
+            "url": "https://x.com/OpenAI/status/2128136924430991456",
+            "snowflakeDate": "2026-12-02T14:39:16.313Z",
+            "fragment": "humb/2131125473426227200/img/f96VStNoHLXpy9P9?format=jpg&amp;name=medium\"/> Pinned <span class=\"max-w-full min-w-0 flex shrink-0 items-center gap-1"
+          },
+          {
+            "id": "2131129311134650805",
+            "url": "https://x.com/OpenAI/status/2131129311134650805",
+            "snowflakeDate": "2026-12-10T20:49:56.899Z",
+            "fragment": "false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2131129311134650805/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2131125473426227200\\\",\\\"indices\\\":[276,299],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1080,\\\"width\\\":1920},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":16000,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131125473426227200/pl/7qG6a5k-5eiQYNzn.m3u8?tag=29\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/480x270/bZeH_0EZiHsgYz4_.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/640x360/cZGXHjX-C1ZJRSIr.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/1280x720/NfpllBwa1XhjhCxE.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/1920x1080/7B5c5EbPUHoKQ7bn.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[],\\\"note_tweet\\\":{\\\"is_expandable\\\":true,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTMxMTI5MzExMDA4ODYyMjA4\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"timestamps\\\":[],\\\"urls\\\":[{\\\"display_url\\\":\\\"openai.com/index/reconstr…\\\",\\\"expanded_url\\\":\\\"https://openai.com/index/reconstructing-molecular-structures-with-ai/\\\",\\\"indices\\\":[859,882],\\\"url\\\":\\\"https://t.co/A791bPPy8m\\\"}],\\\"user_mentions\\\":[{\\\"id_str\\\":\\\"2118786185531367424\\\",\\\"indices\\\":[419,435],\\\"screen_name\\\":\\\"ligobiosciences\\\"}]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMzExMjkzMTEwMDg4NjIyMDg=\\\",\\\"text\\\":\\\"GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\\\\n\\\\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\\\\n\\\\nWe built CryoAnalysisBench with @ligobiosciences to measure how"
+          },
+          {
+            "id": "2131102053875544569",
+            "url": "https://x.com/OpenAI/status/2131102053875544569",
+            "snowflakeDate": "2026-12-10T19:01:38.262Z",
+            "fragment": "false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"allow_download_status\\\":{\\\"allow_download\\\":false},\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2131102053875544569/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2131093655712944129\\\",\\\"indices\\\":[68,91],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1927,\\\"width\\\":3440},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":60060,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131093655712944129/pl/iekm6znlDybvZmIc.m3u8?tag=29\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/480x270/6THYc9UCHK0dl7WJ.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/640x360/5mnw1yknlSKqb6b_.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1280x720/ZHHBfdIFPWw6b1ap.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2131102053875544569\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"381206\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2131102053875544569\\\",\\\"sort_index\\\":\\\"2131130004577189886\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMzA3Njk4NzM1NDIyMDU3NDM=\\\",\\\"rest_id\\\":\\\"2130769873542205743\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6NDM5ODYyNjEyMg==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"OpenAI\\\",\\\"screen_name\\\":\\\"OpenAI\\\"},\\\"id\\\":\\\"VXNlcjo0Mzk4NjI2MTIy\\\",\\\"identity_profile_labels_highlighted_label\\\":{},\\\"location\\\":{\\\"location\\\":\\\"\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\"
+          },
+          {
+            "id": "2130769873542205743",
+            "url": "https://x.com/OpenAI/status/2130769873542205743",
+            "snowflakeDate": "2026-12-09T21:01:40.299Z",
+            "fragment": "status/2130769873542205743/photo/2\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/3\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/4\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/5\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/6\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/7\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/8\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/9\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/10\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/11\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/12\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/13\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/14\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/15\\\"},{\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/16\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2130768021748695040\\\",\\\"indices\\\":[264,287],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png\\\",\\\"original_info\\\":{\\\"height\\\":1600,\\\"width\\\":600},\\\"type\\\":\\\"photo\\\"},{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/2\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2130768022369427456\\\",\\\"indices\\\":[264,287],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png\\\",\\\"original_info\\\":{\\\"height\\\":1600,\\\"width\\\":120},\\\"type\\\":\\\"photo\\\"},{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130769873542205743/photo/3\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2130768022419689472\\\",\\\"indices\\\":[264,287],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZICOiMWUAALdSi.png\\\",\\\"original_info\\\":{\\\"height\\\":1600,\\\"width\\\":120},\\\"type\\\":\\\"photo\\\"},{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/OpenAI"
+          },
+          {
+            "id": "2130698932653363576",
+            "url": "https://x.com/OpenAI/status/2130698932653363576",
+            "snowflakeDate": "2026-12-09T16:19:46.673Z",
+            "fragment": "false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"expanded_url\\\":\\\"https://x.com/OpenAI/status/2130698932653363576/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2130697431327424512\\\",\\\"indices\\\":[280,303],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2130697431327424512/img/mN3mMyBz5V9BwQRd.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1080,\\\"width\\\":1920},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":20000,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130697431327424512/pl/ZVg4dabBLlbcxQEP.m3u8?tag=29\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130697431327424512/vid/avc1/480x270/oS6Iy9_ZOaHAkM_4.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130697431327424512/vid/avc1/640x360/uRIWqId870SgaUDs.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130697431327424512/vid/avc1/1280x720/cQsGnYWHJ0VxMM89.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130697431327424512/vid/avc1/1920x1080/kWD89304mhNzEVCk.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[{\\\"id_str\\\":\\\"359679944\\\",\\\"indices\\\":[32,41],\\\"screen_name\\\":\\\"Mazda_PR\\\"}],\\\"note_tweet\\\":{\\\"is_expandable\\\":true,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTMwNjk4OTMyNDk4MTY1NzYw\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"timestamps\\\":[],\\\"urls\\\":[{\\\"display_url\\\":\\\"openai.com/index/mazda-op…\\\",\\\"expanded_url\\\":\\\"https://openai.com/index/mazda-openai-automotive-design-astra/\\\",\\\"indices\\\":[477,500],\\\"url\\\":\\\"https://t.co/uSokuA4zVa\\\"}],\\\"user_mentions\\\":[{\\\"id_str\\\":\\\"359679944\\\",\\\"indices\\\":[32,41],\\\"screen_name\\\":\\\"Mazda_PR\\\"}]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMzA2OTg5MzI0OTgxNjU3NjA=\\\",\\\"text\\\":\\\"We're sharing our research with @Mazda_PR on how AI agents can help engineers explore a wide range of car designs and pursue performance gains that were previously out of reach.\\\\n\\\\nUsing the tools Mazda's engineers already use, Astra in Codex designed and simulated parts to reduce aerodynamic drag and absorb more energy in a crash. \\\\n\\\\nWorking with AI agents gives Mazda's engineers more room to explore"
+          }
+        ],
+        "http": 200,
+        "bytes": 203757,
+        "title": "OpenAI (@OpenAI) / X"
+      },
+      {
+        "handle": "GoogleDeepMind",
+        "url": "https://x.com/GoogleDeepMind",
+        "checkedAt": "2026-12-10T20:52:42.382Z",
+        "posts": [
+          {
+            "id": "2131026645905551768",
+            "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+            "snowflakeDate": "2026-12-10T14:01:59.601Z",
+            "fragment": "1629452169216/img/TcpxbliSpUDUaCLQ?format=jpg&amp;name=medium\"/> Pinned <span class=\"max-w-full min-w-0 "
+          },
+          {
+            "id": "2131074195765227562",
+            "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+            "snowflakeDate": "2026-12-10T17:10:56.371Z",
+            "fragment": "itive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/GoogleDeepMind/status/2131074195765227562/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2131070474528407552\\\",\\\"indices\\\":[227,250],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/tweet_video_thumb/HZMVTkGWwAAj1E4.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1080,\\\"width\\\":1920},\\\"type\\\":\\\"animated_gif\\\",\\\"video_info\\\":{\\\"variants\\\":[{\\\"bitrate\\\":0,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/tweet_video/HZMVTkGWwAAj1E4.mp4\\\"}]}}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2131074195765227562\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"112858\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2131074195765227562\\\",\\\"sort_index\\\":\\\"2131130006401712127\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMzA3MDE2OTI4ODI1MzQ3NDE=\\\",\\\"rest_id\\\":\\\"2130701692882534741\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6NDc4MzY5MDAwMg==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Google DeepMind\\\",\\\"screen_name\\\":\\\"GoogleDeepMind\\\"},\\\"id\\\":\\\"VXNlcjo0NzgzNjkwMDAy\\\",\\\"identity_profile_labels_highlighted_label\\\":{},\\\"location\\\":{\\\"location\\\":\\\"London, UK\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"The engine room of @Google. Building AI safely and responsibly to solve the world’s most complex problems. Join us: https://t.co/jUHQA27iBL\\\"},\\\"profile_image_shape\\\":\\\"Square\\\",\\\"relationship_counts\\\":{\\\"followers\\\":1663012,\\\"following\\\":264},\\\"rest_id\\\":\\\"4783690002\\\",\\\"super_follow_eligible\\\":false,\\\"tweet_counts\\\":{\\\"tweets\\\":4680},\\\"verification\\\":{\\\"is_blue_verified\\\":false,\\\"verified_type\\\":\\\"Business\\\"}}}},\\\"counts\\\":{\\\"bookmark_count\\\":665,\\\"favorite_count\\\":1819,\\\"quote_count\\\":61,\\\"reply_count\\\":182,\\\"retweet_count\\\":136},\\\"details\\\":{\\\"cashtag_entities\\\":[],\\\"created_at_ms\\\":1796833844000,\\\"display_text_range\\\":[0,260],\\\"full_text\\\":\\\"With SVG outputs in the Gemini API or @FlowbyGoogle, Nano"
+          },
+          {
+            "id": "2130701692882534741",
+            "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+            "snowflakeDate": "2026-12-09T16:30:44.763Z",
+            "fragment": "itive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/GoogleDeepMind/status/2130701692882534741/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2130701629452169216\\\",\\\"indices\\\":[261,284],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2130701629452169216/img/TcpxbliSpUDUaCLQ.jpg\\\",\\\"original_info\\\":{\\\"height\\\":2160,\\\"width\\\":3840},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":32066,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/pl/b_6oBji_aiROP-tx.m3u8?tag=29&v=cfc\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/vid/avc1/480x270/kro86BsuRm8-1bAG.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/vid/avc1/640x360/l2wVgg3bbKws-4pZ.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/vid/avc1/1280x720/jL6O2-hSAIs_FRK8.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/vid/avc1/1920x1080/8NU6g1yR2P5h55Vr.mp4?tag=29\\\"},{\\\"bitrate\\\":25128000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130701629452169216/vid/avc1/3840x2160/iWxNBfXscxfypKu0.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[{\\\"id_str\\\":\\\"1953182579009765376\\\",\\\"indices\\\":[38,51],\\\"screen_name\\\":\\\"FlowbyGoogle\\\"}],\\\"note_tweet\\\":{\\\"is_expandable\\\":true,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTMwNzAxNjkyNzUyNTgwNjA4\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"timestamps\\\":[],\\\"urls\\\":[{\\\"display_url\\\":\\\"goo.gle/4jsjexo\\\",\\\"expanded_url\\\":\\\"https://goo.gle/4jsjexo\\\",\\\"indices\\\":[261,284],\\\"url\\\":\\\"https://t.co/9opqiOWLvU\\\"}],\\\"user_mentions\\\":[{\\\"id_str\\\":\\\"1953182579009765376\\\",\\\"indices\\\":[38,51],\\\"screen_name\\\":\\\"FlowbyGoogle\\\"}]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMzA3MDE2OTI3NTI1ODA2MDg=\\\",\\\"text\\\":\\\"With SVG outputs in the Gemini API or @FlowbyGoogle, Nano Banana 3 returns a layered vector file instead of a flat image. 🍌\\\\n\\\\nRewrite text in place, bend labels around curved surface"
+          },
+          {
+            "id": "2130347348953845824",
+            "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+            "snowflakeDate": "2026-12-08T17:02:42.587Z",
+            "fragment": "itive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/GoogleDeepMind/status/2130347348953845824/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2130345910605393920\\\",\\\"indices\\\":[186,209],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1080,\\\"width\\\":1920},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":33733,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130345910605393920/pl/sb60ER9Z36kDgmO1.m3u8?tag=29&v=cfc\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/480x270/bmIZPZLzjOK3Te-5.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/640x360/UclAat_KqS0qh_la.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1280x720/ZSPkOlrUZS9shbUx.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[],\\\"note_tweet\\\":{\\\"is_expandable\\\":false,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTMwMzQ3MzQ4ODk1MTkxMDQw\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"timestamps\\\":[],\\\"urls\\\":[],\\\"user_mentions\\\":[]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMzAzNDczNDg4OTUxOTEwNDA=\\\",\\\"text\\\":\\\"Nano Banana 3 is here. 🍌\\\\n\\\\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.\\\"}}},\\\"rest_id\\\":\\\"2130347348953845824\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"7507880\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2130347348953845824\\\",\\\"sort_index\\\":\\\"2131130006401712125\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1b"
+          },
+          {
+            "id": "2128949248779833491",
+            "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+            "snowflakeDate": "2026-12-04T20:27:09.530Z",
+            "fragment": "://x.com/GoogleDeepMind/status/2128949248779833491/photo/1\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/GoogleDeepMind/status/2128949248779833491/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2128949135369764864\\\",\\\"indices\\\":[272,295],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/tweet_video_thumb/HYuL9X6XAAAvhc0.jpg\\\",\\\"original_info\\\":{\\\"height\\\":800,\\\"width\\\":800},\\\"type\\\":\\\"animated_gif\\\",\\\"video_info\\\":{\\\"variants\\\":[{\\\"bitrate\\\":0,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/tweet_video/HYuL9X6XAAAvhc0.mp4\\\"}]}}],\\\"mention_entities\\\":[{\\\"id_str\\\":\\\"20536157\\\",\\\"indices\\\":[102,109],\\\"screen_name\\\":\\\"Google\\\"},{\\\"id_str\\\":\\\"37254334\\\",\\\"indices\\\":[170,180],\\\"screen_name\\\":\\\"ShaneLegg\\\"}],\\\"note_tweet\\\":{\\\"is_expandable\\\":true,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTI4OTQ5MjQ4NjMzMDI0NTEy\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[{\\\"indices\\\":[11,23],\\\"text\\\":\\\"NeurIPS2026\\\"}],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"urls\\\":[{\\\"display_url\\\":\\\"goo.gle/4jgWn7R\\\",\\\"expanded_url\\\":\\\"https://goo.gle/4jgWn7R\\\",\\\"indices\\\":[272,295],\\\"url\\\":\\\"https://t.co/HETDwHENR5\\\"}],\\\"user_mentions\\\":[{\\\"id_str\\\":\\\"20536157\\\",\\\"indices\\\":[102,109],\\\"screen_name\\\":\\\"Google\\\"},{\\\"id_str\\\":\\\"37254334\\\",\\\"indices\\\":[170,180],\\\"screen_name\\\":\\\"ShaneLegg\\\"}]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMjg5NDkyNDg2MzMwMjQ1MTI=\\\",\\\"text\\\":\\\"Heading to #NeurIPS2026? 🇦🇺\\\\n\\\\nWe’ll see you there. 👋\\\\n\\\\nOur teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams.\\\\n\\\\nSee our full schedule → https://t.co/HETDwHENR5\\\"}}},\\\"rest_id\\\":\\\"2128949248779833491\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"89957\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2128949248779833491\\\",\\\"sort_index\\\":\\\"2131130006401712124\\\"}]},{\\\"__typename\\\":\\\"TimelineTerminateTimeline\\\",\\\"direction\\\":\\\"TopAndBottom\\\"}]}}}}}}\"}}))($R[\"tsr\"]);document.currentScript.remove() <button data-slot=\"xds-menu-trigger\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_qjc92d3d9jlkd55cpamapl56_\" aria-label=\"More\" type=\"button\" class=\"group x-button transition-colors h-8 text-subtext1 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 hover:bg-btn-gho"
+          }
+        ],
+        "http": 200,
+        "bytes": 182524,
+        "title": "Google DeepMind (@GoogleDeepMind) / X"
+      },
+      {
+        "handle": "Google",
+        "url": "https://x.com/Google",
+        "checkedAt": "2026-12-10T20:52:42.386Z",
+        "posts": [
+          {
+            "id": "2130675685920592023",
+            "url": "https://x.com/Google/status/2130675685920592023",
+            "snowflakeDate": "2026-12-09T14:47:24.220Z",
+            "fragment": "ate id=\"P:1\"> Pinned <span class=\"max-w-full min-w-0 flex shrink-0 items-center gap-1"
+          },
+          {
+            "id": "2131128559779614918",
+            "url": "https://x.com/Google/status/2131128559779614918",
+            "snowflakeDate": "2026-12-10T20:46:57.762Z",
+            "fragment": "false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/Google/status/2131128559779614918/photo/1\\\",\\\"ext_alt_text\\\":\\\"Collage of people in black glasses and \\\\\\\"Hey Gemini\\\\\\\" prompts above Gentle Monster, Google, Samsung, and Warby Parker logos.\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2131128491470987264\\\",\\\"indices\\\":[224,247],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZNKEmDXoAAT_k1.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1566,\\\"width\\\":2784},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2131128559779614918\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"15273\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2131128559779614918\\\",\\\"sort_index\\\":\\\"2131130007752278015\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMzExMTUzNjM0NTA0MTc1MDg=\\\",\\\"rest_id\\\":\\\"2131115363450417508\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"content_disclosure\\\":{\\\"__typename\\\":\\\"ContentDisclosure\\\",\\\"ai_generated_disclosure\\\":{\\\"can_edit\\\":true,\\\"has_ai_generated_media\\\":false}},\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MjA1MzYxNTc=\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Google\\\",\\\"screen_name\\\":\\\"Google\\\"},\\\"id\\\":\\\"VXNlcjoyMDUzNjE1Nw==\\\",\\\"identity_profile_labels_highlighted_label\\\":{},\\\"location\\\":{\\\"location\\\":\\\"Mountain View, CA\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"Here to help.\\\"},\\\"profile_image_shape\\\":\\\"Square\\\",\\\"relationship_counts\\\":{\\\"followers\\\":31839116,\\\"following\\\":301},\\\"rest_id\\\":\\\"20536157\\\",\\\"super_follow_eligible\\\":false,\\\"tweet_counts\\\":{\\\"tweets\\\":252344},\\\"verification\\\":{\\\"is_blue_verified\\\":true,\\\"verified_type\\\":\\\"Business\\\"}}}},\\\"counts\\\":{\\\"bookmark_count\\\":45,\\\"favorite_count\\\":249,\\\"quote_count\\\":8,\\\"reply_count\\\":31,\\\"retweet_count\\\":23},\\\"details\\\":{\\\"cashtag_entities\\\":[],\\\"created_at_ms\\\":1796932471000,\\\"display_text_range\\\":[0,275],\\\"full_text\\\":\\\"Less app switching, more getting things done.\\\\n\\\\nWe've launched over 70 co"
+          },
+          {
+            "id": "2131074219437965624",
+            "url": "https://x.com/Google/status/2131074219437965624",
+            "snowflakeDate": "2026-12-10T17:11:02.015Z",
+            "fragment": "false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/Google/status/2131074219437965624/photo/1\\\",\\\"ext_alt_text\\\":\\\"Graphic on a soft blue and white gradient background. Centered black text reads, \\\\\\\"Introducing Gemini Transcribe Live 1 & Gemini Transcribe 1.\\\\\\\" A small multicolored Gemini sparkle icon sits near the bottom center, and a blurred white icon of a person with a microphone appears in the top-right corner, casting a soft blue diagonal shadow.\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{\\\"all\\\":{\\\"tags\\\":[{\\\"name\\\":\\\"Google DeepMind\\\",\\\"screen_name\\\":\\\"GoogleDeepMind\\\",\\\"type\\\":\\\"user\\\",\\\"user_id\\\":\\\"4783690002\\\"}]}},\\\"id_str\\\":\\\"2131073405994553344\\\",\\\"indices\\\":[278,301],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZMX-MqWUAAHoML.jpg\\\",\\\"original_info\\\":{\\\"height\\\":2304,\\\"width\\\":4096},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[],\\\"note_tweet\\\":{\\\"is_expandable\\\":true,\\\"note_tweet_results\\\":{\\\"id\\\":\\\"Tm90ZVR3ZWV0UmVzdWx0czoyMTMxMDc0MjE5MzQxNDYzNTUy\\\",\\\"result\\\":{\\\"__typename\\\":\\\"NoteTweet\\\",\\\"entity_set\\\":{\\\"hashtags\\\":[],\\\"smarttags\\\":[],\\\"symbols\\\":[],\\\"urls\\\":[],\\\"user_mentions\\\":[{\\\"id_str\\\":\\\"1806359170830172162\\\",\\\"indices\\\":[293,303],\\\"screen_name\\\":\\\"GeminiApp\\\"},{\\\"id_str\\\":\\\"10228272\\\",\\\"indices\\\":[311,319],\\\"screen_name\\\":\\\"YouTube\\\"},{\\\"id_str\\\":\\\"56505125\\\",\\\"indices\\\":[380,393],\\\"screen_name\\\":\\\"GoogleChrome\\\"},{\\\"id_str\\\":\\\"1965856473084473347\\\",\\\"indices\\\":[405,417],\\\"screen_name\\\":\\\"Antigravity\\\"}]},\\\"id\\\":\\\"Tm90ZVR3ZWV0OjIxMzEwNzQyMTkzNDE0NjM1NTI=\\\",\\\"text\\\":\\\"Meet our two new transcription models:\\\\n\\\\n✦ Gemini Transcribe Live 1\\\\n✦ Gemini Transcribe 1\\\\n\\\\nBuilt for live conversations and audio up to 8 hours long, they capture real-world speech more reliably across noisy environments, languages, and accents.\\\\n\\\\nToday, they’re bringing sharper voice input to @GeminiApp and on @YouTube for automatic captions on all videos including Shorts, with @GoogleChrome and Google @Antigravity rolling out soon.\\\"}}},\\\"rest_id\\\":\\\"2131074219437965624\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"165212\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2131074219437965624\\\",\\\"sort_index\\\":\\\"2131130007752278013\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Twee"
+          },
+          {
+            "id": "2131060394831614295",
+            "url": "https://x.com/Google/status/2131060394831614295",
+            "snowflakeDate": "2026-12-10T16:16:05.972Z",
+            "fragment": "rch 🏏 Vaibhav Sooryavanshi is officially a top trending athlete of 2026. #GooglePartner #YearInSearch https://t.co/lV4ElPUjUd\\\",\\\"hashtag_entities\\\":[{\\\"indices\\\":[116,130],\\\"text\\\":\\\"GooglePartner\\\"},{\\\"indices\\\":[131,144],\\\"text\\\":\\\"YearInSearch\\\"}],\\\"smarttags\\\":[]},\\\"edit_control\\\":{\\\"__typename\\\":\\\"EditControlInitial\\\",\\\"edit_tweet_ids\\\":[\\\"2131060394831614295\\\"]},\\\"grok_translated_post_with_availability\\\":{\\\"__typename\\\":\\\"ApiGrokTranslateResponse\\\",\\\"is_available\\\":false},\\\"id\\\":\\\"VHdlZXQ6MjEzMTA2MDM5NDgzMTYxNDI5NQ==\\\",\\\"legacy\\\":{\\\"entities\\\":{\\\"media\\\":[{\\\"expanded_url\\\":\\\"https://x.com/Google/status/2131060394831614295/video/1\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/Google/status/2131060394831614295/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2131059990945271808\\\",\\\"indices\\\":[145,168],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2131059990945271808/img/0p8_MjKetz-yLONL.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1920,\\\"width\\\":1080},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":33116,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131059990945271808/pl/Aza9rfI8KcZaoQlt.m3u8?tag=29&v=4ae\\\"},{\\\"bitrate\\\":632000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131059990945271808/vid/avc1/320x568/cxLs6e1GFtURMRMu.mp4?tag=29\\\"},{\\\"bitrate\\\":950000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131059990945271808/vid/avc1/480x852/vhlavz4yKZHkUs0T.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131059990945271808/vid/avc1/720x1280/0N7-meALO3LUnGe7.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2131059990945271808/vid/avc1/1080x1920/GHfM0snoXgPeuSJE.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2131060394831614295\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"60229\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2131060394831614295\\\",\\\"sort_index\\\":\\\"2131130007752278012\\\"}]},{\\\"__typename\\\":\\\"TimelineTerminateTimeline\\\",\\\"direction\\\":\\\"TopAndBottom\\\"}]}}}}}}\"}}))($R[\"tsr\"]);document.currentScript.remove() <svg fill=\"currentColor\" viewBox=\""
+          },
+          {
+            "id": "2131115363450417508",
+            "url": "https://x.com/Google/status/2131115363450417508",
+            "snowflakeDate": "2026-12-10T19:54:31.512Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rajlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Google <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_7udai8j8rbjlkd55cpamapl56_\" a"
+          }
+        ],
+        "http": 200,
+        "bytes": 173156,
+        "title": "Google (@Google) / X"
+      },
+      {
+        "handle": "grok",
+        "url": "https://x.com/grok",
+        "checkedAt": "2026-12-10T20:52:42.808Z",
+        "posts": [
+          {
+            "id": "2121673185540378797",
+            "url": "https://x.com/grok/status/2121673185540378797",
+            "snowflakeDate": "2026-11-14T18:34:40.871Z",
+            "fragment": "e id=\"P:1\"> Grok <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8r9jlkd55cpamapl56_\" aria-haspopup"
+          },
+          {
+            "id": "2115584612122718296",
+            "url": "https://x.com/grok/status/2115584612122718296",
+            "snowflakeDate": "2026-10-28T23:20:51.848Z",
+            "fragment": ".x.ai/developers/advanced-api-usage/custom-moderation-controls\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/grok/status/2115584612122718296/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2115584118553747456\\\",\\\"indices\\\":[258,281],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HVwQjAbaoAATauS.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1152,\\\"width\\\":2048},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2115584612122718296\\\",\\\"url_entities\\\":[{\\\"__typename\\\":\\\"UrlsEntity\\\",\\\"display_url\\\":\\\"docs.x.ai/developers/adv…\\\",\\\"expanded_url\\\":\\\"https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls\\\",\\\"indices\\\":[234,257],\\\"url\\\":\\\"https://t.co/6KXPlrAgct\\\"}],\\\"views\\\":{\\\"count\\\":\\\"13240337\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2115584612122718296\\\",\\\"sort_index\\\":\\\"2131130008435949567\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMTAwNTY1MTE0MDU5NDk0MDk=\\\",\\\"rest_id\\\":\\\"2110056511405949409\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTcyMDY2NTE4MzE4ODkyMjM2OA==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Grok\\\",\\\"screen_name\\\":\\\"grok\\\"},\\\"id\\\":\\\"VXNlcjoxNzIwNjY1MTgzMTg4OTIyMzY4\\\",\\\"identity_profile_labels_highlighted_label\\\":{\\\"label\\\":{\\\"badge\\\":{\\\"url\\\":\\\"https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg\\\"},\\\"description\\\":\\\"SpaceX Super Intelligence\\\",\\\"url\\\":{\\\"url\\\":\\\"https://twitter.com/SpaceXSI\\\"},\\\"user_label_display_type\\\":\\\"Badge\\\",\\\"user_label_type\\\":\\\"BusinessLabel\\\"}},\\\"location\\\":{\\\"location\\\":\\\"\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"@grok it\\\"},\\\"profile_image_shape\\\":\\\"Square\\\",\\\"relationship_counts\\\":{\\\"followers\\\":9508304,\\\"following\\\":4},\\\"rest_id\\\":\\\"1720665183188922368\\\",\\\"super_follow_eligible\\\":false,\\\"tweet_counts\\\":{\\\"tweets\\\":156217955},\\\"verification\\\":{\\\"is_blue_verified\\\":true"
+          },
+          {
+            "id": "2110056511405949409",
+            "url": "https://x.com/grok/status/2110056511405949409",
+            "snowflakeDate": "2026-10-13T17:14:09.930Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rajlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Grok <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rbjlkd55cpamapl56_\" aria-haspopup"
+          },
+          {
+            "id": "2109783860636500318",
+            "url": "https://x.com/grok/status/2109783860636500318",
+            "snowflakeDate": "2026-10-12T23:10:44.921Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rbjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Grok <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rcjlkd55cpamapl56_\" aria-haspopup"
+          },
+          {
+            "id": "2108610528423842095",
+            "url": "https://x.com/grok/status/2108610528423842095",
+            "snowflakeDate": "2026-10-09T17:28:20.722Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rcjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Grok <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rdjlkd55cpamapl56_\" aria-haspopup"
+          }
+        ],
+        "http": 200,
+        "bytes": 195856,
+        "title": "Grok (@grok) / X"
+      },
+      {
+        "handle": "sama",
+        "url": "https://x.com/sama",
+        "checkedAt": "2026-12-10T20:52:43.110Z",
+        "posts": [
+          {
+            "id": "2129644484980085159",
+            "url": "https://x.com/sama/status/2129644484980085159",
+            "snowflakeDate": "2026-12-06T18:29:46.757Z",
+            "fragment": "3X+Kw==\" id=\"_R_\">requestAnimationFrame(function(){$RT=performance.now()}); Sam Altman <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8r9jlkd55cpamapl56_\" aria-has"
+          },
+          {
+            "id": "2129287327281508447",
+            "url": "https://x.com/sama/status/2129287327281508447",
+            "snowflakeDate": "2026-12-05T18:50:33.726Z",
+            "fragment": "lse},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"expanded_url\\\":\\\"https://x.com/sama/status/2129287327281508447/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2129287020887330816\\\",\\\"indices\\\":[35,58],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HYy_Q5jW0AAvvlk.jpg\\\",\\\"original_info\\\":{\\\"height\\\":2736,\\\"width\\\":1260},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2129287327281508447\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"2014592\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2129287327281508447\\\",\\\"sort_index\\\":\\\"2131130009597771775\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMjkyODY3NTk5ODA5NDE3MzM=\\\",\\\"rest_id\\\":\\\"2129286759980941733\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTYwNQ==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Sam Altman\\\",\\\"screen_name\\\":\\\"sama\\\"},\\\"id\\\":\\\"VXNlcjoxNjA1\\\",\\\"identity_profile_labels_highlighted_label\\\":{\\\"label\\\":{\\\"badge\\\":{\\\"url\\\":\\\"https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg\\\"},\\\"description\\\":\\\"OpenAI\\\",\\\"url\\\":{\\\"url\\\":\\\"https://twitter.com/OpenAI\\\"},\\\"user_label_display_type\\\":\\\"Badge\\\",\\\"user_label_type\\\":\\\"BusinessLabel\\\"}},\\\"location\\\":{\\\"location\\\":\\\"SF\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"The mission of OpenAI is to ensure that AGI benefits all of humanity\\\"},\\\"profile_image_shape\\\":\\\"Circle\\\",\\\"relationship_counts\\\":{\\\"followers\\\":6504160,\\\"following\\\":1034},\\\"rest_id\\\":\\\"1605\\\",\\\"super_follow_eligible\\\":false,\\\"tweet_counts\\\":{\\\"tweets\\\":8041},\\\"verification\\\":{\\\"is_blue_verified\\\":true}}}},\\\"counts\\\":{\\\"bookmark_count\\\":2129,\\\"favorite_count\\\":16303,\\\"quote_count\\\":168,\\\"reply_count\\\":682,\\\"retweet_count\\\":599},\\\"details\\\":{\\\"cashtag_entities\\\":[],\\\"created_at_ms\\\":1796496498000,\\\"display_text_range\\\":[0,41],\\\"full_text\\\":\\\"Very much appreciate this from Anthropic!\\\",\\\"hashtag_entities\\\":[],\\\"smarttags\\\":[]},\\\"edit_control\\\":{\\\"__t"
+          },
+          {
+            "id": "1598038818472759297",
+            "url": "https://x.com/sama/status/1598038818472759297",
+            "snowflakeDate": "2022-11-30T19:38:39.106Z",
+            "fragment": "[],\\\"quoted_tweet_results\\\":{\\\"__typename\\\":\\\"TweetResults\\\",\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjE1OTgwMzg4MTg0NzI3NTkyOTc=\\\",\\\"rest_id\\\":\\\"1598038818472759297\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTYwNQ==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Sam Altman\\\",\\\"screen_name\\\":\\\"sama\\\"},\\\"id\\\":\\\"VXNlcjoxNjA1\\\",\\\"identity_profile_labels_highlighted_label\\\":{\\\"label\\\":{\\\"badge\\\":{\\\"url\\\":\\\"https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg\\\"},\\\"description\\\":\\\"OpenAI\\\",\\\"url\\\":{\\\"url\\\":\\\"https://twitter.com/OpenAI\\\"},\\\"user_label_display_type\\\":\\\"Badge\\\",\\\"user_label_type\\\":\\\"BusinessLabel\\\"}},\\\"location\\\":{\\\"location\\\":\\\"SF\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"The mission of OpenAI is to ensure that AGI benefits all of humanity\\\"},\\\"profile_image_shape\\\":\\\"Circle\\\",\\\"relationship_counts\\\":{\\\"followers\\\":6504160,\\\"following\\\":1034},\\\"rest_id\\\":\\\"1605\\\",\\\"super_follow_eligible\\\":false,\\\"tweet_counts\\\":{\\\"tweets\\\":8041},\\\"verification\\\":{\\\"is_blue_verified\\\":true}}}},\\\"counts\\\":{\\\"favorite_count\\\":11711,\\\"quote_count\\\":450,\\\"reply_count\\\":230,\\\"retweet_count\\\":693},\\\"details\\\":{\\\"cashtag_entities\\\":[],\\\"created_at_ms\\\":1669837119000,\\\"display_text_range\\\":[0,253],\\\"full_text\\\":\\\"soon you will be able to have helpful assistants that talk to you, answer questions, and give advice. later you can have something that goes off and does tasks for you. eventually you can have something that goes off and discovers new knowledge for you.\\\",\\\"hashtag_entities\\\":[],\\\"smarttags\\\":[]},\\\"edit_control\\\":{\\\"__typename\\\":\\\"EditControlInitial\\\",\\\"edit_tweet_ids\\\":[\\\"1598038818472759297\\\"]},\\\"grok_translated_post_with_availability\\\":{\\\"__typename\\\":\\\"ApiGrokTranslateResponse\\\",\\\"is_available\\\":false},\\\"id\\\":\\\"VHdlZXQ6MTU5ODAzODgxODQ3Mjc1OTI5Nw==\\\",\\\"legacy\\\":{\\\"entities\\\":{},\\\"lang\\\":\\\"en\\\"},\\\"media_entities2\\\":[],\\\"mention_entities\\\":[],\\\"reply_to_results\\\":{\\\"__typename\\\":\\\"TweetResults\\\",\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjE1OTgwMzg4MTcxMjYwMjcyNjQ=\\\",\\\"rest_id\\\":\\\"1598038817126027264\\\"},\\\"reply_to_user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTYwNQ==\\\",\\\"rest_id\\\":\\\"1605\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"core\\\":{\\\"screen_name\\\":\\\"sama\\\"},\\\"id\\\":\\\"VXNlcjoxNjA1\\"
+          },
+          {
+            "id": "2129286759980941733",
+            "url": "https://x.com/sama/status/2129286759980941733",
+            "snowflakeDate": "2026-12-05T18:48:18.471Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rajlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Sam Altman <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rbjlkd55cpamapl56_\" aria-has"
+          },
+          {
+            "id": "2128248766792618217",
+            "url": "https://x.com/sama/status/2128248766792618217",
+            "snowflakeDate": "2026-12-02T22:03:41.610Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rbjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Sam Altman <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rcjlkd55cpamapl56_\" aria-has"
+          },
+          {
+            "id": "2127482054468386835",
+            "url": "https://x.com/sama/status/2127482054468386835",
+            "snowflakeDate": "2026-11-30T19:17:03.147Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rcjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Sam Altman <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id=\"base-ui-_R_fmdai8j8rdjlkd55cpamapl56_\" aria-has"
+          }
+        ],
+        "http": 200,
+        "bytes": 185673,
+        "title": "Sam Altman (@sama) / X"
+      },
+      {
+        "handle": "demishassabis",
+        "url": "https://x.com/demishassabis",
+        "checkedAt": "2026-12-10T20:52:43.315Z",
+        "posts": [
+          {
+            "id": "2131052223035810213",
+            "url": "https://x.com/demishassabis/status/2131052223035810213",
+            "snowflakeDate": "2026-12-10T15:43:37.664Z",
+            "fragment": "bs.twimg.com/tweet_video_thumb/HZLs0iOWkAAeHHY?format=jpg&amp;name=large\"/> Pinned <span class=\"max-w-full min-w-0 flex "
+          },
+          {
+            "id": "2130371548532167164",
+            "url": "https://x.com/demishassabis/status/2130371548532167164",
+            "snowflakeDate": "2026-12-08T18:38:52.216Z",
+            "fragment": "tive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"additional_media_info\\\":{\\\"monetizable\\\":false},\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/demishassabis/status/2130371548532167164/video/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"id_str\\\":\\\"2130371383712505857\\\",\\\"indices\\\":[281,304],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/amplify_video_thumb/2130371383712505857/img/3MtFbwV_b0crjfYN.jpg\\\",\\\"original_info\\\":{\\\"height\\\":1080,\\\"width\\\":1920},\\\"type\\\":\\\"video\\\",\\\"video_info\\\":{\\\"duration_millis\\\":71600,\\\"variants\\\":[{\\\"content_type\\\":\\\"application/x-mpegURL\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130371383712505857/pl/Tl668_QoJUfy2vwF.m3u8?tag=29\\\"},{\\\"bitrate\\\":256000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130371383712505857/vid/avc1/480x270/ibSSdWGgG4GpuYp8.mp4?tag=29\\\"},{\\\"bitrate\\\":832000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130371383712505857/vid/avc1/640x360/FKNrOuMjB33RjXOh.mp4?tag=29\\\"},{\\\"bitrate\\\":2176000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130371383712505857/vid/avc1/1280x720/WD1qXn9J7YzeD34F.mp4?tag=29\\\"},{\\\"bitrate\\\":10368000,\\\"content_type\\\":\\\"video/mp4\\\",\\\"url\\\":\\\"https://video.twimg.com/amplify_video/2130371383712505857/vid/avc1/1920x1080/Bvn7xAZ32kolq9Oi.mp4?tag=29\\\"}]}}],\\\"mention_entities\\\":[{\\\"id_str\\\":\\\"1806359170830172162\\\",\\\"indices\\\":[224,234],\\\"screen_name\\\":\\\"GeminiApp\\\"}],\\\"rest_id\\\":\\\"2130371548532167164\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"124871\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2130371548532167164\\\",\\\"sort_index\\\":\\\"2131130011954970623\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMzAzMDU2ODM4NTM5MDYwNTM=\\\",\\\"rest_id\\\":\\\"2130305683853906053\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTQ4MjU4MTU1Ng==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Demis Hassabis\\\",\\\"screen_name\\\":\\\"demishassabis\\\"},\\\"id\\\":\\"
+          },
+          {
+            "id": "2130305683853906053",
+            "url": "https://x.com/demishassabis/status/2130305683853906053",
+            "snowflakeDate": "2026-12-08T14:17:08.853Z",
+            "fragment": "demishassabis/status/2130305683853906053/photo/2\\\"}]},\\\"lang\\\":\\\"en\\\",\\\"possibly_sensitive\\\":false},\\\"media_entities2\\\":[{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/demishassabis/status/2130305683853906053/photo/1\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2130305492513656833\\\",\\\"indices\\\":[270,293],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg\\\",\\\"original_info\\\":{\\\"height\\\":3057,\\\"width\\\":4096},\\\"type\\\":\\\"photo\\\"},{\\\"__typename\\\":\\\"ApiMediaEntity\\\",\\\"allow_download_status\\\":{\\\"allow_download\\\":true},\\\"expanded_url\\\":\\\"https://x.com/demishassabis/status/2130305683853906053/photo/2\\\",\\\"ext_media_availability\\\":{\\\"status\\\":\\\"Available\\\"},\\\"ext_playlists\\\":[],\\\"features\\\":{},\\\"id_str\\\":\\\"2130305545806438400\\\",\\\"indices\\\":[270,293],\\\"media_url_https\\\":\\\"https://pbs.twimg.com/media/HZBdm2jWYAA8X-3.png\\\",\\\"original_info\\\":{\\\"height\\\":1676,\\\"width\\\":1200},\\\"type\\\":\\\"photo\\\"}],\\\"mention_entities\\\":[],\\\"rest_id\\\":\\\"2130305683853906053\\\",\\\"url_entities\\\":[],\\\"views\\\":{\\\"count\\\":\\\"167322\\\"}}}}},\\\"entry_id\\\":\\\"tweet-2130305683853906053\\\",\\\"sort_index\\\":\\\"2131130011954970622\\\"},{\\\"content\\\":{\\\"__typename\\\":\\\"TimelineTimelineItem\\\",\\\"client_event_info\\\":{\\\"component\\\":\\\"organic_tweets\\\",\\\"element\\\":\\\"tweet\\\"},\\\"content\\\":{\\\"__isTimelineTimelineItemContent\\\":\\\"TimelineTweet\\\",\\\"__typename\\\":\\\"TimelineTweet\\\",\\\"display_type\\\":\\\"Tweet\\\",\\\"tweet_results\\\":{\\\"id\\\":\\\"VHdlZXRSZXN1bHRzOjIxMjg3OTMyODY1MjE2MTQ3MTk=\\\",\\\"rest_id\\\":\\\"2128793286521614719\\\",\\\"result\\\":{\\\"__isTweetResult\\\":\\\"Tweet\\\",\\\"__typename\\\":\\\"Tweet\\\",\\\"cashtag_attachments\\\":[],\\\"core\\\":{\\\"user_results\\\":{\\\"id\\\":\\\"VXNlclJlc3VsdHM6MTQ4MjU4MTU1Ng==\\\",\\\"result\\\":{\\\"__typename\\\":\\\"User\\\",\\\"avatar\\\":{\\\"image_url\\\":\\\"https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg\\\"},\\\"core\\\":{\\\"name\\\":\\\"Demis Hassabis\\\",\\\"screen_name\\\":\\\"demishassabis\\\"},\\\"id\\\":\\\"VXNlcjoxNDgyNTgxNTU2\\\",\\\"identity_profile_labels_highlighted_label\\\":{},\\\"location\\\":{\\\"location\\\":\\\"\\\"},\\\"parody_commentary_fan_label\\\":\\\"None\\\",\\\"privacy\\\":{\\\"protected\\\":false},\\\"profile_bio\\\":{\\\"description\\\":\\\"Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...\\\"},\\\"profile_image_shape\\\":\\\"Circle\\\",\\\"relationship_counts\\\":{\\\"followers\\\":1975404,\\\"following\\\":184},\\\"rest_id\\\":\\\""
+          },
+          {
+            "id": "2128793286521614719",
+            "url": "https://x.com/demishassabis/status/2128793286521614719",
+            "snowflakeDate": "2026-12-04T10:07:25.230Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rbjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Demis Hassabis <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id"
+          },
+          {
+            "id": "2127850794989109276",
+            "url": "https://x.com/demishassabis/status/2127850794989109276",
+            "snowflakeDate": "2026-12-01T19:42:17.738Z",
+            "fragment": "ngs:&#x27;ss01&#x27;]\" dir=\"ltr\">@j_laasri Dec 2 &quot;Step one, solve intelligence. Step two, solve everything else.&quot; Quote Demis Hassabis @demishassabis <a class=\"rounded-xs disabled:cursor-not-allowed disabled:opacity-70 x-link hover:underline max-w-full text-body text-secondary inline-flex w-fit\" id=\"_R_nqdaumpj8rcjlkd55cpamapl56_\" data-base-ui-tooltip-trigger=\"\" "
+          },
+          {
+            "id": "2128762910063419759",
+            "url": "https://x.com/demishassabis/status/2128762910063419759",
+            "snowflakeDate": "2026-12-04T08:06:42.918Z",
+            "fragment": "are\" type=\"button\" tabindex=\"0\" aria-haspopup=\"menu\" aria-expanded=\"false\" id=\"base-ui-_R_1mat8rcjlkd55cpamapl56_\" data-slot=\"xds-menu-trigger\" aria-label=\"Share\" class=\"group x-engagement-button transition-colors hover:text-brand text-secondary\"> Demis Hassabis <span aria-label=\"Verified account\" class=\"flex cursor-pointer items-center\" role=\"button\" tabindex=\"0\" data-base-ui-click-trigger=\"\" id"
+          }
+        ],
+        "http": 200,
+        "bytes": 201994,
+        "title": "Demis Hassabis (@demishassabis) / X"
+      }
+    ],
+    "newOembeds": [
+      {
+        "handle": "OpenAI",
+        "id": "2131129311134650805",
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "checkedAt": "2026-12-10T20:52:56.091Z",
+        "http": 200,
+        "response": {
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "author_name": "OpenAI",
+          "author_url": "https://x.com/OpenAI",
+          "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.<br><br>Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the… <a href=\"https://t.co/xPrggYL7jx\">pic.twitter.com/xPrggYL7jx</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2131129311134650805?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n\n",
+          "width": 550,
+          "height": null,
+          "type": "rich",
+          "cache_age": "3153600000",
+          "provider_name": "X",
+          "provider_url": "https://x.com",
+          "version": "1.0"
+        }
+      },
+      {
+        "handle": "Google",
+        "id": "2131128559779614918",
+        "url": "https://x.com/Google/status/2131128559779614918",
+        "checkedAt": "2026-12-10T20:52:56.317Z",
+        "http": 200,
+        "response": {
+          "url": "https://x.com/Google/status/2131128559779614918",
+          "author_name": "Google",
+          "author_url": "https://x.com/Google",
+          "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Intelligent eyewear, made in partnership with Samsung, Gentle Monster, and Warby Parker, starts hitting shelves today. They’re designed for privacy on both sides of the lens, and have Gemini built right in for all day help. <a href=\"https://t.co/ixLs7E61we\">pic.twitter.com/ixLs7E61we</a></p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131128559779614918?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n\n",
+          "width": 550,
+          "height": null,
+          "type": "rich",
+          "cache_age": "3153600000",
+          "provider_name": "X",
+          "provider_url": "https://x.com",
+          "version": "1.0"
+        }
+      },
+      {
+        "handle": "Google",
+        "id": "2131115363450417508",
+        "url": "https://x.com/Google/status/2131115363450417508",
+        "checkedAt": "2026-12-10T20:52:56.541Z",
+        "http": 200,
+        "response": {
+          "url": "https://x.com/Google/status/2131115363450417508",
+          "author_name": "Google",
+          "author_url": "https://x.com/Google",
+          "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Less app switching, more getting things done.<br><br>We&#39;ve launched over 70 connected apps in <a href=\"https://x.com/GeminiApp?ref_src=twsrc%5Etfw\">@GeminiApp</a> to help you delegate everyday to-dos in one place — from managing calendars and meeting recaps to searching for homes and comparing medication prices. <br><br>To get started, you can…</p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131115363450417508?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n\n",
+          "width": 550,
+          "height": null,
+          "type": "rich",
+          "cache_age": "3153600000",
+          "provider_name": "X",
+          "provider_url": "https://x.com",
+          "version": "1.0"
+        }
+      }
+    ],
+    "added": [
+      {
+        "name": "Google",
+        "handle": "@Google",
+        "date": "2026-12-10",
+        "sourceDate": "2026-12-10",
+        "type": "Disponibilidad de dispositivos",
+        "eventKey": "google-intelligent-eyewear-retail-start-20261210",
+        "title": "Google anuncia el inicio de la venta de las gafas con Gemini",
+        "summary": "La cuenta oficial comunica que las gafas desarrolladas con Samsung, Gentle Monster y Warby Parker empiezan a llegar a las tiendas. Es un hito de disponibilidad; el post no confirma existencias ni acceso en España.",
+        "url": "https://x.com/Google/status/2131128559779614918",
+        "checkedAt": "2026-12-10T20:52:56.317Z",
+        "sourceUrl": "https://x.com/Google/status/2131128559779614918",
+        "dateBasis": "Fecha del post confirmada por oEmbed oficial.",
+        "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200 y perfil público. No se ha comprobado stock, países de venta ni el funcionamiento del dispositivo; no se ha analizado el vídeo."
+      }
+    ],
+    "discarded": {
+      "2131129311134650805": "Criomicroscopía y aplicaciones biológicas; fuera de la publicación ordinaria por salud.",
+      "2131115363450417508": "Post truncado y lanzamiento de aplicaciones conectadas sin hito nuevo suficientemente delimitado."
+    }
+  },
+  "images": [
+    {
+      "slug": "google-gemini-transcribe1-voz-20261210",
+      "key": "google-gemini-transcribe1-voz-20261210",
+      "src": "/assets/news-visuals/google-gemini-transcribe1-voz-20261210.webp",
+      "original": "exec-62079c05-17ae-4f7b-a6c2-b35dd0243f41.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: speech-to-text models for live calls and long recordings. A cinematic miniature recording studio cutaway, one elegant microphone with two clearly separate pathways: a vivid teal flowing waveform streaming through a translucent live strip, and an amber spool of recorded audio unwinding into aligned paper caption strips with small speaker-color marks. Navy, turquoise and warm orange, tactile realistic materials, dynamic diagonal framing, sophisticated modern magazine image. No readable text, numbers, logos, invented scores, robots, brains or glowing spheres. Conceptual illustration, not a Google interface or measured output.",
+      "alt": "Ilustración conceptual de micrófono, audio en directo y grabación convertida en turnos de texto.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.711Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    },
+    {
+      "slug": "ideogram46-dev-pesos-edicion-local-20261209",
+      "key": "ideogram46-dev-pesos-edicion-local-20261209",
+      "src": "/assets/news-visuals/ideogram46-dev-pesos-edicion-local-20261209.webp",
+      "original": "exec-6e7e4e31-92f3-4f0b-9c63-c47801d402bf.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: downloadable image-model weights allow precise editing on one's own GPU. A premium desktop creative studio in miniature, open unbranded GPU workstation beside three physical print panels of the exact same still-life of a sculptural ceramic vase and orange flower: first cream vase, second cobalt vase, third cobalt vase with a different soft studio backdrop; flower and vase shape remain recognizable. A compact sealed model package connects directly to the workstation, no cloud. Bold coral and cobalt with warm cream, photographic tactile realism. No text, numbers, logos, UI or claim these are Ideogram outputs; conceptual original illustration, not a product test.",
+      "alt": "Ilustración conceptual de edición local con una GPU y cambios sucesivos de un mismo jarrón.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.711Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    },
+    {
+      "slug": "huggingface-recall-eval-memoria-agentes-20261209",
+      "key": "huggingface-recall-eval-memoria-agentes-20261209",
+      "src": "/assets/news-visuals/huggingface-recall-eval-memoria-agentes-20261209.webp",
+      "original": "exec-9e4e9da9-f16a-401f-9af0-5c9e9cf3f896.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: evaluating whether coding-agent memory retrieves the exact evidence from past sessions. A meticulous tactile archive with many colorful horizontal session ribbons stacked in stepped drawers; a slender illuminated search path leads from a question-shaped unprinted card to one precisely highlighted message tile, with a matching provenance thread back to its source drawer. Beside it a small neutral evaluation grid with no scores. Plum, cobalt, lime and pale lavender, polished miniature photography, fresh editorial composition. No readable text, numbers, company logos, actual benchmark chart, goldfish, robot or brain. Conceptual retrieval and evidence metaphor.",
+      "alt": "Ilustración conceptual de búsqueda de un mensaje concreto en un archivo de sesiones y su procedencia.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.711Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    },
+    {
+      "slug": "google-ultra-agentes-programacion-piloto-20261209",
+      "key": "google-ultra-agentes-programacion-piloto-20261209",
+      "src": "/assets/news-visuals/google-ultra-agentes-programacion-piloto-20261209.webp",
+      "original": "exec-633652f4-10c1-4de5-b7ca-eee33217ce07.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: one eligible subscription connects a coding model to several independent development agents. A refined architectural workbench: a single turquoise access card routes through a narrow approved connector bridge into three distinct programming workstations made of sculptural translucent colored panels with abstract code-like geometric lines. A separate small finite tray of tokens beside the bridge represents an independent usage allowance. Deep violet, electric mint and cream, precise isometric photographic render, dramatic side light. No words, letters, digits, logos, real UI, infinite symbols, robots or brains. Conceptual metaphor, not proof of unlimited or free access.",
+      "alt": "Ilustración conceptual de una conexión autorizada entre una suscripción y distintos agentes de programación.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.711Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    },
+    {
+      "slug": "openai-consumo-agua-electricidad-consultas-20261209",
+      "key": "openai-consumo-agua-electricidad-consultas-20261209",
+      "src": "/assets/news-visuals/openai-consumo-agua-electricidad-consultas-20261209.webp",
+      "original": "exec-2eb280e6-3de5-4fd6-b8bb-8259dbf8f6b2.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: measuring electricity and direct versus indirect water consumption of AI inference. A beautiful realistic miniature data-center slice on a dark blue laboratory table. A clear closed cooling pipe and tiny water droplets beside the servers, a physically separated power-generation miniature with its own water circuit behind them, and a simple unmarked measuring instrument in foreground. Restrained cyan, copper and ice-blue, cinematic photographic macro depth, no graphs or implied numeric quantities. No text, numbers, logos, literal environmental claims, greenwashing foliage, robots, brains or spheres. Conceptual editorial illustration, not measured facility data.",
+      "alt": "Ilustración conceptual de servidores y circuitos separados de refrigeración y generación eléctrica.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.711Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    },
+    {
+      "slug": "anthropic-preentrenamiento-datos-riesgos-20261209",
+      "key": "anthropic-preentrenamiento-datos-riesgos-20261209",
+      "src": "/assets/news-visuals/anthropic-preentrenamiento-datos-riesgos-20261209.webp",
+      "original": "exec-1ec10a29-dc34-486e-ad8b-c0790bdf24ff.png",
+      "prompt": "Use case: stylized-concept. Asset type: landscape 16:9 editorial news image. Primary request: filtering risky pretraining data reduces but does not eliminate unwanted model behavior. Tactile paper sculpture seen three-quarter overhead: a flowing stream of varied cream and blue document sheets passes through a fine translucent amber screening frame. Several jagged red sheets collect in a side tray, but one small red fragment remains mixed in the output stack. A second refinement station behind the output suggests later training without a magical complete shield. Warm ivory, ultramarine and vermilion, crisp shadows, editorial sophistication. No readable text, actual malicious code, data plots, people, robot heads, brains, glowing spheres. Metaphor, not an experiment diagram.",
+      "alt": "Ilustración conceptual de documentos filtrados en dos etapas, con un fragmento de riesgo que permanece.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada con la herramienta integrada para este artículo. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-10T20:54:00.712Z",
+      "review": "Inspección visual individual: sujeto, composición y metáfora relacionados con el artículo; sin métricas inventadas ni material de marca. Recurso exclusivo de esta noticia."
+    }
+  ],
+  "discarded": [
+    {
+      "event": "AlphaFold Kinome, ChatGPT Health, financiación, adquisiciones y propuestas legislativas",
+      "reason": "Áreas excluidas de publicación ordinaria: salud, finanzas y asuntos jurídicos."
+    },
+    {
+      "event": "Nano Banana, NemesIIS, correo Dots, Gemini agent/minis, Cora y WAG",
+      "reason": "Acontecimientos ya publicados; no repetir con otra fecha o titular."
+    },
+    {
+      "event": "AutoSim, Marble/Skydive, Nanolize y vídeos de autores",
+      "reason": "Pendientes de artefactos, fecha original o transcripción completa; no ampliados como hechos verificados."
+    },
+    {
+      "event": "MiniMax MFlashKV",
+      "reason": "Cambio de fecha del anuncio y detalle de infraestructura; familia M4 ya cubierta. Pendiente de determinar ampliación útil sin duplicar."
+    },
+    {
+      "event": "CUGA, otros agentes persistentes y novedades de datos abiertos",
+      "reason": "Candidatos adicionales localizados; priorizados los seis acontecimientos verificados de esta edición. Sin afirmar que ya estén publicados."
+    }
+  ],
+  "primaryIndicesRead": [
+    "https://openai.com/news/",
+    "https://www.anthropic.com/news",
+    "https://deepmind.google/blog/",
+    "https://huggingface.co/blog",
+    "https://mistral.ai/news/",
+    "https://qwen.ai/blog",
+    "https://www.deepseek.com/en/",
+    "https://nvidianews.nvidia.com/",
+    "https://news.microsoft.com/source/topics/ai/",
+    "https://ai.meta.com/blog/"
+  ],
+  "limitations": [
+    "Cobertura parcial de índices, perfiles y acumulados.",
+    "Las cuatro piezas ya resumidas hoy en X se desarrollan en una única ficha cada una, sin duplicar noticias del archivo.",
+    "No se han probado los productos ni replicado evaluaciones.",
+    "Qwen no devuelve texto legible; índice de Meta no muestra novedades de diciembre.",
+    "Google Transcribe falló en el lector web de esta revisión; artículo completo leído antes hoy y copia primaria HTTP 200 disponible en la revisión de X.",
+    "No se aceptaron condiciones ni descargaron pesos de Ideogram."
+  ],
+  "sourceHttpChecks": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "http": 200,
+      "finalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "bytes": 481463,
+      "file": "source-0.html"
+    },
+    {
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "http": 200,
+      "finalUrl": "https://ideogram.ai/models/4.6-dev/",
+      "bytes": 639216,
+      "file": "source-1.html"
+    },
+    {
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "http": 200,
+      "finalUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "bytes": 208295,
+      "file": "source-2.html"
+    },
+    {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "http": 200,
+      "finalUrl": "https://huggingface.co/blog/recall-eval",
+      "bytes": 245229,
+      "file": "source-3.html"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "http": 200,
+      "finalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "bytes": 446986,
+      "file": "source-4.html"
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "http": 200,
+      "finalUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "bytes": 468216,
+      "file": "source-5.html"
+    },
+    {
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "http": 200,
+      "finalUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "bytes": 102102,
+      "file": "source-6.html"
+    }
+  ]
+}

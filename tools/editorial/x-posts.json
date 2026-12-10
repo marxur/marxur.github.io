@@ -1,5 +1,20 @@
 [
   {
+    "name": "Google",
+    "handle": "@Google",
+    "date": "2026-12-10",
+    "sourceDate": "2026-12-10",
+    "type": "Disponibilidad de dispositivos",
+    "eventKey": "google-intelligent-eyewear-retail-start-20261210",
+    "title": "Google anuncia el inicio de la venta de las gafas con Gemini",
+    "summary": "La cuenta oficial comunica que las gafas desarrolladas con Samsung, Gentle Monster y Warby Parker empiezan a llegar a las tiendas. Es un hito de disponibilidad; el post no confirma existencias ni acceso en España.",
+    "url": "https://x.com/Google/status/2131128559779614918",
+    "checkedAt": "2026-12-10T20:52:56.317Z",
+    "sourceUrl": "https://x.com/Google/status/2131128559779614918",
+    "dateBasis": "Fecha del post confirmada por oEmbed oficial.",
+    "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200 y perfil público. No se ha comprobado stock, países de venta ni el funcionamiento del dispositivo; no se ha analizado el vídeo."
+  },
+  {
     "name": "Google DeepMind",
     "handle": "@GoogleDeepMind",
     "date": "2026-12-10",
