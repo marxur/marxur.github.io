@@ -12910,6 +12910,51 @@
   ],
   "xPosts": [
     {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "date": "2026-12-11",
+      "type": "Lanzamiento de modelo",
+      "eventKey": "openai-gpt63-astra-launch-20261211",
+      "title": "OpenAI presenta GPT‑6.3 Astra con audio, vídeo y modo persistente",
+      "summary": "OpenAI inicia el despliegue en ChatGPT, Codex y la API. Anuncia comprensión directa de audio y vídeo y un modo para tareas prolongadas. También triplica los límites de uso frente a 6.2 Astra en Plus, Pro y Business. Las mejoras de rendimiento son resultados del proveedor; no hemos probado el modelo.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "access": "Autor, fecha e inicio del post confirmados por oEmbed oficial HTTP 200; mensaje truncado. Anuncio original completo leído. Las cuatro publicaciones de Sam Altman sobre el mismo lanzamiento se agrupan aquí. No se ha analizado el vídeo ni reproducido evaluaciones.",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "checkedAt": "2026-12-11T19:41:39.839Z",
+      "sourceDate": "2026-12-11",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
+      "name": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "date": "2026-12-11",
+      "type": "Investigación aplicada",
+      "eventKey": "deepmind-canos-pst-switch-grid-congestion-20261211",
+      "title": "DeepMind presenta CANOS-PST y CANOS-Switch para estudiar la congestión eléctrica",
+      "summary": "Los dos modelos proponen ajustes de transformadores y conexiones de red para desviar electricidad de líneas sobrecargadas. DeepMind comunica cálculos en milisegundos en simulaciones de redes realistas. Antes de utilizarlos en una sala de control hacen falta pruebas y evaluación especializada; no es un despliegue operativo confirmado.",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "access": "Autor, texto íntegro y fecha confirmados por oEmbed oficial HTTP 200 y perfil público. Artículo original leído, incluidas las limitaciones de simulación y despliegue. No se han replicado los resultados ni analizado el vídeo.",
+      "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "checkedAt": "2026-12-11T19:41:40.268Z",
+      "sourceDate": "2026-12-11",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "date": "2026-12-11",
+      "type": "Evaluación de riesgos del laboratorio",
+      "eventKey": "anthropic-risk-report-alignment-automated-rd-update-20261210",
+      "title": "Anthropic revisa sus evaluaciones de riesgo por desalineación e investigación automatizada",
+      "summary": "La actualización del informe, publicada el 10 de diciembre y compartida en X el 11, pasa de «bajo» a «incierto» el riesgo atribuido a automatizar investigación de IA. Mantiene «bajo» el de desalineación, aunque considera que ha aumentado. Son juicios de Anthropic, no probabilidades calculadas ni una evaluación independiente.",
+      "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+      "access": "Autor, fecha e inicio del post del 11 confirmados por oEmbed oficial HTTP 200; texto truncado. Anuncio original del 10 leído mediante HTTP 200 después de fallar el lector web. No se han auditado las evaluaciones internas.",
+      "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "checkedAt": "2026-12-11T19:41:39.611Z",
+      "sourceDate": "2026-12-11",
+      "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+    },
+    {
       "name": "Google",
       "handle": "@Google",
       "date": "2026-12-10",
@@ -14316,8 +14361,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-10T20:54:54.582023+00:00",
-    "coverage": "Siete perfiles parciales revisados de nuevo; 21 oEmbeds comprobados en la selección de hoy y tres originales nuevos contrastados ahora. No cronologías completas."
+    "checkedAt": "2026-12-11T19:43:27.070Z",
+    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
   },
   "frontPageFeatures": [
     "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
