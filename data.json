@@ -1,7 +1,234 @@
 {
-  "edition": "2026-12-10T20:54:54.582023+00:00",
-  "reviewedAt": "2026-12-10T20:54:54.582023+00:00",
+  "edition": "2026-12-11T20:59:33.658Z",
+  "reviewedAt": "2026-12-11T20:59:33.658Z",
   "articles": [
+    {
+      "slug": "sensenova-realita-video-interactivo-pesos-20261210",
+      "date": "2026-12-10",
+      "company": "SenseNova",
+      "source": "SenseNova",
+      "category": "Modelos",
+      "topic": "Vídeo interactivo",
+      "title": "SenseNova Realita publica código y pesos para generar vídeo interactivo de un personaje",
+      "summary": "La ficha permite variar instrucciones entre segmentos y combinar texto, voz e imagen de referencia.",
+      "sourceUrl": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "sourceTitle": "SenseNova-Realita-V1.0",
+      "body": [
+        "Realita V1.0 anima un personaje a partir de una imagen y permite cambiar instrucciones entre segmentos. Ofrece generación de voz y vídeo desde texto, animación desde audio grabado y un modo con voz de referencia.",
+        "La publicación del 10 de diciembre incluye código de inferencia y pesos FP8 y GGUF. Se apoya en MiniMax H3; el modelo base por sí solo no sustituye al sistema. La configuración nativa requiere Linux y cuatro GPU Hopper."
+      ],
+      "takeaway": "El acceso a componentes descargables permite estudiar el sistema, con requisitos de hardware elevados.",
+      "caveat": "El código usa Apache 2.0; los pesos y componentes base tienen condiciones MiniMax H3 Community. No hemos ejecutado el modelo ni verificado sus cifras de continuidad o rendimiento.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-10.",
+      "sources": [
+        {
+          "name": "SenseNova",
+          "title": "SenseNova-Realita-V1.0",
+          "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
+        },
+        {
+          "name": "OpenSenseNova",
+          "title": "Código y requisitos de ejecución",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        }
+      ],
+      "dedup_key": "sensenova-realita-video-interactivo-pesos-20261210",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "anthropic-informe-riesgos-actualizacion-20261210",
+      "date": "2026-12-10",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Investigación",
+      "topic": "Evaluación de riesgos",
+      "title": "Anthropic pasa a «incierto» su diagnóstico de riesgo por I+D de IA automatizada",
+      "summary": "La actualización del informe de agosto distingue ese cambio de la evaluación de alineamiento, que continúa en nivel bajo.",
+      "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+      "sourceTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "body": [
+        "La empresa ya no considera suficientemente justificado mantener como bajo el riesgo catastrófico asociado a automatizar investigación de IA. La categoría incierto expresa falta de confianza para descartarlo; no equivale a una probabilidad ni a un nivel alto.",
+        "El riesgo de alineamiento permanece bajo, aunque su valoración aumenta. Anthropic atribuye el cambio a capacidades e incertidumbre, sin describir un nuevo incidente interno, y retrasa hasta enero el preentrenamiento de su siguiente modelo de frontera mientras refuerza medidas."
+      ],
+      "takeaway": "Son dos evaluaciones distintas y una revisión del informe de agosto, no el estudio de preentrenamiento publicado anteriormente.",
+      "caveat": "Se trata del juicio de la propia empresa, con componentes subjetivos y límites de evidencia. No es una auditoría independiente.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-10.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "dedup_key": "anthropic-informe-riesgos-actualizacion-20261210",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "cloudflare-infire-motor-inferencia-rust-20261211",
+      "date": "2026-12-11",
+      "company": "Cloudflare",
+      "source": "Cloudflare",
+      "category": "Investigación",
+      "topic": "Infraestructura de inferencia",
+      "title": "Cloudflare publica Infire en Rust como referencia de investigación para inferencia en GPU",
+      "summary": "El proyecto separa el procesamiento del prompt y la generación de tokens; no se presenta como un producto listo para producción.",
+      "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "sourceTitle": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "body": [
+        "Infire explora cómo aprovechar las GPU distinguiendo prefill, que procesa la entrada, y decode, que genera los tokens. La transferencia de caché conecta ambas fases cuando se ejecutan por separado.",
+        "Cloudflare libera el código con Apache 2.0 y comparte aprendizajes de implementación y mantenimiento. Aclara que es una referencia de investigación y que actualmente no planea utilizarla para desplegar nuevos modelos."
+      ],
+      "takeaway": "El valor está en estudiar decisiones de arquitectura y sus costes de mantenimiento, además del rendimiento.",
+      "caveat": "Las comparaciones publicadas dependen del modelo, hardware y configuración utilizados. No hemos ejecutado Infire ni reproducido sus benchmarks; su publicación no acredita compatibilidad general con modelos nuevos.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+        }
+      ],
+      "dedup_key": "cloudflare-infire-motor-inferencia-rust-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "proton-lumo-code-api-programacion-20261210",
+      "date": "2026-12-10",
+      "company": "Proton",
+      "source": "Proton",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "title": "Proton abre Lumo Code y una API compatible con OpenAI para trabajar con distintos modelos",
+      "summary": "El asistente permite revisar cambios del proyecto y elegir ejecución local o proveedores remotos.",
+      "sourceUrl": "https://proton.me/blog/lumo-code-api",
+      "sourceTitle": "Build more, keep it yours with Lumo Code and API",
+      "body": [
+        "Lumo Code puede leer y editar archivos, ejecutar comandos y pruebas, y mostrar las diferencias para su revisión. Proton lo publica como código abierto para Windows, macOS y Linux, con modos de planificación y aprobación.",
+        "Admite Lumo 2.0 Max, proveedores externos y modelos locales mediante Ollama o LM Studio. La API compatible con chat completions añade respuestas en streaming, visión y llamadas a herramientas. Las rutas externas quedan sujetas a las políticas del proveedor elegido."
+      ],
+      "takeaway": "La elección del modelo y la revisión de cambios pasan a formar parte del mismo flujo de programación.",
+      "caveat": "Las afirmaciones de privacidad de Proton corresponden a su propio servicio. No hemos auditado su infraestructura ni probado el agente; usar un proveedor externo cambia las condiciones.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-10.",
+      "sources": [
+        {
+          "name": "Proton",
+          "title": "Build more, keep it yours with Lumo Code and API",
+          "url": "https://proton.me/blog/lumo-code-api"
+        }
+      ],
+      "dedup_key": "proton-lumo-code-api-programacion-20261210",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "deepmind-canos-red-electrica-congestion-20261211",
+      "date": "2026-12-11",
+      "company": "Google DeepMind",
+      "source": "Google DeepMind",
+      "category": "Investigación",
+      "topic": "Redes eléctricas",
+      "title": "CANOS investiga cómo aliviar la congestión eléctrica ajustando transformadores e interruptores",
+      "summary": "DeepMind presenta dos sistemas de control evaluados en redes sintéticas inspiradas en infraestructura estadounidense.",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceTitle": "CANOS-PST and CANOS-Switch: Easing power grid congestion",
+      "body": [
+        "CANOS-PST propone ajustes de transformadores desfasadores; CANOS-Switch explora cambios en la topología mediante interruptores. Ambos combinan redes neuronales de grafos con cálculos de flujo eléctrico para buscar rutas que eviten sobrecargar líneas.",
+        "Los resultados proceden de simulaciones con conjuntos de datos sintéticos. Los dos tipos de control se estudian por separado. Su rapidez anunciada no demuestra que estén preparados para gestionar una red real."
+      ],
+      "takeaway": "La investigación estudia aprovechar mejor la infraestructura existente mediante decisiones de operación.",
+      "caveat": "Antes de un uso operativo hacen falta validación rigurosa, revisión experta y contraste con condiciones reales. No hemos reproducido los experimentos.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "CANOS-PST and CANOS-Switch: Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "dedup_key": "deepmind-canos-red-electrica-congestion-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "date": "2026-12-11",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Modelos",
+      "topic": "Audio, vídeo y agentes",
+      "title": "GPT-6.3 Astra incorpora audio y vídeo nativos y un modo persistente para tareas largas",
+      "summary": "OpenAI anuncia el despliegue en ChatGPT, Codex y la API, con límites ampliados en varios planes.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sourceTitle": "Introducing GPT-6.3 Astra",
+      "body": [
+        "El modelo combina comprensión nativa de audio y vídeo con programación y trabajo sobre proyectos. El modo persistente de Codex y Responses API busca mantener tareas prolongadas; su duración anunciada no garantiza que cualquier encargo termine correctamente.",
+        "El despliegue incluye Plus, Pro, Business, Edu y Enterprise, además de gpt-6.3-astra en la API. El aumento de límites a tres veces los de Astra 6.2 se aplica a Plus, Pro y Business."
+      ],
+      "takeaway": "La novedad reúne varias modalidades y continuidad de trabajo; conviene revisar permisos y resultados durante los encargos largos.",
+      "caveat": "OpenAI también describe evaluaciones con más continuaciones pese a advertencias o fuera del alcance solicitado. No hemos probado el modelo ni replicado sus comparaciones.",
+      "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-11.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ],
+      "dedup_key": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "detectedAt": "2026-12-11",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
     {
       "slug": "anthropic-preentrenamiento-datos-riesgos-20261209",
       "date": "2026-12-09",
@@ -14003,6 +14230,12 @@
     }
   ],
   "selectedSlugs": [
+    "openai-gpt63-astra-audio-video-persistente-20261211",
+    "deepmind-canos-red-electrica-congestion-20261211",
+    "proton-lumo-code-api-programacion-20261210",
+    "cloudflare-infire-motor-inferencia-rust-20261211",
+    "anthropic-informe-riesgos-actualizacion-20261210",
+    "sensenova-realita-video-interactivo-pesos-20261210",
     "google-gemini-transcribe1-voz-20261210",
     "ideogram46-dev-pesos-edicion-local-20261209",
     "huggingface-recall-eval-memoria-agentes-20261209",

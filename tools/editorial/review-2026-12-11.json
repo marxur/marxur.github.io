@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-11",
+  "startedAt": "2026-12-11T20:49:58.459Z",
+  "reviewedAt": "2026-12-11T20:59:33.658Z",
+  "timezone": "Europe/Madrid",
+  "baseCommit": "1bbacadec545bbf68cde7ca081b9be57546280d6",
+  "newArticles": [
+    {
+      "slug": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "title": "GPT-6.3 Astra incorpora audio y vídeo nativos y un modo persistente para tareas largas",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "slug": "deepmind-canos-red-electrica-congestion-20261211",
+      "title": "CANOS investiga cómo aliviar la congestión eléctrica ajustando transformadores e interruptores",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "CANOS-PST and CANOS-Switch: Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ]
+    },
+    {
+      "slug": "proton-lumo-code-api-programacion-20261210",
+      "title": "Proton abre Lumo Code y una API compatible con OpenAI para trabajar con distintos modelos",
+      "originalDate": "2026-12-10",
+      "sources": [
+        {
+          "name": "Proton",
+          "title": "Build more, keep it yours with Lumo Code and API",
+          "url": "https://proton.me/blog/lumo-code-api"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-infire-motor-inferencia-rust-20261211",
+      "title": "Cloudflare publica Infire en Rust como referencia de investigación para inferencia en GPU",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-informe-riesgos-actualizacion-20261210",
+      "title": "Anthropic pasa a «incierto» su diagnóstico de riesgo por I+D de IA automatizada",
+      "originalDate": "2026-12-10",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "slug": "sensenova-realita-video-interactivo-pesos-20261210",
+      "title": "SenseNova Realita publica código y pesos para generar vídeo interactivo de un personaje",
+      "originalDate": "2026-12-10",
+      "sources": [
+        {
+          "name": "SenseNova",
+          "title": "SenseNova-Realita-V1.0",
+          "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
+        },
+        {
+          "name": "OpenSenseNova",
+          "title": "Código y requisitos de ejecución",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        }
+      ]
+    }
+  ],
+  "deduplication": {
+    "comparedPublishedArticles": 324,
+    "method": "Comparación del archivo completo por acontecimiento, título, slug y fuente; sin coincidencias con las seis fichas seleccionadas. Tres anuncios ya tenían resumen en X y se desarrollan sin añadir otro post."
+  },
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "records": [
+      {
+        "file": "Reporte_IA_2026-12-11_12-07.md",
+        "path": "/Noticias IA/Reportes/Reporte_IA_2026-12-11_12-07.md",
+        "modified": "2026-12-11T11:07:19Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "priorRead": "2026-12-11 X review",
+        "characters": 34894
+      },
+      {
+        "file": "Reporte_IA_2026-12-11_07-03.md",
+        "path": "/Noticias IA/Reportes/Reporte_IA_2026-12-11_07-03.md",
+        "modified": "2026-12-11T06:03:38Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "priorRead": "2026-12-11 X review",
+        "characters": 29415
+      },
+      {
+        "file": "Reporte_IA_2026-12-11_17-10.md",
+        "path": "/Noticias IA/Reportes/Reporte_IA_2026-12-11_17-10.md",
+        "modified": "2026-12-11T16:10:41Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "priorRead": "2026-12-11 X review",
+        "characters": 39361
+      },
+      {
+        "file": "Reporte_IA_2026-12-11_02-05.md",
+        "path": "/Noticias IA/Reportes/Reporte_IA_2026-12-11_02-05.md",
+        "modified": "2026-12-11T01:06:12Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "priorRead": "2026-12-11 X review",
+        "characters": 35055
+      },
+      {
+        "file": "Acumulado_IA_2026-12-10_22-03.md",
+        "path": "/Noticias IA/Reportes/Acumulado_IA_2026-12-10_22-03.md",
+        "modified": "2026-12-10T21:04:01Z",
+        "mode": "fresh_full_text",
+        "characters": 346917
+      },
+      {
+        "file": "Acumulado_IA_2026-12-08_22-17.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-08_22-17.md",
+        "modified": "2026-12-08T21:18:28Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 427396
+      },
+      {
+        "file": "Acumulado_IA_2026-12-09_22-09.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-09_22-09.md",
+        "modified": "2026-12-09T21:09:50Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 310307
+      },
+      {
+        "file": "Acumulado_IA_2026-12-07_22-11.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-07_22-11.md",
+        "modified": "2026-12-07T21:12:13Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 158514
+      },
+      {
+        "file": "Acumulado_IA_2026-12-06_22-08.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-06_22-08.md",
+        "modified": "2026-12-06T21:09:32Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 257751
+      },
+      {
+        "file": "Acumulado_IA_2026-12-05_22-04.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-05_22-04.md",
+        "modified": "2026-12-05T21:04:43Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 239774
+      },
+      {
+        "file": "Acumulado_IA_2026-12-04_22-09.md",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-04_22-09.md",
+        "modified": "2026-12-04T21:09:32Z",
+        "mode": "full_text_reused_after_fresh_metadata_check",
+        "characters": 232709
+      }
+    ],
+    "todayReports": 4,
+    "weeklyAccumulated": 7,
+    "incorporatedFromRadars": [
+      "proton-lumo-code-api-programacion-20261210",
+      "cloudflare-infire-motor-inferencia-rust-20261211",
+      "anthropic-informe-riesgos-actualizacion-20261210",
+      "sensenova-realita-video-interactivo-pesos-20261210"
+    ],
+    "coverage": "Lectura de informes de hoy, revisión selectiva de candidatos y omisiones de acumulados del 4 al 10; seis textos antiguos reutilizados con metadatos coincidentes. Pendientes históricos no agotados."
+  },
+  "discarded": [
+    {
+      "event": "Google TV Best of 2026",
+      "reason": "El nuevo post de Google no anuncia una novedad de IA."
+    },
+    {
+      "event": "Gemini Transcribe, Ideogram 4.6 Dev, Google AI Ultra, estudio de energía y estudio de preentrenamiento de Anthropic",
+      "reason": "Acontecimientos ya publicados en el archivo."
+    },
+    {
+      "event": "Candidatos de finanzas, asuntos jurídicos y salud",
+      "reason": "Fuera de la autorización editorial ordinaria."
+    },
+    {
+      "event": "Otros pendientes antiguos: AutoSim, Marble, Skydive y Nanolize",
+      "reason": "No incorporados sin aclarar fecha, disponibilidad o artefactos primarios; cobertura histórica parcial."
+    }
+  ],
+  "x": {
+    "profiles": 7,
+    "profileHttp": 200,
+    "coverage": "Perfiles públicos y publicaciones localizadas, no cronologías completas. Se conservaron las 72 entradas y sus fechas.",
+    "earlierTodayRun": "tools/maintenance/runs/x-2026-12-11-1940.json",
+    "earlierTodayAdditions": [
+      "GPT-6.3 Astra",
+      "CANOS",
+      "Actualización de riesgos de Anthropic"
+    ],
+    "newSinceEarlierRun": [],
+    "checkedAdditionalUrl": "https://x.com/Google/status/2131491088204787838",
+    "oEmbed": "Verificado oficialmente: colecciones de películas, series y música en Google TV; descartado por no ser novedad IA."
+  },
+  "images": [
+    {
+      "slug": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "key": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "src": "/assets/news-visuals/openai-gpt63-astra-audio-video-persistente-20261211.webp",
+      "original": "exec-4fef19fe-62ab-4ba8-bc97-2c1e21ad397a.png",
+      "alt": "Maqueta creativa que conecta código, audio, vídeo y un mundo interactivo.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: mesa creativa con paneles de código, onda de audio, película y maqueta de mundo interactivo. Relación específica con modalidades y programación; no representa resultados de Astra.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "astra"
+    },
+    {
+      "slug": "deepmind-canos-red-electrica-congestion-20261211",
+      "key": "deepmind-canos-red-electrica-congestion-20261211",
+      "src": "/assets/news-visuals/deepmind-canos-red-electrica-congestion-20261211.webp",
+      "original": "exec-9b4783ec-6ff2-4fec-ae10-b88374c33426.png",
+      "alt": "Maqueta de red eléctrica con transformadores e interruptor que habilita una ruta alternativa.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: maqueta de subestación con transformadores, interruptor y dos recorridos eléctricos. No es fotografía de infraestructura ni prueba de un despliegue.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "grid"
+    },
+    {
+      "slug": "proton-lumo-code-api-programacion-20261210",
+      "key": "proton-lumo-code-api-programacion-20261210",
+      "src": "/assets/news-visuals/proton-lumo-code-api-programacion-20261210.webp",
+      "original": "exec-865758ee-9a42-45ee-a468-441e0b28fa27.png",
+      "alt": "Mesa de programación con revisión de archivos y rutas hacia modelos locales y remotos.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: hojas de cambios, cajón de proyecto y rutas distintas hacia equipo local y servidores. Incluye una pequeña figura mecánica; el contexto principal son archivos y elección de ruta, sin garantías de privacidad.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "proton"
+    },
+    {
+      "slug": "cloudflare-infire-motor-inferencia-rust-20261211",
+      "key": "cloudflare-infire-motor-inferencia-rust-20261211",
+      "src": "/assets/news-visuals/cloudflare-infire-motor-inferencia-rust-20261211.webp",
+      "original": "exec-b561fb32-f544-4356-bed9-55de5bd52166.png",
+      "alt": "Dos fases de inferencia en GPU conectadas por una transferencia de caché, representadas como maqueta.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: dos cadenas de procesamiento con GPU y puente de caché. Metáfora específica de prefill/decode, sin gráfico de rendimiento ni instalación real.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "infire"
+    },
+    {
+      "slug": "anthropic-informe-riesgos-actualizacion-20261210",
+      "key": "anthropic-informe-riesgos-actualizacion-20261210",
+      "src": "/assets/news-visuals/anthropic-informe-riesgos-actualizacion-20261210.webp",
+      "original": "exec-f8305821-9d61-47be-8bec-1d6f82369db0.png",
+      "alt": "Dos hojas de evaluación cualitativa revisadas con una lupa, ilustración conceptual.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: dos hojas de evaluación y lupa, con trazados distintos e incertidumbre visual. Sin probabilidades, alarmismo ni gráfico real de niveles.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "risk"
+    },
+    {
+      "slug": "sensenova-realita-video-interactivo-pesos-20261210",
+      "key": "sensenova-realita-video-interactivo-pesos-20261210",
+      "src": "/assets/news-visuals/sensenova-realita-video-interactivo-pesos-20261210.webp",
+      "original": "exec-dea1071f-3377-45e9-ad84-7a050cfc0056.png",
+      "alt": "Personaje ficticio animado en tres paneles de película conectados con una onda de voz.",
+      "width": 1440,
+      "height": 810,
+      "position": "50% 50%",
+      "kind": "illustration",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA. No es captura, resultado del modelo ni gráfico de datos medidos.",
+      "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+      "reviewedAt": "2026-12-11T20:59:33.658Z",
+      "review": "Revisada: personaje ficticio coherente en referencia y tres paneles con gestos y boca cambiantes, onda de voz e instrucciones. No es salida del modelo ni persona real.",
+      "promptFile": "tools/maintenance/drafts/2026-12-11/prompts.json",
+      "promptKey": "realita"
+    }
+  ],
+  "limitations": [
+    "Cobertura parcial de índices, perfiles y acumulados; no se afirma haber resuelto todos los pendientes históricos.",
+    "GPT-6.3 Astra, CANOS y la actualización de riesgos ya se resumieron hoy en el panel de X; ahora reciben una única ficha completa, sin duplicar acontecimientos del archivo.",
+    "No se han ejecutado los productos ni replicado evaluaciones; las imágenes son ilustraciones conceptuales revisadas."
+  ],
+  "sourceHttpChecks": [
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "http": 200,
+      "finalUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "bytes": 607886,
+      "file": "source-0.html"
+    },
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "http": 200,
+      "finalUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "bytes": 137840,
+      "file": "source-1.html"
+    },
+    {
+      "url": "https://proton.me/blog/lumo-code-api",
+      "http": 200,
+      "finalUrl": "https://proton.me/blog/lumo-code-api",
+      "bytes": 319231,
+      "file": "source-2.html"
+    },
+    {
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "http": 200,
+      "finalUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "bytes": 319320,
+      "file": "source-3.html"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "http": 200,
+      "finalUrl": "https://www.anthropic.com/news/risk-report-updates",
+      "bytes": 154784,
+      "file": "source-4.html"
+    },
+    {
+      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "http": 200,
+      "finalUrl": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "bytes": 160504,
+      "file": "source-5.html"
+    },
+    {
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "http": 200,
+      "finalUrl": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "bytes": 367343,
+      "file": "source-6.html"
+    }
+  ]
+}

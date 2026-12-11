@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-10T20:54:54.582023+00:00",
+  "generated": "2026-12-11T20:59:33.658Z",
   "items": [
+    {
+      "title": "SenseNova Realita publica código y pesos para generar vídeo interactivo de un personaje",
+      "summary": "La ficha permite variar instrucciones entre segmentos y combinar texto, voz e imagen de referencia.",
+      "url": "/noticias/sensenova-realita-video-interactivo-pesos-20261210.html",
+      "category": "Modelos",
+      "topic": "Vídeo interactivo",
+      "date": "2026-12-10",
+      "type": "noticia",
+      "source": "SenseNova",
+      "slug": "sensenova-realita-video-interactivo-pesos-20261210"
+    },
+    {
+      "title": "Anthropic pasa a «incierto» su diagnóstico de riesgo por I+D de IA automatizada",
+      "summary": "La actualización del informe de agosto distingue ese cambio de la evaluación de alineamiento, que continúa en nivel bajo.",
+      "url": "/noticias/anthropic-informe-riesgos-actualizacion-20261210.html",
+      "category": "Investigación",
+      "topic": "Evaluación de riesgos",
+      "date": "2026-12-10",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-informe-riesgos-actualizacion-20261210"
+    },
+    {
+      "title": "Cloudflare publica Infire en Rust como referencia de investigación para inferencia en GPU",
+      "summary": "El proyecto separa el procesamiento del prompt y la generación de tokens; no se presenta como un producto listo para producción.",
+      "url": "/noticias/cloudflare-infire-motor-inferencia-rust-20261211.html",
+      "category": "Investigación",
+      "topic": "Infraestructura de inferencia",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Cloudflare",
+      "slug": "cloudflare-infire-motor-inferencia-rust-20261211"
+    },
+    {
+      "title": "Proton abre Lumo Code y una API compatible con OpenAI para trabajar con distintos modelos",
+      "summary": "El asistente permite revisar cambios del proyecto y elegir ejecución local o proveedores remotos.",
+      "url": "/noticias/proton-lumo-code-api-programacion-20261210.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-10",
+      "type": "noticia",
+      "source": "Proton",
+      "slug": "proton-lumo-code-api-programacion-20261210"
+    },
+    {
+      "title": "CANOS investiga cómo aliviar la congestión eléctrica ajustando transformadores e interruptores",
+      "summary": "DeepMind presenta dos sistemas de control evaluados en redes sintéticas inspiradas en infraestructura estadounidense.",
+      "url": "/noticias/deepmind-canos-red-electrica-congestion-20261211.html",
+      "category": "Investigación",
+      "topic": "Redes eléctricas",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Google DeepMind",
+      "slug": "deepmind-canos-red-electrica-congestion-20261211"
+    },
+    {
+      "title": "GPT-6.3 Astra incorpora audio y vídeo nativos y un modo persistente para tareas largas",
+      "summary": "OpenAI anuncia el despliegue en ChatGPT, Codex y la API, con límites ampliados en varios planes.",
+      "url": "/noticias/openai-gpt63-astra-audio-video-persistente-20261211.html",
+      "category": "Modelos",
+      "topic": "Audio, vídeo y agentes",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-gpt63-astra-audio-video-persistente-20261211"
+    },
     {
       "title": "Anthropic estudia cómo los datos de preentrenamiento pueden transmitir comportamientos problemáticos",
       "summary": "Filtrar determinados materiales reduce conductas no deseadas en sus experimentos, pero no las elimina.",
