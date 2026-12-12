@@ -18,3 +18,7 @@ Codex se ocupa de la edición completa desde el 10 de noviembre de 2026. La tare
 Guarda un informe de cada ejecución en `tools/maintenance/runs/AAAA-MM-DD.json`: inicio/fin reales, noticias nuevas/corregidas, revisión de X, recursos aprobados/pendientes, pruebas, commit y despliegue. Un recordatorio entregado no prueba que la edición haya finalizado. Avisa de fallos concretos de acceso, imágenes, autenticación o despliegue.
 
 Codex debe estar abierto y el ordenador encendido para sus tareas locales. Cerrar el host detiene la programación hasta que vuelva a abrirse. No prometas funcionamiento continuo en la nube con esta instalación local.
+
+## YouTube: revisión diaria
+
+Ejecuta `node tools/maintenance/refresh-youtube.mjs` desde la revisión remota más reciente y revisa los candidatos según `tools/maintenance/YOUTUBE.md`. Usa feeds oficiales y oEmbed, sin claves ni servicios de pago. Publica vídeos relevantes de los canales configurados con autor y fecha; distingue opiniones y demostraciones de información verificada. Si faltan recursos, conserva la selección válida y registra cobertura parcial. Comprueba reproducción dentro del módulo y conserva las noticias, X y las URLs.

@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-12T18:43:56.529Z",
+  "method": "Official YouTube Atom feeds and oEmbed. Metadata and embedding only; not a fact-check or full viewing of the videos.",
+  "sources": [
+    {
+      "channel": "Noticias IA",
+      "channelId": "UCbIoLj-8ZAXFaAg9hXouc0w",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbIoLj-8ZAXFaAg9hXouc0w",
+      "status": "ok",
+      "selected": []
+    },
+    {
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl5-lvQyfILb-l2abPk4Ntg",
+      "status": "ok",
+      "selected": [
+        "3pDab_OCGeg"
+      ]
+    },
+    {
+      "channel": "Dot CSV",
+      "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy5znSnfMsDwaLlROnZ7Qbg",
+      "status": "ok",
+      "selected": [
+        "Kp_RD-ceai8"
+      ]
+    },
+    {
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+      "status": "ok",
+      "selected": [
+        "jgPRijtENYI"
+      ]
+    },
+    {
+      "channel": "Google DeepMind",
+      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "status": "ok",
+      "selected": [
+        "660frlJUsBM"
+      ]
+    },
+    {
+      "channel": "Anthropic",
+      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
+      "status": "ok",
+      "selected": [
+        "eog15BLdmh4"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "AUnkTgYJa7M",
+      "title": "Tencent libera los pesos de Hy4: qué cambia al poder descargarlo",
+      "reason": "Fuera del tema o promoción; no seleccionado."
+    }
+  ]
+}

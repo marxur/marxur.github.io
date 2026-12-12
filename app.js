@@ -76,9 +76,9 @@
     new ResizeObserver(updateCarousel).observe(channelGrid);updateCarousel();
     fetch('/videos.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(json=>{
       const videos=json.videos.filter(v=>/^[\w-]{11}$/.test(v.id));
-      if(videos.length)channelGrid.innerHTML=videos.map((v,i)=>`<article class="channel-video"><button class="video-play" data-youtube-id="${v.id}" aria-label="Reproducir ${escape(v.title)}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play-badge">▶</span><span class="video-platform">YOUTUBE SHORTS</span></button><div><h3>${escape(v.title)}</h3><a href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener noreferrer">Abrir en YouTube ↗</a></div></article>`).join('');
-      updateCarousel();$('#channel-status').textContent=json.checkedAt?'Vídeos de @NoticiasIAes · Canal consultado el '+new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}).format(new Date(json.checkedAt))+(json.feedAvailable?'':'. Mostramos la última selección disponible.'):'Vídeos publicados en @NoticiasIAes.';
-    }).catch(()=>{$('#channel-status').textContent='Mostramos los vídeos guardados. Puedes ver todas las novedades en el canal de YouTube.';});
+      if(videos.length)channelGrid.innerHTML=videos.map(v=>`<article class="channel-video"><button class="video-play" data-inline-video data-youtube-id="${v.id}" aria-label="Reproducir ${escape(v.title)}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="play-badge">▶</span><span class="video-platform">${escape(v.kind||'YOUTUBE')}${v.language==='en'?' · EN INGLÉS':''}</span></button><div><p class="video-author">${escape(v.channel||'Noticias IA')} · <time datetime="${escape(v.publishedAt)}">${date(v.publishedAt.slice(0,10))}</time></p><h3>${escape(v.title)}</h3><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a></div></article>`).join('');
+      updateCarousel();$('#channel-status').textContent=json.checkedAt?'Selección consultada el '+new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}).format(new Date(json.checkedAt))+(json.partialCoverage?' · Algunas fuentes no estuvieron disponibles.':'')+' · Títulos originales y opiniones de sus autores.':'Vídeos de fuentes oficiales y divulgadores de IA.';
+    }).catch(()=>{$('#channel-status').textContent='Mostramos la última selección guardada, con sus fechas originales.';});
 
   }
   document.addEventListener('click',event=>{
@@ -90,6 +90,7 @@
       const player=document.createElement('iframe');
       const start=Number.parseInt(button.dataset.videoStart,10)||0;
       player.title=button.getAttribute('aria-label');
+      if(button.closest('.channel-video'))player.className='channel-inline-player';
       player.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${start}`;
       player.allow='autoplay; encrypted-media; picture-in-picture';
       player.allowFullscreen=true;
