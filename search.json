@@ -1,6 +1,61 @@
 {
-  "generated": "2026-12-11T20:59:33.658Z",
+  "generated": "2026-12-12T20:46:32.064Z",
   "items": [
+    {
+      "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+      "summary": "Streaming Transcription 1 reconoce veinte idiomas, incluido español, y permite conservar o quitar muletillas.",
+      "url": "/noticias/trelis-transcripcion-directo-pesos-20261211.html",
+      "category": "Modelos",
+      "topic": "Transcripción en directo",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Trelis",
+      "slug": "trelis-transcripcion-directo-pesos-20261211"
+    },
+    {
+      "title": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+      "summary": "La entrega integra tres modalidades e incluye una variante cuantizada para reducir memoria.",
+      "url": "/noticias/kakao-kanana2-omnimodal-local-20261211.html",
+      "category": "Modelos",
+      "topic": "IA en el dispositivo",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Kakao",
+      "slug": "kakao-kanana2-omnimodal-local-20261211"
+    },
+    {
+      "title": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+      "summary": "Cloudflare mantiene la API anterior y amplía hasta 32 las imágenes admitidas por solicitud.",
+      "url": "/noticias/cloudflare-clef2-decisiones-imagenes-20261211.html",
+      "category": "Modelos",
+      "topic": "Clasificación multimodal",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Cloudflare",
+      "slug": "cloudflare-clef2-decisiones-imagenes-20261211"
+    },
+    {
+      "title": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+      "summary": "Thinking Machines publica pesos con Apache 2.0 para estudiar el comportamiento y el posentrenamiento.",
+      "url": "/noticias/thinkingmachines-inkling2-mini-base-20261211.html",
+      "category": "Modelos",
+      "topic": "Pesos abiertos",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Thinking Machines Lab",
+      "slug": "thinkingmachines-inkling2-mini-base-20261211"
+    },
+    {
+      "title": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+      "summary": "Los mensajes y tareas programadas de Dispatch dejan de funcionar; el historial no se traslada automáticamente.",
+      "url": "/noticias/anthropic-dispatch-retirada-exportacion-20261211.html",
+      "category": "Herramientas",
+      "topic": "Agentes de escritorio",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "anthropic-dispatch-retirada-exportacion-20261211"
+    },
     {
       "title": "SenseNova Realita publica código y pesos para generar vídeo interactivo de un personaje",
       "summary": "La ficha permite variar instrucciones entre segmentos y combinar texto, voz e imagen de referencia.",

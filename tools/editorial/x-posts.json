@@ -1,5 +1,20 @@
 [
   {
+    "name": "Anthropic",
+    "handle": "@AnthropicAI",
+    "date": "2026-12-11",
+    "sourceDate": "2026-12-11",
+    "type": "Divulgación del laboratorio",
+    "eventKey": "anthropic-inside-anthropic-podcast-20261211",
+    "title": "Anthropic presenta su podcast para explicar la investigación y los debates del laboratorio",
+    "summary": "Inside Anthropic reunirá a quienes investigan y construyen sus modelos para explicar descubrimientos y debates internos. Es un canal editorial de la propia empresa; no una evaluación independiente de sus productos.",
+    "sourceUrl": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+    "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+    "checkedAt": "2026-12-12T20:46:32.064Z",
+    "dateBasis": "Autor, texto y fecha del 11 confirmados mediante oEmbed oficial de X, HTTP 200.",
+    "access": "Texto íntegro, autor y fecha confirmados por oEmbed oficial. Descripción del vídeo original indexada. No se ha escuchado el podcast ni verificado sus afirmaciones."
+  },
+  {
     "name": "OpenAI",
     "handle": "@OpenAI",
     "date": "2026-12-11",

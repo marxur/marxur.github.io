@@ -1,0 +1,516 @@
+{
+  "checkedAt": "2026-12-12T20:49:40.704Z",
+  "coverage": "Perfiles parciales, no cronologías completas; oEmbed y fuentes originales.",
+  "accounts": [
+    {
+      "handle": "AnthropicAI",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:12.927Z",
+      "ids": [
+        "2131398848014888976",
+        "2130380794904317956",
+        "2131186019987063040",
+        "2131077830750732795",
+        "2130790798488994004"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "OpenAI",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:12.878Z",
+      "ids": [
+        "2131466959531442389",
+        "2131129311134650805",
+        "2131102053875544569",
+        "2130769873542205743",
+        "2130698932653363576"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:13.417Z",
+      "ids": [
+        "2131026645905551768",
+        "2131403865073274908",
+        "2131074195765227562",
+        "2130701692882534741",
+        "2130347348953845824"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:13.735Z",
+      "ids": [
+        "2130675685920592023",
+        "2131511318175736155",
+        "2131491088204787838",
+        "2131499000553472123",
+        "2131446803035807934"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "grok",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:13.832Z",
+      "ids": [
+        "2121673185540378797",
+        "2115584612122718296",
+        "2110056511405949409",
+        "2109783860636500318",
+        "2108610528423842095"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:14.130Z",
+      "ids": [
+        "2131815797458923800",
+        "2131569901655429287",
+        "2131546209353634026",
+        "2131471874437841004",
+        "2131471538729955377"
+      ],
+      "limitation": "Cronología parcial"
+    },
+    {
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T20:45:14.325Z",
+      "ids": [
+        "2131052223035810213",
+        "2130371548532167164",
+        "2131527487356285028",
+        "2131152413277266196",
+        "2131145670371270857"
+      ],
+      "limitation": "Cronología parcial"
+    }
+  ],
+  "oembeds": [
+    {
+      "id": "2131398848014888976",
+      "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+      "handle": "AnthropicAI",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:03.678Z",
+      "response": {
+        "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+        "author_name": "Anthropic",
+        "author_url": "https://x.com/AnthropicAI",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. <a href=\"https://t.co/r4q1CQ9uf5\">pic.twitter.com/r4q1CQ9uf5</a></p>&mdash; Anthropic (@AnthropicAI) <a href=\"https://x.com/AnthropicAI/status/2131398848014888976?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131129311134650805",
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "handle": "OpenAI",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:04.020Z",
+      "response": {
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "author_name": "OpenAI",
+        "author_url": "https://x.com/OpenAI",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.<br><br>Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the… <a href=\"https://t.co/xPrggYL7jx\">pic.twitter.com/xPrggYL7jx</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2131129311134650805?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131102053875544569",
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "handle": "OpenAI",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:04.372Z",
+      "response": {
+        "url": "https://x.com/OpenAI/status/2131102053875544569",
+        "author_name": "OpenAI",
+        "author_url": "https://x.com/OpenAI",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Meet your dot in ChatGPT— it can help you with just about anything. <a href=\"https://t.co/c0dUcZBnHV\">pic.twitter.com/c0dUcZBnHV</a></p>&mdash; OpenAI (@OpenAI) <a href=\"https://x.com/OpenAI/status/2131102053875544569?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2130675685920592023",
+      "url": "https://x.com/Google/status/2130675685920592023",
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:04.727Z",
+      "response": {
+        "url": "https://x.com/Google/status/2130675685920592023",
+        "author_name": "Google",
+        "author_url": "https://x.com/Google",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Here’s to the questions that defined the year and the moments that made us feel it all. <a href=\"https://x.com/hashtag/YearInSearch?src=hash&amp;ref_src=twsrc%5Etfw\">#YearInSearch</a> <a href=\"https://t.co/VxbSfCmEbg\">pic.twitter.com/VxbSfCmEbg</a></p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2130675685920592023?ref_src=twsrc%5Etfw\">December 9, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131511318175736155",
+      "url": "https://x.com/Google/status/2131511318175736155",
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:05.071Z",
+      "response": {
+        "url": "https://x.com/Google/status/2131511318175736155",
+        "author_name": "Google",
+        "author_url": "https://x.com/Google",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">101 stories, zero ropes, and an epic selfie at the top. No wonder Alex Honnold sparked a top trending climb of 2026. <a href=\"https://x.com/hashtag/YearInSearch?src=hash&amp;ref_src=twsrc%5Etfw\">#YearInSearch</a> <a href=\"https://t.co/UaMJbjLi8p\">pic.twitter.com/UaMJbjLi8p</a></p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131511318175736155?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131491088204787838",
+      "url": "https://x.com/Google/status/2131491088204787838",
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:05.412Z",
+      "response": {
+        "url": "https://x.com/Google/status/2131491088204787838",
+        "author_name": "Google",
+        "author_url": "https://x.com/Google",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Explore the year’s most popular movies, shows, and music all in one place with Google TV’s Best of 2026 collections.<br><br>See what topped the list under the Home page across Google TV devices and the mobile app, then save your favorites to your watchlist. <a href=\"https://t.co/W9OMjBXlcA\">pic.twitter.com/W9OMjBXlcA</a></p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131491088204787838?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131499000553472123",
+      "url": "https://x.com/Google/status/2131499000553472123",
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:05.755Z",
+      "response": {
+        "url": "https://x.com/Google/status/2131499000553472123",
+        "author_name": "Google",
+        "author_url": "https://x.com/Google",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">We&#39;re going bananas over what you&#39;re making with Nano Banana 3 🍌<br><br>Some of our favorite ways you&#39;re using it so far: Starting with <a href=\"https://x.com/RyanSael?ref_src=twsrc%5Etfw\">@RyanSael</a> generating 360 VR worlds ↓ <a href=\"https://t.co/aiR9LRqeBM\">pic.twitter.com/aiR9LRqeBM</a></p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131499000553472123?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131446803035807934",
+      "url": "https://x.com/Google/status/2131446803035807934",
+      "handle": "Google",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:06.110Z",
+      "response": {
+        "url": "https://x.com/Google/status/2131446803035807934",
+        "author_name": "Google",
+        "author_url": "https://x.com/Google",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Over 20 million people receive a cancer diagnosis every year.<br><br>For the past decade, we&#39;ve worked to help global biomedical experts better understand cancer. See how we&#39;re working together to advance cancer research tools and learn more about our newest fellowship designed to help…</p>&mdash; Google (@Google) <a href=\"https://x.com/Google/status/2131446803035807934?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131026645905551768",
+      "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+      "handle": "GoogleDeepMind",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:06.456Z",
+      "response": {
+        "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+        "author_name": "Google DeepMind",
+        "author_url": "https://x.com/GoogleDeepMind",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">AlphaFold mapped the 3D shapes of 200M+ proteins. Now we&#39;re decoding how they communicate with each other.<br><br>Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵 <a href=\"https://t.co/BCgBhun4ok\">pic.twitter.com/BCgBhun4ok</a></p>&mdash; Google DeepMind (@GoogleDeepMind) <a href=\"https://x.com/GoogleDeepMind/status/2131026645905551768?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2130701692882534741",
+      "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+      "handle": "GoogleDeepMind",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:06.794Z",
+      "response": {
+        "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+        "author_name": "Google DeepMind",
+        "author_url": "https://x.com/GoogleDeepMind",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">With SVG outputs in the Gemini API or <a href=\"https://x.com/FlowbyGoogle?ref_src=twsrc%5Etfw\">@FlowbyGoogle</a>, Nano Banana 3 returns a layered vector file instead of a flat image. 🍌<br><br>Rewrite text in place, bend labels around curved surfaces, and watch lighting and shadows shift as objects move. Here’s how to try it →… <a href=\"https://t.co/8NzKTtG9tD\">pic.twitter.com/8NzKTtG9tD</a></p>&mdash; Google DeepMind (@GoogleDeepMind) <a href=\"https://x.com/GoogleDeepMind/status/2130701692882534741?ref_src=twsrc%5Etfw\">December 9, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131815797458923800",
+      "url": "https://x.com/sama/status/2131815797458923800",
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:07.134Z",
+      "response": {
+        "url": "https://x.com/sama/status/2131815797458923800",
+        "author_name": "Sam Altman",
+        "author_url": "https://x.com/sama",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">enjoy! <a href=\"https://t.co/kCnBXPhdu2\">https://t.co/kCnBXPhdu2</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131815797458923800?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131569901655429287",
+      "url": "https://x.com/sama/status/2131569901655429287",
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:07.475Z",
+      "response": {
+        "url": "https://x.com/sama/status/2131569901655429287",
+        "author_name": "Sam Altman",
+        "author_url": "https://x.com/sama",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">GPT-5.2 launched a year ago today<br><br>🫡</p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131569901655429287?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131546209353634026",
+      "url": "https://x.com/sama/status/2131546209353634026",
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:07.866Z",
+      "response": {
+        "url": "https://x.com/sama/status/2131546209353634026",
+        "author_name": "Sam Altman",
+        "author_url": "https://x.com/sama",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">i love to see this <a href=\"https://t.co/RRkc0cm1sl\">https://t.co/RRkc0cm1sl</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131546209353634026?ref_src=twsrc%5Etfw\">December 12, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131471874437841004",
+      "url": "https://x.com/sama/status/2131471874437841004",
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:08.295Z",
+      "response": {
+        "url": "https://x.com/sama/status/2131471874437841004",
+        "author_name": "Sam Altman",
+        "author_url": "https://x.com/sama",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Think how happy you&#39;ll be for actual GPT-7! <a href=\"https://t.co/Bn7okfRvS8\">https://t.co/Bn7okfRvS8</a></p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131471874437841004?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131471538729955377",
+      "url": "https://x.com/sama/status/2131471538729955377",
+      "handle": "sama",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:08.650Z",
+      "response": {
+        "url": "https://x.com/sama/status/2131471538729955377",
+        "author_name": "Sam Altman",
+        "author_url": "https://x.com/sama",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc.<br><br>They assumed it was going to be a very premium model.<br><br>We are excited to make it work for daily use.</p>&mdash; Sam Altman (@sama) <a href=\"https://x.com/sama/status/2131471538729955377?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131052223035810213",
+      "url": "https://x.com/demishassabis/status/2131052223035810213",
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:09.020Z",
+      "response": {
+        "url": "https://x.com/demishassabis/status/2131052223035810213",
+        "author_name": "Demis Hassabis",
+        "author_url": "https://x.com/demishassabis",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables! <a href=\"https://t.co/iTKKwYERC3\">https://t.co/iTKKwYERC3</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2131052223035810213?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2130371548532167164",
+      "url": "https://x.com/demishassabis/status/2130371548532167164",
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:09.370Z",
+      "response": {
+        "url": "https://x.com/demishassabis/status/2130371548532167164",
+        "author_name": "Demis Hassabis",
+        "author_url": "https://x.com/demishassabis",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; developers to tackle tough image editing problems like consistency, precision &amp; more. Try the cool redesigned experience rolling out in the <a href=\"https://x.com/GeminiApp?ref_src=twsrc%5Etfw\">@GeminiApp</a> - excited to see what everyone makes with it! <a href=\"https://t.co/Xyajrwy15U\">pic.twitter.com/Xyajrwy15U</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2130371548532167164?ref_src=twsrc%5Etfw\">December 8, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131527487356285028",
+      "url": "https://x.com/demishassabis/status/2131527487356285028",
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:09.708Z",
+      "response": {
+        "url": "https://x.com/demishassabis/status/2131527487356285028",
+        "author_name": "Demis Hassabis",
+        "author_url": "https://x.com/demishassabis",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams &amp; partners!! 👓 <a href=\"https://t.co/yL8XUmKSVB\">https://t.co/yL8XUmKSVB</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2131527487356285028?ref_src=twsrc%5Etfw\">December 11, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131152413277266196",
+      "url": "https://x.com/demishassabis/status/2131152413277266196",
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:10.070Z",
+      "response": {
+        "url": "https://x.com/demishassabis/status/2131152413277266196",
+        "author_name": "Demis Hassabis",
+        "author_url": "https://x.com/demishassabis",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Huge congratulations to <a href=\"https://x.com/GMJSindarov?ref_src=twsrc%5Etfw\">@GMJSindarov</a> on becoming the new World Chess Champion! Commiserations to <a href=\"https://x.com/DGukesh?ref_src=twsrc%5Etfw\">@DGukesh</a> too. It was a fantastic and exciting match, full of high quality fighting chess from two incredible players!! <a href=\"https://t.co/g6OL97l3Ll\">https://t.co/g6OL97l3Ll</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2131152413277266196?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    },
+    {
+      "id": "2131145670371270857",
+      "url": "https://x.com/demishassabis/status/2131145670371270857",
+      "handle": "demishassabis",
+      "http": 200,
+      "checkedAt": "2026-12-12T19:47:10.431Z",
+      "response": {
+        "url": "https://x.com/demishassabis/status/2131145670371270857",
+        "author_name": "Demis Hassabis",
+        "author_url": "https://x.com/demishassabis",
+        "html": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">This is amazing! So cool... <a href=\"https://t.co/1HqttwJ4x1\">https://t.co/1HqttwJ4x1</a></p>&mdash; Demis Hassabis (@demishassabis) <a href=\"https://x.com/demishassabis/status/2131145670371270857?ref_src=twsrc%5Etfw\">December 10, 2026</a></blockquote>\n<script async src=\"https://platform.x.com/widgets.js\" charset=\"utf-8\"></script>\n\n",
+        "width": 550,
+        "height": null,
+        "type": "rich",
+        "cache_age": "3153600000",
+        "provider_name": "X",
+        "provider_url": "https://x.com",
+        "version": "1.0"
+      }
+    }
+  ],
+  "added": [
+    {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "date": "2026-12-11",
+      "sourceDate": "2026-12-11",
+      "type": "Divulgación del laboratorio",
+      "eventKey": "anthropic-inside-anthropic-podcast-20261211",
+      "title": "Anthropic presenta su podcast para explicar la investigación y los debates del laboratorio",
+      "summary": "Inside Anthropic reunirá a quienes investigan y construyen sus modelos para explicar descubrimientos y debates internos. Es un canal editorial de la propia empresa; no una evaluación independiente de sus productos.",
+      "sourceUrl": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+      "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+      "checkedAt": "2026-12-12T20:46:32.064Z",
+      "dateBasis": "Autor, texto y fecha del 11 confirmados mediante oEmbed oficial de X, HTTP 200.",
+      "access": "Texto íntegro, autor y fecha confirmados por oEmbed oficial. Descripción del vídeo original indexada. No se ha escuchado el podcast ni verificado sus afirmaciones."
+    }
+  ]
+}

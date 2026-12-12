@@ -1,7 +1,202 @@
 {
-  "edition": "2026-12-11T20:59:33.658Z",
-  "reviewedAt": "2026-12-11T20:59:33.658Z",
+  "edition": "2026-12-12T20:46:32.064Z",
+  "reviewedAt": "2026-12-12T20:46:32.064Z",
   "articles": [
+    {
+      "slug": "trelis-transcripcion-directo-pesos-20261211",
+      "date": "2026-12-11",
+      "company": "Trelis",
+      "source": "Trelis",
+      "category": "Modelos",
+      "topic": "Transcripción en directo",
+      "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+      "summary": "Streaming Transcription 1 reconoce veinte idiomas, incluido español, y permite conservar o quitar muletillas.",
+      "sourceUrl": "https://huggingface.co/Trelis/streaming-transcription-1",
+      "sourceTitle": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+      "body": [
+        "Trelis ofrece pesos descargables de Streaming Transcription 1 y una API alojada. La ficha describe procesamiento incremental de audio en bloques de 480 milisegundos, detección automática del idioma y dos modos: transcripción literal o texto sin muletillas.",
+        "El catálogo atribuye licencia Apache 2.0 a los pesos. El vídeo de presentación del desarrollador está fechado el 11 de diciembre; el repositorio existía desde el día 10. Son referencias distintas y no se toma la actualización de la ficha como fecha de lanzamiento."
+      ],
+      "takeaway": "Permite diseñar pruebas locales de subtitulado o dictado continuo con audio propio.",
+      "caveat": "Los 480 milisegundos describen el bloque de entrada, no la latencia total. Las comparativas proceden de Trelis y no hemos ejecutado el modelo.",
+      "dateBasis": "Vídeo original de Trelis: publishDate 2026-12-11T12:00:31-08:00; repositorio creado el 10, publicación del anuncio el 11.",
+      "sources": [
+        {
+          "name": "Trelis",
+          "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+          "url": "https://huggingface.co/Trelis/streaming-transcription-1"
+        },
+        {
+          "name": "Trelis",
+          "title": "Catálogo de modelos",
+          "url": "https://trelis.com/models/"
+        },
+        {
+          "name": "Trelis Research",
+          "title": "Vídeo de presentación",
+          "url": "https://www.youtube.com/watch?v=9S42vDYCEBM"
+        }
+      ],
+      "dedup_key": "trelis-transcripcion-directo-pesos-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-12T20:46:32.064Z",
+      "modifiedAt": "2026-12-12T20:46:32.064Z",
+      "detectedAt": "2026-12-12",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "kakao-kanana2-omnimodal-local-20261211",
+      "date": "2026-12-11",
+      "company": "Kakao",
+      "source": "Kakao",
+      "category": "Modelos",
+      "topic": "IA en el dispositivo",
+      "title": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+      "summary": "La entrega integra tres modalidades e incluye una variante cuantizada para reducir memoria.",
+      "sourceUrl": "https://www.kakaocorp.com/page/detail/12224",
+      "sourceTitle": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+      "body": [
+        "Kakao publica en Hugging Face Kanana-2-o-1.3b, un modelo de 1.300 millones de parámetros orientado a ejecución local. Tras liberar componentes de visión y audio por separado, reúne su comprensión en un mismo modelo.",
+        "La compañía también ofrece una variante de cuatro bits y un modelo auxiliar para acelerar la inferencia. Entre los ejemplos describe interpretar una fotografía junto con una pregunta hablada y transcribir conversaciones. La licencia Kanana permite usos comerciales sujetos a sus condiciones."
+      ],
+      "takeaway": "El procesamiento local abre opciones para aplicaciones con conectividad limitada o requisitos específicos sobre sus datos.",
+      "caveat": "Los resultados de memoria, velocidad y evaluaciones en coreano son del desarrollador. No hemos probado móviles concretos ni verificado su rendimiento en español.",
+      "dateBasis": "Fecha visible del anuncio original: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Kakao",
+          "title": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+          "url": "https://www.kakaocorp.com/page/detail/12224"
+        }
+      ],
+      "dedup_key": "kakao-kanana2-omnimodal-local-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-12T20:46:32.064Z",
+      "modifiedAt": "2026-12-12T20:46:32.064Z",
+      "detectedAt": "2026-12-12",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "cloudflare-clef2-decisiones-imagenes-20261211",
+      "date": "2026-12-11",
+      "company": "Cloudflare",
+      "source": "Cloudflare",
+      "category": "Modelos",
+      "topic": "Clasificación multimodal",
+      "title": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+      "summary": "Cloudflare mantiene la API anterior y amplía hasta 32 las imágenes admitidas por solicitud.",
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "sourceTitle": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+      "body": [
+        "Cloudflare incorpora @cf/cloudflare/clef-2 a Workers AI y publica pesos con Apache 2.0. El modelo procesa texto, JSON e imágenes para producir decisiones sobre el material recibido.",
+        "La nueva versión admite hasta 32 imágenes por solicitud, frente a cuatro en Clef. Puede servir para clasificar fotografías de productos o revisar conjuntamente varias páginas. Conserva la API System One y el precio anunciado de la generación anterior."
+      ],
+      "takeaway": "La compatibilidad facilita preparar una comparación sobre los mismos ejemplos antes de migrar.",
+      "caveat": "La rapidez y precisión comparadas proceden del proveedor. Algunas pruebas no mejoran y no hemos replicado su evaluación ni probado el servicio.",
+      "dateBasis": "Fecha visible del anuncio original: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "title": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+        }
+      ],
+      "dedup_key": "cloudflare-clef2-decisiones-imagenes-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-12T20:46:32.064Z",
+      "modifiedAt": "2026-12-12T20:46:32.064Z",
+      "detectedAt": "2026-12-12",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "thinkingmachines-inkling2-mini-base-20261211",
+      "date": "2026-12-11",
+      "company": "Thinking Machines Lab",
+      "source": "Thinking Machines Lab",
+      "category": "Modelos",
+      "topic": "Pesos abiertos",
+      "title": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+      "summary": "Thinking Machines publica pesos con Apache 2.0 para estudiar el comportamiento y el posentrenamiento.",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "sourceTitle": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+      "body": [
+        "El laboratorio publica el checkpoint base del que deriva Inkling 2 Mini. Comparte su arquitectura de 26.400 millones de parámetros y se ofrece en Hugging Face y Tinker. La novedad es esta versión previa al ajuste como asistente; no repite el lanzamiento de Mini en noviembre.",
+        "Un modelo base continúa el texto recibido y no necesariamente responde como un chatbot. Permite experimentar con entrenamiento de personajes, instrucciones y alineación desde una etapa anterior. El checkpoint también refleja poda de expertos y destilación de un modelo mayor."
+      ],
+      "takeaway": "Es un recurso para investigación y ajuste, con diferencias importantes frente al asistente listo para conversar.",
+      "caveat": "No hemos descargado ni evaluado los pesos. La publicación no acredita por sí sola seguridad o mejor rendimiento.",
+      "dateBasis": "Fecha visible del anuncio original: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Thinking Machines Lab",
+          "title": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+        }
+      ],
+      "dedup_key": "thinkingmachines-inkling2-mini-base-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-12T20:46:32.064Z",
+      "modifiedAt": "2026-12-12T20:46:32.064Z",
+      "detectedAt": "2026-12-12",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "anthropic-dispatch-retirada-exportacion-20261211",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Herramientas",
+      "topic": "Agentes de escritorio",
+      "title": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+      "summary": "Los mensajes y tareas programadas de Dispatch dejan de funcionar; el historial no se traslada automáticamente.",
+      "sourceUrl": "https://claude.com/changelog/dispatch-is-now-retired",
+      "sourceTitle": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+      "body": [
+        "Anthropic confirma la retirada de Dispatch para todos sus usuarios. Las tareas programadas ya no se ejecutan en el ordenador. Para continuar desde otros dispositivos propone Cowork en la nube o Projects, según el plan disponible.",
+        "Quien necesite conservar memoria, chats o la lista de tareas debe abrir Ajustes > Aplicación de escritorio en el equipo donde usaba Dispatch. Las opciones de exportación permanecen al menos treinta días desde el aviso de retirada de cada usuario y dependen de lo que permita su organización."
+      ],
+      "takeaway": "Revisar las automatizaciones que dependían de Dispatch y guardar el historial necesario antes de que expire la exportación.",
+      "caveat": "No hemos comprobado cuentas concretas ni migrado tareas. Los treinta días parten del aviso individual, no de la fecha de esta noticia.",
+      "dateBasis": "Fecha visible del anuncio original: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+          "url": "https://claude.com/changelog/dispatch-is-now-retired"
+        }
+      ],
+      "dedup_key": "anthropic-dispatch-retirada-exportacion-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-12T20:46:32.064Z",
+      "modifiedAt": "2026-12-12T20:46:32.064Z",
+      "detectedAt": "2026-12-12",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
     {
       "slug": "sensenova-realita-video-interactivo-pesos-20261210",
       "date": "2026-12-10",
@@ -13137,6 +13332,21 @@
   ],
   "xPosts": [
     {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "date": "2026-12-11",
+      "sourceDate": "2026-12-11",
+      "type": "Divulgación del laboratorio",
+      "eventKey": "anthropic-inside-anthropic-podcast-20261211",
+      "title": "Anthropic presenta su podcast para explicar la investigación y los debates del laboratorio",
+      "summary": "Inside Anthropic reunirá a quienes investigan y construyen sus modelos para explicar descubrimientos y debates internos. Es un canal editorial de la propia empresa; no una evaluación independiente de sus productos.",
+      "sourceUrl": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+      "url": "https://x.com/AnthropicAI/status/2131398848014888976",
+      "checkedAt": "2026-12-12T20:46:32.064Z",
+      "dateBasis": "Autor, texto y fecha del 11 confirmados mediante oEmbed oficial de X, HTTP 200.",
+      "access": "Texto íntegro, autor y fecha confirmados por oEmbed oficial. Descripción del vídeo original indexada. No se ha escuchado el podcast ni verificado sus afirmaciones."
+    },
+    {
       "name": "OpenAI",
       "handle": "@OpenAI",
       "date": "2026-12-11",
@@ -14230,6 +14440,11 @@
     }
   ],
   "selectedSlugs": [
+    "anthropic-dispatch-retirada-exportacion-20261211",
+    "thinkingmachines-inkling2-mini-base-20261211",
+    "cloudflare-clef2-decisiones-imagenes-20261211",
+    "kakao-kanana2-omnimodal-local-20261211",
+    "trelis-transcripcion-directo-pesos-20261211",
     "openai-gpt63-astra-audio-video-persistente-20261211",
     "deepmind-canos-red-electrica-congestion-20261211",
     "proton-lumo-code-api-programacion-20261210",
@@ -14594,8 +14809,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-11T19:43:27.070Z",
-    "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; cuatro radares de Dropbox. No cronologías completas."
+    "checkedAt": "2026-12-12T20:46:32.064Z",
+    "coverage": "Siete perfiles públicos parciales revisados; @grok no devuelve IDs de publicaciones. oEmbed de candidatos y radares. No cronologías completas."
   },
   "frontPageFeatures": [
     "anthropic-claude-code-ciencias-sociales-ensayo-20261207",

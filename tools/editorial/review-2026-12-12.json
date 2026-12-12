@@ -1,0 +1,967 @@
+{
+  "date": "2026-12-12",
+  "startedAt": "2026-12-12T20:40:17.522Z",
+  "reviewedAt": "2026-12-12T20:47:23.638Z",
+  "timezone": "Europe/Madrid",
+  "baseCommit": "ec64acf525ed0b5deaeaae85126cc5ac89490cd3",
+  "newArticles": [
+    {
+      "slug": "anthropic-dispatch-retirada-exportacion-20261211",
+      "title": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Anthropic retira Dispatch de Cowork y ofrece un plazo para exportar sus datos",
+          "url": "https://claude.com/changelog/dispatch-is-now-retired"
+        }
+      ]
+    },
+    {
+      "slug": "thinkingmachines-inkling2-mini-base-20261211",
+      "title": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Thinking Machines Lab",
+          "title": "Inkling 2 Mini Base abre el punto de partida anterior al ajuste como asistente",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-clef2-decisiones-imagenes-20261211",
+      "title": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "title": "Clef 2 llega a Workers AI para decidir sobre texto e imágenes en una misma petición",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+        }
+      ]
+    },
+    {
+      "slug": "kakao-kanana2-omnimodal-local-20261211",
+      "title": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Kakao",
+          "title": "Kakao publica Kanana-2-o-1.3b para entender texto, imagen y voz en el dispositivo",
+          "url": "https://www.kakaocorp.com/page/detail/12224"
+        }
+      ]
+    },
+    {
+      "slug": "trelis-transcripcion-directo-pesos-20261211",
+      "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Trelis",
+          "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
+          "url": "https://huggingface.co/Trelis/streaming-transcription-1"
+        },
+        {
+          "name": "Trelis",
+          "title": "Catálogo de modelos",
+          "url": "https://trelis.com/models/"
+        },
+        {
+          "name": "Trelis Research",
+          "title": "Vídeo de presentación",
+          "url": "https://www.youtube.com/watch?v=9S42vDYCEBM"
+        }
+      ]
+    }
+  ],
+  "deduplication": {
+    "comparedPublishedArticles": 330,
+    "method": "Archivo completo de main; comparación de títulos, slugs, fuentes y acontecimiento. Inkling Mini Base es un checkpoint distinto al Mini publicado en noviembre. Ninguna de las cinco fuentes primarias ni acontecimientos seleccionados estaba en el archivo."
+  },
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "records": [
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAGAA",
+        "last_modified": "2026-12-12T16:06:20Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-12_17-05.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-12_17-05.md",
+        "rank": 1,
+        "size": 32458,
+        "title": "Reporte_IA_2026-12-12_17-05.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-12_17-05.md",
+        "characters": 31961,
+        "mode": "fresh_full_text"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF_g",
+        "last_modified": "2026-12-12T11:10:50Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-12_12-10.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-12_12-10.md",
+        "rank": 2,
+        "size": 22910,
+        "title": "Reporte_IA_2026-12-12_12-10.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-12_12-10.md",
+        "characters": 22604,
+        "mode": "fresh_full_text"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF_A",
+        "last_modified": "2026-12-12T06:05:25Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-12_07-05.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-12_07-05.md",
+        "rank": 3,
+        "size": 27398,
+        "title": "Reporte_IA_2026-12-12_07-05.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-12_07-05.md",
+        "characters": 27037,
+        "mode": "fresh_full_text"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF-g",
+        "last_modified": "2026-12-12T01:15:10Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-12_02-14.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-12_02-14.md",
+        "rank": 8,
+        "size": 28717,
+        "title": "Reporte_IA_2026-12-12_02-14.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-12_02-14.md",
+        "characters": 28306,
+        "mode": "fresh_full_text"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF9w",
+        "last_modified": "2026-12-11T21:07:57Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-11_22-07.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-11_22-07.md",
+        "rank": 1,
+        "size": 266695,
+        "title": "Acumulado_IA_2026-12-11_22-07.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-11_22-07.md",
+        "characters": 261592,
+        "mode": "fresh_full_text"
+      }
+    ],
+    "weeklyCoverage": "Acumulado del 11 leído hoy. Copias de acumulados del 5 al 10 disponibles y cotejadas con metadatos: se revisan titulares y decisiones previas para buscar omisiones, sin afirmar una nueva verificación exhaustiva de todas las fichas.",
+    "incorporated": [
+      "anthropic-dispatch-retirada-exportacion-20261211",
+      "thinkingmachines-inkling2-mini-base-20261211",
+      "cloudflare-clef2-decisiones-imagenes-20261211",
+      "kakao-kanana2-omnimodal-local-20261211",
+      "trelis-transcripcion-directo-pesos-20261211"
+    ],
+    "weekly": [
+      {
+        "file": "Acumulado_IA_2026-12-11_22-07.md",
+        "modified": "2026-12-11T21:07:57Z",
+        "metadataMatchesPrevious": false,
+        "localCharacters": null,
+        "mode": "Fresh full text in daily draft"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-10_22-03.md",
+        "modified": "2026-12-10T21:04:01Z",
+        "previousModified": "2026-12-10T21:04:01Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 346917,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-09_22-09.md",
+        "modified": "2026-12-09T21:09:50Z",
+        "previousModified": "2026-12-09T21:09:50Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 310307,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-08_22-17.md",
+        "modified": "2026-12-08T21:18:28Z",
+        "previousModified": "2026-12-08T21:18:28Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 427396,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-07_22-11.md",
+        "modified": "2026-12-07T21:12:13Z",
+        "previousModified": "2026-12-07T21:12:13Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 158514,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-06_22-08.md",
+        "modified": "2026-12-06T21:09:32Z",
+        "previousModified": "2026-12-06T21:09:32Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 257751,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-05_22-04.md",
+        "modified": "2026-12-05T21:04:43Z",
+        "previousModified": "2026-12-05T21:04:43Z",
+        "metadataMatchesPrevious": true,
+        "localCharacters": 239774,
+        "mode": "Cached full text available; headline and previous decision review, partial"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Trelis publica Streaming Transcription 1 con pesos de descarga y licencia Apache 2.0",
+      "decision": "selected_primary_source_verified"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Ant Group anuncia su intención de reforzar la inversión en IA en Hong Kong",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "OpenAI confirma a Fortune que aplaza la presentación de su primer dispositivo",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Huawei afirma que los envíos de Ascend han superado el millón en 2026",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Tom Brown y Michelle Valentine anuncian una donación de acciones personales de Anthropic",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "GPT‑6.3 Astra · nuevas demostraciones del razonamiento persistente y sus límites",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Matt Wolfe cuestiona el modelo de vídeo generativo personalizado de Perfect",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Matt Wolfe · [AI News: 5 Things That Blew My Mind This Week](https://www.youtube.com/watch?v=4jnAd8OTUCg)",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Matt Wolfe · [This is blowing my mind (GPT-6.3 Astra)](https://www.youtube.com/shorts/-HajZWdnZ-s)",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Matthew Berman · [OpenAI Is So Back](https://www.youtube.com/watch?v=TcFllBLc8F0)",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Matthew Berman · [ASTRA 6.3!!!!!](https://www.youtube.com/watch?v=udNj8ZVGWgo)",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Wes Roth · [OpenAI's first “PERSISTENT” model is here...](https://www.youtube.com/watch?v=KuKJjWeTKxw)",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_17-05.md",
+      "title": "Publicaciones indexadas",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "La Casa Blanca publica el memorando federal de ciberdefensa asistida por IA",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "Oura anuncia el cierre de la compra de Counsel Health",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "OpenAI añade tres configuraciones sanitarias a la API de Responses",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "Thinking Machines Lab publica Inkling 2 Mini Base con pesos abiertos",
+      "decision": "selected_primary_source_verified"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "BAAI y la Universidad de Pekín presentan StreamDLM para interpretar vídeo en directo",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "Nasdaq confirma la entrada de Anthropic y la salida de CoreWeave en la revisión anual",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "YouTube",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_12-10.md",
+      "title": "X",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Anthropic retira Dispatch de Claude Cowork y mantiene temporalmente la exportación",
+      "decision": "selected_primary_source_verified"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Claude cambia la medición de disponibilidad y publica métricas por servicio",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Claude reúne las novedades de la aplicación, Code y la plataforma en un solo registro",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "RayNeo presenta su modelo 4B para gafas inteligentes y adelanta las iO+",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "El Senado de EE. UU. aprueba el paquete presupuestario vinculado a la reforma del Registro de Derechos de Autor",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Microsoft confirma MAI Code 2.1 y anuncia su futura llegada a Copilot y Foundry",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Serve y T‑Mobile detallan el alcance del acuerdo y publican el resultado de su prueba de latencia",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "YouTube",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "X",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_07-05.md",
+      "title": "Incidencias",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Kakao publica los pesos de Kanana-2-o-1.3b para IA multimodal en el dispositivo",
+      "decision": "selected_primary_source_verified"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Cloudflare ofrece Clef 2 en Workers AI para decisiones sobre texto e imágenes",
+      "decision": "selected_primary_source_verified"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Karman anuncia 320 millones de dólares para fabricar equipos de refrigeración de centros de datos",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Feedzai y Ciklum se alían para renovar el alta digital en bancos",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Serve Robotics y T‑Mobile anuncian un acuerdo plurianual para 1.700 robots de reparto",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Apple HomeView 27.3 admite aplicaciones de conversación de terceros",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Instinct avisa de una restricción de acceso a su asistente en WhatsApp",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Investigadores del banco central australiano analizan cómo se financia el auge de los centros de datos de IA",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "OpenAI confirma la retirada de los modos de voz clásicos de ChatGPT",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Anthropic detalla el aplazamiento del entrenamiento de su siguiente modelo de frontera",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "YouTube",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "X",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Reporte_IA_2026-12-12_02-14.md",
+      "title": "Incidencias",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Google lanza Gemini Transcribe 1 y Transcribe Live 1",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Anthropic publica un análisis de 490.074 entrevistas sobre la IA",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Qwen presenta un prototipo que expresa imagen, animación, texto y sonido en SVG",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "OpenAI presenta una evaluación de IA para el análisis de microscopía",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Google actualiza su aviso de fraude y amplía el simulador Be Scam Ready",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "GitHub Copilot abre una vista previa para trabajar con Word, Excel y PowerPoint",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Color y Hugging Face detallan el motor de voz de su asistente en beta",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "TIME elige a Dario Amodei como persona del año 2026",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Claude Code 2.1.341 cambia la integración con pasarelas y corrige tareas en segundo plano",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Anthropic eleva a «incierto» el riesgo que atribuye a la automatización de la investigación en IA",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "El Tribunal de Apelación desestima el recurso de Getty Images contra Stability AI",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Factorial compra Agyn, anuncia un laboratorio de IA y acuerda adquirir Kenjo",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Meta estrena Muse en Corea del Sur con servicios locales",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "AWS documenta la detección continua de fallos repetidos en agentes",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "TollBit amplía Agent Sites para que los agentes completen tareas en webs",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "EPFL y sus colaboradores publican los componentes de OmniDiMM para texto, imagen y 3D",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "ElevenLabs documenta el uso de agentes de voz y chat en UniCredit",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Perplexity documenta el efecto de la retirada de GPT‑5 mini y nano en Orchestrator",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Codex 0.177.1 pasa a ser la versión mínima para GPT‑6.3 Astra en sesiones con ChatGPT",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "vLLM publica una prueba de Kimi K3.1 Pro en NVIDIA Vera Rubin",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Zyphra publica ZAYA1.5-8B-Diffusion con soporte de vLLM",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Tencent documenta WeMM‑Embedding‑Omni para buscar en texto, imágenes, audio y vídeo",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Taiwán confirma contactos con NVIDIA por la revisión de determinados envíos",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Nous Research etiqueta Hermes Agent 1.0.1 como versión estable",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "GitHub generaliza los adjuntos de contexto para incidencias y agentes de programación",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "GitHub Copilot abre una prueba de llamadas programáticas a herramientas",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "El Anthropic Institute publica un modelo económico sobre la aceleración de las capacidades de IA",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "La Oficina de IA de la UE confirma que está evaluando las respuestas de OpenAI y Anthropic",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "OpenAI confirma la creación de una filial de cadena de suministro en Shanghái",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Proton lanza Lumo Code y una API compatible con clientes de OpenAI",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Cloudflare publica el código de Infire, su motor experimental de inferencia",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "SenseTime publica código y pesos de SenseNova Realita para vídeo interactivo",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Swiss Re amplía su estudio de siniestralidad de Waymo a 220,7 millones de millas",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Tres congresistas de EE. UU. publican el borrador del SAFE AI Act",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Jensen Huang expone ante la Cámara un plan de control de la distribución de Vera Rubin",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Kimi Work 3.2.33 incorpora grabación de tareas en macOS",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "ElevenLabs anuncia protección poscuántica híbrida para parte de sus conexiones de voz",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "ElevenLabs publica un álbum con voces sintéticas desarrolladas para siete músicos",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Lovable documenta cómo evalúa aplicaciones construidas por IA",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Australia anuncia conversaciones con líderes de IA en el G20 sobre seguridad digital",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "OpenAI lanza GPT‑6.3 Astra con análisis nativo de audio y vídeo",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "La Asamblea de Madrid aprueba el texto sobre administración digital e IA",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Adobe conecta sus herramientas creativas y de PDF con Meta Muse",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Databricks introduce Instructed‑Retriever‑2 para buscar en fuentes empresariales",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Hitachi y Sakana AI acuerdan desarrollar IA soberana para entornos industriales",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "TÜBİTAK abre la familia Bilge de modelos orientados al turco",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Bitwise y Janus Henderson lanzan un fondo cotizado de deuda ligada a infraestructura de IA",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "DeepMind presenta dos modelos para estudiar la congestión de redes eléctricas",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "NetEase Youdao publica las aplicaciones móviles y mejoras de sincronización de LobsterAI",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Unitree amplía RobotSkills con funciones domésticas para R1‑7a",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Claude Duet sale de la vista previa y sigue pendiente de llegar a España",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Alibaba Cloud añade Ling-3.2-air de Ant Digital a su catálogo en Pekín",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "EvalEval acompaña con fichas abiertas la evaluación europea sobre manipulación",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "HarmonEyes confirma la solicitud de acceso temprano a su estimador de edad",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "KPMG y Sakana llevan la revisión de CoffeeBench al programa de NeurIPS",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "MiniMax incorpora la prueba restringida de MIM a su índice corporativo",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Llega la fecha de retirada de Advanced y Standard Voice en ChatGPT",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Samsung confirma la puesta a la venta en EE. UU. de sus gafas con Gemini",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Cerebras abre una vista previa limitada de Inkling 2 Small en su nube",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Astra for Law pasa a basarse en GPT‑6.3 Astra",
+      "decision": "existing_event_no_republication"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Martin Rees expone en el podcast de Jon Hernández su perspectiva sobre riesgos y gobernanza de la IA",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Jon Hernández valora el acceso a Muse desde WhatsApp y cuestiona el contexto disponible",
+      "decision": "excluded_or_requires_separate_editorial_approval"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "YouTube",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "X",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    },
+    {
+      "radar": "Acumulado_IA_2026-12-11_22-07.md",
+      "title": "Incidencias",
+      "decision": "not_selected_pending_priority_or_primary_verification"
+    }
+  ],
+  "x": {
+    "coverage": "Siete perfiles públicos parciales actualizados hoy; veinte candidatos con oEmbed guardado. @grok sin IDs extraíbles. Búsqueda indexada con cobertura irregular. No se afirma cronología completa.",
+    "newPosts": [
+      "https://x.com/AnthropicAI/status/2131398848014888976"
+    ],
+    "discarded": {
+      "OpenAI": "Astra ya publicado; microscopía fuera de política ordinaria de salud; promoción de Dots sin cambio relevante.",
+      "AnthropicAI": "Podcast nuevo; entrevistas y riesgos ya publicados.",
+      "Google": "Year in Search y Google TV ajenos al foco; demostración de Nano Banana 3 no añade un lanzamiento.",
+      "GoogleDeepMind": "CANOS y voz ya publicados; AlphaFold relacionado con salud; demostraciones del modelo de imagen ya tratado.",
+      "grok": "Perfil accesible sin IDs; no se añaden posts inventados.",
+      "sama": "Dos mensajes solo dicen enjoy o i love to see this con enlace: insuficientes para atribuir contenido. Aniversario y comentarios del lanzamiento Astra no son novedad.",
+      "demishassabis": "Gafas ya publicadas; AlphaFold fuera de alcance ordinario; ajedrez sin relación y enlace sin contenido suficiente."
+    }
+  },
+  "youtube": {
+    "refreshedAt": "2026-12-12T20:41:14.328Z",
+    "sourcesOk": 6,
+    "selectionChanged": false,
+    "selected": 5,
+    "archived": 6,
+    "verification": "Atom oficial y oEmbed; se conserva la selección publicada hoy y no se cambian fechas ni se publica una actualización cosmética.",
+    "playback": "Comprobado otra vez en esta edición local: iframe de YouTube con subtítulos y control Pausar vídeo; no se ha visto el episodio completo."
+  },
+  "images": {
+    "tool": "image_gen integrado",
+    "reviewed": 5,
+    "records": [
+      {
+        "slug": "anthropic-dispatch-retirada-exportacion-20261211",
+        "key": "anthropic-dispatch-retirada-exportacion-20261211",
+        "src": "/assets/news-visuals/anthropic-dispatch-retirada-exportacion-20261211.webp",
+        "original": "exec-0c49dfe4-cf8c-42a0-963f-49860c0f7517.png",
+        "prompt": "Landscape 16:9 premium editorial conceptual illustration about Anthropic retiring Dispatch scheduled desktop tasks and offering a limited data export period: an elegant terracotta desktop workstation, a disconnected scheduling cable and inactive clock-shaped queue on the left, while a neat stack of chat folders is being carried into a portable archive box on the right, a distant cloud workspace visible through glass. Tangible paper, clay and metal, warm coral with cobalt, cinematic natural light. No readable text, numbers, logos, invented software screenshots, robot heads, brains or generic glowing spheres. Clearly a metaphor, not real software.",
+        "alt": "Archivo de conversaciones y tareas junto a un programador de escritorio desconectado, como metáfora de Dispatch.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura ni resultado de los modelos anunciados.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-12T20:46:32.064Z",
+        "review": "Revisada: reloj de tareas desconectado, carpetas de conversación y exportación. Metáfora específica, no interfaz de Claude."
+      },
+      {
+        "slug": "thinkingmachines-inkling2-mini-base-20261211",
+        "key": "thinkingmachines-inkling2-mini-base-20261211",
+        "src": "/assets/news-visuals/thinkingmachines-inkling2-mini-base-20261211.webp",
+        "original": "exec-7eedecb4-ec59-4fd8-8788-51ea0154d241.png",
+        "prompt": "Landscape 16:9 premium conceptual editorial photograph about a base language model released before assistant post-training. A modular translucent indigo computing sculpture in a research studio, an exposed layered foundation on a low pedestal, with separate unattached personality and dialogue modules arranged neatly nearby, one precise branching experimental path. Sculptural scientific editorial art, violet glass, lime accent, pearl background, striking side light. No readable text, numbers, brand marks, human brain, robot, charts or spheres. Metaphor, not an actual model architecture.",
+        "alt": "Capas de un modelo base y módulos de ajuste separados, representados como escultura de vidrio.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura ni resultado de los modelos anunciados.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-12T20:46:32.064Z",
+        "review": "Revisada: base modular y piezas de ajuste separadas. Ilustra etapas, no una arquitectura medida."
+      },
+      {
+        "slug": "cloudflare-clef2-decisiones-imagenes-20261211",
+        "key": "cloudflare-clef2-decisiones-imagenes-20261211",
+        "src": "/assets/news-visuals/cloudflare-clef2-decisiones-imagenes-20261211.webp",
+        "original": "exec-92d16673-ce80-45bc-9806-91e4cc86efad.png",
+        "prompt": "Landscape 16:9 sophisticated conceptual news illustration of an AI decision model processing text and multiple product photographs together. Overhead view of an orange and charcoal editorial inspection table: a group of small varied object photographs and abstract document cards move through a compact optical scanner into neatly separated trays. Precise tactile paper and matte metal, dramatic orange rim light, realistic photographic craft, distinct subject. No readable text, numbers, logos, real software UI, performance graphs, robot heads or glowing spheres. Illustration, not real Cloudflare hardware.",
+        "alt": "Escáner conceptual que organiza fotografías de productos y documentos en bandejas.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura ni resultado de los modelos anunciados.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-12T20:46:32.064Z",
+        "review": "Revisada: fotografías variadas y texto abstracto clasificados por escáner. No representa hardware de Cloudflare."
+      },
+      {
+        "slug": "kakao-kanana2-omnimodal-local-20261211",
+        "key": "kakao-kanana2-omnimodal-local-20261211",
+        "src": "/assets/news-visuals/kakao-kanana2-omnimodal-local-20261211.webp",
+        "original": "exec-cbfb40c9-01d1-4b44-bcd4-70d4805762dd.png",
+        "prompt": "Landscape 16:9 modern editorial conceptual photograph of on-device multimodal AI. One elegant unbranded smartphone on a mustard yellow and deep navy tabletop, a tiny camera image tile and a flowing transparent audio ribbon enter the phone, where a visible miniature local silicon circuit holds them together; no external cloud or servers. Beautiful macro textures, soft daylight, playful clean composition, premium technology magazine. No readable words, numbers, logos, real application interface, brain, robot or sphere. Metaphor, not an actual Kakao device or output.",
+        "alt": "Teléfono conceptual que procesa una fotografía y audio en su circuito local.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura ni resultado de los modelos anunciados.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-12T20:46:32.064Z",
+        "review": "Revisada: teléfono, foto y señal de voz conectados al circuito local. Sin marca ni producto atribuido."
+      },
+      {
+        "slug": "trelis-transcripcion-directo-pesos-20261211",
+        "key": "trelis-transcripcion-directo-pesos-20261211",
+        "src": "/assets/news-visuals/trelis-transcripcion-directo-pesos-20261211.webp",
+        "original": "exec-9770f33a-0a98-43fc-833a-7b403d87f797.png",
+        "prompt": "Landscape 16:9 editorial still life about downloadable real-time speech transcription. A detailed studio microphone at left, a fine emerald audio waveform physically unfurls into discrete paper transcript ribbons at right beside a small local computer. Warm walnut, silver metal and emerald glass, cinematic studio lighting, premium photographic realism, clear temporal flow and crisp texture. No readable text, letters, numbers, logos, subtitles, fabricated benchmark charts, robots or brains. Conceptual illustration, not a software screenshot or actual model result.",
+        "alt": "Micrófono que transforma una onda de voz en tiras de transcripción junto a un portátil.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura ni resultado de los modelos anunciados.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-12T20:46:32.064Z",
+        "review": "Revisada: micrófono, onda y papel transcrito junto a portátil. Incluye esfera decorativa pequeña y símbolo de descarga; el sujeto principal es transcripción, sin texto editorial incrustado."
+      }
+    ],
+    "paidServices": false
+  },
+  "limitations": [
+    "Revisión parcial de fuentes primarias; Microsoft, NVIDIA y otros candidatos del acumulado quedan pendientes si no se han comprobado en este pase.",
+    "No se han probado los modelos, replicado benchmarks, auditado proveedores ni escuchado los podcasts.",
+    "@grok no permite extraer publicaciones en el perfil disponible. No se sortearon restricciones.",
+    "La herramienta update_running_summary no está disponible en esta ejecución."
+  ],
+  "socialPosting": false,
+  "sourceHttpChecks": [
+    {
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "http": 200,
+      "finalUrl": "https://claude.com/changelog/dispatch-is-now-retired",
+      "bytes": 348691,
+      "file": "source-0.html"
+    },
+    {
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "http": 200,
+      "finalUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "bytes": 116897,
+      "file": "source-1.html"
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "http": 200,
+      "finalUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "bytes": 86619,
+      "file": "source-2.html"
+    },
+    {
+      "url": "https://www.kakaocorp.com/page/detail/12224",
+      "http": 200,
+      "finalUrl": "https://www.kakaocorp.com/page/detail/12224",
+      "bytes": 87471,
+      "file": "source-3.html"
+    },
+    {
+      "url": "https://huggingface.co/Trelis/streaming-transcription-1",
+      "http": 200,
+      "finalUrl": "https://huggingface.co/Trelis/streaming-transcription-1",
+      "bytes": 257931,
+      "file": "source-4.html"
+    },
+    {
+      "url": "https://trelis.com/models/",
+      "http": 200,
+      "finalUrl": "https://trelis.com/models/",
+      "bytes": 13299,
+      "file": "source-5.html"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9S42vDYCEBM",
+      "http": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=9S42vDYCEBM",
+      "bytes": 1670238,
+      "file": "source-6.html"
+    }
+  ],
+  "browser": {
+    "checkedAt": "2026-12-12T20:49:40.634Z",
+    "mode": "local Chrome preview",
+    "mobile": {
+      "viewport": 390,
+      "documentWidth": 375,
+      "overflow": false,
+      "compactMenuOpened": true
+    },
+    "firstFiveMosaicImagesLoaded": true,
+    "youtube": {
+      "cards": 5,
+      "played": "3pDab_OCGeg",
+      "evidence": "YouTube iframe showed subtitles and Pause video control after playback"
+    },
+    "viewportRestored": true,
+    "tabClosed": true
+  }
+}
