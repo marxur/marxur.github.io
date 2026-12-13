@@ -1,7 +1,202 @@
 {
-  "edition": "2026-12-12T20:46:32.064Z",
-  "reviewedAt": "2026-12-12T20:46:32.064Z",
+  "edition": "2026-12-13T20:50:25.181Z",
+  "reviewedAt": "2026-12-13T20:50:25.181Z",
   "articles": [
+    {
+      "slug": "sudafrica-openai-colaboracion-exploratoria-20261212",
+      "date": "2026-12-12",
+      "company": "Presidencia de Sudáfrica",
+      "source": "Presidencia de Sudáfrica",
+      "category": "Actualidad",
+      "topic": "IA y servicios públicos",
+      "title": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+      "summary": "La Presidencia confirma una reunión con Sam Altman, sin anunciar presupuesto ni calendario de implantación.",
+      "sourceUrl": "https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
+      "sourceTitle": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+      "body": [
+        "La Presidencia sudafricana informó el 12 de diciembre de la reunión virtual celebrada el día 11 entre Cyril Ramaphosa y Sam Altman. Hablaron de posibles aplicaciones de IA en servicios públicos y de ampliar la formación mediante OpenAI Academy.",
+        "Ramaphosa también planteó el potencial del país como centro de infraestructura informática. Un equipo de trabajo continuará las conversaciones técnicas para explorar esas áreas."
+      ],
+      "takeaway": "La siguiente señal que conviene seguir son los proyectos concretos, sus condiciones y los compromisos que lleguen a formalizarse.",
+      "caveat": "Es una conversación exploratoria documentada por la Presidencia. No acredita una inversión cerrada, un contrato firmado ni servicios ya desplegados.",
+      "dateBasis": "Comunicado del 12 sobre una reunión celebrada el 11 de diciembre.",
+      "sources": [
+        {
+          "name": "Presidencia de Sudáfrica",
+          "title": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+          "url": "https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai"
+        }
+      ],
+      "dedup_key": "sudafrica-openai-colaboracion-exploratoria-20261212",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-13T20:50:25.181Z",
+      "modifiedAt": "2026-12-13T20:50:25.181Z",
+      "detectedAt": "2026-12-13",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "meta-psival-agentes-largo-plazo-20261211",
+      "date": "2026-12-11",
+      "company": "Meta AI",
+      "source": "Meta AI",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "title": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+      "summary": "Meta estudia objetivos prolongados en 37 escenarios; su modelo más fuerte supera el 27,6 % de las ejecuciones evaluadas.",
+      "sourceUrl": "https://research.meta.ai/blog/psival",
+      "sourceTitle": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+      "body": [
+        "PSIVal cambia la unidad de evaluación: en lugar de puntuar solo una tarea aislada, sitúa al agente en un entorno dinámico y observa si logra objetivos personales a lo largo del tiempo. La primera versión utiliza 37 escenarios simulados.",
+        "Meta comunica una tasa de éxito del 27,6 % para Muse Wonder Full en la configuración indicada. Los recorridos pueden llenar la ventana de contexto repetidamente, lo que exige mantener memoria, prioridades y permisos durante la ejecución."
+      ],
+      "takeaway": "La evaluación muestra por qué resolver encargos breves no demuestra fiabilidad como asistente durante meses.",
+      "caveat": "Las cifras son de Meta y corresponden a su simulación. No hemos reproducido las pruebas; el porcentaje no representa la probabilidad de éxito de un encargo real.",
+      "dateBasis": "Fecha visible del original: 2026-12-11.",
+      "sources": [
+        {
+          "name": "Meta AI",
+          "title": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+          "url": "https://research.meta.ai/blog/psival"
+        }
+      ],
+      "dedup_key": "meta-psival-agentes-largo-plazo-20261211",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-13T20:50:25.181Z",
+      "modifiedAt": "2026-12-13T20:50:25.181Z",
+      "detectedAt": "2026-12-13",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "openclaw-astra-persistent-correcciones-20261212",
+      "date": "2026-12-12",
+      "company": "OpenClaw",
+      "source": "OpenClaw",
+      "category": "Herramientas",
+      "topic": "Integraciones de agentes",
+      "title": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+      "summary": "La versión 2026.12.10 se publicó el 12 y distingue las capacidades de ChatGPT, Codex y la API.",
+      "sourceUrl": "https://docs.openclaw.ai/releases/2026.12.10",
+      "sourceTitle": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+      "body": [
+        "La actualización corrige el error de versión de Codex que impedía conversar con GPT-6.3 Astra usando una suscripción de ChatGPT. También revisa el tratamiento de contexto largo y evita ofrecer opciones de velocidad que la cuenta no admite.",
+        "El nuevo nivel /think persistent funciona con Responses API y con Codex cuando este lo ofrece. En la API directa, un límite de 24 horas cubre el turno y sus llamadas a herramientas. La transcripción con Astra necesita una clave de OpenAI Platform; una suscripción de ChatGPT por sí sola no basta."
+      ],
+      "takeaway": "Conviene comprobar la vía de conexión antes de activar funciones o migrar una automatización existente.",
+      "caveat": "Son funciones y correcciones documentadas por el proyecto. El modo persistente puede aumentar el coste; no hemos instalado ni probado esta versión.",
+      "dateBasis": "GitHub fecha la publicación el 12 de diciembre; 2026.12.10 es la etiqueta, no la fecha del anuncio.",
+      "sources": [
+        {
+          "name": "OpenClaw",
+          "title": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+          "url": "https://docs.openclaw.ai/releases/2026.12.10"
+        },
+        {
+          "name": "OpenClaw",
+          "title": "Publicación de la versión",
+          "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
+        }
+      ],
+      "dedup_key": "openclaw-astra-persistent-correcciones-20261212",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-13T20:50:25.181Z",
+      "modifiedAt": "2026-12-13T20:50:25.181Z",
+      "detectedAt": "2026-12-13",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "github-copilot-decision-models-20261212",
+      "date": "2026-12-12",
+      "company": "GitHub",
+      "source": "GitHub",
+      "category": "Herramientas",
+      "topic": "Decisiones estructuradas",
+      "title": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+      "summary": "La vista previa permite preguntas binarias, de opción múltiple y de puntuación sin una conversación completa.",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "sourceTitle": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+      "body": [
+        "El SDK de Copilot incorpora decisions.ask para enviar hasta 32 preguntas estructuradas que comparten contexto. La respuesta incluye probabilidades por opción. El catálogo models.list permite localizar los modelos disponibles.",
+        "La CLI también admite ejecución sin interfaz mediante copilot -p y --decision, con contexto recibido por la entrada estándar y salida concisa o JSONL. La vista previa se ofrece en todos los planes de Copilot para uso programático y no aparece en los selectores interactivos."
+      ],
+      "takeaway": "Puede simplificar el enrutado de incidencias o la clasificación dentro de una automatización, manteniendo revisión de los casos dudosos.",
+      "caveat": "No hemos probado el SDK ni evaluado la calibración de sus probabilidades. Que el formato sea estructurado no garantiza decisiones correctas.",
+      "dateBasis": "Fecha visible del original: 2026-12-12.",
+      "sources": [
+        {
+          "name": "GitHub",
+          "title": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+        }
+      ],
+      "dedup_key": "github-copilot-decision-models-20261212",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-13T20:50:25.181Z",
+      "modifiedAt": "2026-12-13T20:50:25.181Z",
+      "detectedAt": "2026-12-13",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
+    {
+      "slug": "openai-doce-manuscritos-lean-20261212",
+      "date": "2026-12-12",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Investigación",
+      "topic": "Matemáticas y verificación",
+      "title": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+      "summary": "La entrega incorpora documentos y código para su examen; publicar los archivos no acredita la validez de las demostraciones.",
+      "sourceUrl": "https://github.com/openai/math/pull/8",
+      "sourceTitle": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+      "body": [
+        "OpenAI incorporó doce manuscritos de las familias 382–384 a su repositorio, con PDF, fuentes LaTeX y figuras. También añadió 27 retos Lean Comparator sobre determinados enunciados nuevos y dos relativos a un trabajo anterior.",
+        "El historial agrupa la entrega en trascendencia, problemas diofánticos e hipótesis de Riemann extendida. Las notas de alcance especifican qué cubre cada reto. La propia solicitud de incorporación advierte de que no se ejecutaron Lean ni Comparator durante su preparación."
+      ],
+      "takeaway": "El material permite una revisión técnica de los enunciados y de su correspondencia con los manuscritos.",
+      "caveat": "No hemos verificado las pruebas ni ejecutado las formalizaciones. No presentamos las conjeturas como problemas resueltos o resultados aceptados por la comunidad.",
+      "dateBasis": "Fecha visible del original: 2026-12-12.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+          "url": "https://github.com/openai/math/pull/8"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Historial de la entrega del 12 de diciembre",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "dedup_key": "openai-doce-manuscritos-lean-20261212",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-13T20:50:25.181Z",
+      "modifiedAt": "2026-12-13T20:50:25.181Z",
+      "detectedAt": "2026-12-13",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": []
+    },
     {
       "slug": "trelis-transcripcion-directo-pesos-20261211",
       "date": "2026-12-11",
@@ -14440,6 +14635,11 @@
     }
   ],
   "selectedSlugs": [
+    "openai-doce-manuscritos-lean-20261212",
+    "github-copilot-decision-models-20261212",
+    "openclaw-astra-persistent-correcciones-20261212",
+    "meta-psival-agentes-largo-plazo-20261211",
+    "sudafrica-openai-colaboracion-exploratoria-20261212",
     "anthropic-dispatch-retirada-exportacion-20261211",
     "thinkingmachines-inkling2-mini-base-20261211",
     "cloudflare-clef2-decisiones-imagenes-20261211",

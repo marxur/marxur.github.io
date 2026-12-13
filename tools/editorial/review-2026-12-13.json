@@ -1,0 +1,1153 @@
+{
+  "date": "2026-12-13",
+  "startedAt": "2026-12-13T20:44:16.549Z",
+  "reviewedAt": "2026-12-13T20:51:04.998Z",
+  "timezone": "Europe/Madrid",
+  "baseCommit": "4eece2d0dab1f8bcaba25985acf386fc04946476",
+  "newArticles": [
+    {
+      "slug": "openai-doce-manuscritos-lean-20261212",
+      "title": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+      "originalDate": "2026-12-12",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+          "url": "https://github.com/openai/math/pull/8"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Historial de la entrega del 12 de diciembre",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ]
+    },
+    {
+      "slug": "github-copilot-decision-models-20261212",
+      "title": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+      "originalDate": "2026-12-12",
+      "sources": [
+        {
+          "name": "GitHub",
+          "title": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+        }
+      ]
+    },
+    {
+      "slug": "openclaw-astra-persistent-correcciones-20261212",
+      "title": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+      "originalDate": "2026-12-12",
+      "sources": [
+        {
+          "name": "OpenClaw",
+          "title": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+          "url": "https://docs.openclaw.ai/releases/2026.12.10"
+        },
+        {
+          "name": "OpenClaw",
+          "title": "Publicación de la versión",
+          "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10"
+        }
+      ]
+    },
+    {
+      "slug": "meta-psival-agentes-largo-plazo-20261211",
+      "title": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+      "originalDate": "2026-12-11",
+      "sources": [
+        {
+          "name": "Meta AI",
+          "title": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+          "url": "https://research.meta.ai/blog/psival"
+        }
+      ]
+    },
+    {
+      "slug": "sudafrica-openai-colaboracion-exploratoria-20261212",
+      "title": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+      "originalDate": "2026-12-12",
+      "sources": [
+        {
+          "name": "Presidencia de Sudáfrica",
+          "title": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+          "url": "https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai"
+        }
+      ]
+    }
+  ],
+  "deduplication": {
+    "comparedPublishedArticles": 335,
+    "method": "Comparación con el archivo completo de main por fuentes, títulos y acontecimiento. Se publica la entrega matemática del 12 como evento nuevo, sin repetir la antigua entrega de octubre; OpenClaw se trata como actualización propia del integrador, no otro anuncio del modelo Astra."
+  },
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "current": [
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAGCA",
+        "last_modified": "2026-12-13T06:05:37Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-13_07-05.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-13_07-05.md",
+        "rank": 1,
+        "size": 29431,
+        "title": "Reporte_IA_2026-12-13_07-05.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-13_07-05.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAGBw",
+        "last_modified": "2026-12-13T01:10:53Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-13_02-10.md",
+        "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-13_02-10.md",
+        "rank": 4,
+        "size": 17195,
+        "title": "Reporte_IA_2026-12-13_02-10.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-13_02-10.md"
+      }
+    ],
+    "newAccumulated": {
+      "file": "Acumulado_IA_2026-12-12_22-15.md",
+      "characters": 415841,
+      "mode": "full_text_fetched"
+    },
+    "weeklyMetadata": [
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAGAw",
+        "last_modified": "2026-12-12T21:15:39Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-12_22-15.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-12_22-15.md",
+        "rank": 1,
+        "size": 422704,
+        "title": "Acumulado_IA_2026-12-12_22-15.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-12_22-15.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF9w",
+        "last_modified": "2026-12-11T21:07:57Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-11_22-07.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-11_22-07.md",
+        "rank": 3,
+        "size": 266695,
+        "title": "Acumulado_IA_2026-12-11_22-07.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-11_22-07.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF7A",
+        "last_modified": "2026-12-10T21:04:01Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-10_22-03.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-10_22-03.md",
+        "rank": 4,
+        "size": 352546,
+        "title": "Acumulado_IA_2026-12-10_22-03.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-10_22-03.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF4A",
+        "last_modified": "2026-12-09T21:09:50Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-09_22-09.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-09_22-09.md",
+        "rank": 6,
+        "size": 315578,
+        "title": "Acumulado_IA_2026-12-09_22-09.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-09_22-09.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAF1A",
+        "last_modified": "2026-12-08T21:18:28Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-08_22-17.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-08_22-17.md",
+        "rank": 8,
+        "size": 434610,
+        "title": "Acumulado_IA_2026-12-08_22-17.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-08_22-17.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAFyA",
+        "last_modified": "2026-12-07T21:12:13Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-07_22-11.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-07_22-11.md",
+        "rank": 11,
+        "size": 161585,
+        "title": "Acumulado_IA_2026-12-07_22-11.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-07_22-11.md"
+      },
+      {
+        "id": "id:hWb9cSU9f6AAAAAAAAAFvQ",
+        "last_modified": "2026-12-06T21:09:32Z",
+        "match_type": "BOTH_FILENAME_AND_CONTENT",
+        "mime_type": "text/markdown",
+        "object_type": "file",
+        "path": "ns:1015661009//Noticias IA/Reportes/Acumulado_IA_2026-12-06_22-08.md",
+        "path_display": "/Noticias IA/Reportes/Acumulado_IA_2026-12-06_22-08.md",
+        "rank": 12,
+        "size": 263161,
+        "title": "Acumulado_IA_2026-12-06_22-08.md",
+        "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Acumulado_IA_2026-12-06_22-08.md"
+      }
+    ],
+    "weeklyCoverage": "Acumulado del 12 recuperado hoy para detectar omisiones; PSIVal se incorpora desde él. Los acumulados del 6 al 11 se comparan con metadatos y revisiones previas guardadas, con cobertura parcial; no se afirma una nueva verificación exhaustiva de todo el archivo.",
+    "incorporated": [
+      "openai-doce-manuscritos-lean-20261212",
+      "github-copilot-decision-models-20261212",
+      "openclaw-astra-persistent-correcciones-20261212",
+      "meta-psival-agentes-largo-plazo-20261211",
+      "sudafrica-openai-colaboracion-exploratoria-20261212"
+    ],
+    "radarCoverage": "La consulta devolvió dos radares actuales; no se afirma que sean todos los del día.",
+    "weekly": [
+      {
+        "file": "Acumulado_IA_2026-12-12_22-15.md",
+        "modified": "2026-12-12T21:15:39Z",
+        "metadataMatchesPrevious": false,
+        "mode": "Fresh full text, omissions selected"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-11_22-07.md",
+        "modified": "2026-12-11T21:07:57Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text from 12 December review; metadata unchanged",
+        "previousModified": "2026-12-11T21:07:57Z",
+        "previousReview": "tools/maintenance/runs/2026-12-12.json"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-10_22-03.md",
+        "modified": "2026-12-10T21:04:01Z",
+        "previousModified": "2026-12-10T21:04:01Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text and previous decisions; partial omission review"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-09_22-09.md",
+        "modified": "2026-12-09T21:09:50Z",
+        "previousModified": "2026-12-09T21:09:50Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text and previous decisions; partial omission review"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-08_22-17.md",
+        "modified": "2026-12-08T21:18:28Z",
+        "previousModified": "2026-12-08T21:18:28Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text and previous decisions; partial omission review"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-07_22-11.md",
+        "modified": "2026-12-07T21:12:13Z",
+        "previousModified": "2026-12-07T21:12:13Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text and previous decisions; partial omission review"
+      },
+      {
+        "file": "Acumulado_IA_2026-12-06_22-08.md",
+        "modified": "2026-12-06T21:09:32Z",
+        "previousModified": "2026-12-06T21:09:32Z",
+        "metadataMatchesPrevious": true,
+        "mode": "Cached text and previous decisions; partial omission review"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "candidate": "OpenAI: entrega de doce manuscritos",
+      "decision": "publish",
+      "reason": "PR del 12 fusionada, historial y límites de formalización leídos. No se avalan las demostraciones."
+    },
+    {
+      "candidate": "Copilot: decisiones estructuradas",
+      "decision": "publish",
+      "reason": "Changelog del 12 con API, disponibilidad y limitaciones."
+    },
+    {
+      "candidate": "OpenClaw 2026.12.10",
+      "decision": "publish",
+      "reason": "Versión publicada el 12 con cambios del integrador verificados."
+    },
+    {
+      "candidate": "Meta PSIVal",
+      "decision": "publish",
+      "reason": "Omisión del acumulado recuperada desde el original del 11. No es la misma noticia de lanzamiento de Muse."
+    },
+    {
+      "candidate": "Sudáfrica / OpenAI",
+      "decision": "publish",
+      "reason": "Comunicado institucional del 12; colaboración exploratoria, sin atribuir acuerdos ejecutados."
+    },
+    {
+      "candidate": "Solon 1.0",
+      "decision": "pending",
+      "reason": "Ficha del proveedor leída; página del evaluador inaccesible desde lector. No se publica solo a partir de una puntuación del radar."
+    },
+    {
+      "candidate": "Dispositivo de OpenAI",
+      "decision": "pending",
+      "reason": "Confirmación atribuida a Fortune en radar; no se ha abierto y contrastado el artículo original en este pase."
+    },
+    {
+      "candidate": "Copilot informes de uso",
+      "decision": "not_selected",
+      "reason": "Corrección operativa de métricas, prioridad inferior a los cambios seleccionados."
+    },
+    {
+      "candidate": "Kimi sobre Ascend y CANN",
+      "decision": "pending",
+      "reason": "Afirmaciones de evento en prensa; sin fuente primaria técnica leída en este pase."
+    },
+    {
+      "candidate": "Interoperable Context y Astra en Copilot",
+      "decision": "existing_event",
+      "reason": "Acontecimientos de lanzamiento ya publicados; no duplicar por un nuevo informe."
+    },
+    {
+      "candidate": "Open Artifacts 0.465/466",
+      "decision": "not_selected",
+      "reason": "La página actual muestra versiones posteriores del 13; no atribuir a hoy una función de una versión anterior sin verificar su ficha exacta."
+    },
+    {
+      "candidate": "Inversión, salud, finanzas y normas",
+      "decision": "excluded_or_requires_separate_approval",
+      "reason": "Política editorial vigente."
+    }
+  ],
+  "x": {
+    "reusedRun": "tools/maintenance/runs/x-2026-12-13.json",
+    "newPosts": [],
+    "preserve": 73,
+    "coverage": "Siete cuentas revisadas hoy con perfiles parciales, búsquedas por cuenta/fecha y 19 oEmbed HTTP 200. Sin altas; @grok sin IDs. No se duplican consultas ya documentadas una hora antes.",
+    "review": {
+      "automationId": "noticias-ia-lo-que-est-n-compartiendo",
+      "date": "2026-12-13",
+      "startedAt": "2026-12-13T19:48:45.587Z",
+      "completedAt": "2026-12-13T19:51:31.860Z",
+      "timezone": "Europe/Madrid",
+      "status": "no_verified_relevant_additions",
+      "baseCommit": "4eece2d0dab1f8bcaba25985acf386fc04946476",
+      "newPosts": [],
+      "publicationPerformed": false,
+      "articlesPreserved": 335,
+      "xPostsPreserved": 73,
+      "accounts": [
+        {
+          "handle": "AnthropicAI",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:25.156Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [
+            "2131398848014888976",
+            "2130380794904317956",
+            "2131186019987063040",
+            "2131077830750732795",
+            "2130790798488994004"
+          ],
+          "candidates": [],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "OpenAI",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:25.106Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [
+            "2131466959531442389",
+            "2130769873542205743",
+            "2130698932653363576"
+          ],
+          "candidates": [
+            {
+              "id": "2131129311134650805",
+              "url": "https://x.com/OpenAI/status/2131129311134650805",
+              "author": "OpenAI",
+              "text": " GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the… pic.twitter.com/xPrggYL7jx &mdash; OpenAI (@OpenAI) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.884Z",
+              "decision": "not_added",
+              "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+            },
+            {
+              "id": "2131102053875544569",
+              "url": "https://x.com/OpenAI/status/2131102053875544569",
+              "author": "OpenAI",
+              "text": " Meet your dot in ChatGPT— it can help you with just about anything. pic.twitter.com/c0dUcZBnHV &mdash; OpenAI (@OpenAI) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.880Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            }
+          ],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "GoogleDeepMind",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:25.616Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [
+            "2131403865073274908",
+            "2131074195765227562",
+            "2130347348953845824"
+          ],
+          "candidates": [
+            {
+              "id": "2131026645905551768",
+              "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+              "author": "Google DeepMind",
+              "text": " AlphaFold mapped the 3D shapes of 200M+ proteins. Now we&#39;re decoding how they communicate with each other. Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵 pic.twitter.com/BCgBhun4ok &mdash; Google DeepMind (@GoogleDeepMind) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.861Z",
+              "decision": "not_added",
+              "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+            },
+            {
+              "id": "2130701692882534741",
+              "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+              "author": "Google DeepMind",
+              "text": " With SVG outputs in the Gemini API or @FlowbyGoogle , Nano Banana 3 returns a layered vector file instead of a flat image. 🍌 Rewrite text in place, bend labels around curved surfaces, and watch lighting and shadows shift as objects move. Here’s how to try it →… pic.twitter.com/8NzKTtG9tD &mdash; Google DeepMind (@GoogleDeepMind) December 9, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.912Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            }
+          ],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "Google",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:25.706Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [],
+          "candidates": [
+            {
+              "id": "2130675685920592023",
+              "url": "https://x.com/Google/status/2130675685920592023",
+              "author": "Google",
+              "text": " Here’s to the questions that defined the year and the moments that made us feel it all. #YearInSearch pic.twitter.com/VxbSfCmEbg &mdash; Google (@Google) December 9, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.845Z",
+              "decision": "not_added",
+              "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+            },
+            {
+              "id": "2131511318175736155",
+              "url": "https://x.com/Google/status/2131511318175736155",
+              "author": "Google",
+              "text": " 101 stories, zero ropes, and an epic selfie at the top. No wonder Alex Honnold sparked a top trending climb of 2026. #YearInSearch pic.twitter.com/UaMJbjLi8p &mdash; Google (@Google) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.874Z",
+              "decision": "not_added",
+              "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+            },
+            {
+              "id": "2131491088204787838",
+              "url": "https://x.com/Google/status/2131491088204787838",
+              "author": "Google",
+              "text": " Explore the year’s most popular movies, shows, and music all in one place with Google TV’s Best of 2026 collections. See what topped the list under the Home page across Google TV devices and the mobile app, then save your favorites to your watchlist. pic.twitter.com/W9OMjBXlcA &mdash; Google (@Google) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.849Z",
+              "decision": "not_added",
+              "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+            },
+            {
+              "id": "2131499000553472123",
+              "url": "https://x.com/Google/status/2131499000553472123",
+              "author": "Google",
+              "text": " We&#39;re going bananas over what you&#39;re making with Nano Banana 3 🍌 Some of our favorite ways you&#39;re using it so far: Starting with @RyanSael generating 360 VR worlds ↓ pic.twitter.com/aiR9LRqeBM &mdash; Google (@Google) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.848Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            },
+            {
+              "id": "2131446803035807934",
+              "url": "https://x.com/Google/status/2131446803035807934",
+              "author": "Google",
+              "text": " Over 20 million people receive a cancer diagnosis every year. For the past decade, we&#39;ve worked to help global biomedical experts better understand cancer. See how we&#39;re working together to advance cancer research tools and learn more about our newest fellowship designed to help… &mdash; Google (@Google) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.855Z",
+              "decision": "not_added",
+              "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+            }
+          ],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "grok",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:26.033Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [],
+          "candidates": [],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "sama",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:26.174Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [],
+          "candidates": [
+            {
+              "id": "2131870791688175710",
+              "url": "https://x.com/sama/status/2131870791688175710",
+              "author": "Sam Altman",
+              "text": " 6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad &mdash; Sam Altman (@sama) December 12, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.864Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            },
+            {
+              "id": "2131815797458923800",
+              "url": "https://x.com/sama/status/2131815797458923800",
+              "author": "Sam Altman",
+              "text": " enjoy! https://t.co/kCnBXPhdu2 &mdash; Sam Altman (@sama) December 12, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.856Z",
+              "decision": "not_added",
+              "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+            },
+            {
+              "id": "2131569901655429287",
+              "url": "https://x.com/sama/status/2131569901655429287",
+              "author": "Sam Altman",
+              "text": " GPT-5.2 launched a year ago today 🫡 &mdash; Sam Altman (@sama) December 12, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.840Z",
+              "decision": "not_added",
+              "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+            },
+            {
+              "id": "2131546209353634026",
+              "url": "https://x.com/sama/status/2131546209353634026",
+              "author": "Sam Altman",
+              "text": " i love to see this https://t.co/RRkc0cm1sl &mdash; Sam Altman (@sama) December 12, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.877Z",
+              "decision": "not_added",
+              "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+            },
+            {
+              "id": "2131471874437841004",
+              "url": "https://x.com/sama/status/2131471874437841004",
+              "author": "Sam Altman",
+              "text": " Think how happy you&#39;ll be for actual GPT-7! https://t.co/Bn7okfRvS8 &mdash; Sam Altman (@sama) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.835Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            }
+          ],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        },
+        {
+          "handle": "demishassabis",
+          "http": 200,
+          "checkedAt": "2026-12-13T19:49:26.530Z",
+          "postsLocated": 5,
+          "alreadyPublishedIds": [],
+          "candidates": [
+            {
+              "id": "2131052223035810213",
+              "url": "https://x.com/demishassabis/status/2131052223035810213",
+              "author": "Demis Hassabis",
+              "text": " Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables! https://t.co/iTKKwYERC3 &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.846Z",
+              "decision": "not_added",
+              "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+            },
+            {
+              "id": "2130371548532167164",
+              "url": "https://x.com/demishassabis/status/2130371548532167164",
+              "author": "Demis Hassabis",
+              "text": " Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; developers to tackle tough image editing problems like consistency, precision &amp; more. Try the cool redesigned experience rolling out in the @GeminiApp - excited to see what everyone makes with it! pic.twitter.com/Xyajrwy15U &mdash; Demis Hassabis (@demishassabis) December 8, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.838Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            },
+            {
+              "id": "2131527487356285028",
+              "url": "https://x.com/demishassabis/status/2131527487356285028",
+              "author": "Demis Hassabis",
+              "text": " Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams &amp; partners!! 👓 https://t.co/yL8XUmKSVB &mdash; Demis Hassabis (@demishassabis) December 11, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.852Z",
+              "decision": "not_added",
+              "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+            },
+            {
+              "id": "2131152413277266196",
+              "url": "https://x.com/demishassabis/status/2131152413277266196",
+              "author": "Demis Hassabis",
+              "text": " Huge congratulations to @GMJSindarov on becoming the new World Chess Champion! Commiserations to @DGukesh too. It was a fantastic and exciting match, full of high quality fighting chess from two incredible players!! https://t.co/g6OL97l3Ll &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.858Z",
+              "decision": "not_added",
+              "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+            },
+            {
+              "id": "2131145670371270857",
+              "url": "https://x.com/demishassabis/status/2131145670371270857",
+              "author": "Demis Hassabis",
+              "text": " This is amazing! So cool... https://t.co/1HqttwJ4x1 &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+              "checkedAt": "2026-12-13T19:49:58.878Z",
+              "decision": "not_added",
+              "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+            }
+          ],
+          "coverage": "Perfil público parcial, ampliación a siete días; sin cronología completa",
+          "search": "Consulta por cuenta y fecha realizada; devuelve ayuda de X y no originales útiles",
+          "added": 0
+        }
+      ],
+      "decisions": [
+        {
+          "id": "2131129311134650805",
+          "url": "https://x.com/OpenAI/status/2131129311134650805",
+          "author": "OpenAI",
+          "text": " GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks. Its maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the… pic.twitter.com/xPrggYL7jx &mdash; OpenAI (@OpenAI) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.884Z",
+          "decision": "not_added",
+          "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+        },
+        {
+          "id": "2131102053875544569",
+          "url": "https://x.com/OpenAI/status/2131102053875544569",
+          "author": "OpenAI",
+          "text": " Meet your dot in ChatGPT— it can help you with just about anything. pic.twitter.com/c0dUcZBnHV &mdash; OpenAI (@OpenAI) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.880Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131026645905551768",
+          "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+          "author": "Google DeepMind",
+          "text": " AlphaFold mapped the 3D shapes of 200M+ proteins. Now we&#39;re decoding how they communicate with each other. Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵 pic.twitter.com/BCgBhun4ok &mdash; Google DeepMind (@GoogleDeepMind) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.861Z",
+          "decision": "not_added",
+          "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+        },
+        {
+          "id": "2130701692882534741",
+          "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+          "author": "Google DeepMind",
+          "text": " With SVG outputs in the Gemini API or @FlowbyGoogle , Nano Banana 3 returns a layered vector file instead of a flat image. 🍌 Rewrite text in place, bend labels around curved surfaces, and watch lighting and shadows shift as objects move. Here’s how to try it →… pic.twitter.com/8NzKTtG9tD &mdash; Google DeepMind (@GoogleDeepMind) December 9, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.912Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2130675685920592023",
+          "url": "https://x.com/Google/status/2130675685920592023",
+          "author": "Google",
+          "text": " Here’s to the questions that defined the year and the moments that made us feel it all. #YearInSearch pic.twitter.com/VxbSfCmEbg &mdash; Google (@Google) December 9, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.845Z",
+          "decision": "not_added",
+          "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+        },
+        {
+          "id": "2131511318175736155",
+          "url": "https://x.com/Google/status/2131511318175736155",
+          "author": "Google",
+          "text": " 101 stories, zero ropes, and an epic selfie at the top. No wonder Alex Honnold sparked a top trending climb of 2026. #YearInSearch pic.twitter.com/UaMJbjLi8p &mdash; Google (@Google) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.874Z",
+          "decision": "not_added",
+          "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+        },
+        {
+          "id": "2131491088204787838",
+          "url": "https://x.com/Google/status/2131491088204787838",
+          "author": "Google",
+          "text": " Explore the year’s most popular movies, shows, and music all in one place with Google TV’s Best of 2026 collections. See what topped the list under the Home page across Google TV devices and the mobile app, then save your favorites to your watchlist. pic.twitter.com/W9OMjBXlcA &mdash; Google (@Google) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.849Z",
+          "decision": "not_added",
+          "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+        },
+        {
+          "id": "2131499000553472123",
+          "url": "https://x.com/Google/status/2131499000553472123",
+          "author": "Google",
+          "text": " We&#39;re going bananas over what you&#39;re making with Nano Banana 3 🍌 Some of our favorite ways you&#39;re using it so far: Starting with @RyanSael generating 360 VR worlds ↓ pic.twitter.com/aiR9LRqeBM &mdash; Google (@Google) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.848Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131446803035807934",
+          "url": "https://x.com/Google/status/2131446803035807934",
+          "author": "Google",
+          "text": " Over 20 million people receive a cancer diagnosis every year. For the past decade, we&#39;ve worked to help global biomedical experts better understand cancer. See how we&#39;re working together to advance cancer research tools and learn more about our newest fellowship designed to help… &mdash; Google (@Google) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.855Z",
+          "decision": "not_added",
+          "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+        },
+        {
+          "id": "2131870791688175710",
+          "url": "https://x.com/sama/status/2131870791688175710",
+          "author": "Sam Altman",
+          "text": " 6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad &mdash; Sam Altman (@sama) December 12, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.864Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131815797458923800",
+          "url": "https://x.com/sama/status/2131815797458923800",
+          "author": "Sam Altman",
+          "text": " enjoy! https://t.co/kCnBXPhdu2 &mdash; Sam Altman (@sama) December 12, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.856Z",
+          "decision": "not_added",
+          "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+        },
+        {
+          "id": "2131569901655429287",
+          "url": "https://x.com/sama/status/2131569901655429287",
+          "author": "Sam Altman",
+          "text": " GPT-5.2 launched a year ago today 🫡 &mdash; Sam Altman (@sama) December 12, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.840Z",
+          "decision": "not_added",
+          "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+        },
+        {
+          "id": "2131546209353634026",
+          "url": "https://x.com/sama/status/2131546209353634026",
+          "author": "Sam Altman",
+          "text": " i love to see this https://t.co/RRkc0cm1sl &mdash; Sam Altman (@sama) December 12, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.877Z",
+          "decision": "not_added",
+          "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+        },
+        {
+          "id": "2131471874437841004",
+          "url": "https://x.com/sama/status/2131471874437841004",
+          "author": "Sam Altman",
+          "text": " Think how happy you&#39;ll be for actual GPT-7! https://t.co/Bn7okfRvS8 &mdash; Sam Altman (@sama) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.835Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131052223035810213",
+          "url": "https://x.com/demishassabis/status/2131052223035810213",
+          "author": "Demis Hassabis",
+          "text": " Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables! https://t.co/iTKKwYERC3 &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.846Z",
+          "decision": "not_added",
+          "reason": "Salud/biomedicina fuera de la publicación ordinaria autorizada."
+        },
+        {
+          "id": "2130371548532167164",
+          "url": "https://x.com/demishassabis/status/2130371548532167164",
+          "author": "Demis Hassabis",
+          "text": " Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; developers to tackle tough image editing problems like consistency, precision &amp; more. Try the cool redesigned experience rolling out in the @GeminiApp - excited to see what everyone makes with it! pic.twitter.com/Xyajrwy15U &mdash; Demis Hassabis (@demishassabis) December 8, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.838Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131527487356285028",
+          "url": "https://x.com/demishassabis/status/2131527487356285028",
+          "author": "Demis Hassabis",
+          "text": " Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams &amp; partners!! 👓 https://t.co/yL8XUmKSVB &mdash; Demis Hassabis (@demishassabis) December 11, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.852Z",
+          "decision": "not_added",
+          "reason": "Mismo acontecimiento ya publicado: Dots, Nano Banana 3, gafas Gemini o GPT-6.3 Astra. El comentario de Altman del 12 enumera capacidades sin un nuevo lanzamiento verificable."
+        },
+        {
+          "id": "2131152413277266196",
+          "url": "https://x.com/demishassabis/status/2131152413277266196",
+          "author": "Demis Hassabis",
+          "text": " Huge congratulations to @GMJSindarov on becoming the new World Chess Champion! Commiserations to @DGukesh too. It was a fantastic and exciting match, full of high quality fighting chess from two incredible players!! https://t.co/g6OL97l3Ll &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.858Z",
+          "decision": "not_added",
+          "reason": "Sin novedad relevante de IA: aniversario, Year in Search, entretenimiento de Google TV o felicitación ajedrecística."
+        },
+        {
+          "id": "2131145670371270857",
+          "url": "https://x.com/demishassabis/status/2131145670371270857",
+          "author": "Demis Hassabis",
+          "text": " This is amazing! So cool... https://t.co/1HqttwJ4x1 &mdash; Demis Hassabis (@demishassabis) December 10, 2026 ",
+          "checkedAt": "2026-12-13T19:49:58.878Z",
+          "decision": "not_added",
+          "reason": "Comentario breve con enlace: el texto no permite atribuir una novedad concreta y verificada."
+        }
+      ],
+      "officialPages": [
+        {
+          "url": "https://openai.com/news/",
+          "http": 200,
+          "bytes": 364949,
+          "file": "official-0.html",
+          "postLinks": []
+        },
+        {
+          "url": "https://www.anthropic.com/news",
+          "http": 200,
+          "bytes": 344636,
+          "file": "official-1.html",
+          "postLinks": []
+        },
+        {
+          "url": "https://deepmind.google/blog/",
+          "http": 200,
+          "bytes": 184908,
+          "file": "official-2.html",
+          "postLinks": []
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/",
+          "http": 200,
+          "bytes": 471962,
+          "file": "official-3.html",
+          "postLinks": []
+        },
+        {
+          "url": "https://x.ai/news",
+          "http": 403,
+          "bytes": 5650,
+          "file": "official-4.html",
+          "postLinks": []
+        }
+      ],
+      "dropbox": {
+        "folder": "/Noticias IA/Reportes",
+        "records": [
+          {
+            "id": "id:hWb9cSU9f6AAAAAAAAAGCA",
+            "last_modified": "2026-12-13T06:05:37Z",
+            "match_type": "BOTH_FILENAME_AND_CONTENT",
+            "mime_type": "text/markdown",
+            "object_type": "file",
+            "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-13_07-05.md",
+            "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-13_07-05.md",
+            "rank": 1,
+            "size": 29431,
+            "title": "Reporte_IA_2026-12-13_07-05.md",
+            "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-13_07-05.md",
+            "characters": 28884,
+            "mode": "full_text_fetched",
+            "configuredAccountPostLinks": []
+          },
+          {
+            "id": "id:hWb9cSU9f6AAAAAAAAAGBw",
+            "last_modified": "2026-12-13T01:10:53Z",
+            "match_type": "BOTH_FILENAME_AND_CONTENT",
+            "mime_type": "text/markdown",
+            "object_type": "file",
+            "path": "ns:1015661009//Noticias IA/Reportes/Reporte_IA_2026-12-13_02-10.md",
+            "path_display": "/Noticias IA/Reportes/Reporte_IA_2026-12-13_02-10.md",
+            "rank": 4,
+            "size": 17195,
+            "title": "Reporte_IA_2026-12-13_02-10.md",
+            "url": "https://www.dropbox.com/preview/Noticias%20IA/Reportes/Reporte_IA_2026-12-13_02-10.md",
+            "characters": 16923,
+            "mode": "full_text_fetched",
+            "configuredAccountPostLinks": []
+          }
+        ],
+        "searchReturnedAll": false,
+        "limitation": "La búsqueda localizada devolvió dos radares del día; no se afirma que sean todos los existentes."
+      },
+      "coverage": "Siete perfiles parciales, siete consultas por cuenta y fecha, diecinueve oEmbed oficiales HTTP 200, cinco páginas oficiales y dos radares actuales. No se afirma cronología completa.",
+      "limitations": [
+        "@grok sigue sin IDs recuperables; limitación conocida, sin cambios de acceso.",
+        "Los radares no aportan enlaces nuevos de las siete cuentas configuradas.",
+        "La herramienta update_running_summary no está disponible en esta ejecución."
+      ],
+      "publicChecks": [
+        {
+          "path": "index.html",
+          "http": 200,
+          "match": true,
+          "basis": "HTML equality after line-ending normalization"
+        },
+        {
+          "path": "data.json",
+          "http": 200,
+          "match": true,
+          "basis": "Parsed JSON equality; formatting differences ignored"
+        },
+        {
+          "path": "tools/editorial/x-posts.json",
+          "http": 200,
+          "match": true,
+          "basis": "Parsed JSON equality; formatting differences ignored"
+        },
+        {
+          "path": "videos.json",
+          "http": 200,
+          "match": true,
+          "basis": "Parsed JSON equality; formatting differences ignored"
+        }
+      ],
+      "validation": {
+        "reviewedImages": 184,
+        "checkedCards": 1636,
+        "genericFallback": false
+      },
+      "previousDatesPreserved": true,
+      "articlesHomepageMenuVideosUnchanged": true,
+      "socialPosting": false,
+      "paidServices": false
+    }
+  },
+  "youtube": {
+    "scriptExecuted": true,
+    "review": "tools/maintenance/work/daily-2026-12-13/tools/maintenance/drafts/youtube-2026-12-13/refresh-review.json",
+    "sourcesOk": 6,
+    "selectionChanged": false,
+    "cards": 5,
+    "archived": 6,
+    "datesPreserved": true,
+    "feedReview": {
+      "checkedAt": "2026-12-13T20:45:11.480Z",
+      "method": "Official YouTube Atom feeds and oEmbed. Metadata and embedding only; not a fact-check or full viewing of the videos.",
+      "sources": [
+        {
+          "channel": "Noticias IA",
+          "channelId": "UCbIoLj-8ZAXFaAg9hXouc0w",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbIoLj-8ZAXFaAg9hXouc0w",
+          "status": "ok",
+          "selected": []
+        },
+        {
+          "channel": "Jon Hernández · Inteligencia Artificial",
+          "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl5-lvQyfILb-l2abPk4Ntg",
+          "status": "ok",
+          "selected": [
+            "3pDab_OCGeg"
+          ]
+        },
+        {
+          "channel": "Dot CSV",
+          "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy5znSnfMsDwaLlROnZ7Qbg",
+          "status": "ok",
+          "selected": [
+            "Kp_RD-ceai8"
+          ]
+        },
+        {
+          "channel": "OpenAI",
+          "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+          "status": "ok",
+          "selected": [
+            "jgPRijtENYI"
+          ]
+        },
+        {
+          "channel": "Google DeepMind",
+          "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+          "status": "ok",
+          "selected": [
+            "660frlJUsBM"
+          ]
+        },
+        {
+          "channel": "Anthropic",
+          "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
+          "status": "ok",
+          "selected": [
+            "eog15BLdmh4"
+          ]
+        }
+      ],
+      "rejected": []
+    }
+  },
+  "images": {
+    "tool": "image_gen integrado",
+    "reviewed": 5,
+    "records": [
+      {
+        "slug": "openai-doce-manuscritos-lean-20261212",
+        "key": "openai-doce-manuscritos-lean-20261212",
+        "src": "/assets/news-visuals/openai-doce-manuscritos-lean-20261212.webp",
+        "original": "exec-95a3966b-3ea9-444c-a7fb-5dfdb2de21e9.png",
+        "prompt": "Landscape 16:9 premium conceptual editorial news illustration. Subject: OpenAI publishes twelve mathematics manuscripts with selected Lean formalization challenges, without independently verified proofs. A contemporary mathematician's empty research desk: a fan of unlettered parchment manuscripts, intricate geometric tensor-like folded wire structures and a delicate unfinished bridge between a physical theorem model and a formal logic grid. Midnight blue, ivory and bright red thread, cinematic side light, tactile scientific magazine photography. No readable text, numbers, equations, brand logos, medals, checkmarks, triumphant proof claims, robots, brains or glowing spheres. Clearly a metaphor for material awaiting review, not an actual theorem or Lean output.",
+        "alt": "Manuscritos y estructuras geométricas unidos por un puente inacabado, como metáfora de revisión matemática.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura, documento oficial ni resultado de los modelos.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-13T20:50:25.181Z",
+        "review": "Revisión visual individual: Manuscritos y estructuras geométricas unidos por un puente inacabado, como metáfora de revisión matemática. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+      },
+      {
+        "slug": "github-copilot-decision-models-20261212",
+        "key": "github-copilot-decision-models-20261212",
+        "src": "/assets/news-visuals/github-copilot-decision-models-20261212.webp",
+        "original": "exec-6853251e-4a91-40a0-baaf-eb1b9c82362c.png",
+        "prompt": "Landscape 16:9 refined editorial illustration about structured decision models in GitHub Copilot's SDK. Overhead macro photograph of a cobalt and cream routing workbench: abstract issue cards enter a forked precision switch; some go to two binary slots, some to a fan of several choices, others to a small graduated slider without numbers. Human review tray off to one side. Matte ceramic and brushed metal, crisp hard daylight, modern technical magazine art. No readable text, logos, invented application screenshot, numerical benchmark charts, robots, brain or sphere. Conceptual routing device, not real GitHub hardware.",
+        "alt": "Tarjetas que se distribuyen entre opciones y una escala de puntuación en una mesa de decisiones.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura, documento oficial ni resultado de los modelos.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-13T20:50:25.181Z",
+        "review": "Revisión visual individual: Tarjetas que se distribuyen entre opciones y una escala de puntuación en una mesa de decisiones. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+      },
+      {
+        "slug": "openclaw-astra-persistent-correcciones-20261212",
+        "key": "openclaw-astra-persistent-correcciones-20261212",
+        "src": "/assets/news-visuals/openclaw-astra-persistent-correcciones-20261212.webp",
+        "original": "exec-b204f33e-eff7-4d16-8509-d91b79dc4d02.png",
+        "prompt": "Landscape 16:9 premium editorial conceptual image. Subject: OpenClaw fixes Astra integration and adds persistent reasoning with separate subscription and API access. A precise miniature engineering workstation: one long copper task ribbon travels through a repaired modular connector, then two distinct cable routes lead to a desktop dialogue terminal and a compact API rack. A small archive reel handles a long conversation, a separate audio recording cartridge rests near the rack. Deep teal, copper and electric violet with cinematic macro lighting. No readable words, digits, logos, branded UI, cost guarantees, robot, brain or sphere. Metaphor, not an actual OpenClaw screen.",
+        "alt": "Conector de tareas reparado y rutas separadas hacia conversación y API, representados como maqueta.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura, documento oficial ni resultado de los modelos.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-13T20:50:25.181Z",
+        "review": "Revisión visual individual: Conector de tareas reparado y rutas separadas hacia conversación y API, representados como maqueta. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+      },
+      {
+        "slug": "meta-psival-agentes-largo-plazo-20261211",
+        "key": "meta-psival-agentes-largo-plazo-20261211",
+        "src": "/assets/news-visuals/meta-psival-agentes-largo-plazo-20261211.webp",
+        "original": "exec-51d95895-5b63-4e17-9f53-7279dd6eeda9.png",
+        "prompt": "Landscape 16:9 premium conceptual editorial photograph. Subject: Meta PSIVal evaluates personal AI assistants over simulated weeks and months. A beautiful large tabletop miniature living-world testbed: a sequence of small calendar-shaped arches stretches across a tiny neighborhood containing a home, a meeting room and a travel stop; a thin magenta path follows task cards through time, with several paths ending before reaching their goals. No people, readable words, numbers, data graphs, logos, robot heads, brains or spheres. Mint, pale sky blue and magenta, cinematic overhead perspective, sophisticated real materials. Clearly a simulation metaphor, not real performance measurements.",
+        "alt": "Calendarios y tareas a través de un pequeño entorno simulado de vida cotidiana.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura, documento oficial ni resultado de los modelos.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-13T20:50:25.181Z",
+        "review": "Revisión visual individual: Calendarios y tareas a través de un pequeño entorno simulado de vida cotidiana. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+      },
+      {
+        "slug": "sudafrica-openai-colaboracion-exploratoria-20261212",
+        "key": "sudafrica-openai-colaboracion-exploratoria-20261212",
+        "src": "/assets/news-visuals/sudafrica-openai-colaboracion-exploratoria-20261212.webp",
+        "original": "exec-102b1441-2359-478c-aa3f-70f57fb7ac0c.png",
+        "prompt": "Landscape 16:9 editorial conceptual image about exploratory South Africa–OpenAI talks on public services, AI education and computing infrastructure. An elegant unbranded architectural tabletop model: a South African civic building silhouette, an open learning space with blank books and a small data center linked by three unfinished copper paths to a simple remote-conversation screen. Warm ochre, emerald, terracotta and soft blue, realistic miniature materials, sunrise light. No actual politicians, flags, company logos, readable text, numbers, signed contracts, money or claims of completed investment. Conceptual exploration, not a photograph of an agreement or operational project.",
+        "alt": "Maqueta conceptual de servicios públicos, educación e infraestructura con conexiones todavía abiertas.",
+        "width": 1440,
+        "height": 810,
+        "position": "50% 50%",
+        "kind": "illustration",
+        "attribution": "Noticias IA / OpenAI Image Generation",
+        "rights": "Ilustración original generada para Noticias IA. No es captura, documento oficial ni resultado de los modelos.",
+        "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
+        "reviewedAt": "2026-12-13T20:50:25.181Z",
+        "review": "Revisión visual individual: Maqueta conceptual de servicios públicos, educación e infraestructura con conexiones todavía abiertas. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+      }
+    ],
+    "paidServices": false
+  },
+  "limitations": [
+    "Cobertura parcial de fuentes primarias y acumulados; candidatos pendientes explícitos.",
+    "Sin evaluación independiente de modelos ni ejecución de Lean/Comparator.",
+    "No hay nuevas publicaciones relevantes verificadas de X; no se cambia su revisión visible para aparentar novedades.",
+    "update_running_summary no está disponible en esta ejecución."
+  ],
+  "socialPosting": false,
+  "paidServices": false,
+  "sourceHttpChecks": [
+    {
+      "url": "https://github.com/openai/math/pull/8",
+      "http": 200,
+      "finalUrl": "https://github.com/openai/math/pull/8",
+      "bytes": 235148,
+      "file": "source-0.html"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "http": 200,
+      "finalUrl": "https://github.com/openai/math/blob/main/history.md",
+      "bytes": 234710,
+      "file": "source-1.html"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "http": 200,
+      "finalUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "bytes": 56336,
+      "file": "source-2.html"
+    },
+    {
+      "url": "https://docs.openclaw.ai/releases/2026.12.10",
+      "http": 200,
+      "finalUrl": "https://docs.openclaw.ai/releases/2026.12.10",
+      "bytes": 238799,
+      "file": "source-3.html"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "http": 200,
+      "finalUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "bytes": 162638,
+      "file": "source-4.html"
+    },
+    {
+      "url": "https://research.meta.ai/blog/psival",
+      "http": 200,
+      "finalUrl": "https://research.meta.ai/blog/psival",
+      "bytes": 1089916,
+      "file": "source-5.html"
+    },
+    {
+      "url": "https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
+      "http": 200,
+      "finalUrl": "https://www.thepresidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
+      "bytes": 62164,
+      "file": "source-6.html"
+    }
+  ],
+  "browser": {
+    "checkedAt": "2026-12-13T20:53:26.374Z",
+    "mode": "local browser preview",
+    "desktop": {
+      "viewport": 1280,
+      "documentWidth": 1265
+    },
+    "mobile": {
+      "viewport": 390,
+      "documentWidth": 375,
+      "overflow": false,
+      "compactMenuOpened": true
+    },
+    "firstFiveMosaicImagesLoaded": true,
+    "youtube": {
+      "cards": 5,
+      "played": "3pDab_OCGeg",
+      "evidence": "YouTube iframe displayed changing Spanish subtitles during playback"
+    },
+    "viewportRestored": true,
+    "tabClosed": true
+  }
+}

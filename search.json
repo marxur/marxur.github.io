@@ -1,6 +1,61 @@
 {
-  "generated": "2026-12-12T20:46:32.064Z",
+  "generated": "2026-12-13T20:50:25.181Z",
   "items": [
+    {
+      "title": "Sudáfrica y OpenAI exploran proyectos de servicios públicos y formación",
+      "summary": "La Presidencia confirma una reunión con Sam Altman, sin anunciar presupuesto ni calendario de implantación.",
+      "url": "/noticias/sudafrica-openai-colaboracion-exploratoria-20261212.html",
+      "category": "Actualidad",
+      "topic": "IA y servicios públicos",
+      "date": "2026-12-12",
+      "type": "noticia",
+      "source": "Presidencia de Sudáfrica",
+      "slug": "sudafrica-openai-colaboracion-exploratoria-20261212"
+    },
+    {
+      "title": "PSIVal pone a prueba asistentes personales durante semanas y meses simulados",
+      "summary": "Meta estudia objetivos prolongados en 37 escenarios; su modelo más fuerte supera el 27,6 % de las ejecuciones evaluadas.",
+      "url": "/noticias/meta-psival-agentes-largo-plazo-20261211.html",
+      "category": "Investigación",
+      "topic": "Evaluación de agentes",
+      "date": "2026-12-11",
+      "type": "noticia",
+      "source": "Meta AI",
+      "slug": "meta-psival-agentes-largo-plazo-20261211"
+    },
+    {
+      "title": "OpenClaw corrige el acceso a Astra y añade razonamiento persistente",
+      "summary": "La versión 2026.12.10 se publicó el 12 y distingue las capacidades de ChatGPT, Codex y la API.",
+      "url": "/noticias/openclaw-astra-persistent-correcciones-20261212.html",
+      "category": "Herramientas",
+      "topic": "Integraciones de agentes",
+      "date": "2026-12-12",
+      "type": "noticia",
+      "source": "OpenClaw",
+      "slug": "openclaw-astra-persistent-correcciones-20261212"
+    },
+    {
+      "title": "GitHub Copilot abre modelos para clasificar y decidir desde scripts y agentes",
+      "summary": "La vista previa permite preguntas binarias, de opción múltiple y de puntuación sin una conversación completa.",
+      "url": "/noticias/github-copilot-decision-models-20261212.html",
+      "category": "Herramientas",
+      "topic": "Decisiones estructuradas",
+      "date": "2026-12-12",
+      "type": "noticia",
+      "source": "GitHub",
+      "slug": "github-copilot-decision-models-20261212"
+    },
+    {
+      "title": "OpenAI añade doce manuscritos matemáticos y retos de formalización en Lean",
+      "summary": "La entrega incorpora documentos y código para su examen; publicar los archivos no acredita la validez de las demostraciones.",
+      "url": "/noticias/openai-doce-manuscritos-lean-20261212.html",
+      "category": "Investigación",
+      "topic": "Matemáticas y verificación",
+      "date": "2026-12-12",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-doce-manuscritos-lean-20261212"
+    },
     {
       "title": "Trelis publica un modelo de transcripción continua con pesos Apache 2.0",
       "summary": "Streaming Transcription 1 reconoce veinte idiomas, incluido español, y permite conservar o quitar muletillas.",
