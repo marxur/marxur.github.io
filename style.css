@@ -112,3 +112,6 @@ html{scroll-padding-top:24px}.wrap{max-width:1260px;width:calc(100% - 72px)}
 
 /* Attributed mixed-format YouTube selection */
 #en60 .video-play,#en60 .channel-inline-player{display:block;width:100%;aspect-ratio:16/9;border:0;background:#11192f}#en60 .video-play img{object-fit:contain}#en60 .video-author{font-family:var(--sans,Arial,sans-serif);font-size:14px;line-height:1.5;color:#e8c98d;margin:0 0 12px}#en60 .channel-video h3{font-size:21px}#en60 .video-platform{max-width:95%;font-size:11px}
+
+/* Narrow screens: sources and headlines. */
+@media (max-width:480px){.feature-info h2,.feature-info h2 a{overflow-wrap:anywhere;hyphens:auto}.x-post-grid{grid-template-columns:minmax(0,1fr)}.x-post-card,.x-post-author,.x-post-author>div{min-width:0;overflow-wrap:anywhere}.x-post-author{flex-wrap:wrap}.x-post-author time{white-space:nowrap}}
