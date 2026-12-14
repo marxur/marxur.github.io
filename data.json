@@ -11369,16 +11369,19 @@
       "category": "Herramientas",
       "label": "GUÍA 2026",
       "topic": "Herramientas IA",
-      "title": "12 herramientas de IA para investigar, crear y escribir con la voz",
-      "summary": "Notebook, dictado, teclados, agentes de programación, vídeo y audio. Una selección práctica con novedades contrastadas y enlaces oficiales.",
+      "title": "12 herramientas de IA en 2026: cuál elegir",
+      "summary": "Guía de 12 herramientas de IA para estudiar, escribir por voz, transcribir, programar, diseñar y editar vídeo. Elige según tu tarea, con fuentes oficiales.",
       "date": "2026-10-13",
       "source": "Fuentes oficiales",
       "sourceTitle": "Investigación con fuentes y documentación de las herramientas seleccionadas",
       "sourceUrl": "https://notebook.google/",
       "art": "editorial",
       "body": [
-        "La inteligencia artificial también sirve para dictar en cualquier aplicación, estudiar tus propios documentos, editar vídeos y controlar tareas con teclas configurables. Esta guía se centra en herramientas para hacer ese trabajo.",
-        "Seleccionamos doce opciones a partir de documentación oficial. No es una clasificación de rendimiento: los análisis individuales comprobarán resultados, facilidad de uso, disponibilidad y límites en español."
+        "¿Qué herramienta de IA te conviene? Empieza por la tarea: estudiar con tus documentos, dictar y transcribir texto, programar, diseñar o editar vídeo. Esta guía de 2026 reúne doce opciones y explica para qué sirve cada una.",
+        "Seleccionamos doce opciones a partir de documentación oficial. No es una clasificación de rendimiento: los análisis individuales comprobarán resultados, facilidad de uso, disponibilidad y límites en español.",
+        "Si estudias o investigas con documentos, consulta Gemini Notebook (antes NotebookLM). Para dictar texto en tus aplicaciones, compara Wispr Flow y Superwhisper. Para transcribir grabaciones y preparar subtítulos, valora Scribe v2 o Descript.",
+        "Si trabajas con código, revisa Cursor; para diseño, Canva / ProSuite; para locuciones, ElevenLabs; y para vídeo, HeyGen, Runway o Descript. SwiftKey y MX Keypad ayudan a introducir texto o controlar tareas, pero no son alternativas equivalentes a un transcriptor.",
+        "Antes de decidir, compara los resultados con un mismo ejemplo en tu idioma, comprueba los sistemas compatibles y revisa cómo se tratan los datos. Consulta los precios, límites y funciones disponibles en la documentación oficial: esta guía no establece una clasificación de rendimiento ni certifica tarifas vigentes."
       ],
       "takeaway": "Nuestra lectura: elige una tarea que repitas a menudo, prueba una herramienta y compara el resultado con tu forma habitual de trabajar.",
       "caveat": "Dictar texto, transcribir una grabación y controlar un agente con un teclado son tareas distintas. Comprueba compatibilidad, disponibilidad y tratamiento de tus datos antes de elegir.",
@@ -11496,7 +11499,7 @@
         }
       ],
       "publishedAt": "2026-10-13T17:42:19.523Z",
-      "modifiedAt": "2026-10-13T18:54:27.757Z"
+      "modifiedAt": "2026-12-14T13:02:18Z"
     },
     {
       "slug": "kimi-work-documentos-agente-escritorio",
