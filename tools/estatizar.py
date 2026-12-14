@@ -16,7 +16,7 @@ DLG = re.compile(r'<dialog[^>]*id="assistant-dialog".*?</dialog>', re.S)
 SOCIALS = [
     ('YouTube', 'https://www.youtube.com/@NoticiasIAes', 'youtube', 'Noticias IA en YouTube'),
     ('Instagram', 'https://www.instagram.com/noticiasiaes', 'instagram', 'Noticias IA en Instagram'),
-    ('TikTok', 'https://www.tiktok.com/@noticiasia.news', 'tiktok', 'Noticias IA en TikTok'),
+    ('TikTok', 'https://www.tiktok.com/@ianoticiases', 'tiktok', 'Noticias IA en TikTok'),
     ('X', 'https://x.com/IANoticiasNews', 'x', 'Noticias IA en X'),
 ]
 SAMEAS_URLS = [u for _, u, _, _ in SOCIALS]
@@ -143,7 +143,7 @@ def footer_social_html() -> str:
     labels = {
         'YouTube': 'YouTube · @NoticiasIAes ↗',
         'Instagram': 'Instagram · @noticiasiaes ↗',
-        'TikTok': 'TikTok · @noticiasia.news ↗',
+        'TikTok': 'TikTok · @ianoticiases ↗',
         'X': 'X · @IANoticiasNews ↗',
     }
     return ''.join(
