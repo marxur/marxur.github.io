@@ -1,5 +1,35 @@
 [
   {
+    "name": "OpenAI",
+    "handle": "@OpenAI",
+    "date": "2026-12-14",
+    "type": "Lanzamiento de producto",
+    "eventKey": "openai-skydive-chatgpt-macos-launch-20261214",
+    "title": "OpenAI presenta Skydive para manejar el ordenador desde ChatGPT",
+    "summary": "El anuncio describe un sistema que ejecuta indicaciones habladas o escritas desde ChatGPT para macOS. El despliegue comienza para Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza, y para Business Premium en todos los territorios, según OpenAI. España queda fuera de esta primera disponibilidad para Pro. No hemos probado su funcionamiento ni su velocidad.",
+    "sourceUrl": "https://x.com/OpenAI/status/2132557293476823050",
+    "access": "Autor, fecha e inicio del texto confirmados por oEmbed oficial HTTP 200. Texto completo de la nota leído en el perfil público original, incluida la disponibilidad. El lector web no pudo abrir el post individual. Dos adelantos de OpenAI y dos comentarios de Sam Altman se agrupan en este acontecimiento; no se ha analizado el vídeo.",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "checkedAt": "2026-12-14T19:41:20.898Z",
+    "sourceDate": "2026-12-14",
+    "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+  },
+  {
+    "name": "Google",
+    "handle": "@Google",
+    "date": "2026-12-14",
+    "type": "Actualización de asistente",
+    "eventKey": "google-gemini-app-agent-continuous-conversation-live-20261214",
+    "title": "Google anuncia un agente de Gemini que reúne conversación y tareas en segundo plano",
+    "summary": "Google presenta una conversación continua para preguntas, planes y encargos en segundo plano, por texto o mediante Live. Demis Hassabis añade que el agente actúa entre aplicaciones y la web y que Live puede realizar acciones relacionadas con lo que se ve y se comenta. Es un anuncio para Gemini App, distinto de la ampliación empresarial del 9 de diciembre. Los posts no detallan planes ni disponibilidad en España.",
+    "sourceUrl": "https://x.com/Google/status/2132523506436903388",
+    "access": "Autor, texto y fecha confirmados por oEmbed oficial HTTP 200 y perfil público parcial. El mensaje de Hassabis https://x.com/demishassabis/status/2132537798754267231 también se verificó con oEmbed y se agrupa aquí. No se han probado las funciones ni analizado el vídeo. No se presupone disponibilidad general.",
+    "url": "https://x.com/Google/status/2132523506436903388",
+    "checkedAt": "2026-12-14T19:41:20.939Z",
+    "sourceDate": "2026-12-14",
+    "dateBasis": "Fecha del original confirmada por el oEmbed oficial de X; no se usa el identificador como única evidencia temporal."
+  },
+  {
     "name": "Anthropic",
     "handle": "@AnthropicAI",
     "date": "2026-12-11",
