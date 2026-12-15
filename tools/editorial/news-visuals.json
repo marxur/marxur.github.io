@@ -2296,6 +2296,23 @@
       "caption": "Ilustración conceptual generada con IA para Noticias IA. No representa una captura ni resultados reales.",
       "reviewedAt": "2026-12-13T20:50:25.181Z",
       "review": "Revisión visual individual: Maqueta conceptual de servicios públicos, educación e infraestructura con conexiones todavía abiertas. Sin titulares, cifras de rendimiento ni logotipos. Se identifica como ilustración."
+    },
+    {
+      "slug": "jon-hernandez-model-7-astra-20261214",
+      "key": "jon-hernandez-model-7-astra-20261214",
+      "src": "/assets/news-visuals/jon-hernandez-model-7-astra-20261214.webp",
+      "original": "exec-ff15e1d8-e460-43bc-929c-f50664cc1d59.png",
+      "prompt": "Landscape 16:9 editorial still life for an article contrasting Anthropic internal Model 7 risk review and OpenAI public Astra 6.3. Two separate lab benches, one behind translucent frosted glass with a closed notebook and the other with an open terminal showing abstract colored bands, restrained blue and copper palette, modern documentary lighting. No text logos numbers or claims, conceptual not a screenshot.",
+      "alt": "Dos mesas de laboratorio, una tras un cristal opaco y otra con un portátil abierto.",
+      "width": 1440,
+      "height": 810,
+      "kind": "illustration",
+      "position": "50% 50%",
+      "attribution": "Noticias IA / OpenAI Image Generation",
+      "rights": "Ilustración original generada para Noticias IA.",
+      "caption": "Ilustración conceptual generada con IA.",
+      "reviewedAt": "2026-12-15T00:36:14.779Z",
+      "review": "Revisada individualmente. Sin texto ni marcas. Asignada exclusivamente a este análisis."
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."

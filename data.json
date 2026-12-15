@@ -1,7 +1,66 @@
 {
-  "edition": "2026-12-13T20:50:25.181Z",
-  "reviewedAt": "2026-12-13T20:50:25.181Z",
+  "edition": "2026-12-15T00:36:14.779Z",
+  "reviewedAt": "2026-12-15T00:36:14.779Z",
   "articles": [
+    {
+      "slug": "jon-hernandez-model-7-astra-20261214",
+      "date": "2026-12-14",
+      "company": "Anthropic · OpenAI · Google",
+      "source": "Jon Hernández",
+      "category": "Análisis",
+      "topic": "Modelos y evaluación",
+      "title": "Qué destaca Jon Hernández de Model 7 y Astra 6.3, y qué confirman los informes",
+      "summary": "El divulgador prioriza los riesgos del modelo interno de Anthropic. Contrastamos su lectura con los anuncios y enlazamos los capítulos del vídeo.",
+      "sourceUrl": "https://www.jonhernandez.education/noticias-ia/model-7-anthropic-astra-6-3/",
+      "kind": "analysis",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-15T00:36:14.779Z",
+      "modifiedAt": "2026-12-15T00:36:14.779Z",
+      "detectedAt": "2026-12-15",
+      "label": "ANÁLISIS",
+      "format": "analysis",
+      "dedup_key": "jon-hernandez-model-7-astra-20261214",
+      "body": [
+        "Jon Hernández abre su vídeo del 14 de diciembre con el informe de Anthropic. Su lectura es que el salto de capacidad de Model 7 complica la supervisión y merece más atención que un lanzamiento comercial. Desde el minuto 5 comenta las evaluaciones del modelo y en el 10:20 aborda lo que puede quedar fuera de la vista del evaluador.",
+        "El informe distingue dos riesgos. Anthropic mantiene en bajo el riesgo catastrófico por desalineación, aunque estima que aumentó desde agosto. El riesgo por automatizar la investigación en IA pasa de bajo a incierto. La empresa atribuye el aplazamiento hasta enero del preentrenamiento de su próximo modelo de frontera a mejoras pendientes de seguridad y alineamiento. Dice que continúa con investigación de menor escala, experimentos y posentrenamiento. Model 7 es un modelo interno.",
+        "A partir del 15:22, Hernández comenta GPT‑6.3 Astra y en el 17:37 destaca la eficiencia frente a Fable en las pruebas que muestra. Es una comparación de tareas y mediciones concretas. OpenAI presentó entrada de audio y vídeo y un modo para tareas prolongadas. El vídeo pasa por demostraciones y llega al modo persistente en el 23:22.",
+        "En el 29:02 el episodio repasa Nano Banana 3. También dedica capítulos al consumo de agua y energía de ChatGPT y a Claude Duet. El resumen editorial y los capítulos del canal permiten ubicar estos temas. Las valoraciones de Hernández se atribuyen al autor y las afirmaciones de las empresas se contrastan con sus propios anuncios."
+      ],
+      "takeaway": "Para comparar modelos, separa lo que un laboratorio mide internamente de lo que puedes probar en un producto público. En Astra, mide tiempo, coste y calidad con tareas propias.",
+      "caveat": "Análisis basado en el resumen del autor, los capítulos oficiales y las fuentes de los proveedores. No se obtuvo una transcripción completa ni se reprodujeron las evaluaciones.",
+      "sources": [
+        {
+          "name": "Jon Hernández",
+          "title": "Resumen oficial del episodio",
+          "url": "https://www.jonhernandez.education/noticias-ia/model-7-anthropic-astra-6-3/"
+        },
+        {
+          "name": "Anthropic",
+          "title": "Actualización de la evaluación de riesgos",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Presentación de GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Google",
+          "title": "Presentación de Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "webLinks": [
+        {
+          "label": "Jon Hernández · episodio completo",
+          "url": "https://www.youtube.com/watch?v=38XwOawsd_c"
+        }
+      ],
+      "sections": [],
+      "tags": [],
+      "art": "general",
+      "inlineVideos": true
+    },
     {
       "slug": "sudafrica-openai-colaboracion-exploratoria-20261212",
       "date": "2026-12-12",
@@ -14668,6 +14727,7 @@
     }
   ],
   "selectedSlugs": [
+    "jon-hernandez-model-7-astra-20261214",
     "openai-doce-manuscritos-lean-20261212",
     "github-copilot-decision-models-20261212",
     "openclaw-astra-persistent-correcciones-20261212",

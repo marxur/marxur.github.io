@@ -1,15 +1,15 @@
 {
   "videos": [
     {
-      "id": "3pDab_OCGeg",
-      "title": "🤖 Sin datos no hay IA 🤖 #ia #datos #redesneuronales",
-      "publishedAt": "2026-12-11T16:47:14+00:00",
+      "id": "38XwOawsd_c",
+      "title": "NOTICIAS IA: Model 7 de Anthropic es una puñetera bestia y no estamos preparados",
+      "publishedAt": "2026-12-14T19:00:37+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -21,19 +21,19 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "jgPRijtENYI",
-      "title": "GPT-6.3 Astra at work",
-      "publishedAt": "2026-12-11T22:21:53+00:00",
+      "id": "Z7DGtitGhp4",
+      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+      "publishedAt": "2026-12-14T16:04:39+00:00",
       "channel": "OpenAI",
       "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -45,7 +45,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -57,7 +57,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
@@ -91,10 +91,34 @@
       "id": "n-vZTywJFd8",
       "title": "Meta Muse Ember, su modelo más pequeño y eficiente",
       "publishedAt": "2026-11-10T14:00:08.000Z"
+    },
+    {
+      "id": "3pDab_OCGeg",
+      "title": "🤖 Sin datos no hay IA 🤖 #ia #datos #redesneuronales",
+      "publishedAt": "2026-12-11T16:47:14+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "publishedAt": "2026-12-11T22:21:53+00:00",
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-12T18:43:56.529Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-12T18:43:56.529Z",
-  "updatedAt": "2026-12-12T18:42:18.394Z",
+  "checkedAt": "2026-12-15T00:34:12.439Z",
+  "updatedAt": "2026-12-15T00:34:12.439Z",
   "feedAvailable": true,
   "partialCoverage": false,
   "channelUrl": "https://www.youtube.com/@NoticiasIAes/shorts"
