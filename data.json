@@ -1,7 +1,160 @@
 {
-  "edition": "2026-12-15T00:36:14.779Z",
-  "reviewedAt": "2026-12-15T00:36:14.779Z",
+  "edition": "2026-12-15T20:42:27.981Z",
+  "reviewedAt": "2026-12-15T20:42:27.981Z",
   "articles": [
+    {
+      "slug": "google-lyria4-edicion-musical-20261215",
+      "date": "2026-12-15",
+      "source": "Google DeepMind",
+      "category": "Herramientas",
+      "topic": "Música generativa",
+      "title": "Lyria 4 permite rehacer partes de una canción sin empezar de cero",
+      "summary": "El modelo musical de Google admite grabaciones propias y permite modificar secciones o pistas por separado.",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "body": [
+        "Google DeepMind presentó Lyria 4 el 15 de diciembre. Puedes partir de una grabación propia, como una melodía tarareada, y construir un arreglo alrededor de ella. El modelo permite volver sobre una sección, cambiar el género o sustituir pistas de instrumentos sin regenerar toda la canción.",
+        "Google anuncia el modelo en Flow Music, AI Studio, la API de Gemini y la aplicación Gemini. En una sesión de producción, lo importante será comprobar qué elementos conserva al editar otro y qué controles ofrece cada interfaz."
+      ],
+      "takeaway": "La edición por secciones permite comparar variaciones de un mismo arreglo.",
+      "caveat": "Las funciones y el acceso dependen del producto y la cuenta. Las demostraciones son del proveedor.",
+      "company": "Google DeepMind",
+      "sourceTitle": "Lyria 4 permite rehacer partes de una canción sin empezar de cero",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-15T20:42:27.981Z",
+      "modifiedAt": "2026-12-15T20:42:27.981Z",
+      "detectedAt": "2026-12-15",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [],
+      "dedup_key": "google-lyria4-edicion-musical-20261215",
+      "dateBasis": "Fecha indicada en la fuente primaria: 2026-12-15",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "title": "Publicación original",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-equipos-agentes-investigacion-20261215",
+      "date": "2026-12-15",
+      "source": "The Anthropic Institute",
+      "category": "Investigación",
+      "topic": "Equipos de agentes",
+      "title": "Anthropic mide cuánto tiempo ahorran los equipos de agentes en sus pruebas",
+      "summary": "El estudio describe su uso interno y compara cuánto tardan equipos de distintos tamaños en alcanzar el mismo resultado.",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "body": [
+        "Anthropic estima que las horas de trabajo de agentes se multiplicaron por unas 500 desde finales de 2025. En octubre, su plataforma interna más utilizada llegó a mantener unos 43.000 agentes activos a la vez. La cifra mide actividad de software en esa plataforma.",
+        "En algunas pruebas controladas de ingeniería y matemáticas, los equipos mayores llegaron antes a un nivel comparable de rendimiento. Los autores también observan que equipos más pequeños pueden alcanzar resultados similares si disponen de tiempo suficiente."
+      ],
+      "takeaway": "El tamaño de un equipo de agentes puede afectar cuánto tarda una tarea, además del coste de cómputo.",
+      "caveat": "Son datos internos y experimentos del proveedor. Los propios autores señalan que no pueden aislar en el trabajo cotidiano el efecto del número de agentes frente a los cambios de modelo y herramientas.",
+      "company": "The Anthropic Institute",
+      "sourceTitle": "Anthropic mide cuánto tiempo ahorran los equipos de agentes en sus pruebas",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-15T20:42:27.981Z",
+      "modifiedAt": "2026-12-15T20:42:27.981Z",
+      "detectedAt": "2026-12-15",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [],
+      "dedup_key": "anthropic-equipos-agentes-investigacion-20261215",
+      "dateBasis": "Fecha indicada en la fuente primaria: 2026-12-15",
+      "sources": [
+        {
+          "name": "The Anthropic Institute",
+          "title": "Publicación original",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        }
+      ]
+    },
+    {
+      "slug": "openai-skydive-chatgpt-macos-20261214",
+      "date": "2026-12-14",
+      "source": "OpenAI",
+      "category": "Herramientas",
+      "topic": "Control del ordenador",
+      "title": "Skydive lleva el control por voz y texto del ordenador a ChatGPT para Mac",
+      "summary": "El estreno cubre Business Premium y llega a Pro en regiones seleccionadas. España queda fuera del despliegue inicial de Pro.",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "body": [
+        "Skydive puede seguir lo que ocurre en la pantalla y actuar sobre las aplicaciones a partir de instrucciones escritas o habladas. La persona puede seguir el cursor, cambiar la instrucción o interrumpir la sesión. También puede usar anotaciones sobre la pantalla para explicar una acción.",
+        "OpenAI anunció el despliegue en macOS para Business Premium a nivel mundial y para Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza. La compañía prevé ampliar el acceso a esas zonas y a Windows."
+      ],
+      "takeaway": "La disponibilidad en España depende del plan. El uso consume los límites existentes de ChatGPT y Codex.",
+      "caveat": "Las comparaciones de velocidad proceden de OpenAI y dependen de la tarea. No se realizaron pruebas independientes para esta edición.",
+      "company": "OpenAI",
+      "sourceTitle": "Skydive lleva el control por voz y texto del ordenador a ChatGPT para Mac",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-15T20:42:27.981Z",
+      "modifiedAt": "2026-12-15T20:42:27.981Z",
+      "detectedAt": "2026-12-15",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [],
+      "dedup_key": "openai-skydive-chatgpt-macos-20261214",
+      "dateBasis": "Fecha indicada en la fuente primaria: 2026-12-14",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Publicación original",
+          "url": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-490074-entrevistas-ia-20261210",
+      "date": "2026-12-10",
+      "source": "The Anthropic Institute",
+      "category": "Análisis",
+      "topic": "IA y sociedad",
+      "title": "Qué piden a la IA las 490.074 personas entrevistadas por Anthropic",
+      "summary": "El análisis identifica la seguridad y la facilidad de acceso entre las prioridades, con diferencias por región.",
+      "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "body": [
+        "El informe del 10 de diciembre recoge entrevistas de 180 países. Entre las personas participantes de países con mayores ingresos tendían a predominar las peticiones de seguridad. En países con menores ingresos se repetían más las de acceso asequible.",
+        "Educación, trabajo y servicios públicos figuran entre los ámbitos que las personas entrevistadas quieren mejorar con IA. Empleo, relaciones y creación artística aparecen entre los que desean proteger. El instituto publica 187.098 entrevistas con permiso de las personas participantes."
+      ],
+      "takeaway": "Las diferencias ayudan a formular preguntas sobre acceso, confianza y prioridades locales.",
+      "caveat": "Participaron voluntariamente usuarios de Claude invitados por el proveedor. Las respuestas no representan al conjunto de la población. La pieza recupera una omisión del radar y conserva la fecha original.",
+      "dedup_key": "anthropic-institute-ai-interviews-20261210",
+      "company": "The Anthropic Institute",
+      "sourceTitle": "Qué piden a la IA las 490.074 personas entrevistadas por Anthropic",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-15T20:42:27.981Z",
+      "modifiedAt": "2026-12-15T20:42:27.981Z",
+      "detectedAt": "2026-12-15",
+      "format": "brief",
+      "label": "ACTUALIDAD",
+      "art": "general",
+      "sections": [],
+      "tags": [],
+      "dateBasis": "Fecha indicada en la fuente primaria: 2026-12-10",
+      "sources": [
+        {
+          "name": "The Anthropic Institute",
+          "title": "Publicación original",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        },
+        {
+          "name": "The Anthropic Institute",
+          "title": "Metodología",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
+        }
+      ]
+    },
     {
       "slug": "jon-hernandez-model-7-astra-20261214",
       "date": "2026-12-14",
@@ -14787,6 +14940,10 @@
     }
   ],
   "selectedSlugs": [
+    "anthropic-490074-entrevistas-ia-20261210",
+    "openai-skydive-chatgpt-macos-20261214",
+    "anthropic-equipos-agentes-investigacion-20261215",
+    "google-lyria4-edicion-musical-20261215",
     "jon-hernandez-model-7-astra-20261214",
     "openai-doce-manuscritos-lean-20261212",
     "github-copilot-decision-models-20261212",

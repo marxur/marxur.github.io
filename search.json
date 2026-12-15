@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-15T00:36:14.779Z",
+  "generated": "2026-12-15T20:42:27.981Z",
   "items": [
+    {
+      "title": "Lyria 4 permite rehacer partes de una canción sin empezar de cero",
+      "summary": "El modelo musical de Google admite grabaciones propias y permite modificar secciones o pistas por separado.",
+      "url": "/noticias/google-lyria4-edicion-musical-20261215.html",
+      "category": "Herramientas",
+      "topic": "Música generativa",
+      "date": "2026-12-15",
+      "type": "noticia",
+      "source": "Google DeepMind",
+      "slug": "google-lyria4-edicion-musical-20261215"
+    },
+    {
+      "title": "Anthropic mide cuánto tiempo ahorran los equipos de agentes en sus pruebas",
+      "summary": "El estudio describe su uso interno y compara cuánto tardan equipos de distintos tamaños en alcanzar el mismo resultado.",
+      "url": "/noticias/anthropic-equipos-agentes-investigacion-20261215.html",
+      "category": "Investigación",
+      "topic": "Equipos de agentes",
+      "date": "2026-12-15",
+      "type": "noticia",
+      "source": "The Anthropic Institute",
+      "slug": "anthropic-equipos-agentes-investigacion-20261215"
+    },
+    {
+      "title": "Skydive lleva el control por voz y texto del ordenador a ChatGPT para Mac",
+      "summary": "El estreno cubre Business Premium y llega a Pro en regiones seleccionadas. España queda fuera del despliegue inicial de Pro.",
+      "url": "/noticias/openai-skydive-chatgpt-macos-20261214.html",
+      "category": "Herramientas",
+      "topic": "Control del ordenador",
+      "date": "2026-12-14",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-skydive-chatgpt-macos-20261214"
+    },
+    {
+      "title": "Qué piden a la IA las 490.074 personas entrevistadas por Anthropic",
+      "summary": "El análisis identifica la seguridad y la facilidad de acceso entre las prioridades, con diferencias por región.",
+      "url": "/noticias/anthropic-490074-entrevistas-ia-20261210.html",
+      "category": "Análisis",
+      "topic": "IA y sociedad",
+      "date": "2026-12-10",
+      "type": "noticia",
+      "source": "The Anthropic Institute",
+      "slug": "anthropic-490074-entrevistas-ia-20261210"
+    },
     {
       "title": "Qué destaca Jon Hernández de Model 7 y Astra 6.3, y qué confirman los informes",
       "summary": "El divulgador prioriza los riesgos del modelo interno de Anthropic. Contrastamos su lectura con los anuncios y enlazamos los capítulos del vídeo.",

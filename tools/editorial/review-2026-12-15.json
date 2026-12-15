@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "baseCommit": "545430bdddf90ddfc7887eba9b33df910f1be867",
+  "startedAt": "2026-12-15T20:40:33.005Z",
+  "reviewedAt": "2026-12-15T20:42:27.981Z",
+  "articles": [
+    [
+      "anthropic-490074-entrevistas-ia-20261210",
+      "2026-12-10",
+      "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    ],
+    [
+      "openai-skydive-chatgpt-macos-20261214",
+      "2026-12-14",
+      "https://openai.com/index/meet-skydive/"
+    ],
+    [
+      "anthropic-equipos-agentes-investigacion-20261215",
+      "2026-12-15",
+      "https://www.anthropic.com/institute/scaling-agents"
+    ],
+    [
+      "google-lyria4-edicion-musical-20261215",
+      "2026-12-15",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    ]
+  ],
+  "dropbox": {
+    "folder": "/Noticias IA/Reportes",
+    "reviewed": [
+      "Reporte_IA_2026-12-13_07-05.md",
+      "Reporte_IA_2026-12-13_07-05.json"
+    ],
+    "weekRecords": 286,
+    "incorporated": [
+      "anthropic-institute-ai-interviews-20261210"
+    ],
+    "latestLocated": "2026-12-13T06:05:37Z",
+    "reviewedAt": "2026-12-15T20:42:27.981Z"
+  },
+  "x": {
+    "preserved": 79,
+    "addedByDedicatedRun": 4,
+    "addedThisRun": 0,
+    "run": "x-2026-12-15.json"
+  },
+  "deduplication": "341 noticias de main y 79 publicaciones de X. Comparación temática, de slug y fuente. Las tarjetas de X son el canal de seguimiento y no duplican artículos en el archivo.",
+  "discarded": [
+    [
+      "Enterprise Signals",
+      "Ya ampliado en X; prioridad a avances con utilidad directa y al estudio original de equipos."
+    ],
+    [
+      "Comprensión humana de OpenAI",
+      "Posición del laboratorio ya recogida en X."
+    ],
+    [
+      "Molmo 3",
+      "Publicado anteriormente."
+    ],
+    [
+      "Astra y Nano Banana 3",
+      "Lanzamientos ya cubiertos; el análisis de Jon sigue enlazado."
+    ],
+    [
+      "Actualización menor de repositorio matemático",
+      "Seguimiento sin novedad material comprobada."
+    ]
+  ],
+  "limitations": [
+    "Cobertura parcial de proveedores y perfiles. El último radar localizado en Dropbox es del 13/12.",
+    "Piezas de Lyria, Skydive y equipos de agentes amplían sus tarjetas de X con el anuncio o estudio original, sin nuevas tarjetas de X."
+  ],
+  "sourceHttpChecks": [
+    {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "http": 200,
+      "finalUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "bytes": 51079,
+      "file": "source-0.html"
+    },
+    {
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+      "http": 200,
+      "finalUrl": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+      "bytes": 42770,
+      "file": "source-1.html"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/",
+      "http": 200,
+      "finalUrl": "https://openai.com/index/meet-skydive/",
+      "bytes": 437450,
+      "file": "source-2.html"
+    },
+    {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "http": 200,
+      "finalUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "bytes": 802029,
+      "file": "source-3.html"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "http": 200,
+      "finalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "bytes": 472735,
+      "file": "source-4.html"
+    }
+  ]
+}
