@@ -24,8 +24,8 @@
       "slug": "anthropic-equipos-agentes-investigacion-20261215"
     },
     {
-      "title": "Skydive lleva el control por voz y texto del ordenador a ChatGPT para Mac",
-      "summary": "El estreno cubre Business Premium y llega a Pro en regiones seleccionadas. España queda fuera del despliegue inicial de Pro.",
+      "title": "Skydive, la función de ChatGPT para controlar el Mac con la voz",
+      "summary": "Habla con ChatGPT mientras hace clic, escribe y navega por las aplicaciones del Mac. Consulta quién puede usarlo en España.",
       "url": "/noticias/openai-skydive-chatgpt-macos-20261214.html",
       "category": "Herramientas",
       "topic": "Control del ordenador",
@@ -223,10 +223,10 @@
     },
     {
       "slug": "openai-gpt63-astra-audio-video-persistente-20261211",
-      "title": "GPT-6.3 Astra incorpora audio y vídeo nativos y un modo persistente para tareas largas",
-      "summary": "OpenAI anuncia el despliegue en ChatGPT, Codex y la API, con límites ampliados en varios planes.",
+      "title": "GPT-6.3 Astra estrena el modo persistente para trabajar durante horas",
+      "summary": "OpenAI añade a Codex y a la API un modo para tareas largas. Astra también entiende audio y vídeo y amplía los límites en varios planes.",
       "category": "Modelos",
-      "topic": "Audio, vídeo y agentes",
+      "topic": "Modo persistente, audio y vídeo",
       "source": "OpenAI",
       "date": "2026-12-11",
       "url": "/noticias/openai-gpt63-astra-audio-video-persistente-20261211.html",

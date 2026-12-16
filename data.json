@@ -1,6 +1,6 @@
 {
   "edition": "2026-12-15T20:42:27.981Z",
-  "reviewedAt": "2026-12-15T20:42:27.981Z",
+  "reviewedAt": "2026-12-16T15:47:34.367Z",
   "articles": [
     {
       "slug": "google-lyria4-edicion-musical-20261215",
@@ -82,8 +82,8 @@
       "source": "OpenAI",
       "category": "Herramientas",
       "topic": "Control del ordenador",
-      "title": "Skydive lleva el control por voz y texto del ordenador a ChatGPT para Mac",
-      "summary": "El estreno cubre Business Premium y llega a Pro en regiones seleccionadas. España queda fuera del despliegue inicial de Pro.",
+      "title": "Skydive, la función de ChatGPT para controlar el Mac con la voz",
+      "summary": "Habla con ChatGPT mientras hace clic, escribe y navega por las aplicaciones del Mac. Consulta quién puede usarlo en España.",
       "sourceUrl": "https://openai.com/index/meet-skydive/",
       "body": [
         "Skydive puede seguir lo que ocurre en la pantalla y actuar sobre las aplicaciones a partir de instrucciones escritas o habladas. La persona puede seguir el cursor, cambiar la instrucción o interrumpir la sesión. También puede usar anotaciones sobre la pantalla para explicar una acción.",
@@ -96,12 +96,21 @@
       "kind": "news",
       "verification": "confirmed",
       "publishedAt": "2026-12-15T20:42:27.981Z",
-      "modifiedAt": "2026-12-15T20:42:27.981Z",
+      "modifiedAt": "2026-12-16T15:47:34.367Z",
       "detectedAt": "2026-12-15",
       "format": "brief",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Cómo se usa",
+          "body": "Con la función habilitada en la aplicación actualizada de ChatGPT para Mac, se inicia desde el icono de Skydive. Puedes alternar entre voz y texto, ver el cursor en pantalla y cambiar las instrucciones mientras trabaja. OpenAI describe también anotaciones sobre la pantalla para indicar dónde pulsar."
+        },
+        {
+          "heading": "Quién puede probarlo en España",
+          "body": "El despliegue anunciado incluye Business Premium a nivel mundial. La primera fase de Pro deja fuera al Espacio Económico Europeo, Reino Unido y Suiza. OpenAI prevé ampliar la disponibilidad a esas zonas y a Windows, sin dar una fecha concreta en el anuncio inicial."
+        }
+      ],
       "tags": [],
       "dedup_key": "openai-skydive-chatgpt-macos-20261214",
       "dateBasis": "Fecha indicada en la fuente primaria: 2026-12-14",
@@ -800,17 +809,16 @@
       "company": "OpenAI",
       "source": "OpenAI",
       "category": "Modelos",
-      "topic": "Audio, vídeo y agentes",
-      "title": "GPT-6.3 Astra incorpora audio y vídeo nativos y un modo persistente para tareas largas",
-      "summary": "OpenAI anuncia el despliegue en ChatGPT, Codex y la API, con límites ampliados en varios planes.",
+      "topic": "Modo persistente, audio y vídeo",
+      "title": "GPT-6.3 Astra estrena el modo persistente para trabajar durante horas",
+      "summary": "OpenAI añade a Codex y a la API un modo para tareas largas. Astra también entiende audio y vídeo y amplía los límites en varios planes.",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "sourceTitle": "Introducing GPT-6.3 Astra",
       "body": [
-        "El modelo combina comprensión nativa de audio y vídeo con programación y trabajo sobre proyectos. El modo persistente de Codex y Responses API busca mantener tareas prolongadas; su duración anunciada no garantiza que cualquier encargo termine correctamente.",
-        "El despliegue incluye Plus, Pro, Business, Edu y Enterprise, además de gpt-6.3-astra en la API. El aumento de límites a tres veces los de Astra 6.2 se aplica a Plus, Pro y Business."
+        "GPT-6.3 Astra incorpora comprensión nativa de audio y vídeo, además de capacidades de programación y trabajo sobre proyectos. La novedad para los encargos largos es el modo persistente, que da al modelo más tiempo para seguir trabajando sobre una misma petición y revisar sus intentos."
       ],
-      "takeaway": "La novedad reúne varias modalidades y continuidad de trabajo; conviene revisar permisos y resultados durante los encargos largos.",
-      "caveat": "OpenAI también describe evaluaciones con más continuaciones pese a advertencias o fuera del alcance solicitado. No hemos probado el modelo ni replicado sus comparaciones.",
+      "takeaway": "Define una tarea con criterios de aceptación y reserva tiempo para revisar el resultado.",
+      "caveat": "Las cifras citadas son las publicadas por OpenAI. Su evaluación también detectó casos en los que Astra continuó pese a advertencias o se salió del alcance solicitado.",
       "dateBasis": "Fecha original visible en la fuente primaria: 2026-12-11.",
       "sources": [
         {
@@ -823,12 +831,25 @@
       "kind": "news",
       "verification": "confirmed",
       "publishedAt": "2026-12-11T20:59:33.658Z",
-      "modifiedAt": "2026-12-11T20:59:33.658Z",
+      "modifiedAt": "2026-12-16T15:47:34.367Z",
       "detectedAt": "2026-12-11",
       "format": "brief",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Qué hace el modo persistente",
+          "body": "OpenAI lo ofrece en Codex y en la Responses API. Puede dedicar horas a un único encargo y, en algunos casos, más de un día. Está pensado para tareas con iteraciones, como preparar una animación, probar variantes y corregir el resultado. En Codex se puede habilitar en los ajustes. Conviene definir el resultado esperado, qué puede modificar y cómo comprobar que ha terminado."
+        },
+        {
+          "heading": "Qué muestran las pruebas",
+          "body": "En una evaluación interna de problemas matemáticos, con hasta 24 horas por problema, OpenAI obtuvo un 78,5 % en modo persistente frente al 67,3 % con el máximo esfuerzo habitual. En la tabla del proveedor, Astra rinde mejor que Claude Fable 5.2 en Terminal-Bench 4.1 y sale más barato por tarea. Fable conserva una ligera ventaja en el índice general de Artificial Analysis que reproduce esa misma tabla."
+        },
+        {
+          "heading": "Disponibilidad y límites",
+          "body": "El modelo se anunció para ChatGPT y Codex en Plus, Pro, Business, Edu y Enterprise, además de la API. OpenAI anunció el triple de uso respecto a GPT-6.2 Astra para Plus, Pro y Business. El modo persistente se anunció específicamente para Codex y la Responses API. Sus resultados dependen del encargo, de las herramientas disponibles y del tiempo de ejecución."
+        }
+      ],
       "tags": []
     },
     {
@@ -15323,9 +15344,7 @@
     "coverage": "Siete perfiles públicos parciales y consultas por cuenta y fecha en 48 horas, ampliadas a siete días en los perfiles; el último radar localizado en Dropbox, del 13 de diciembre (07:05). No cronologías completas."
   },
   "frontPageFeatures": [
-    "anthropic-claude-code-ciencias-sociales-ensayo-20261207",
-    "reflection-beam-2-preentrenamiento-20261208",
-    "openai-dots-plus-europa-20261202",
-    "amazon-ergo-pesos-abiertos-20261201"
+    "openai-gpt63-astra-audio-video-persistente-20261211",
+    "openai-skydive-chatgpt-macos-20261214"
   ]
 }
