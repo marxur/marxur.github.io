@@ -4,6 +4,66 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "claude-opus-sonnet-56-20261221",
+      "key": "claude-opus-sonnet-56",
+      "src": "/assets/news-visuals/claude-opus-sonnet-56-20261221.svg",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "prompt": "Capas escultóricas de cobre iluminado que representan las dos variantes de Claude; ilustración SVG editorial original, sin logotipos.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "openai-voyager-gpt-ada-20261221",
+      "key": "openai-voyager-gpt-ada",
+      "src": "/assets/news-visuals/openai-voyager-gpt-ada-20261221.svg",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "prompt": "Sonda espacial conceptual con paneles desplegados sobre fondo estelar para representar el programa Voyager; SVG editorial original.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "openai-gpt62-cyber-20261221",
+      "key": "openai-gpt62-cyber",
+      "src": "/assets/news-visuals/openai-gpt62-cyber-20261221.svg",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "prompt": "Escudo translúcido verde sobre circuitos digitales, representación conceptual original del acceso de seguridad de GPT-6.2 Cyber.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "kimi-k32-flash-20261222",
+      "key": "moonshot-kimi-k32-flash",
+      "src": "/assets/news-visuals/kimi-k32-flash-20261222.svg",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "prompt": "Fotogramas y lentes translúcidos en un escenario cálido, ilustración original de entradas visuales para Kimi K3.2 Flash.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "meta-muse-network-20261221",
+      "key": "meta-muse-network",
+      "src": "/assets/news-visuals/meta-muse-network-20261221.svg",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "prompt": "Tres anillos azules entrelazados representan agentes personales conectados con permiso; ilustración SVG original.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "proton-translate-lumo-20261221",
+      "key": "proton-translate-lumo",
+      "src": "/assets/news-visuals/proton-translate-lumo-20261221.svg",
+      "sourceUrl": "https://proton.me/blog/proton-translate",
+      "prompt": "Documentos translúcidos con un cierre verde de privacidad, ilustración editorial SVG original de Proton Translate.",
+      "kind": "illustration",
+      "attribution": "Ilustración editorial original creada localmente con SVG",
+      "position": "50% 50%"
+    },
+    {
       "slug": "openai-eim1-agentes-objetivos-propios-20261220",
       "key": "openai-eim1-agents",
       "src": "/assets/news-visuals/openai-eim1-agents-goal-drift-20261220.svg",

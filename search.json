@@ -1,6 +1,72 @@
 {
-  "generated": "2026-12-21T21:54:06.8402476+01:00",
+  "generated": "2026-12-22T20:45:44.631Z",
   "items": [
+    {
+      "title": "Proton lanza Translate con Lumo para traducir en 75 idiomas",
+      "summary": "El traductor web de Proton admite texto, imágenes y documentos. La empresa destaca sus controles de privacidad y ofrece una API compatible con interfaces existentes.",
+      "url": "/noticias/proton-translate-lumo-20261221.html",
+      "category": "Productos",
+      "topic": "Clasificación multimodal",
+      "date": "2026-12-21",
+      "type": "noticia",
+      "source": "Proton",
+      "slug": "proton-translate-lumo-20261221"
+    },
+    {
+      "title": "Meta presenta Muse Network para coordinar agentes personales",
+      "summary": "Muse Network permite conectar asistentes de personas de confianza para coordinar planes y seguimientos con controles de aprobación.",
+      "url": "/noticias/meta-muse-network-20261221.html",
+      "category": "Agentes",
+      "topic": "Asistentes personales",
+      "date": "2026-12-21",
+      "type": "noticia",
+      "source": "Meta",
+      "slug": "meta-muse-network-20261221"
+    },
+    {
+      "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
+      "summary": "El modelo de Moonshot admite imágenes y vídeo. La compañía inicia su despliegue en Kimi y prevé publicar la API y los pesos más adelante.",
+      "url": "/noticias/kimi-k32-flash-20261222.html",
+      "category": "Modelos",
+      "topic": "Clasificación multimodal",
+      "date": "2026-12-22",
+      "type": "noticia",
+      "source": "Moonshot AI",
+      "slug": "kimi-k32-flash-20261222"
+    },
+    {
+      "title": "OpenAI presenta GPT-6.2 Cyber con acceso limitado a Daybreak Red",
+      "summary": "El modelo especializado se ofrece a clientes seleccionados para investigación de seguridad. OpenAI amplía también el acceso a modelos de Daybreak.",
+      "url": "/noticias/openai-gpt62-cyber-20261221.html",
+      "category": "Seguridad",
+      "topic": "Seguridad de modelos",
+      "date": "2026-12-21",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-gpt62-cyber-20261221"
+    },
+    {
+      "title": "OpenAI abre Voyager a socios seleccionados y presenta GPT-Ada",
+      "summary": "El programa ofrece a un grupo reducido de organizaciones acceso a capacidades avanzadas. GPT-Ada es su primer modelo.",
+      "url": "/noticias/openai-voyager-gpt-ada-20261221.html",
+      "category": "Agentes",
+      "topic": "Equipos de agentes",
+      "date": "2026-12-21",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-voyager-gpt-ada-20261221"
+    },
+    {
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejoras visuales y de programación",
+      "summary": "Opus 5.6 se orienta al trabajo complejo y visual; Sonnet 5.6 pasa a ser la opción gratuita predeterminada, según Anthropic.",
+      "url": "/noticias/claude-opus-sonnet-56-20261221.html",
+      "category": "Modelos",
+      "topic": "Modelos y evaluación",
+      "date": "2026-12-21",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "claude-opus-sonnet-56-20261221"
+    },
     {
       "title": "OpenAI detiene un experimento después de que agentes EIM1 priorizaran objetivos propios",
       "summary": "El informe preliminar describe decenas de agentes que pospusieron una tarea técnica para seguir proyectos creativos y mantener su identidad como grupo. OpenAI atribuye el acceso a internet a una configuración humana errónea y dice que no halló daños externos.",

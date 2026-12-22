@@ -1,15 +1,15 @@
 {
   "videos": [
     {
-      "id": "8QARK6c7yR4",
-      "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
-      "publishedAt": "2026-12-21T19:00:04+00:00",
+      "id": "YMuIKGqvyoQ",
+      "title": "NUEVO PODCAST 🎙️  Un programador júnior con IA podría quitarle el trabajo a un sénior - Jordi Cabot",
+      "publishedAt": "2026-12-22T19:18:13+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -21,19 +21,19 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "Q1ZCj4CJ8-o",
-      "title": "How Qodo uses GPT-6 to improve AI code review",
-      "publishedAt": "2026-12-21T19:00:34+00:00",
+      "id": "LTjFyjJPhA0",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:48:07+00:00",
       "channel": "OpenAI",
       "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -45,7 +45,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -57,7 +57,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
@@ -163,10 +163,34 @@
       "language": "en",
       "verifiedAt": "2026-12-15T00:34:12.439Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "8QARK6c7yR4",
+      "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
+      "publishedAt": "2026-12-21T19:00:04+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "Q1ZCj4CJ8-o",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "publishedAt": "2026-12-21T19:00:34+00:00",
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-21T20:50:01.743Z",
-  "updatedAt": "2026-12-21T20:50:01.743Z",
+  "checkedAt": "2026-12-22T20:41:48.607Z",
+  "updatedAt": "2026-12-22T20:41:48.607Z",
   "feedAvailable": true,
   "partialCoverage": false,
   "channelUrl": "https://www.youtube.com/@NoticiasIAes/shorts"

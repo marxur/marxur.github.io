@@ -1,7 +1,307 @@
 {
-  "edition": "2026-12-22T09:47:59.9082112+01:00",
-  "reviewedAt": "2026-12-22T09:47:59.9082112+01:00",
+  "edition": "2026-12-22T20:45:44.631Z",
+  "reviewedAt": "2026-12-22T20:45:44.631Z",
   "articles": [
+    {
+      "slug": "proton-translate-lumo-20261221",
+      "date": "2026-12-21",
+      "company": "Proton",
+      "source": "Proton",
+      "category": "Productos",
+      "topic": "Clasificación multimodal",
+      "title": "Proton lanza Translate con Lumo para traducir en 75 idiomas",
+      "summary": "El traductor web de Proton admite texto, imágenes y documentos. La empresa destaca sus controles de privacidad y ofrece una API compatible con interfaces existentes.",
+      "sourceUrl": "https://proton.me/blog/proton-translate",
+      "sourceTitle": "Proton lanza Translate con Lumo para traducir en 75 idiomas",
+      "body": [
+        "Proton presentó Translate, un servicio web impulsado por Lumo para traducir texto, imágenes y documentos en 75 idiomas. Permite ajustar el tono de la traducción y conservar el diseño de documentos.",
+        "El servicio puede utilizarse sin cuenta con límites de uso. Proton documenta también una API compatible con interfaces de Google Translate v2 y DeepL.",
+        "Proton afirma que protege las solicitudes mediante cifrado y que no las utiliza para entrenar modelos. Estas garantías proceden de su propia política de privacidad."
+      ],
+      "takeaway": "Translate incorpora una alternativa de traducción web con una política de privacidad publicada.",
+      "caveat": "Las garantías de privacidad son declaraciones del proveedor; no hemos auditado el servicio.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "Proton",
+          "title": "Proton lanza Translate con Lumo para traducir en 75 idiomas",
+          "url": "https://proton.me/blog/proton-translate"
+        }
+      ],
+      "dedup_key": "proton-translate-lumo",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-21",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "proton-translate-lumo-20261221",
+      "sections": [
+        {
+          "heading": "Qué permite traducir",
+          "body": "La herramienta admite texto, imágenes y documentos en 75 idiomas."
+        },
+        {
+          "heading": "Privacidad y límites",
+          "body": "Proton publica condiciones de tratamiento y límites distintos según el tipo de cuenta."
+        }
+      ],
+      "tags": [
+        "Proton",
+        "Clasificación multimodal"
+      ]
+    },
+    {
+      "slug": "meta-muse-network-20261221",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "Meta",
+      "category": "Agentes",
+      "topic": "Asistentes personales",
+      "title": "Meta presenta Muse Network para coordinar agentes personales",
+      "summary": "Muse Network permite conectar asistentes de personas de confianza para coordinar planes y seguimientos con controles de aprobación.",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "sourceTitle": "Meta presenta Muse Network para coordinar agentes personales",
+      "body": [
+        "Meta anunció Muse Network, una función para conectar asistentes Muse de personas de confianza. La empresa propone usarla para comparar calendarios, compartir información y dar seguimiento a planes.",
+        "Según Meta, cada persona decide con quién conecta su agente y qué puede compartir. También se podrán compartir espacios de trabajo con otras personas.",
+        "La compañía anuncia la llegada a WhatsApp. La publicación no confirma disponibilidad para una cuenta concreta en España, por lo que conviene comprobarla en el producto."
+      ],
+      "takeaway": "La colaboración entre asistentes añade controles de consentimiento y visibilidad a las tareas compartidas.",
+      "caveat": "La disponibilidad regional y por cuenta no queda confirmada en el anuncio consultado.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "Meta",
+          "title": "Meta presenta Muse Network para coordinar agentes personales",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ],
+      "dedup_key": "meta-muse-network",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-21",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "meta-muse-network-20261221",
+      "sections": [
+        {
+          "heading": "Coordinación entre asistentes",
+          "body": "Los agentes pueden colaborar en planes y seguimientos cuando sus usuarios autorizan la conexión."
+        },
+        {
+          "heading": "Control de la información",
+          "body": "Meta describe controles para elegir conexiones y decidir qué se comparte."
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Asistentes personales"
+      ]
+    },
+    {
+      "slug": "kimi-k32-flash-20261222",
+      "date": "2026-12-22",
+      "company": "Moonshot AI",
+      "source": "Moonshot AI",
+      "category": "Modelos",
+      "topic": "Clasificación multimodal",
+      "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
+      "summary": "El modelo de Moonshot admite imágenes y vídeo. La compañía inicia su despliegue en Kimi y prevé publicar la API y los pesos más adelante.",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceTitle": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
+      "body": [
+        "Moonshot AI presentó Kimi K3.2 Flash como un modelo más pequeño orientado a velocidad y coste. La ficha anuncia una ventana de contexto de un millón de tokens y entrada nativa de imágenes y vídeo.",
+        "El despliegue comienza en Kimi.com, la aplicación, Work y Code. La empresa estima hasta doce horas para llegar a todos los usuarios.",
+        "La API y los pesos están previstos para las próximas semanas. Moonshot sitúa a K3.1 Pro por delante en tareas más exigentes; las comparaciones proceden del proveedor."
+      ],
+      "takeaway": "Flash amplía las opciones de Kimi para tareas frecuentes con entradas multimodales.",
+      "caveat": "La API y los pesos no se anunciaron como disponibles en el momento del lanzamiento.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "Moonshot AI",
+          "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+        }
+      ],
+      "dedup_key": "moonshot-kimi-k32-flash",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-22",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "kimi-k32-flash-20261222",
+      "sections": [
+        {
+          "heading": "Dónde está disponible",
+          "body": "Kimi anuncia el despliegue en sus aplicaciones y en Code, con posibles demoras por cuenta."
+        },
+        {
+          "heading": "Qué queda pendiente",
+          "body": "La empresa promete acceso mediante API y publicación de pesos en las próximas semanas."
+        }
+      ],
+      "tags": [
+        "Moonshot AI",
+        "Clasificación multimodal"
+      ]
+    },
+    {
+      "slug": "openai-gpt62-cyber-20261221",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Seguridad",
+      "topic": "Seguridad de modelos",
+      "title": "OpenAI presenta GPT-6.2 Cyber con acceso limitado a Daybreak Red",
+      "summary": "El modelo especializado se ofrece a clientes seleccionados para investigación de seguridad. OpenAI amplía también el acceso a modelos de Daybreak.",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "sourceTitle": "OpenAI presenta GPT-6.2 Cyber con acceso limitado a Daybreak Red",
+      "body": [
+        "OpenAI anunció GPT-6.2 Cyber como modelo especializado para investigación de seguridad y evaluación de correcciones. Su acceso se limita a clientes verificados de Daybreak Red, con disponibilidad anunciada también en Amazon Bedrock.",
+        "La empresa amplía el acceso de clientes de Daybreak Red a GPT-6.3 Astra bajo condiciones específicas y prepara nuevas opciones para participantes de Daybreak Blue.",
+        "OpenAI publica resultados de sus propias evaluaciones de ciberseguridad. Las puntuaciones dependen de la prueba y no garantizan eficacia en sistemas reales. El acceso y las restricciones siguen sujetos al programa."
+      ],
+      "takeaway": "El anuncio combina un modelo especializado con acceso controlado y evaluaciones defensivas.",
+      "caveat": "Resultados comunicados por el proveedor; no se ha realizado una prueba independiente.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI presenta GPT-6.2 Cyber con acceso limitado a Daybreak Red",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        }
+      ],
+      "dedup_key": "openai-gpt62-cyber",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-21",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "openai-gpt62-cyber-20261221",
+      "sections": [
+        {
+          "heading": "Acceso y alcance",
+          "body": "GPT-6.2 Cyber se dirige a participantes seleccionados de Daybreak Red."
+        },
+        {
+          "heading": "Cómo interpretar las cifras",
+          "body": "Las evaluaciones de OpenAI miden tareas concretas. Conviene distinguirlas de resultados obtenidos en producción."
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Seguridad de modelos"
+      ]
+    },
+    {
+      "slug": "openai-voyager-gpt-ada-20261221",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "category": "Agentes",
+      "topic": "Equipos de agentes",
+      "title": "OpenAI abre Voyager a socios seleccionados y presenta GPT-Ada",
+      "summary": "El programa ofrece a un grupo reducido de organizaciones acceso a capacidades avanzadas. GPT-Ada es su primer modelo.",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "sourceTitle": "OpenAI abre Voyager a socios seleccionados y presenta GPT-Ada",
+      "body": [
+        "OpenAI anunció Voyager para trabajar con empresas y centros de investigación en problemas científicos y de ingeniería. Su primer modelo, GPT-Ada, se ofrecerá a socios mediante Codex, la API y plataformas asociadas.",
+        "La compañía muestra trabajos en diseño de chips, software y robótica. En algunos casos los socios utilizarán el modelo directamente y en otros OpenAI realizará los experimentos por ellos.",
+        "La selección inicial es limitada. Las demostraciones y resultados proceden de OpenAI y de sus socios; el anuncio no fija una fecha de acceso general ni un precio público."
+      ],
+      "takeaway": "Voyager incorpora la colaboración con socios como vía de acceso a modelos avanzados.",
+      "caveat": "Las demostraciones no establecen rendimiento universal ni disponibilidad general.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "OpenAI abre Voyager a socios seleccionados y presenta GPT-Ada",
+          "url": "https://openai.com/index/voyager/"
+        }
+      ],
+      "dedup_key": "openai-voyager-gpt-ada",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-21",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "openai-voyager-gpt-ada-20261221",
+      "sections": [
+        {
+          "heading": "Cómo funciona el acceso",
+          "body": "OpenAI selecciona organizaciones según sus problemas y las capacidades requeridas."
+        },
+        {
+          "heading": "Qué muestran las demostraciones",
+          "body": "El anuncio incluye ejemplos de ingeniería y software. Los resultados comunicados por la empresa requieren validación en cada entorno."
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Equipos de agentes"
+      ]
+    },
+    {
+      "slug": "claude-opus-sonnet-56-20261221",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Anthropic",
+      "category": "Modelos",
+      "topic": "Modelos y evaluación",
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejoras visuales y de programación",
+      "summary": "Opus 5.6 se orienta al trabajo complejo y visual; Sonnet 5.6 pasa a ser la opción gratuita predeterminada, según Anthropic.",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sourceTitle": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejoras visuales y de programación",
+      "body": [
+        "Anthropic presentó Claude Opus 5.6 y Sonnet 5.6 para programación, análisis y diseño. La empresa destaca avances en visión y representación espacial para crear y revisar visualizaciones y modelos 3D.",
+        "Sonnet 5.6 se convierte en el modelo predeterminado del plan gratuito de Claude. La compañía mantiene los precios por token de las versiones 5.5 correspondientes y anuncia una llegada gradual a Duet y 3D Builds.",
+        "Los resultados comparativos publicados proceden de Anthropic. La empresa aplica restricciones reforzadas en áreas de riesgo y advierte de posibles bloqueos de solicitudes legítimas. La disponibilidad depende del plan y del despliegue."
+      ],
+      "takeaway": "Sonnet amplía el acceso gratuito mientras Opus apunta a tareas profesionales más exigentes.",
+      "caveat": "Las mejoras son evaluaciones del proveedor; no equivalen a una prueba independiente.",
+      "dateBasis": "Fecha del anuncio original del proveedor.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con mejoras visuales y de programación",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "dedup_key": "claude-opus-sonnet-56",
+      "kind": "news",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-21",
+      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "detectedAt": "2026-12-22",
+      "format": "analysis",
+      "label": "ACTUALIDAD",
+      "art": "claude-opus-sonnet-56-20261221",
+      "sections": [
+        {
+          "heading": "Qué cambia en Claude",
+          "body": "Opus se centra en trabajos complejos y visuales. Sonnet busca mayor fiabilidad en tareas frecuentes y se convierte en la opción gratuita."
+        },
+        {
+          "heading": "Disponibilidad y límites",
+          "body": "El despliegue varía por producto y cuenta. Anthropic mantiene salvaguardas que pueden redirigir algunas solicitudes."
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Modelos y evaluación"
+      ]
+    },
     {
       "slug": "openai-eim1-agentes-objetivos-propios-20261220",
       "date": "2026-12-20",
@@ -15157,6 +15457,12 @@
     }
   ],
   "selectedSlugs": [
+    "claude-opus-sonnet-56-20261221",
+    "openai-voyager-gpt-ada-20261221",
+    "openai-gpt62-cyber-20261221",
+    "kimi-k32-flash-20261222",
+    "meta-muse-network-20261221",
+    "proton-translate-lumo-20261221",
     "openai-gpt63-astra-audio-video-persistente-20261211",
     "openai-skydive-chatgpt-macos-20261214",
     "openai-eim1-agentes-objetivos-propios-20261220",
