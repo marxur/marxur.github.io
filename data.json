@@ -1,7 +1,121 @@
 {
-  "edition": "2026-12-22T20:45:44.631Z",
-  "reviewedAt": "2026-12-22T20:45:44.631Z",
+  "edition": "2026-12-22T22:42:58.818Z",
+  "reviewedAt": "2026-12-22T22:42:58.818Z",
   "articles": [
+    {
+      "slug": "servicios-ia-demanda-automatizacion-transcripcion",
+      "category": "Ingresos con IA",
+      "topic": "Servicios para empresas",
+      "kind": "guide",
+      "format": "detailed",
+      "verification": "attributed",
+      "dateBasis": "publication",
+      "label": "GUÍA PRÁCTICA",
+      "art": "general",
+      "attributionOnly": true,
+      "title": "Qué servicios con IA buscan los clientes y cómo probar tu primera oferta",
+      "summary": "La programación adelantó al vídeo en las búsquedas de IA de Upwork. La transcripción también crece entre los trabajos contratados. Dos pruebas para empezar con y sin código.",
+      "source": "Upwork",
+      "sourceTitle": "Monthly Hiring Insights, noviembre de 2026",
+      "sourceUrl": "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
+      "sources": [
+        {
+          "name": "Upwork",
+          "title": "Monthly Hiring Insights, noviembre de 2026",
+          "url": "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026"
+        }
+      ],
+      "body": [
+        "En noviembre, la búsqueda de desarrolladores de IA desbancó al vídeo con IA tras dos meses en cabeza en Upwork. En su informe del 16 de diciembre de 2026, la plataforma también observó tres meses consecutivos de crecimiento en los contratos que mencionaban Claude Code o Codex.",
+        "La distinción importa. Una búsqueda indica interés. Un contrato implica que alguien eligió a un profesional. La transcripción automática destacó por su continuidad entre las habilidades de IA que ganaron contratos en el informe."
+      ],
+      "sections": [
+        {
+          "heading": "Sin programar, ¿qué puedes vender a un pódcast?",
+          "body": "Entrega diez minutos de transcripción revisada, con nombres de los participantes, marcas de tiempo y subtítulos sincronizados. Trabaja con una grabación autorizada. Verifica nombres propios y cifras al oído y señala los pasajes dudosos en vez de completarlos por intuición."
+        },
+        {
+          "heading": "Si sabes programar, empieza por los pedidos incompletos",
+          "body": "Una imprenta recibe peticiones de presupuesto sin tamaño, papel o tirada. Prepara un asistente que marque qué dato falta y proponga una respuesta. El empleado confirma el borrador antes de enviarlo. Deja los precios fuera de la prueba."
+        },
+        {
+          "heading": "Ensaya con veinte casos",
+          "body": "Crea veinte consultas ficticias, incluidas varias con datos contradictorios. Anota cuántas carencias detecta, cuántas inventa y cuánto tarda una persona en corregir cada borrador. Compara el tiempo total con el proceso manual."
+        },
+        {
+          "heading": "Cómo plantear el primer encargo",
+          "body": "Ofrece una entrega cerrada con fecha, formatos, una revisión y un criterio de aceptación. Calcula el tiempo de comprobación y el coste de las herramientas. Si editar un episodio lleva tanto como transcribirlo desde cero, cambia el alcance antes de aceptar una serie."
+        }
+      ],
+      "takeaway": "Elige una tarea repetida y acuerda con el cliente cómo medirá la mejora.",
+      "caveat": "Los ejemplos son propuestas de la redacción. El informe de Upwork no garantiza clientes, precios ni ingresos locales.",
+      "dedup_key": "servicios-ia-demanda-automatizacion-transcripcion",
+      "tags": [
+        "Servicios para empresas",
+        "Trabajo freelance"
+      ],
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T22:42:58.818Z",
+      "modifiedAt": "2026-12-22T22:42:58.818Z",
+      "detectedAt": "2026-12-22"
+    },
+    {
+      "slug": "video-producto-ia-primer-encargo",
+      "category": "Ingresos con IA",
+      "topic": "Vídeo comercial",
+      "kind": "guide",
+      "format": "detailed",
+      "verification": "attributed",
+      "dateBasis": "publication",
+      "label": "GUÍA PRÁCTICA",
+      "art": "general",
+      "attributionOnly": true,
+      "title": "Cómo vender vídeos de producto con IA sin inventar lo que hace el producto",
+      "summary": "Fiverr registró un 83 % más de encargos completados en la categoría de vídeo con IA. Así puedes probar el servicio con una tienda y un solo producto.",
+      "source": "Fiverr",
+      "sourceTitle": "AI skills in demand, 19 de noviembre de 2026",
+      "sourceUrl": "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand",
+      "sources": [
+        {
+          "name": "Fiverr",
+          "title": "AI skills in demand, 19 de noviembre de 2026",
+          "url": "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand"
+        }
+      ],
+      "body": [
+        "Una tienda de mochilas quiere enseñar cuánto cabe dentro. Puedes generar un fondo de estación, pero la toma en la que entra el portátil conviene grabarla con la mochila real. Esa diferencia importa cuando el comprador decide si le sirve.",
+        "El 19 de noviembre de 2026, Fiverr comparó pedidos completados entre octubre de 2025 y septiembre de 2026 con los doce meses anteriores. Su categoría de vídeo con IA creció un 83 %. La plataforma contabiliza por separado la producción audiovisual con IA, así que sumar ambas cifras distorsionaría el resultado."
+      ],
+      "sections": [
+        {
+          "heading": "¿Qué le entregas a la tienda?",
+          "body": "Propón una pieza vertical de quince segundos y dos arranques para probar. En uno se ve el portátil entrando en la mochila. En el otro, la mochila cerrada sobre la espalda. Mantén iguales el precio, la duración y el cierre para poder comparar las dos versiones."
+        },
+        {
+          "heading": "Qué pedir antes de empezar",
+          "body": "Solicita una muestra, tres fotos autorizadas, las medidas y una lista de afirmaciones comprobables. Acuerda por escrito dónde se difundirá el vídeo, durante cuánto tiempo y quién aporta la música. Incluye una ronda de cambios en la propuesta."
+        },
+        {
+          "heading": "Cómo evitar que se dispare el coste",
+          "body": "Separa guion, rodaje, generación y montaje. Pon un límite a los intentos de generación. Si cambia el color de una cremallera o aparece un bolsillo inexistente, vuelve a la toma original. Revisa también los subtítulos sin sonido."
+        },
+        {
+          "heading": "Cómo decidir si merece otra entrega",
+          "body": "Pide que publiquen ambas versiones con condiciones comparables. Mide clics hacia la ficha por cada cien reproducciones y pregunta por devoluciones o dudas de los compradores. Un clic por sí solo no demuestra una venta."
+        }
+      ],
+      "takeaway": "Prueba una pieza pagada antes de ofrecer un paquete mensual.",
+      "caveat": "Los datos de Fiverr son globales de su plataforma. El crecimiento de los pedidos no indica cuánto gana un creador en España.",
+      "dedup_key": "video-producto-ia-primer-encargo",
+      "tags": [
+        "Vídeo comercial",
+        "Trabajo freelance"
+      ],
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T22:42:58.818Z",
+      "modifiedAt": "2026-12-22T22:42:58.818Z",
+      "detectedAt": "2026-12-22"
+    },
     {
       "slug": "proton-translate-lumo-20261221",
       "date": "2026-12-21",
@@ -15336,6 +15450,15 @@
   ],
   "tools": [
     {
+      "name": "Proton Translate",
+      "maker": "Proton",
+      "category": "Traducción",
+      "description": "Traduce textos, imágenes y documentos con Lumo. Prueba primero una página y revisa nombres, cifras y tablas antes de entregar el archivo.",
+      "url": "https://proton.me/blog/proton-translate",
+      "sourceUrl": "https://proton.me/blog/proton-translate",
+      "symbol": "Pt"
+    },
+    {
       "name": "Gemini Notebook · antes NotebookLM",
       "maker": "Google",
       "category": "Investigación",
@@ -15457,6 +15580,8 @@
     }
   ],
   "selectedSlugs": [
+    "video-producto-ia-primer-encargo",
+    "servicios-ia-demanda-automatizacion-transcripcion",
     "claude-opus-sonnet-56-20261221",
     "openai-voyager-gpt-ada-20261221",
     "openai-gpt62-cyber-20261221",

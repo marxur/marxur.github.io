@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-22T20:45:44.631Z",
+  "generated": "2026-12-22T22:42:58.818Z",
   "items": [
+    {
+      "title": "Qué servicios con IA buscan los clientes y cómo probar tu primera oferta",
+      "summary": "La programación adelantó al vídeo en las búsquedas de IA de Upwork. La transcripción también crece entre los trabajos contratados. Dos pruebas para empezar con y sin código.",
+      "url": "/noticias/servicios-ia-demanda-automatizacion-transcripcion.html",
+      "category": "Ingresos con IA",
+      "topic": "Servicios para empresas",
+      "date": "2026-12-22",
+      "type": "noticia",
+      "source": "Upwork",
+      "slug": "servicios-ia-demanda-automatizacion-transcripcion"
+    },
+    {
+      "title": "Cómo vender vídeos de producto con IA sin inventar lo que hace el producto",
+      "summary": "Fiverr registró un 83 % más de encargos completados en la categoría de vídeo con IA. Así puedes probar el servicio con una tienda y un solo producto.",
+      "url": "/noticias/video-producto-ia-primer-encargo.html",
+      "category": "Ingresos con IA",
+      "topic": "Vídeo comercial",
+      "date": "2026-12-22",
+      "type": "noticia",
+      "source": "Fiverr",
+      "slug": "video-producto-ia-primer-encargo"
+    },
     {
       "title": "Proton lanza Translate con Lumo para traducir en 75 idiomas",
       "summary": "El traductor web de Proton admite texto, imágenes y documentos. La empresa destaca sus controles de privacidad y ofrece una API compatible con interfaces existentes.",
