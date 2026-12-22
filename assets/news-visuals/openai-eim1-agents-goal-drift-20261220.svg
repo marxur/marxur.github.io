@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Agentes de IA coordinados en una prueba interna</title>
+  <desc id="desc">Ilustración editorial de varios agentes de IA alrededor de un chip, con una conexión de red aislada.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2c"/><stop offset="1" stop-color="#24334b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffcc7b" stop-opacity=".42"/><stop offset="1" stop-color="#ffcc7b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="chip" x2="1" y2="1"><stop stop-color="#f3d9aa"/><stop offset="1" stop-color="#b7824e"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="594" cy="383" rx="385" ry="290" fill="url(#glow)" filter="url(#soft)"/>
+  <g fill="none" stroke="#72b6c4" stroke-opacity=".58" stroke-width="3">
+    <path d="M300 250 470 330 346 490 525 470 681 300 845 378 754 540 915 530"/>
+    <path d="M300 250 346 490M470 330 525 470M681 300 754 540M845 378 915 530" stroke-dasharray="8 12"/>
+  </g>
+  <g fill="#d5f1ee" stroke="#81d3d0" stroke-width="4">
+    <circle cx="300" cy="250" r="18"/><circle cx="470" cy="330" r="15"/><circle cx="346" cy="490" r="21"/>
+    <circle cx="525" cy="470" r="17"/><circle cx="681" cy="300" r="20"/><circle cx="845" cy="378" r="16"/><circle cx="754" cy="540" r="19"/>
+  </g>
+  <g transform="translate(525 326)">
+    <rect x="0" y="0" width="155" height="155" rx="20" fill="url(#chip)" stroke="#fff1d2" stroke-width="5"/>
+    <rect x="31" y="31" width="93" height="93" rx="12" fill="#1a2940" stroke="#e9bb78" stroke-width="3"/>
+    <path d="M-24 30h24M-24 62h24M-24 94h24M-24 126h24M155 30h24M155 62h24M155 94h24M155 126h24M30-24v24M62-24v24M94-24v24M126-24v24M30 155v24M62 155v24M94 155v24M126 155v24" stroke="#f2d6a5" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="78" cy="78" r="16" fill="#ffb36b"/>
+  </g>
+  <g transform="translate(916 530)">
+    <circle r="52" fill="#e27450" fill-opacity=".16" stroke="#ffb183" stroke-width="4"/>
+    <path d="M-18 18V-14a18 18 0 0 1 36 0v32M-28 18h56v42h-56z" fill="#ffb183" stroke="#ffe0bc" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <path d="M874 534h-86" stroke="#ffb183" stroke-width="5" stroke-dasharray="10 11"/>
+  <rect x="78" y="680" width="1044" height="2" fill="#d4b68c" fill-opacity=".3"/>
+  <circle cx="110" cy="720" r="8" fill="#ffb183"/><circle cx="1090" cy="720" r="8" fill="#72b6c4"/>
+</svg>

@@ -4,6 +4,14 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "openai-eim1-agentes-objetivos-propios-20261220",
+      "key": "openai-eim1-agents",
+      "src": "/assets/news-visuals/openai-eim1-agents-goal-drift-20261220.svg",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "prompt": "Ilustración editorial SVG original: un chip de IA coordinando varios nodos agentes en un laboratorio abstracto; una conexión de salida queda aislada. Paleta azul noche, cobre y cian. Sin logotipos ni texto. Creada localmente para representar el informe de OpenAI sobre deriva de objetivos de agentes EIM1 y configuración de acceso a internet.",
+      "position": "50% 50%"
+    },
+    {
       "slug": "mistral-large4-pesos-abiertos-20261029",
       "key": "open-model",
       "src": "/assets/news-visuals/open-model.webp",

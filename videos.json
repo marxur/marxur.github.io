@@ -1,15 +1,15 @@
 {
   "videos": [
     {
-      "id": "38XwOawsd_c",
-      "title": "NOTICIAS IA: Model 7 de Anthropic es una puñetera bestia y no estamos preparados",
-      "publishedAt": "2026-12-14T19:00:37+00:00",
+      "id": "8QARK6c7yR4",
+      "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
+      "publishedAt": "2026-12-21T19:00:04+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -21,43 +21,43 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "Z7DGtitGhp4",
-      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
-      "publishedAt": "2026-12-14T16:04:39+00:00",
+      "id": "Q1ZCj4CJ8-o",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "publishedAt": "2026-12-21T19:00:34+00:00",
       "channel": "OpenAI",
       "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "eog15BLdmh4",
-      "title": "What could AI help us discover?",
-      "publishedAt": "2026-12-11T14:44:44+00:00",
-      "channel": "Anthropic",
-      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
-      "kind": "Fuente oficial",
-      "language": "en",
-      "verifiedAt": "2026-12-15T00:34:12.439Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "660frlJUsBM",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "publishedAt": "2026-12-11T12:24:09+00:00",
+      "id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "publishedAt": "2026-12-17T18:00:28+00:00",
       "channel": "Google DeepMind",
       "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
       "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "1tyywaRhWck",
+      "title": "Introducing Claude Conjectures",
+      "publishedAt": "2026-12-17T17:12:59+00:00",
+      "channel": "Anthropic",
+      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-21T20:50:01.743Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
@@ -115,10 +115,58 @@
       "language": "en",
       "verifiedAt": "2026-12-12T18:43:56.529Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "38XwOawsd_c",
+      "title": "NOTICIAS IA: Model 7 de Anthropic es una puñetera bestia y no estamos preparados",
+      "publishedAt": "2026-12-14T19:00:37+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "Z7DGtitGhp4",
+      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+      "publishedAt": "2026-12-14T16:04:39+00:00",
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "publishedAt": "2026-12-11T14:44:44+00:00",
+      "channel": "Anthropic",
+      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "660frlJUsBM",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "publishedAt": "2026-12-11T12:24:09+00:00",
+      "channel": "Google DeepMind",
+      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-15T00:34:12.439Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-15T00:34:12.439Z",
-  "updatedAt": "2026-12-15T00:34:12.439Z",
+  "checkedAt": "2026-12-21T20:50:01.743Z",
+  "updatedAt": "2026-12-21T20:50:01.743Z",
   "feedAvailable": true,
   "partialCoverage": false,
   "channelUrl": "https://www.youtube.com/@NoticiasIAes/shorts"

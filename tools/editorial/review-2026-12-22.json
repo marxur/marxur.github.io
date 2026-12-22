@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Europe/Madrid",
+  "reviewedAt": "2026-12-22T09:47:59.9082112+01:00",
+  "baseCommitSha": "8ae904fe7d3e4e7cb4a549d041f1e616508e92d5",
+  "request": "Añadir vídeos originales oficiales de GPT-6.3 Astra en modo persistente y de Skydive controlando el Mac por voz; reproducción dentro de cada noticia.",
+  "videos": [
+    {
+      "article": "openai-gpt63-astra-audio-video-persistente-20261211",
+      "id": "rULRmRt6UT0",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0&t=172s",
+      "title": "GPT-6.3 Astra for Developers",
+      "author": "OpenAI",
+      "evidence": "YouTube oEmbed HTTP 200; vídeo oficial de OpenAI; el capítulo desde 2:52 muestra Persistent mode en Codex."
+    },
+    {
+      "article": "openai-skydive-chatgpt-macos-20261214",
+      "id": "PTuBIC_1tmc",
+      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+      "title": "Meet Skydive in ChatGPT",
+      "author": "OpenAI",
+      "evidence": "YouTube oEmbed HTTP 200; vídeo oficial de OpenAI con demostración de Skydive."
+    }
+  ],
+  "implementation": "Ambos artículos usan el componente existente data-inline-video, que carga el reproductor youtube-nocookie al pulsar y mantiene al lector en la noticia.",
+  "validation": "news visuals verifier passed; local HTML includes exact video IDs and attribution links.",
+  "publication": {
+    "status": "blocked_github_reauthentication",
+    "published": false,
+    "remoteMain": "8ae904fe7d3e4e7cb4a549d041f1e616508e92d5",
+    "publicSite": "unchanged; local additions are not live."
+  }
+}

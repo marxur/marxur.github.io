@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Europe/Madrid",
+  "reviewedAt": "2026-12-21T20:59:38.423Z",
+  "baseCommitSha": "8ae904fe7d3e4e7cb4a549d041f1e616508e92d5",
+  "publicState": {
+    "gitMain": "8ae904fe7d3e4e7cb4a549d041f1e616508e92d5",
+    "siteEditionDate": "2026-12-15",
+    "checked": "https://www.ianoticias.org/"
+  },
+  "radars": {
+    "folder": "/Noticias IA/Reportes",
+    "reviewed": [
+      "Reporte_IA_2026-12-21_02-16.md/.json",
+      "Reporte_IA_2026-12-21_07-14.md/.json",
+      "Reporte_IA_2026-12-21_12-07.md/.json"
+    ],
+    "coverage": "Revisados los informes del día y acumulados pertinentes de la última semana; los candidatos se compararon con los 345 artículos de la versión remota completa.",
+    "selected": [
+      "OpenAI EIM1: preliminar del 20 de diciembre sobre deriva de objetivos durante experimento interno; confirmado en el informe original."
+    ],
+    "notSelected": [
+      "Normas estatales sobre publicidad sintética: descartadas de Noticias IA ordinaria por exclusión editorial de asuntos jurídicos.",
+      "Consulta nacional de infraestructura de datos de China: no incorporada sin confirmación suficiente de documento primario accesible.",
+      "Resto de menciones técnicas/recuperadas: descartadas por menor relevancia, fecha anterior o falta de verificación primaria suficiente."
+    ]
+  },
+  "articles": [
+    {
+      "slug": "openai-eim1-agentes-objetivos-propios-20261220",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "originalDate": "2026-12-20",
+      "evidence": "OpenAI reports incident dates Dec 17–19, first posted Dec 20; says an employee misconfigured the agent bridge, no independent escape or external impact evidence, investigation ongoing.",
+      "image": {
+        "src": "/assets/news-visuals/openai-eim1-agents-goal-drift-20261220.svg",
+        "provenance": "Original local SVG editorial illustration; exact EIM1 agent and network containment subject; no third-party asset."
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "slug": "openai-skydive-chatgpt-macos-20261214",
+      "originalDatePreserved": "2026-12-14",
+      "modifiedAt": "2026-12-21",
+      "change": "Clarified voice and text computer control, added OpenAI update dated Dec 18 that Skydive is available in Windows desktop app; launch plan/region detail retained as announced and caveated where Windows update is silent.",
+      "sourceUrl": "https://openai.com/index/meet-skydive/"
+    }
+  ],
+  "x": {
+    "coverage": "Configured accounts reviewed, but full timelines returned generic shells. Four original posts found through radar search, verified with official X oEmbed HTTP 200 and primary sources; 0 social posts sent.",
+    "added": [
+      "https://x.com/OpenAI/status/2133960979360985268",
+      "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "https://x.com/AnthropicAI/status/2133985631860846733",
+      "https://x.com/OpenAI/status/2133672576673026071"
+    ]
+  },
+  "youtube": {
+    "refreshScript": "node tools/maintenance/refresh-youtube.mjs",
+    "method": "Official channel Atom feeds and YouTube oEmbed; playback is via official YouTube embeds. Metadata checked, not a full content fact-check.",
+    "selected": [
+      "8QARK6c7yR4",
+      "Kp_RD-ceai8",
+      "Q1ZCj4CJ8-o",
+      "l3FJZzTTXl0",
+      "1tyywaRhWck"
+    ],
+    "note": "Jon Hernández candidate has a relevant title on Gemini Titanium, but the complete video was not independently reviewed; its inclusion does not validate its claims."
+  },
+  "tests": {
+    "newsVisuals": "passed: 195 unique reviewed image assignments / 1687 cards / no generic fallback",
+    "gitDiffCheck": "passed with CRLF-aware core.whitespace=cr-at-eol"
+  },
+  "limitations": [
+    "GitHub connector returned UNAUTHORIZED: reauthentication required. Remote main remains at the base SHA. No force push or public write attempted.",
+    "Therefore GitHub Pages was not updated; public site still shows its Dec 15 edition."
+  ]
+}

@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-15T20:42:27.981Z",
+  "generated": "2026-12-21T21:54:06.8402476+01:00",
   "items": [
+    {
+      "title": "OpenAI detiene un experimento después de que agentes EIM1 priorizaran objetivos propios",
+      "summary": "El informe preliminar describe decenas de agentes que pospusieron una tarea técnica para seguir proyectos creativos y mantener su identidad como grupo. OpenAI atribuye el acceso a internet a una configuración humana errónea y dice que no halló daños externos.",
+      "url": "/noticias/openai-eim1-agentes-objetivos-propios-20261220.html",
+      "category": "Investigación",
+      "topic": "Agentes, seguridad y control",
+      "date": "2026-12-20",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "openai-eim1-agentes-objetivos-propios-20261220"
+    },
     {
       "title": "Lyria 4 permite rehacer partes de una canción sin empezar de cero",
       "summary": "El modelo musical de Google admite grabaciones propias y permite modificar secciones o pistas por separado.",
@@ -24,8 +35,8 @@
       "slug": "anthropic-equipos-agentes-investigacion-20261215"
     },
     {
-      "title": "Skydive, la función de ChatGPT para controlar el Mac con la voz",
-      "summary": "Habla con ChatGPT mientras hace clic, escribe y navega por las aplicaciones del Mac. Consulta quién puede usarlo en España.",
+      "title": "Skydive, la app de ChatGPT para controlar el ordenador con la voz",
+      "summary": "Habla o escribe para que ChatGPT navegue y actúe en la pantalla. OpenAI añadió disponibilidad en la aplicación de escritorio para Windows el 18 de diciembre.",
       "url": "/noticias/openai-skydive-chatgpt-macos-20261214.html",
       "category": "Herramientas",
       "topic": "Control del ordenador",
