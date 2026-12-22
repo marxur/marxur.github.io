@@ -13833,6 +13833,76 @@
   ],
   "xPosts": [
     {
+      "name": "Sam Altman",
+      "handle": "@sama",
+      "title": "Sam Altman propone colaborar con la comunidad criptográfica",
+      "summary": "Altman afirma que la IA puede ayudar a reforzar la seguridad de Internet y expresa el interés de OpenAI en colaborar con la comunidad criptográfica. Es una declaración de intención, sin resultados cuantificados en la publicación.",
+      "url": "https://x.com/sama/status/2135179055028662577",
+      "sourceUrl": "https://x.com/sama/status/2135179055028662577",
+      "date": "2026-12-22",
+      "type": "Comentario",
+      "checkedAt": "2026-12-22T19:48:51.594Z",
+      "sourceDate": "2026-12-22",
+      "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
+      "access": "Publicación original comprobada mediante oEmbed oficial de X; declaración atribuida al autor."
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "title": "Anthropic anuncia Claude Opus 5.6 y Sonnet 5.6",
+      "summary": "Anthropic presenta dos modelos para programación, análisis y diseño. La compañía indica que Sonnet 5.6 pasa a ser la opción gratuita predeterminada y que los precios por token se mantienen respecto a sus versiones anteriores.",
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "type": "Lanzamiento",
+      "checkedAt": "2026-12-22T19:48:51.594Z",
+      "sourceDate": "2026-12-21",
+      "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
+      "access": "Publicación original comprobada mediante oEmbed oficial de X; contexto contrastado con la fuente primaria."
+    },
+    {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "title": "OpenAI presenta GPT-6.2 Cyber para investigación defensiva",
+      "summary": "OpenAI anuncia un modelo especializado en detectar fallos y comprobar correcciones. El acceso se limita a clientes seleccionados de Daybreak Red. Los resultados de evaluación publicados proceden de la empresa.",
+      "url": "https://x.com/OpenAI/status/2135114759423078503",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "date": "2026-12-21",
+      "type": "Lanzamiento",
+      "checkedAt": "2026-12-22T19:48:51.594Z",
+      "sourceDate": "2026-12-21",
+      "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
+      "access": "Publicación original comprobada mediante oEmbed oficial de X; contexto contrastado con la fuente primaria."
+    },
+    {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "title": "Anthropic publica su enfoque actual de alineamiento de Claude",
+      "summary": "La empresa comparte informes sobre entrenamiento y evaluación del comportamiento de Claude. Señala que sus pruebas detectan mejor fallos visibles y frecuentes que errores sutiles o poco comunes.",
+      "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+      "sourceUrl": "https://www.anthropic.com/research/aligning-claude",
+      "date": "2026-12-21",
+      "type": "Investigación",
+      "checkedAt": "2026-12-22T19:48:51.594Z",
+      "sourceDate": "2026-12-21",
+      "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
+      "access": "Publicación original comprobada mediante oEmbed oficial de X; contexto contrastado con la fuente primaria."
+    },
+    {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "title": "OpenAI abre Voyager con acceso limitado a GPT-Ada",
+      "summary": "OpenAI presenta Voyager para colaborar con un grupo reducido de empresas y centros de investigación. GPT-Ada es el primer modelo del programa y se ofrece a los socios mediante Codex, la API y plataformas asociadas.",
+      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "date": "2026-12-21",
+      "type": "Lanzamiento",
+      "checkedAt": "2026-12-22T19:48:51.594Z",
+      "sourceDate": "2026-12-21",
+      "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
+      "access": "Publicación original comprobada mediante oEmbed oficial de X; contexto contrastado con la fuente primaria."
+    },
+    {
       "name": "OpenAI",
       "handle": "@OpenAI",
       "title": "GPT-Live-1.2 lleva vídeo en directo a las conversaciones por voz",
@@ -15467,8 +15537,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-21T19:55:10.398Z",
-    "coverage": "Cronologías completas no accesibles; cuatro originales localizados y verificados con oEmbed HTTP 200 y sus fuentes primarias. Revisadas cuentas oficiales configuradas; no se publica en redes."
+    "checkedAt": "2026-12-22T19:48:51.594Z",
+    "coverage": "Selección parcial de publicaciones originales verificadas con oEmbed. Las cronologías completas no estuvieron disponibles."
   },
   "frontPageFeatures": [
     "openai-gpt63-astra-audio-video-persistente-20261211",

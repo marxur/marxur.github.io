@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Europe/Madrid",
+  "reviewedAt": "2026-12-22T19:50:14.479Z",
+  "baseCommit": "e93fe25db3f3557337f8f326897e6ab35b369dd2",
+  "scope": "Solo Lo que están compartiendo",
+  "radars": [
+    "Reporte_IA_2026-12-22_17-09.md",
+    "Reporte_IA_2026-12-21_12-07.md"
+  ],
+  "coverage": "Búsqueda pública por cuenta y fecha, perfiles cuando accesibles, pistas de radares y fuentes oficiales. oEmbed confirmó autor, texto y fecha de las altas. No se obtuvo una cronología completa de X.",
+  "accounts": {
+    "OpenAI": "Dos altas verificadas, Voyager y GPT-6.2 Cyber.",
+    "AnthropicAI": "Dos altas verificadas, Claude 5.6 y publicación sobre alineamiento.",
+    "GoogleDeepMind": "Localizado anuncio sobre resultados de investigación, sin alta al corresponder a un trabajo ya anunciado antes de la ventana.",
+    "Google": "Localizado anuncio Gemini Helium del día 18; sin nueva alta verificada en 48 horas.",
+    "grok": "Localizado comentario del día 21 con texto truncado; sin alta por contexto insuficiente.",
+    "sama": "Una alta verificada, comentario del día 22 sobre colaboración en seguridad criptográfica.",
+    "demishassabis": "Solo resultado antiguo accesible; sin alta reciente verificable."
+  },
+  "added": [
+    "https://x.com/sama/status/2135179055028662577",
+    "https://x.com/AnthropicAI/status/2135097431272693850",
+    "https://x.com/OpenAI/status/2135114759423078503",
+    "https://x.com/AnthropicAI/status/2135070130212159638",
+    "https://x.com/OpenAI/status/2135014448427565210"
+  ],
+  "validation": "346 noticias y vídeos conservados. Verificador de imágenes superado."
+}
