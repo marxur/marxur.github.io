@@ -3,31 +3,145 @@
     "name": "OpenAI",
     "handle": "@OpenAI",
     "url": "https://x.com/OpenAI",
-    "description": "Anuncios de modelos, ChatGPT y agentes de OpenAI."
+    "description": "Anuncios de modelos, ChatGPT y agentes de OpenAI.",
+    "officialUrl": "https://openai.com/news/",
+    "relatedAccounts": [
+      "OpenAIDevs"
+    ]
   },
   {
     "name": "Anthropic",
     "handle": "@AnthropicAI",
     "url": "https://x.com/AnthropicAI",
-    "description": "Novedades de Claude e investigación de Anthropic."
+    "description": "Novedades de Claude e investigación de Anthropic.",
+    "officialUrl": "https://www.anthropic.com/news"
   },
   {
     "name": "Google DeepMind",
     "handle": "@GoogleDeepMind",
     "url": "https://x.com/GoogleDeepMind",
-    "description": "Modelos Gemini y avances de investigación de Google."
+    "description": "Modelos Gemini y avances de investigación de Google.",
+    "officialUrl": "https://deepmind.google/discover/blog/",
+    "relatedAccounts": [
+      "Google"
+    ]
   },
   {
-    "name": "Google",
-    "handle": "@Google",
-    "url": "https://x.com/Google",
-    "description": "Lanzamientos y actualizaciones de productos de Google."
+    "name": "Microsoft",
+    "handle": "@Microsoft",
+    "url": "https://x.com/Microsoft",
+    "officialUrl": "https://blogs.microsoft.com/",
+    "relatedAccounts": [
+      "MSFTCopilot"
+    ]
   },
   {
-    "name": "Grok",
-    "handle": "@grok",
-    "url": "https://x.com/grok",
-    "description": "Novedades de Grok y su ecosistema de agentes."
+    "name": "NVIDIA",
+    "handle": "@NVIDIAAI",
+    "url": "https://x.com/NVIDIAAI",
+    "officialUrl": "https://blogs.nvidia.com/",
+    "relatedAccounts": [
+      "nvidia"
+    ]
+  },
+  {
+    "name": "Meta AI",
+    "handle": "@AIatMeta",
+    "url": "https://x.com/AIatMeta",
+    "officialUrl": "https://ai.meta.com/blog/",
+    "relatedAccounts": [
+      "MetaAI"
+    ]
+  },
+  {
+    "name": "xAI",
+    "handle": "@xai",
+    "url": "https://x.com/xai",
+    "officialUrl": "https://x.ai/news",
+    "relatedAccounts": [
+      "grok"
+    ]
+  },
+  {
+    "name": "DeepSeek",
+    "handle": "@deepseek_ai",
+    "url": "https://x.com/deepseek_ai",
+    "officialUrl": "https://api-docs.deepseek.com/news/"
+  },
+  {
+    "name": "Qwen/Alibaba",
+    "handle": "@Alibaba_Qwen",
+    "url": "https://x.com/Alibaba_Qwen",
+    "officialUrl": "https://qwenlm.github.io/blog/"
+  },
+  {
+    "name": "Baidu",
+    "handle": "@Baidu_Inc",
+    "url": "https://x.com/Baidu_Inc",
+    "officialUrl": "https://ir.baidu.com/news-events/press-releases"
+  },
+  {
+    "name": "Tencent",
+    "handle": "@TencentHunyuan",
+    "url": "https://x.com/TencentHunyuan",
+    "officialUrl": "https://github.com/tencent-hunyuan"
+  },
+  {
+    "name": "ByteDance",
+    "handle": null,
+    "url": null,
+    "officialUrl": "https://seed.bytedance.com/en/blog",
+    "searchByName": true
+  },
+  {
+    "name": "Moonshot AI",
+    "handle": "@Kimi_Moonshot",
+    "url": "https://x.com/Kimi_Moonshot",
+    "officialUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
+  },
+  {
+    "name": "Zhipu AI",
+    "handle": "@Zai_org",
+    "url": "https://x.com/Zai_org",
+    "officialUrl": "https://huggingface.co/zai-org"
+  },
+  {
+    "name": "MiniMax",
+    "handle": "@MiniMax_AI",
+    "url": "https://x.com/MiniMax_AI",
+    "officialUrl": "https://www.minimax.io/news"
+  },
+  {
+    "name": "Mistral",
+    "handle": "@MistralAI",
+    "url": "https://x.com/MistralAI",
+    "officialUrl": "https://mistral.ai/news"
+  },
+  {
+    "name": "Hugging Face",
+    "handle": "@huggingface",
+    "url": "https://x.com/huggingface",
+    "officialUrl": "https://huggingface.co/blog"
+  },
+  {
+    "name": "Stability AI",
+    "handle": "@StabilityAI",
+    "url": "https://x.com/StabilityAI",
+    "officialUrl": "https://stability.ai/news"
+  },
+  {
+    "name": "Multiverse Computing",
+    "handle": null,
+    "url": null,
+    "officialUrl": "https://multiversecomputing.com/news",
+    "searchByName": true
+  },
+  {
+    "name": "Luzia",
+    "handle": null,
+    "url": null,
+    "officialUrl": "https://www.luzia.com/",
+    "searchByName": true
   },
   {
     "name": "Sam Altman",
@@ -40,5 +154,41 @@
     "handle": "@demishassabis",
     "url": "https://x.com/demishassabis",
     "description": "Investigación y modelos del equipo de Google DeepMind."
+  },
+  {
+    "name": "Dario Amodei",
+    "handle": "@DarioAmodei",
+    "url": "https://x.com/DarioAmodei"
+  },
+  {
+    "name": "Satya Nadella",
+    "handle": "@satyanadella",
+    "url": "https://x.com/satyanadella"
+  },
+  {
+    "name": "Jensen Huang",
+    "handle": null,
+    "url": null,
+    "searchByName": true
+  },
+  {
+    "name": "Mark Zuckerberg",
+    "handle": "@finkd",
+    "url": "https://x.com/finkd"
+  },
+  {
+    "name": "Elon Musk",
+    "handle": "@elonmusk",
+    "url": "https://x.com/elonmusk"
+  },
+  {
+    "name": "Yann LeCun",
+    "handle": "@ylecun",
+    "url": "https://x.com/ylecun"
+  },
+  {
+    "name": "Andrej Karpathy",
+    "handle": "@karpathy",
+    "url": "https://x.com/karpathy"
   }
 ]

@@ -14460,6 +14460,62 @@
     {
       "name": "Sam Altman",
       "handle": "@sama",
+      "title": "Sam Altman pide que el Gobierno de EE. UU. preste más atención a la IA",
+      "summary": "Altman sostiene que los modelos ya superan a las personas en algunas tareas. Afirma que el compromiso de OpenAI con la seguridad se mantiene con independencia de cómo decidan regularla los gobiernos.",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "sourceUrl": "https://x.com/sama/status/2135841878721589325",
+      "date": "2026-12-23",
+      "type": "Opinión",
+      "checkedAt": "2026-12-24T09:39:55.342Z",
+      "sourceDate": "2026-12-23",
+      "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+      "access": "Publicación comprobada mediante oEmbed de X"
+    },
+    {
+      "name": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "title": "OpenAI incorpora tres agentes configurables a la beta de Agents API",
+      "summary": "Los equipos pueden adaptar agentes para diagnosticar fallos de integración continua, revisar cambios de código y comprobar su seguridad. OpenAI explica que la propuesta parte de las herramientas que usan sus propios ingenieros.",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "date": "2026-12-23",
+      "type": "Desarrollo",
+      "checkedAt": "2026-12-24T09:39:55.342Z",
+      "sourceDate": "2026-12-23",
+      "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+      "access": "Publicación comprobada mediante oEmbed de X"
+    },
+    {
+      "name": "OpenAI",
+      "handle": "@OpenAI",
+      "title": "OpenAI muestra cómo editar mundos animados con GPT-Ada",
+      "summary": "En Animating Worlds, artistas y el modelo de Voyager construyen escenas cuyos objetos, iluminación y movimientos de cámara se pueden modificar por separado. OpenAI presenta ejemplos de su propio equipo.",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "sourceUrl": "https://x.com/OpenAI/status/2135793003688288338",
+      "date": "2026-12-23",
+      "type": "Demostración",
+      "checkedAt": "2026-12-24T09:39:55.342Z",
+      "sourceDate": "2026-12-23",
+      "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+      "access": "Publicación comprobada mediante oEmbed de X"
+    },
+    {
+      "name": "Z.ai",
+      "handle": "@Zai_org",
+      "title": "Z.ai publica los pesos de GLM-5.4",
+      "summary": "La compañía identifica GLM-5.4 como su primer modelo insignia con arquitectura Loop Transformer. Anuncia compatibilidad con SGLang, vLLM, TokenSpeed y Transformers para desplegarlo.",
+      "url": "https://x.com/Zai_org/status/2135764857261838341",
+      "sourceUrl": "https://x.com/Zai_org/status/2135764857261838341",
+      "date": "2026-12-23",
+      "type": "Modelo abierto",
+      "checkedAt": "2026-12-24T09:39:55.342Z",
+      "sourceDate": "2026-12-23",
+      "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+      "access": "Publicación comprobada mediante oEmbed de X"
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "@sama",
       "title": "Sam Altman propone colaborar con la comunidad criptográfica",
       "summary": "Altman afirma que la IA puede ayudar a reforzar la seguridad de Internet y expresa el interés de OpenAI en colaborar con la comunidad criptográfica. Es una declaración de intención, sin resultados cuantificados en la publicación.",
       "url": "https://x.com/sama/status/2135179055028662577",
@@ -16220,8 +16276,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-22T19:48:51.594Z",
-    "coverage": "Selección parcial de publicaciones originales verificadas con oEmbed. Las cronologías completas no estuvieron disponibles."
+    "checkedAt": "2026-12-24T09:39:55.342Z",
+    "coverage": "Seguimiento de 29 fuentes con cobertura parcial. Cuatro publicaciones comprobadas mediante oEmbed de X."
   },
   "frontPageFeatures": [
     "qwen-code-retomar-sesiones-20261224",
