@@ -2,11 +2,75 @@
   "maxAgeDays": 21,
   "maxVideos": 8,
   "channels": [
-    {"id":"UCbIoLj-8ZAXFaAg9hXouc0w","name":"Noticias IA","kind":"Canal propio","language":"es","maxVideos":2},
-    {"id":"UCl5-lvQyfILb-l2abPk4Ntg","name":"Jon Hernández · Inteligencia Artificial","kind":"Divulgación","language":"es","maxVideos":1},
-    {"id":"UCy5znSnfMsDwaLlROnZ7Qbg","name":"Dot CSV","kind":"Análisis","language":"es","maxVideos":1},
-    {"id":"UCXZCJLdBC09xxGZ6gcdrc6A","name":"OpenAI","kind":"Fuente oficial","language":"en","maxVideos":1},
-    {"id":"UCP7jMXSY2xbc3KCAE0MHQ-A","name":"Google DeepMind","kind":"Fuente oficial","language":"en","maxVideos":1},
-    {"id":"UCrDwWp7EBBv4NwvScIpBDOA","name":"Anthropic","kind":"Fuente oficial","language":"en","maxVideos":1}
+    {
+      "id": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "name": "Jon Hernández · Inteligencia Artificial",
+      "kind": "Divulgación",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+      "name": "Xavier Mitjana",
+      "kind": "Actualidad",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCeu3sN4T72Fka1rhQFR447A",
+      "name": "Xavier Mitjana · Documentando la IA",
+      "kind": "Documental",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCy5znSnfMsDwaLlROnZ7Qbg",
+      "name": "Dot CSV",
+      "kind": "Análisis",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "name": "midudev · Miguel Ángel Durán",
+      "kind": "Demostración",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCxPD7bsocoAMq8Dj18kmGyQ",
+      "name": "MoureDev · Brais Moure",
+      "kind": "Programación",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UC36xmz34q02JYaZYKrMwXng",
+      "name": "Nate Gentile",
+      "kind": "Tecnología",
+      "language": "es",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "name": "OpenAI",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "name": "Google DeepMind",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "maxVideos": 1
+    },
+    {
+      "id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "name": "Anthropic",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "maxVideos": 1
+    }
   ]
 }

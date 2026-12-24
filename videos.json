@@ -1,15 +1,75 @@
 {
   "videos": [
     {
-      "id": "YMuIKGqvyoQ",
-      "title": "NUEVO PODCAST 🎙️  Un programador júnior con IA podría quitarle el trabajo a un sénior - Jordi Cabot",
-      "publishedAt": "2026-12-22T19:18:13+00:00",
+      "id": "Iomc15yAgvU",
+      "title": "El verdadero coste de la inteligencia artificial",
+      "publishedAt": "2026-12-23T19:10:39+00:00",
+      "channel": "Xavier Mitjana · Documentando la IA",
+      "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+      "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
+      "kind": "Documental",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "2Ny67SAw7JA",
+      "title": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+      "publishedAt": "2026-12-23T19:00:24+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "XuCgseUB3sc",
+      "title": "Un programador júnior con IA podría quitarle el trabajo a un sénior",
+      "publishedAt": "2026-12-22T19:00:24+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-22T20:41:48.607Z",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "K6omMhXl4yM",
+      "title": "El nuevo Opus 5.6 es otro salto ESPECTACULAR. Open AI responde con GPT Ada",
+      "publishedAt": "2026-12-21T23:57:11+00:00",
+      "channel": "Xavier Mitjana",
+      "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+      "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
+      "kind": "Actualidad",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "b4vvqyKKX4w",
+      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
+      "publishedAt": "2026-12-17T09:00:19+00:00",
+      "channel": "MoureDev · Brais Moure",
+      "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+      "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
+      "kind": "Programación",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "KklscFlqiRc",
+      "title": "Me metí DENTRO de una gráfica con IA (pero no es tan fácil como parece)",
+      "publishedAt": "2026-12-08T19:46:58+00:00",
+      "channel": "Nate Gentile",
+      "channelId": "UC36xmz34q02JYaZYKrMwXng",
+      "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
+      "kind": "Tecnología",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -21,7 +81,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-22T20:41:48.607Z",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -33,31 +93,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-22T20:41:48.607Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "l3FJZzTTXl0",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "publishedAt": "2026-12-17T18:00:28+00:00",
-      "channel": "Google DeepMind",
-      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "kind": "Fuente oficial",
-      "language": "en",
-      "verifiedAt": "2026-12-22T20:41:48.607Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "1tyywaRhWck",
-      "title": "Introducing Claude Conjectures",
-      "publishedAt": "2026-12-17T17:12:59+00:00",
-      "channel": "Anthropic",
-      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
-      "kind": "Fuente oficial",
-      "language": "en",
-      "verifiedAt": "2026-12-22T20:41:48.607Z",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
@@ -187,11 +223,58 @@
       "language": "en",
       "verifiedAt": "2026-12-21T20:50:01.743Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "YMuIKGqvyoQ",
+      "title": "NUEVO PODCAST 🎙️  Un programador júnior con IA podría quitarle el trabajo a un sénior - Jordi Cabot",
+      "publishedAt": "2026-12-22T19:18:13+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-22T20:41:48.607Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "ZqYSUMUJFgs",
+      "title": "🤖 El espacio, cosa de robots 🤖 #ia #espacio #robots",
+      "publishedAt": "2026-12-23T14:16:54+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:08.876Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "publishedAt": "2026-12-17T18:00:28+00:00",
+      "channel": "Google DeepMind",
+      "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-24T09:05:08.876Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "1tyywaRhWck",
+      "title": "Introducing Claude Conjectures",
+      "publishedAt": "2026-12-17T17:12:59+00:00",
+      "channel": "Anthropic",
+      "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "channelUrl": "https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-24T09:05:08.876Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-22T20:41:48.607Z",
-  "updatedAt": "2026-12-22T20:41:48.607Z",
+  "checkedAt": "2026-12-24T09:05:30.266Z",
+  "updatedAt": "2026-12-24T09:05:30.266Z",
   "feedAvailable": true,
-  "partialCoverage": false,
-  "channelUrl": "https://www.youtube.com/@NoticiasIAes/shorts"
+  "partialCoverage": false
 }

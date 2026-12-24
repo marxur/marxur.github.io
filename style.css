@@ -115,3 +115,59 @@ html{scroll-padding-top:24px}.wrap{max-width:1260px;width:calc(100% - 72px)}
 
 /* Narrow screens: sources and headlines. */
 @media (max-width:480px){.feature-info h2,.feature-info h2 a{overflow-wrap:anywhere;hyphens:auto}.x-post-grid{grid-template-columns:minmax(0,1fr)}.x-post-card,.x-post-author,.x-post-author>div{min-width:0;overflow-wrap:anywhere}.x-post-author{flex-wrap:wrap}.x-post-author time{white-space:nowrap}}
+
+/* Navegación, directorio y utilidades */
+.topics.radar .wrap{gap:7px 22px;padding-block:7px;flex-wrap:wrap;overflow:visible}
+.radar .wrap+.wrap{border-top:1px solid var(--line)}
+.topics.radar .eyebrow{font-size:.75rem;letter-spacing:.065em;min-width:195px;color:var(--ink)}
+.topics.radar a{font-size:.875rem;line-height:1.55;padding:4px 0;color:var(--text)}
+.topics.radar .wrap:first-child a{color:var(--rust);font-weight:700}
+.radar a:hover,.radar a:focus-visible,.lab-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.tool-find,.lab-links,.video-choice{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tool-find{padding:18px 0;margin:0 0 12px;border-block:1px solid var(--line)}
+.tool-find label,.lab-links a{font-weight:650}
+.tool-find input,.video-choice select{font:inherit;min-width:0;max-width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--text)}
+.tool-find input{flex:1 1 270px}
+#tool-count,.tools-note,.tool-card .text-link,.tool-card .tool-source,.filter-button,.result-count{font-size:.875rem}
+#tool-count,.tools-note{color:var(--muted)}
+.tool-card p,.brief-item p,.story-card p,.channel-video h3{font-size:1rem}
+.filter-row .filter-buttons,.tool-filters{overflow:visible;flex-wrap:wrap;row-gap:6px}
+.filter-row .result-count{flex-shrink:0}
+.tool-card{min-width:0;overflow-wrap:anywhere}
+.tool-card .tool-source{text-decoration:underline;text-underline-offset:3px}
+#no-tool[hidden],.video-choice[hidden],.channel-video[hidden]{display:none}
+.lab-links,.income-link{max-width:960px;margin:0 auto 30px}
+.lab-links a,.income-link a{background:var(--card);border:1px solid var(--line);padding:10px 16px;font-size:1rem}
+.income-link{margin-block:24px}
+.income-guide:not(:has(.income-guide-picture)){grid-template-columns:1fr}
+.utilities-page .shot-planner{margin-bottom:28px;background:var(--card)}
+.shot-planner .shot-fields label{min-width:0}
+.shot-planner input,.shot-planner select,.shot-planner textarea{min-width:0}
+.shot-actions{flex-wrap:wrap}
+.shot-actions .text-link{font-size:.95rem;text-decoration:underline;text-underline-offset:4px}
+.lab-result{display:block;padding:18px;margin-block:22px;border-left:4px solid var(--rust);font-size:1.125rem;background:var(--paper);font-weight:600}
+#en60 .shorts-heading{display:block}
+#en60 .shorts-heading p{max-width:68ch;font-size:1rem}
+.video-choice{min-width:0;color:#fffbef;font-size:.95rem}
+.video-choice select{width:min(360px,100%);background:#182337;color:#fff;border-color:#99a7c0}
+.video-archive{border-top:1px solid #ffffff55;margin-top:24px;padding-top:20px}
+.video-archive summary{cursor:pointer;font-weight:600}
+.video-archive li{margin-block:12px}
+.video-archive ul{padding-left:20px}
+.video-archive a{color:#fffbef;text-decoration:underline;text-underline-offset:4px}
+.video-archive span{font-size:.9rem;color:#e8c98d;display:block}
+.channel-video .video-author,.channel-video a,#en60 .channel-status{font-size:.875rem}
+#en60 .carousel-toolbar{gap:16px;flex-wrap:wrap}
+#en60 .carousel-controls button{font-size:1.6rem}
+@media(min-width:701px) and (max-width:960px){.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .topics.radar .wrap{gap:4px 17px;padding-block:10px}
+ .topics.radar .eyebrow{width:100%}
+ .topics.radar a{padding:5px 0}
+ .lab-links{gap:6px}
+ .lab-links a{padding:9px 10px;font-size:.9rem}
+ .video-choice{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;width:100%}
+ .filter-row .result-count{display:block;margin-top:12px}
+ .tools-grid{grid-template-columns:minmax(0,1fr)}
+ .tool-find input{width:100%}
+}

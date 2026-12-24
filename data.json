@@ -1,7 +1,218 @@
 {
-  "edition": "2026-12-22T22:42:58.818Z",
-  "reviewedAt": "2026-12-22T22:42:58.818Z",
+  "edition": "2026-12-24T09:08:26.316Z",
+  "reviewedAt": "2026-12-24T09:08:26.316Z",
   "articles": [
+    {
+      "slug": "catalogo-comercio-fichas-producto-ia",
+      "date": "2026-12-24",
+      "company": "Noticias IA",
+      "category": "Ingresos con IA",
+      "topic": "Servicios para comercios",
+      "label": "GUÍA PRÁCTICA",
+      "title": "Cómo ofrecer a una tienda diez fichas de producto revisadas con IA",
+      "summary": "Una prueba con un catálogo pequeño permite enseñar al cliente lo que recibe, medir el trabajo y acordar un precio antes de ampliar el encargo.",
+      "source": "Google Merchant Center",
+      "sourceTitle": "Especificación de datos de producto para Merchant Center",
+      "sourceUrl": "https://support.google.com/merchants/answer/7052112?hl=es",
+      "sources": [],
+      "body": [
+        "Una tienda de cerámica tiene tres tazas azules que parecen idénticas en las fotos. Una contiene 200 ml, otra 300 y la tercera se vende en pareja. Si las tres se anuncian como «taza azul artesanal», el cliente tendrá que preguntar qué está comprando.",
+        "Puedes ofrecer una prueba de diez referencias. Pide a la tienda una hoja con el código de cada producto, material, medidas, capacidad, color y unidades incluidas. Acuerda una persona responsable de resolver dudas. Trabaja únicamente con documentación que la tienda pueda compartir."
+      ],
+      "takeaway": "Entrega una tabla editable con el código, el texto anterior, el propuesto, la fuente y el estado de revisión. Añade una hoja aparte con las dudas que debe resolver la tienda.",
+      "caveat": "Los importes son un ejemplo de cálculo. El tiempo real depende de la calidad del catálogo y de las correcciones. Para publicar en un servicio externo, consulta sus requisitos específicos, incluidos los que afecten a texto generado con IA.",
+      "kind": "guide",
+      "format": "detailed",
+      "verification": "attributed",
+      "dateBasis": "publication",
+      "publishedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "detectedAt": "2026-12-24T09:08:26.316Z",
+      "dedup_key": "catalogo-comercio-fichas-producto-ia",
+      "art": "catalogo-comercio-fichas-producto-ia",
+      "tags": [
+        "Catálogo",
+        "Servicios para empresas"
+      ],
+      "sections": [
+        {
+          "heading": "Enseña una ficha antes de cerrar el lote",
+          "body": "Supongamos que la fila A12 dice «gres, azul, 300 ml, 1 unidad». Un título útil sería «Taza de gres azul de 300 ml, una unidad». En la descripción puedes explicar qué recibe el comprador. Si la hoja no menciona el lavavajillas, deja esa pregunta pendiente. Una foto no basta para resolverla."
+        },
+        {
+          "heading": "Da al asistente un encargo limitado",
+          "body": "Prueba con esta instrucción. «Usa solo los datos de esta fila. Conserva el código y las unidades. Devuélveme un título, una descripción de dos frases y una lista de datos pendientes. Señala la columna que respalda cada afirmación. Si dos valores se contradicen, marca la ficha para revisión»."
+        },
+        {
+          "heading": "Presupuesta también la comprobación",
+          "body": "Diez fichas a doce minutos por unidad suman dos horas. Añade media hora para preparar la hoja y acordar el formato. A una tarifa de ejemplo de 24 euros por hora, el trabajo suma 60 euros. Si gastas 5 euros en herramientas para el lote, el presupuesto antes de impuestos es de 65 euros, o 6,50 por ficha. Puedes cambiar las cifras en la calculadora de Utilidades."
+        },
+        {
+          "heading": "Pon por escrito dónde acaba el trabajo",
+          "body": "Una oferta breve podría decir «Te entrego diez fichas en una hoja editable y una ronda de correcciones. Tú confirmas los datos pendientes y apruebas el texto antes de publicarlo». Si el comercio quiere que subas las fichas a su web, calcula ese tiempo por separado."
+        },
+        {
+          "heading": "Decide si compensa repetirlo",
+          "body": "Anota el tiempo real de cada ficha y cuántas vuelven con correcciones. Si una referencia tarda el doble por falta de medidas, pide esos datos al inicio del siguiente lote. Con esos registros podrás ajustar el presupuesto con el cliente."
+        }
+      ]
+    },
+    {
+      "slug": "kimi-web-dictado-chino-ingles-20261221",
+      "date": "2026-12-21",
+      "company": "Moonshot AI",
+      "category": "Herramientas",
+      "topic": "Dictado bilingüe",
+      "label": "ACTUALIDAD",
+      "title": "Kimi prueba en la web un dictado que alterna chino e inglés",
+      "summary": "Moonshot abre una beta limitada para reconocer mejor las frases en las que se mezclan ambos idiomas. También cambia la navegación en Proyectos.",
+      "source": "Moonshot AI",
+      "sourceTitle": "Kimi Weekly Updates · 21 de diciembre",
+      "sourceUrl": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+      "sources": [],
+      "body": [
+        "Cuando alguien dicta en chino e intercala nombres de programas o términos técnicos en inglés, el reconocimiento puede perder el hilo. Moonshot dice haber mejorado esa combinación en la entrada de voz de Kimi Web. La función se está probando con un grupo limitado.",
+        "En Proyectos, la lista de materiales se puede recorrer por separado del historial al desplegar los resultados. Es posible consultar un documento sin perder el punto de la conversación en el que se estaba trabajando."
+      ],
+      "takeaway": "Una forma de evaluar la mejora es dictar la misma frase con nombres propios y comprobar cuántos términos hay que corregir a mano.",
+      "caveat": "La nota del 21 de diciembre se refiere a la combinación de chino e inglés. No confirma una mejora equivalente para el español ni detalla cuándo se ampliará la beta.",
+      "kind": "news",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "detectedAt": "2026-12-24T09:08:26.316Z",
+      "dedup_key": "kimi-web-dictado-chino-ingles-20261221",
+      "art": "kimi-web-dictado-chino-ingles-20261221",
+      "tags": [
+        "Kimi",
+        "China",
+        "Voz y teclado"
+      ],
+      "sections": []
+    },
+    {
+      "slug": "openai-sonido-chatgpt-codex-20261223",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "label": "ACTUALIDAD",
+      "title": "ChatGPT y Codex permiten añadir sonido a un vídeo con instrucciones de texto",
+      "summary": "OpenAI inicia el despliegue en los planes de pago. Se pueden combinar ambiente, efectos, voz sintética y música instrumental.",
+      "source": "OpenAI",
+      "sourceTitle": "Generación de sonido en ChatGPT y Codex",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Notas de ChatGPT del 23 de diciembre",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "body": [
+        "Una puerta se cierra al fondo y, unos segundos después, se oye cómo arranca un coche. Para montar esa escena, el usuario puede describir qué debe sonar y cuándo. Después puede ajustar cada elemento, por ejemplo, bajar el motor para que se entienda la narración.",
+        "OpenAI anunció la función el 23 de diciembre para la web y el escritorio. En ChatGPT hay que trabajar en Work con el razonamiento alto activado. El despliegue alcanza los planes de pago y puede tardar en aparecer en cada cuenta."
+      ],
+      "takeaway": "Si preparas una demostración, empieza por la voz. Añade el ambiente después y escucha el resultado en el altavoz de un móvil para comprobar que se entiende cada paso.",
+      "caveat": "La herramienta admite voces sintéticas y música instrumental. Quedan fuera la clonación de voces, el canto y las canciones independientes. Por ahora tampoco hay acceso a través de la API.",
+      "kind": "news",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "detectedAt": "2026-12-24T09:08:26.316Z",
+      "dedup_key": "openai-sonido-chatgpt-codex-20261223",
+      "art": "openai-sonido-chatgpt-codex-20261223",
+      "tags": [
+        "OpenAI",
+        "Audio",
+        "Vídeo"
+      ],
+      "sections": []
+    },
+    {
+      "slug": "deepseek-harness-carpetas-modelos-20261223",
+      "date": "2026-12-23",
+      "company": "DeepSeek",
+      "category": "Herramientas",
+      "topic": "Espacios de trabajo",
+      "label": "ACTUALIDAD",
+      "title": "DeepSeek Harness reúne varias carpetas en un mismo espacio de trabajo",
+      "summary": "La versión alfa permite elegir un modelo auxiliar para tareas como traducir y revisar. También mejora la vista previa de documentos largos.",
+      "source": "DeepSeek",
+      "sourceTitle": "DeepSeek Harness · dsh-v0.4.0-alpha.1",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "sources": [],
+      "body": [
+        "Un equipo que guarda el código en una carpeta y los manuales en otra ya puede configurar ambas en un único espacio de DeepSeek Harness. Así puede comparar los nombres que aparecen en la aplicación con los de la documentación sin reorganizar los archivos.",
+        "La actualización del 23 de diciembre añade una segunda decisión. El usuario elige qué modelo auxiliar se encarga de los títulos, la traducción, la cronología o la revisión automática. También hay mejoras para previsualizar documentos PDF y de Office extensos."
+      ],
+      "takeaway": "Empieza con dos carpetas de prueba y comprueba qué materiales necesita consultar el asistente. Mantén fuera las carpetas con información ajena al encargo.",
+      "caveat": "La versión 0.4.0-alpha.1 está en pruebas. La actualización corresponde al programa que organiza el trabajo con los modelos.",
+      "kind": "news",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "detectedAt": "2026-12-24T09:08:26.316Z",
+      "dedup_key": "deepseek-harness-carpetas-modelos-20261223",
+      "art": "deepseek-harness-carpetas-modelos-20261223",
+      "tags": [
+        "DeepSeek",
+        "China",
+        "Agentes IA"
+      ],
+      "sections": []
+    },
+    {
+      "slug": "qwen-code-retomar-sesiones-20261224",
+      "date": "2026-12-24",
+      "company": "Alibaba",
+      "category": "Herramientas",
+      "topic": "Sesiones de programación",
+      "label": "ACTUALIDAD",
+      "title": "Qwen Code prueba cómo retomar una sesión guardada en el ordenador",
+      "summary": "La versión experimental del 24 de diciembre permite importar historiales locales. En la web también se pueden descartar sugerencias una a una.",
+      "source": "Qwen Code",
+      "sourceTitle": "Qwen Code · v0.31.0-nightly.20261224.20d1005c",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+      "sources": [],
+      "body": [
+        "Imagina que ayer dejaste a medias la revisión de una tienda en línea. Hoy vuelves al ordenador y quieres recuperar las decisiones que tomaste con el asistente. La nueva compilación de Qwen Code incorpora una función para importar el historial local y reanudar la sesión desde el servicio que trabaja en segundo plano.",
+        "La distinción importa. Una conversación puede explicar por qué se eligió una solución, pero los archivos pueden haber cambiado desde entonces. Antes de continuar conviene comprobar en qué carpeta y en qué versión del proyecto estás trabajando."
+      ],
+      "takeaway": "Puedes recuperar las preguntas anteriores y pedir al asistente un resumen de lo pendiente antes de volver a editar.",
+      "caveat": "Se trata de una compilación nocturna de prueba. La nota de lanzamiento no garantiza la compatibilidad con todos los historiales anteriores ni la sincronización entre ordenadores.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "detectedAt": "2026-12-24T09:08:26.316Z",
+      "dedup_key": "qwen-code-retomar-sesiones-20261224",
+      "art": "qwen-code-retomar-sesiones-20261224",
+      "tags": [
+        "Qwen",
+        "China",
+        "Agentes IA",
+        "Programación"
+      ],
+      "sections": [
+        {
+          "heading": "Qué cambia en la web",
+          "body": "Si una sugerencia para continuar la conversación te sirve y las demás sobran, puedes retirar las que no interesan. También se puede descartar todo el grupo. La opción afecta a las recomendaciones que aparecen en la interfaz."
+        },
+        {
+          "heading": "Una prueba con poco riesgo",
+          "body": "Abre una copia de un proyecto pequeño. Retoma una sesión que contenga una decisión fácil de comprobar, como el nombre de una columna. Pide que localice esa decisión y que la contraste con el archivo actual antes de introducir cambios."
+        }
+      ]
+    },
     {
       "slug": "servicios-ia-demanda-automatizacion-transcripcion",
       "category": "Ingresos con IA",
@@ -15450,11 +15661,47 @@
   ],
   "tools": [
     {
+      "name": "Qwen Code",
+      "category": "Programación",
+      "symbol": "QC",
+      "description": "Retomar una sesión de código local. La importación de historiales está en la versión experimental del 24 de diciembre.",
+      "maker": "Alibaba",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c"
+    },
+    {
+      "name": "DeepSeek Harness",
+      "category": "Programación",
+      "symbol": "DH",
+      "description": "Comparar documentación y código de dos carpetas en un mismo proyecto. Esta opción requiere la versión alfa.",
+      "maker": "DeepSeek",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1"
+    },
+    {
+      "name": "ChatGPT y Codex · Sonido",
+      "category": "Audio",
+      "symbol": "S",
+      "description": "Crear sonido para un vídeo y ajustar la voz y los efectos por separado. Requiere un plan de pago y, en ChatGPT, Work con razonamiento alto.",
+      "maker": "OpenAI",
+      "url": "https://chatgpt.com/",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+      "name": "Kimi",
+      "category": "Asistentes",
+      "symbol": "K",
+      "description": "Consultar imágenes y vídeos con K3.2 Flash. El dictado que combina chino e inglés está en beta limitada en la web.",
+      "maker": "Moonshot AI",
+      "url": "https://www.kimi.com/",
+      "sourceUrl": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18"
+    },
+    {
       "name": "Proton Translate",
       "maker": "Proton",
       "category": "Traducción",
-      "description": "Traduce textos, imágenes y documentos con Lumo. Prueba primero una página y revisa nombres, cifras y tablas antes de entregar el archivo.",
-      "url": "https://proton.me/blog/proton-translate",
+      "description": "Traducir textos, imágenes y documentos. Antes de entregar el resultado, revisa nombres propios, medidas y cifras.",
+      "url": "https://translate.proton.me/",
       "sourceUrl": "https://proton.me/blog/proton-translate",
       "symbol": "Pt"
     },
@@ -15482,7 +15729,7 @@
       "name": "Superwhisper",
       "maker": "Superwhisper",
       "category": "Voz y teclado",
-      "description": "Dictado con distintos modelos y opciones de procesamiento. La actualización de octubre mejora el inicio del micrófono y amortigua sonidos de otras aplicaciones. Las posibilidades de uso sin conexión dependen del modelo y la plataforma elegidos.",
+      "description": "Dictar textos y aplicar formatos distintos según la aplicación. Comprueba en qué dispositivo se procesa el audio.",
       "url": "https://superwhisper.com/",
       "sourceUrl": "https://superwhisper.com/changelog",
       "symbol": "Sw",
@@ -15492,7 +15739,7 @@
       "name": "Scribe v2",
       "maker": "ElevenLabs",
       "category": "Audio",
-      "description": "Transcribir grabaciones y preparar subtítulos con identificación de hablantes. La actualización de abril añade eliminación de muletillas, censura automática de datos sensibles y hasta 1.000 términos de vocabulario contextual. Los resultados requieren revisión.",
+      "description": "Transcribir grabaciones y distinguir voces. Verifica los nombres de los participantes antes de preparar subtítulos.",
       "url": "https://elevenlabs.io/speech-to-text",
       "sourceUrl": "https://elevenlabs.io/blog/scribe-v2-just-got-an-upgrade",
       "symbol": "Sc",
@@ -15512,9 +15759,9 @@
       "name": "Cursor",
       "maker": "Cursor",
       "category": "Programación",
-      "description": "Programar y revisar cambios con agentes. La versión 3.24 organiza objetivos, mensajes pendientes, depuración y vistas previas mediante accesos sobre el cuadro de instrucciones. Su interés está en trabajar sobre proyectos concretos con revisión de resultados.",
+      "description": "Programar y revisar cambios con agentes. Comprueba las diferencias antes de incorporarlas al proyecto.",
       "url": "https://cursor.com/",
-      "sourceUrl": "https://prod.cursor.com/docs/release-notes",
+      "sourceUrl": "https://cursor.com/docs",
       "symbol": "Cu",
       "logo": "/assets/logos/cursor.svg"
     },
@@ -15532,7 +15779,7 @@
       "name": "HeyGen",
       "maker": "HeyGen",
       "category": "Vídeo",
-      "description": "Crear vídeos con presentadores y avatares. Las novedades de septiembre incluyen una integración de referencia para avatares en tiempo real y clonación profesional de voz mediante API. Son novedades para desarrolladores, además de su editor habitual.",
+      "description": "Crear un vídeo con presentador virtual. Comprueba la pronunciación de las marcas y utiliza solo imágenes autorizadas.",
       "url": "https://www.heygen.com/",
       "sourceUrl": "https://www.heygen.com/blog/heygen-september-2026-release",
       "symbol": "Hg",
@@ -15552,9 +15799,9 @@
       "name": "Descript",
       "maker": "Descript",
       "category": "Vídeo",
-      "description": "Editar audio y vídeo desde la transcripción, trabajar subtítulos y pedir cambios a Underlord. La actualización publicada el 13 de octubre añade búsqueda en todo el espacio de archivos y búsquedas solicitadas al asistente.",
+      "description": "Editar audio y vídeo desde la transcripción. Repasa los cortes para que no se pierda el contexto.",
       "url": "https://www.descript.com/",
-      "sourceUrl": "https://feedback.descript.com/changelog",
+      "sourceUrl": "https://www.descript.com/",
       "symbol": "Ds",
       "logo": "/assets/logos/descript.svg"
     },
@@ -15580,6 +15827,11 @@
     }
   ],
   "selectedSlugs": [
+    "qwen-code-retomar-sesiones-20261224",
+    "deepseek-harness-carpetas-modelos-20261223",
+    "openai-sonido-chatgpt-codex-20261223",
+    "kimi-web-dictado-chino-ingles-20261221",
+    "catalogo-comercio-fichas-producto-ia",
     "video-producto-ia-primer-encargo",
     "servicios-ia-demanda-automatizacion-transcripcion",
     "claude-opus-sonnet-56-20261221",
@@ -15972,7 +16224,7 @@
     "coverage": "Selección parcial de publicaciones originales verificadas con oEmbed. Las cronologías completas no estuvieron disponibles."
   },
   "frontPageFeatures": [
-    "openai-gpt63-astra-audio-video-persistente-20261211",
-    "openai-skydive-chatgpt-macos-20261214"
+    "qwen-code-retomar-sesiones-20261224",
+    "deepseek-harness-carpetas-modelos-20261223"
   ]
 }

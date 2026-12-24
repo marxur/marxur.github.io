@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "reviewedAt": "2026-12-24T09:08:26.316Z",
+  "baseCommitSha": "f83deae672a08e2feea2aab54a625f2151fcb4e9",
+  "coverage": "11 informes y acumulados del 22 al 24 de diciembre, contrastados con el archivo de 354 artículos. Fuentes originales y novedades adicionales de Kimi Web, DeepSeek Harness y Qwen Code.",
+  "sources": [
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+    "https://support.google.com/merchants/answer/7052112?hl=es",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  ],
+  "articles": [
+    {
+      "slug": "qwen-code-retomar-sesiones-20261224",
+      "date": "2026-12-24",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+      "evidence": "La versión experimental del 24 de diciembre permite importar historiales locales. En la web también se pueden descartar sugerencias una a una."
+    },
+    {
+      "slug": "deepseek-harness-carpetas-modelos-20261223",
+      "date": "2026-12-23",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "evidence": "La versión alfa permite elegir un modelo auxiliar para tareas como traducir y revisar. También mejora la vista previa de documentos largos."
+    },
+    {
+      "slug": "openai-sonido-chatgpt-codex-20261223",
+      "date": "2026-12-23",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "evidence": "OpenAI inicia el despliegue en los planes de pago. Se pueden combinar ambiente, efectos, voz sintética y música instrumental."
+    },
+    {
+      "slug": "kimi-web-dictado-chino-ingles-20261221",
+      "date": "2026-12-21",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+      "evidence": "Moonshot abre una beta limitada para reconocer mejor las frases en las que se mezclan ambos idiomas. También cambia la navegación en Proyectos."
+    },
+    {
+      "slug": "catalogo-comercio-fichas-producto-ia",
+      "date": "2026-12-24",
+      "url": "https://support.google.com/merchants/answer/7052112?hl=es",
+      "evidence": "Una prueba con un catálogo pequeño permite enseñar al cliente lo que recibe, medir el trabajo y acordar un precio antes de ampliar el encargo."
+    }
+  ],
+  "discarded": [
+    "Kimi K3.2 Flash, Proton Translate y Claude Opus y Sonnet 5.6 ya figuraban en el archivo.",
+    "Se excluyen noticias financieras y afirmaciones sin fuente original."
+  ],
+  "x": {
+    "posts": [],
+    "coverage": "Búsqueda parcial en siete cuentas. Se conservan las publicaciones anteriores."
+  },
+  "limitations": [
+    "No se han leído cronologías completas de X.",
+    "Vídeos revisados por metadatos de YouTube."
+  ],
+  "visuals": "Diagramas editoriales propios y específicos de cada artículo. Consultar news-visuals.json."
+}

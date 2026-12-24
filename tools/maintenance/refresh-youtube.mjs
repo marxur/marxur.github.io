@@ -17,11 +17,12 @@ for(const c of config.channels){
   const xml=await (await request(url)).text();if(!xml.includes('<feed'))throw Error('Invalid Atom feed');record.status='ok';
   for(const entry of [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(m=>m[1])){
    if(record.selected.length>=c.maxVideos)break;
+   if(c.language==='es' && entry.includes('youtube.com/shorts/'))continue;
    const id=field(entry,'yt:videoId'),title=field(entry,'title'),publishedAt=field(entry,'published');
    if(!/^[\w-]{11}$/.test(id)||field(entry,'yt:channelId')!==c.id||!Number.isFinite(Date.parse(publishedAt)))continue;
    const age=now-new Date(publishedAt);
    if(age<0||age>config.maxAgeDays*86400000)continue;
-   if(!/\b(ai|ia|inteligencia|gemini|gpt|astra|claude|robot|anthropic|openai|deepmind|agente|model)\b/i.test(title)||/gu[ií]a.*comentarios|licencias|inversi[oó]n|trading|salud/i.test(title)){review.rejected.push({id,title,reason:'Fuera del tema o promoción; no seleccionado.'});continue;}
+   if(!/\b(ai|ia|inteligencia|gemini|gpt|chatgpt|opus|kimi|deepseek|qwen|llm|astra|claude|robot|anthropic|openai|deepmind|agente|model)\b/i.test(title)||/gu[ií]a.*comentarios|licencias|inversi[oó]n|trading|salud|hackeos/i.test(title)){review.rejected.push({id,title,reason:'Fuera del tema o promoción; no seleccionado.'});continue;}
    try{
     const meta=await (await request('https://www.youtube.com/oembed?url='+encodeURIComponent('https://www.youtube.com/watch?v='+id)+'&format=json')).json();
     if(meta.provider_name!=='YouTube'||!meta.html?.includes('/embed/'+id))throw Error('No embeddable player');
@@ -38,8 +39,8 @@ else{
  const selection=videos.sort(sort).slice(0,config.maxVideos);
  const archive=[...(previous.archive||[]),...previous.videos].filter((v,i,a)=>a.findIndex(x=>x.id===v.id)===i&&!selection.some(x=>x.id===v.id));
  const changed=JSON.stringify(selection.map(({verifiedAt,...v})=>v))!==JSON.stringify(previous.videos.map(({verifiedAt,...v})=>v));
- const output={videos:selection,archive,checkedAt:now.toISOString(),updatedAt:changed?now.toISOString():previous.updatedAt,feedAvailable:true,partialCoverage:review.sources.some(s=>s.status!=='ok'),channelUrl:'https://www.youtube.com/@NoticiasIAes/shorts'};
+ const output={videos:selection,archive,checkedAt:now.toISOString(),updatedAt:changed?now.toISOString():previous.updatedAt,feedAvailable:true,partialCoverage:review.sources.some(s=>s.status!=='ok')};
  fs.writeFileSync(root+'/videos.json',JSON.stringify(output,null,2)+'\n');
- execFileSync(process.execPath,['tools/render-youtube.mjs'],{cwd:root,stdio:'inherit'});
+ if(!process.argv.includes('--data-only'))execFileSync(process.execPath,['tools/render-youtube.mjs'],{cwd:root,stdio:'inherit'});
  console.log(JSON.stringify({videos:selection.map(({id,title,channel,publishedAt})=>({id,title,channel,publishedAt})),sources:review.sources.map(({channel,status})=>({channel,status})),archived:archive.length}));
 }

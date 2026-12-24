@@ -1,13 +1,47 @@
 export const utilitiesPath = '/utilidades.html';
 export const utilitiesNav = '<a href="/utilidades.html">Utilidades</a>';
-export const utilitiesDescription = 'Prepara un guion técnico de vídeo con acciones, tiempos y referencias de cámara en tu navegador.';
+export const utilitiesDescription = 'Calcula presupuestos, estima la duración de una locución y prepara guiones técnicos desde el navegador.';
 export const utilitiesPage = `<main id="main" class="wrap utilities-page">
   <div class="breadcrumb"><a href="/">Inicio</a><span>/</span><span>Utilidades</span></div>
   <div class="topic-heading">
     <h1>Utilidades</h1>
-    <p>Prepara tu próxima escena plano a plano.</p>
+    <p>Calcula un encargo, mide una locución o prepara un rodaje. Todo se procesa en este navegador.</p>
   </div>
-  <section class="shot-planner" aria-labelledby="shot-planner-title">
+  <nav class="lab-links" aria-label="Elegir utilidad">
+    <a href="#presupuesto">Presupuesto</a><a href="#locucion">Duración de voz</a><a href="#planos">Guion técnico</a>
+  </nav>
+  <section class="shot-planner" id="presupuesto" aria-labelledby="budget-title">
+    <div class="shot-intro"><h2 id="budget-title">¿Cuánto cuesta el encargo?</h2>
+      <p>Incluye el tiempo de revisión en cada pieza. Prueba con diez fichas de producto o introduce tus propias cifras.</p>
+    </div>
+    <form id="budget-form" method="dialog">
+      <div class="shot-fields">
+        <label>Número de piezas<input name="units" type="number" min="1" max="100000" required value="10"></label>
+        <label>Minutos por pieza<input name="minutes" type="number" min="0.1" max="100000" step="0.1" required value="12"></label>
+        <label>Preparación del lote (min)<input name="setup" type="number" min="0" max="100000" required value="30"></label>
+        <label>Tarifa por hora (€)<input name="rate" type="number" min="0" max="100000" step="0.01" required value="24"></label>
+        <label>Gastos del lote (€)<input name="expenses" type="number" min="0" max="1000000" step="0.01" required value="5"></label>
+      </div>
+      <output id="budget-result" class="lab-result" aria-live="polite"></output>
+      <div class="shot-actions"><button type="reset" class="text-link">Recuperar ejemplo</button><a class="text-link" href="/noticias/catalogo-comercio-fichas-producto-ia.html">Cómo ofrecer este servicio</a></div>
+      <p>Estimación antes de impuestos. La tarifa y los gastos son ejemplos editables.</p>
+    </form>
+  </section>
+  <section class="shot-planner" id="locucion" aria-labelledby="voice-title">
+    <div class="shot-intro"><h2 id="voice-title">¿Cabe el guion en el vídeo?</h2><p>Calcula la duración aproximada de una locución y cuántas palabras puedes añadir o recortar.</p></div>
+    <form id="voice-form" method="dialog">
+      <div class="shot-fields">
+        <label class="shot-wide">Texto para leer<textarea rows="5" name="script" maxlength="50000" placeholder="Pega o escribe aquí el guion…"></textarea></label>
+        <label>Palabras por minuto<input type="number" name="speed" required min="30" max="500" value="140"></label>
+        <label>Duración prevista (s)<input type="number" name="target" required min="1" max="86400" value="60"></label>
+      </div>
+      <output id="voice-result" class="lab-result" aria-live="polite"></output>
+      <div class="shot-actions"><button type="button" class="text-link" id="voice-example">Cargar ejemplo</button><button type="reset" class="text-link">Limpiar</button></div>
+      <p>Las pausas, las siglas y los números cambian la duración real. Cronometra una lectura antes de grabar.</p>
+    </form>
+  </section>
+  <noscript>Activa JavaScript para calcular las estimaciones.</noscript>
+  <section class="shot-planner" id="planos" aria-labelledby="shot-planner-title">
     <div class="shot-intro">
       <h2 id="shot-planner-title">Planificador de planos y cámara</h2>
       <p>El modo Director de OpenArt permite construir una escena con referencias de cámara y personajes antes de generar vídeo. Aquí puedes preparar el guion técnico y descargar las instrucciones. Todo se procesa en tu navegador. La herramienta entrega texto y el vídeo se genera por separado.</p>

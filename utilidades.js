@@ -94,3 +94,36 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 })();
+(() => {
+  const euro = new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'});
+  function calculator(id,calculate){
+    const form=document.getElementById(id+'-form');
+    const output=document.getElementById(id+'-result');
+    const render=()=>{
+      const values=Object.fromEntries(Array.from(form.querySelectorAll('input,textarea')).map(field=>[field.name,field.type==='number'?field.valueAsNumber:field.value.trim()]));
+      output.textContent=form.matches(':invalid')?'Revisa los valores de los campos.':calculate(values);
+    };
+    form.addEventListener('submit',e=>{e.preventDefault();render();});
+    form.addEventListener('input',render);
+    form.addEventListener('reset',()=>queueMicrotask(render));
+    render();
+  }
+  calculator('budget',({units,minutes,setup,rate,expenses})=>{
+    const time=units*minutes+setup;
+    const cost=Math.round((time*rate/60+expenses)*100)/100;
+    return 'Tiempo total · '+Number(time.toFixed(1)).toLocaleString('es-ES')+' min. Presupuesto · '+euro.format(cost)+' en total, '+euro.format(cost/units)+' por pieza.';
+  });
+  calculator('voice',({script,speed,target})=>{
+    const words=script.match(/[\p{L}\p{N}]+(?:['’.,-][\p{L}\p{N}]+)*/gu)?.length||0;
+    if(!words)return 'Escribe un texto para empezar.';
+    const duration=Math.ceil(words*60/speed);
+    const delta=Math.floor(target*speed/60)-words;
+    return words+(words===1?' palabra':' palabras')+' · '+Math.floor(duration/60)+' min '+duration%60+' s. '+(delta===0?'El texto encaja en el tiempo previsto.':(delta>0?'Caben hasta ':'Recorta ')+Math.abs(delta)+(Math.abs(delta)===1?' palabra.':' palabras.'));
+  });
+  document.getElementById('voice-example').addEventListener('click',()=>{
+    const fields=document.getElementById('voice-form').elements;
+    fields.script.value='¿Cuánto tarda una tienda en revisar su catálogo? Hoy probamos diez fichas. Comparamos las medidas con la hoja del fabricante y marcamos los datos que faltan antes de escribir una sola descripción.';
+    fields.speed.value='140';fields.target.value='10';
+    fields.script.dispatchEvent(new Event('input',{bubbles:true}));
+  });
+})();

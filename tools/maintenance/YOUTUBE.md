@@ -1,6 +1,6 @@
 # IA en vídeo
 
-La portada combina vídeos de Noticias IA, Jon Hernández, Dot CSV y fuentes oficiales. No se descargan ni se vuelven a publicar: se insertan mediante el reproductor oficial de YouTube al pulsar. Se mantienen atribución, título original, fecha y enlace al original. Una inclusión no equivale a verificar las afirmaciones del vídeo.
+La portada prioriza vídeos largos en castellano de Jon Hernández, Xavier Mitjana, Dot CSV, midudev, Brais Moure y Nate Gentile. Completa la selección con fuentes oficiales. El canal propio se conserva en el archivo. No se descargan ni se vuelven a publicar: se insertan mediante el reproductor oficial de YouTube al pulsar. Se mantienen atribución, título original, fecha y enlace al original. Una inclusión no equivale a verificar las afirmaciones del vídeo.
 
 Ejecutar diariamente, desde la última revisión del repositorio:
 

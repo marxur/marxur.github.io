@@ -349,7 +349,7 @@ for f in sorted(glob.glob('**/*.html', recursive=True)):
     for vid, meta in SHORTS.items():
         if meta['page'] == f or (f == meta['page']):
             if f == 'index.html':
-                t = inject_short_index(t, vid, meta)
+                continue  # La selección y el archivo se generan desde videos.json.
             else:
                 t = inject_short_noticia(t, vid, meta)
     if t != s:
