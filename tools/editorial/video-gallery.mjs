@@ -17,8 +17,9 @@ export function videoCard(v) {
 }
 
 export function shortsSection() {
-  const videos = feed.videos.filter(valid);
-  const archive = (feed.archive || []).filter(valid).filter(v=>!videos.some(w=>w.id===v.id)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+  const recent = feed.videos.filter(valid).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
+  const videos = recent.slice(0,6);
+  const archive = [...recent.slice(6), ...(feed.archive || [])].filter(valid).filter(v=>!videos.some(w=>w.id===v.id)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
   const channels = [...new Set(videos.map(v=>v.channel || 'Noticias IA'))];
   return `<section class="shorts-section" id="en60" aria-labelledby="shorts-title"><div class="wrap">
     <div class="shorts-heading"><div><div class="eyebrow">Divulgadores y fuentes originales</div>
