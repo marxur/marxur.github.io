@@ -56,5 +56,101 @@
     "No se han leído cronologías completas de X.",
     "Vídeos revisados por metadatos de YouTube."
   ],
-  "visuals": "Diagramas editoriales propios y específicos de cada artículo. Consultar news-visuals.json."
+  "visuals": "Diagramas editoriales propios y específicos de cada artículo. Consultar news-visuals.json.",
+  "additionalReviews": [
+    {
+      "reviewedAt": "2026-12-24T17:23:39.497Z",
+      "baseCommitSha": "5c7f929861ec3aac57b1b0175725e7a06daad5ed",
+      "coverage": "Dos informes del radar del 24 de diciembre, 12:02 y 17:06. Revisión de fuentes originales del 17 al 24, archivo de 359 artículos, buscador y revisiones previas.",
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "https://huggingface.co/tencent/Hy4.1-flash",
+        "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+        "https://huggingface.co/tencent/Hy4-flash",
+        "https://huggingface.co/tencent/Hy4.1-flash/blob/main/model.safetensors.index.json",
+        "https://huggingface.co/tencent/Hy4.1-flash-INT4/blob/main/model.safetensors.index.json",
+        "https://github.com/OpenBMB/MiniCPM-o",
+        "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+        "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement",
+        "https://claude.com/changelog/projects-can-message-each-other",
+        "https://www.anthropic.com/legal/supported-regions",
+        "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+        "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+      ],
+      "articles": [
+        {
+          "slug": "tencent-hy41-flash-pesos-int4",
+          "date": "2026-12-24",
+          "dedup_key": "tencent-hy41-flash-open-weights-20261224",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "evidence": "La variante INT4 reduce a unos 215 GB el tamaño de los pesos frente a los 441 GB de la edición estándar. Ambas admiten texto e imágenes y generan texto."
+        },
+        {
+          "slug": "openbmb-minicpm-o-55-api-voz-video",
+          "date": "2026-12-23",
+          "dedup_key": "openbmb-minicpm-o55-api-20261223",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "evidence": "El modelo puede seguir recibiendo voz e imágenes mientras consulta otra aplicación. Los desarrolladores pueden decidir cuándo debe hablar y cuándo basta con señalar algo en pantalla."
+        },
+        {
+          "slug": "cohere-aleph-alpha-integracion",
+          "date": "2026-12-23",
+          "dedup_key": "cohere-aleph-alpha-combination-closed-20261223",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "evidence": "La compañía canadiense y el equipo alemán operarán bajo el nombre de Cohere. Su oferta para empresas y administraciones incluye proyectos de IA en infraestructura propia."
+        },
+        {
+          "slug": "claude-mensajes-entre-proyectos",
+          "date": "2026-12-22",
+          "dedup_key": "anthropic-claude-projects-cross-messaging-beta",
+          "url": "https://claude.com/changelog/projects-can-message-each-other",
+          "evidence": "La beta de Pro, Max y Ultra permite autorizar una consulta puntual o dejar abierto el intercambio entre dos proyectos."
+        },
+        {
+          "slug": "microsoft-copilot-claude-56-region",
+          "date": "2026-12-22",
+          "dedup_key": "microsoft-copilot-claude-opus-sonnet56-20261222",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+          "evidence": "Microsoft empieza a incorporar Opus 5.6 y Sonnet 5.6 en Word, Excel y PowerPoint. La configuración de la empresa determina qué modelos aparecen."
+        }
+      ],
+      "chatgpt": "Sin cambios materiales desde la revisión previa. Notas de ChatGPT, modelos, voz, sonido, Business y Enterprise comprobadas. Se conserva la cronología.",
+      "discarded": [
+        "Kimi, DeepSeek, Qwen Code, sonido de ChatGPT y el lanzamiento de Claude 5.6 ya constan en el archivo. El despliegue de Copilot es diferente.",
+        "Promociones, asuntos financieros, estudios sin contraste y avances sin disponibilidad clara para los lectores."
+      ],
+      "video": {
+        "channels": 10,
+        "added": [
+          "3oZgQfKyVsI",
+          "0R96QvzoPfI"
+        ],
+        "archived": [
+          "2Ny67SAw7JA",
+          "LTjFyjJPhA0"
+        ],
+        "archivedNotRepeated": [
+          "l3FJZzTTXl0",
+          "1tyywaRhWck"
+        ],
+        "metadataUpdated": [
+          "Iomc15yAgvU",
+          "XuCgseUB3sc"
+        ],
+        "context": [
+          "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "https://openai.com/index/introducing-gpt-6-3-astra/"
+        ]
+      },
+      "x": {
+        "coverage": "Consulta parcial por buscador. Sin publicaciones originales nuevas verificadas para el módulo. Se conserva la selección previa.",
+        "posts": []
+      },
+      "limitations": [
+        "Vídeos revisados mediante metadatos, descripción, miniatura y compatibilidad de inserción. Sin descarga ni visionado completo.",
+        "Sin cobertura completa de las cronologías de X.",
+        "Tarjetas de texto con solicitudes de recursos pendientes de revisión."
+      ]
+    }
+  ]
 }

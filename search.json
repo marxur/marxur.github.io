@@ -1,6 +1,61 @@
 {
- "generated": "estatizar.py",
+ "generated": "2026-12-24T17:23:39.497Z",
  "items": [
+  {
+   "title": "Tencent publica Hy4.1 Flash en dos versiones que difieren en 225 GB",
+   "summary": "La variante INT4 reduce a unos 215 GB el tamaño de los pesos frente a los 441 GB de la edición estándar. Ambas admiten texto e imágenes y generan texto.",
+   "url": "/noticias/tencent-hy41-flash-pesos-int4.html",
+   "category": "Modelos",
+   "topic": "Pesos abiertos",
+   "date": "2026-12-24",
+   "type": "noticia",
+   "source": "Tencent",
+   "slug": "tencent-hy41-flash-pesos-int4"
+  },
+  {
+   "title": "OpenBMB abre la API de MiniCPM-o 5.5 para usar herramientas durante una conversación",
+   "summary": "El modelo puede seguir recibiendo voz e imágenes mientras consulta otra aplicación. Los desarrolladores pueden decidir cuándo debe hablar y cuándo basta con señalar algo en pantalla.",
+   "url": "/noticias/openbmb-minicpm-o-55-api-voz-video.html",
+   "category": "Herramientas",
+   "topic": "Voz y vídeo",
+   "date": "2026-12-23",
+   "type": "noticia",
+   "source": "OpenBMB",
+   "slug": "openbmb-minicpm-o-55-api-voz-video"
+  },
+  {
+   "title": "Cohere completa la integración de Aleph Alpha y mantiene una sola marca",
+   "summary": "La compañía canadiense y el equipo alemán operarán bajo el nombre de Cohere. Su oferta para empresas y administraciones incluye proyectos de IA en infraestructura propia.",
+   "url": "/noticias/cohere-aleph-alpha-integracion.html",
+   "category": "Empresas",
+   "topic": "Infraestructura",
+   "date": "2026-12-23",
+   "type": "noticia",
+   "source": "Cohere",
+   "slug": "cohere-aleph-alpha-integracion"
+  },
+  {
+   "title": "Claude permite que un proyecto consulte a otro con permiso del usuario",
+   "summary": "La beta de Pro, Max y Ultra permite autorizar una consulta puntual o dejar abierto el intercambio entre dos proyectos.",
+   "url": "/noticias/claude-mensajes-entre-proyectos.html",
+   "category": "Herramientas",
+   "topic": "Proyectos de Claude",
+   "date": "2026-12-22",
+   "type": "noticia",
+   "source": "Anthropic",
+   "slug": "claude-mensajes-entre-proyectos"
+  },
+  {
+   "title": "Claude 5.6 llega a Copilot con límites para las empresas que eligen servidores europeos",
+   "summary": "Microsoft empieza a incorporar Opus 5.6 y Sonnet 5.6 en Word, Excel y PowerPoint. La configuración de la empresa determina qué modelos aparecen.",
+   "url": "/noticias/microsoft-copilot-claude-56-region.html",
+   "category": "Herramientas",
+   "topic": "Microsoft 365",
+   "date": "2026-12-22",
+   "type": "noticia",
+   "source": "Microsoft",
+   "slug": "microsoft-copilot-claude-56-region"
+  },
   {
    "slug": "catalogo-comercio-fichas-producto-ia",
    "title": "Cómo ofrecer a una tienda diez fichas de producto revisadas con IA",

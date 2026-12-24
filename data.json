@@ -1,7 +1,219 @@
 {
-  "edition": "2026-12-24T09:08:26.316Z",
-  "reviewedAt": "2026-12-24T09:08:26.316Z",
+  "edition": "2026-12-24T17:23:39.497Z",
+  "reviewedAt": "2026-12-24T17:23:39.497Z",
   "articles": [
+    {
+      "slug": "tencent-hy41-flash-pesos-int4",
+      "dedup_key": "tencent-hy41-flash-open-weights-20261224",
+      "date": "2026-12-24",
+      "company": "Tencent",
+      "category": "Modelos",
+      "topic": "Pesos abiertos",
+      "title": "Tencent publica Hy4.1 Flash en dos versiones que difieren en 225 GB",
+      "summary": "La variante INT4 reduce a unos 215 GB el tamaño de los pesos frente a los 441 GB de la edición estándar. Ambas admiten texto e imágenes y generan texto.",
+      "source": "Tencent",
+      "sourceUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "sourceTitle": "Hy4.1 Flash y su variante INT4",
+      "sources": [
+        {
+          "name": "Tencent",
+          "title": "Modelo estándar",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash"
+        },
+        {
+          "name": "Tencent",
+          "title": "Versión INT4",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+        },
+        {
+          "name": "Tencent",
+          "title": "Ficha de Hy4 Flash, la versión anterior",
+          "url": "https://huggingface.co/tencent/Hy4-flash"
+        },
+        {
+          "name": "Tencent",
+          "title": "Índice de pesos de Hy4.1-flash",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/model.safetensors.index.json"
+        },
+        {
+          "name": "Tencent",
+          "title": "Índice de pesos de Hy4.1-flash-INT4",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/blob/main/model.safetensors.index.json"
+        }
+      ],
+      "body": [
+        "Quien quiera ejecutar Hy4.1 Flash en sus propios servidores tiene dos descargas para elegir desde el 24 de diciembre. Tencent ha publicado los pesos del modelo y una variante que representa parte de los valores con cuatro bits. La diferencia se aprecia antes de ejecutar una sola consulta.",
+        "Los índices de archivos de Tencent registran 440.533.691.524 bytes en la versión estándar y 215.391.551.556 en la comprimida. Son unos 225 GB de diferencia en unidades decimales. Estas cifras miden los datos de los pesos. Para ejecutar el modelo también hace falta memoria para el contexto y los cálculos intermedios.",
+        "Hy4.1 Flash conserva el máximo de un millón de tokens de contexto y los 12.000 millones de parámetros activos por token de Hy4 Flash. Tencent señala mejoras al editar presentaciones, documentos y hojas de cálculo. Esa comparación procede de sus propias pruebas."
+      ],
+      "takeaway": "Antes de elegir una descarga, conviene comparar las dos con la misma hoja de cálculo y comprobar si conservan las fórmulas, los formatos y los totales tras una edición.",
+      "caveat": "Desde España se pueden consultar los archivos públicos sin contratar una API de Tencent. La distribución se rige por la licencia de Tencent. El tamaño de la descarga por sí solo no permite saber si funcionará en un ordenador concreto.",
+      "tags": [
+        "China"
+      ],
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "tencent-hy41-flash-pesos-int4",
+      "sections": [],
+      "publishedAt": "2026-12-24T17:23:39.497Z",
+      "modifiedAt": "2026-12-24T17:23:39.497Z",
+      "detectedAt": "2026-12-24T17:23:39.497Z"
+    },
+    {
+      "slug": "openbmb-minicpm-o-55-api-voz-video",
+      "dedup_key": "openbmb-minicpm-o55-api-20261223",
+      "date": "2026-12-23",
+      "company": "OpenBMB",
+      "category": "Herramientas",
+      "topic": "Voz y vídeo",
+      "title": "OpenBMB abre la API de MiniCPM-o 5.5 para usar herramientas durante una conversación",
+      "summary": "El modelo puede seguir recibiendo voz e imágenes mientras consulta otra aplicación. Los desarrolladores pueden decidir cuándo debe hablar y cuándo basta con señalar algo en pantalla.",
+      "source": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o",
+      "sourceTitle": "MiniCPM-o 5.5 y su interfaz para desarrolladores",
+      "sources": [],
+      "body": [
+        "En una videollamada de asistencia, una persona puede señalar un botón y corregirse mientras el asistente consulta el manual. La propuesta de MiniCPM-o 5.5 es que la aplicación pueda recoger esa corrección sin esperar a que termine la consulta.",
+        "OpenBMB anunció el 23 de diciembre la apertura de la API. La versión 4.5 ya permitía escuchar y hablar a la vez. La 5.5 incorpora las llamadas a herramientas durante el intercambio de audio y vídeo. El desarrollador puede definir qué debe seguir el sistema en la cámara o la pantalla y cómo presentar el resultado."
+      ],
+      "takeaway": "Una prueba útil consiste en interrumpir una consulta, cambiar el objeto que se muestra y comprobar a cuál de los dos se refiere la respuesta final.",
+      "caveat": "El anuncio se dirige a quienes integran el modelo en aplicaciones. No detalla planes comerciales ni confirma el acceso de todas las cuentas españolas. Las cifras de rendimiento móvil proceden del equipo de desarrollo.",
+      "tags": [
+        "China",
+        "Voz y teclado",
+        "Agentes IA"
+      ],
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "openbmb-minicpm-o-55-api-voz-video",
+      "sections": [],
+      "publishedAt": "2026-12-24T17:23:39.497Z",
+      "modifiedAt": "2026-12-24T17:23:39.497Z",
+      "detectedAt": "2026-12-24T17:23:39.497Z"
+    },
+    {
+      "slug": "cohere-aleph-alpha-integracion",
+      "dedup_key": "cohere-aleph-alpha-combination-closed-20261223",
+      "date": "2026-12-23",
+      "company": "Cohere",
+      "category": "Empresas",
+      "topic": "Infraestructura",
+      "title": "Cohere completa la integración de Aleph Alpha y mantiene una sola marca",
+      "summary": "La compañía canadiense y el equipo alemán operarán bajo el nombre de Cohere. Su oferta para empresas y administraciones incluye proyectos de IA en infraestructura propia.",
+      "source": "Cohere",
+      "sourceUrl": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "sourceTitle": "Cierre de la integración de Cohere y Aleph Alpha",
+      "sources": [
+        {
+          "name": "Cohere",
+          "title": "Acuerdo anunciado en septiembre",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement"
+        }
+      ],
+      "body": [
+        "El acuerdo que Cohere y Aleph Alpha anunciaron el 16 de septiembre se ha cerrado. El 23 de diciembre, Cohere comunicó que ambas empresas ya operan como una sola bajo su marca, tras recibir las autorizaciones necesarias.",
+        "Cohere aporta su plataforma de IA para empresas y Aleph Alpha, su experiencia con organismos públicos e industria en Europa. Entre sus prioridades figuran ampliar las opciones para ejecutar modelos en una nube privada, en servidores del cliente o en redes aisladas."
+      ],
+      "takeaway": "Para una organización que ya usa Aleph Alpha, la cuestión práctica es qué soporte recibirá su instalación y si tendrá que adaptar las integraciones existentes.",
+      "caveat": "El comunicado no fija una migración obligatoria ni anuncia cambios de precio o una fecha de retirada de productos para clientes en España.",
+      "tags": [],
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "cohere-aleph-alpha-integracion",
+      "sections": [],
+      "publishedAt": "2026-12-24T17:23:39.497Z",
+      "modifiedAt": "2026-12-24T17:23:39.497Z",
+      "detectedAt": "2026-12-24T17:23:39.497Z"
+    },
+    {
+      "slug": "claude-mensajes-entre-proyectos",
+      "dedup_key": "anthropic-claude-projects-cross-messaging-beta",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "category": "Herramientas",
+      "topic": "Proyectos de Claude",
+      "title": "Claude permite que un proyecto consulte a otro con permiso del usuario",
+      "summary": "La beta de Pro, Max y Ultra permite autorizar una consulta puntual o dejar abierto el intercambio entre dos proyectos.",
+      "source": "Anthropic",
+      "sourceUrl": "https://claude.com/changelog/projects-can-message-each-other",
+      "sourceTitle": "Mensajes entre proyectos de Claude",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Países compatibles con Claude",
+          "url": "https://www.anthropic.com/legal/supported-regions"
+        }
+      ],
+      "body": [
+        "Si preparas un boletín y gestionas por separado el lanzamiento de una web, puedes pedir al proyecto del boletín que consulte al de la web qué día está prevista la apertura. Así evitas copiar una conversación completa para recuperar una fecha.",
+        "Anthropic anunció la función el 22 de diciembre. La primera vez que un proyecto intenta escribir a otro, Claude pide permiso. El usuario puede concederlo una sola vez o permitir futuras consultas. La mensajería se puede desactivar en los ajustes del proyecto."
+      ],
+      "takeaway": "Si solo necesitas confirmar un dato, el permiso de una sola vez evita dejar autorizados futuros intercambios.",
+      "caveat": "España figura entre los países compatibles con Claude. La beta se anuncia para las aplicaciones de Claude en Pro, Max y Ultra, sin un calendario específico para España. No se ha anunciado para todas las cuentas.",
+      "tags": [
+        "Anthropic",
+        "Agentes IA"
+      ],
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "format": "brief",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "claude-mensajes-entre-proyectos",
+      "sections": [],
+      "publishedAt": "2026-12-24T17:23:39.497Z",
+      "modifiedAt": "2026-12-24T17:23:39.497Z",
+      "detectedAt": "2026-12-24T17:23:39.497Z"
+    },
+    {
+      "slug": "microsoft-copilot-claude-56-region",
+      "dedup_key": "microsoft-copilot-claude-opus-sonnet56-20261222",
+      "date": "2026-12-22",
+      "company": "Microsoft",
+      "category": "Herramientas",
+      "topic": "Microsoft 365",
+      "title": "Claude 5.6 llega a Copilot con límites para las empresas que eligen servidores europeos",
+      "summary": "Microsoft empieza a incorporar Opus 5.6 y Sonnet 5.6 en Word, Excel y PowerPoint. La configuración de la empresa determina qué modelos aparecen.",
+      "source": "Microsoft",
+      "sourceUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+      "sourceTitle": "Despliegue de Claude Opus 5.6 y Sonnet 5.6 en Microsoft Copilot",
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "title": "Controles regionales de Microsoft 365",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor"
+        }
+      ],
+      "body": [
+        "Dos personas que usan la misma versión de Excel en España pueden ver modelos diferentes en Copilot. Microsoft inició el 22 de diciembre el despliegue de Claude Opus 5.6 y Sonnet 5.6 en cuentas compatibles de Word, Excel, PowerPoint, Copilot Chat, Copilot Cowork y Copilot Studio.",
+        "Un ajuste del centro de administración explica parte de la diferencia. Según la documentación de Microsoft consultada el 24 de diciembre, las organizaciones que limitan la selección a modelos alojados en la Unión Europea solo pueden elegir, dentro de la familia Claude, Opus 5.5 y Sonnet 5.5.",
+        "Opus 5.6 tiene otra condición. En algunas organizaciones, el administrador debe aceptar expresamente que Anthropic conserve datos para habilitarlo. Esa opción viene desactivada. Microsoft ofrece Sonnet 5.6 sin esa retención por parte de Anthropic."
+      ],
+      "takeaway": "Si el modelo no aparece, el equipo que administra Microsoft 365 puede comprobar si la licencia, la región y las opciones de la organización lo permiten.",
+      "caveat": "El anuncio no garantiza acceso a todos los planes en España. La disponibilidad de un modelo en la aplicación de Claude tampoco supone que esté habilitado en Copilot.",
+      "tags": [
+        "Anthropic"
+      ],
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "microsoft-copilot-claude-56-region",
+      "sections": [],
+      "publishedAt": "2026-12-24T17:23:39.497Z",
+      "modifiedAt": "2026-12-24T17:23:39.497Z",
+      "detectedAt": "2026-12-24T17:23:39.497Z"
+    },
     {
       "slug": "catalogo-comercio-fichas-producto-ia",
       "date": "2026-12-24",
@@ -15883,6 +16095,11 @@
     }
   ],
   "selectedSlugs": [
+    "microsoft-copilot-claude-56-region",
+    "claude-mensajes-entre-proyectos",
+    "cohere-aleph-alpha-integracion",
+    "openbmb-minicpm-o-55-api-voz-video",
+    "tencent-hy41-flash-pesos-int4",
     "qwen-code-retomar-sesiones-20261224",
     "deepseek-harness-carpetas-modelos-20261223",
     "openai-sonido-chatgpt-codex-20261223",

@@ -11,15 +11,15 @@ export function videoCard(v) {
       <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
       <span class="play-badge">▶</span><span class="video-platform">${v.language==='en'?'En inglés':'En español'}</span>
     </button>
-    <div><p class="video-author">${byline(v)}</p><h3>${esc(v.title)}</h3>
+    <div><p class="video-author">${byline(v)}</p><h3>${esc(v.title)}</h3>${v.context ? `<p class="video-context">${esc(v.context)}</p>` : ""}
     <a href="${link(v)}" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a></div>
   </article>`;
 }
 
 export function shortsSection() {
-  const recent = feed.videos.filter(valid).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
-  const videos = recent.slice(0,6);
-  const archive = [...recent.slice(6), ...(feed.archive || [])].filter(valid).filter(v=>!videos.some(w=>w.id===v.id)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+  const recent = feed.videos.filter(valid);
+  const videos = recent.slice(0,8);
+  const archive = [...recent.slice(8), ...(feed.archive || [])].filter(valid).filter(v=>!videos.some(w=>w.id===v.id)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
   const channels = [...new Set(videos.map(v=>v.channel || 'Noticias IA'))];
   return `<section class="shorts-section" id="en60" aria-labelledby="shorts-title"><div class="wrap">
     <div class="shorts-heading"><div><div class="eyebrow">Divulgadores y fuentes originales</div>

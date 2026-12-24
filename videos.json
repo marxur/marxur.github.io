@@ -1,39 +1,40 @@
 {
   "videos": [
     {
+      "id": "3oZgQfKyVsI",
+      "title": "Anthropic limita a Claude (menos para ellos)",
+      "publishedAt": "2026-12-24T15:00:06+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Opinión",
+      "language": "es",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Opinión sobre las restricciones de Anthropic a la investigación del preentrenamiento de modelos de lenguaje."
+    },
+    {
       "id": "Iomc15yAgvU",
-      "title": "El verdadero coste de la inteligencia artificial",
+      "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
       "publishedAt": "2026-12-23T19:10:39+00:00",
       "channel": "Xavier Mitjana · Documentando la IA",
       "channelId": "UCeu3sN4T72Fka1rhQFR447A",
       "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
       "kind": "Documental",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "2Ny67SAw7JA",
-      "title": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
-      "publishedAt": "2026-12-23T19:00:24+00:00",
-      "channel": "midudev · Miguel Ángel Durán",
-      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
-      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
-      "kind": "Demostración",
-      "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
       "id": "XuCgseUB3sc",
-      "title": "Un programador júnior con IA podría quitarle el trabajo a un sénior",
+      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores?",
       "publishedAt": "2026-12-22T19:00:24+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -45,7 +46,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
       "kind": "Actualidad",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -57,7 +58,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
       "kind": "Programación",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -69,7 +70,7 @@
       "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
       "kind": "Tecnología",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -81,20 +82,21 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "LTjFyjJPhA0",
-      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
-      "publishedAt": "2026-12-22T19:48:07+00:00",
+      "id": "0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "publishedAt": "2026-12-24T17:00:02+00:00",
       "channel": "OpenAI",
       "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-24T09:05:30.266Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Guía de OpenAI con cinco ejemplos de uso de Astra en ChatGPT."
     }
   ],
   "archive": [
@@ -271,10 +273,34 @@
       "language": "en",
       "verifiedAt": "2026-12-24T09:05:08.876Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "2Ny67SAw7JA",
+      "title": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+      "publishedAt": "2026-12-23T19:00:24+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "LTjFyjJPhA0",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:48:07+00:00",
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-24T09:05:30.266Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-24T09:05:30.266Z",
-  "updatedAt": "2026-12-24T09:05:30.266Z",
+  "checkedAt": "2026-12-24T17:17:36.694Z",
+  "updatedAt": "2026-12-24T17:17:36.694Z",
   "feedAvailable": true,
   "partialCoverage": false
 }
