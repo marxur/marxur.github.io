@@ -1,7 +1,7 @@
 [
-  "microsoft-copilot-claude-56-region",
-  "claude-mensajes-entre-proyectos",
-  "cohere-aleph-alpha-integracion",
-  "openbmb-minicpm-o-55-api-voz-video",
-  "tencent-hy41-flash-pesos-int4"
+  "deepseek-busqueda-imagenes-api-20261225",
+  "vllm-0360-qwen4-transcripcion-20261225",
+  "sherryomni-voz-jerez-qwen4-20261224",
+  "pixrenderer-video-bocetos-movimiento-20261224",
+  "kimi-k32-flash-20261222"
 ]

@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-24T17:23:39.497Z",
+ "generated": "2026-12-26T09:24:12.674Z",
  "items": [
+  {
+   "title": "DeepSeek permite buscar imágenes a partir de un detalle de una foto",
+   "summary": "La API de búsqueda admite una descripción, una imagen o una zona concreta de ella. DeepSeek cobra lo mismo que por buscar texto.",
+   "url": "/noticias/deepseek-busqueda-imagenes-api-20261225.html",
+   "category": "Herramientas",
+   "topic": "Búsqueda visual",
+   "date": "2026-12-25",
+   "type": "noticia",
+   "source": "DeepSeek",
+   "slug": "deepseek-busqueda-imagenes-api-20261225"
+  },
+  {
+   "title": "vLLM 0.36.0 incorpora Qwen4 MoE para equipos de NVIDIA, AMD e Intel",
+   "summary": "La actualización del programa para ejecutar modelos en servidores propios añade también dos opciones para transcribir audio.",
+   "url": "/noticias/vllm-0360-qwen4-transcripcion-20261225.html",
+   "category": "Herramientas",
+   "topic": "Infraestructura",
+   "date": "2026-12-25",
+   "type": "noticia",
+   "source": "Proyecto vLLM",
+   "slug": "vllm-0360-qwen4-transcripcion-20261225"
+  },
+  {
+   "title": "SherryOmni, un asistente de voz desarrollado en Jerez, procesa el habla sin transcripción previa",
+   "summary": "El equipo de Valendra ha adaptado Qwen4 para conversar en español y otros idiomas. Los autores publican el modelo y detallan los fallos que aún encuentran en preguntas breves.",
+   "url": "/noticias/sherryomni-voz-jerez-qwen4-20261224.html",
+   "category": "Modelos",
+   "topic": "Asistentes de voz",
+   "date": "2026-12-24",
+   "type": "noticia",
+   "source": "José Carlos García Ortega y Marta Barea-Sepúlveda",
+   "slug": "sherryomni-voz-jerez-qwen4-20261224"
+  },
+  {
+   "title": "PixRenderer transforma bocetos en movimiento en vídeo por bloques de 12 fotogramas",
+   "summary": "El proyecto permite ensayar distintas apariencias sobre una misma trayectoria de cámara. Sus autores han publicado el código y los archivos del modelo.",
+   "url": "/noticias/pixrenderer-video-bocetos-movimiento-20261224.html",
+   "category": "Modelos",
+   "topic": "Generación de vídeo",
+   "date": "2026-12-24",
+   "type": "noticia",
+   "source": "Guian Fang y colaboradores",
+   "slug": "pixrenderer-video-bocetos-movimiento-20261224"
+  },
   {
    "title": "Tencent publica Hy4.1 Flash en dos versiones que difieren en 225 GB",
    "summary": "La variante INT4 reduce a unos 215 GB el tamaño de los pesos frente a los 441 GB de la edición estándar. Ambas admiten texto e imágenes y generan texto.",

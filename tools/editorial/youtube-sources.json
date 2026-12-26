@@ -7,21 +7,30 @@
       "name": "Jon Hernández · Inteligencia Artificial",
       "kind": "Divulgación",
       "language": "es",
-      "maxVideos": 1
+      "maxVideos": 1,
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "officialName": "Inteligencia Artificial"
     },
     {
       "id": "UCp2Zmdh40GJJJ2T5vWsMZDA",
       "name": "Xavier Mitjana",
       "kind": "Actualidad",
       "language": "es",
-      "maxVideos": 1
+      "maxVideos": 1,
+      "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
+      "officialName": "Xavier Mitjana"
     },
     {
       "id": "UCeu3sN4T72Fka1rhQFR447A",
-      "name": "Xavier Mitjana · Documentando la IA",
+      "name": "Xavier Mitjana - Documentando la IA",
       "kind": "Documental",
       "language": "es",
-      "maxVideos": 1
+      "maxVideos": 1,
+      "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
+      "officialName": "Xavier Mitjana - Documentando la IA",
+      "aliases": [
+        "Xavier Mitjana - Lab"
+      ]
     },
     {
       "id": "UCy5znSnfMsDwaLlROnZ7Qbg",

@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-26",
+  "reviewedAt": "2026-12-26T09:24:12.674Z",
+  "baseCommitSha": "62afb1cc0a8cc44432add07c28388d113eb30fe7",
+  "coverage": "Última edición del 24 de diciembre y siete días de posibles correcciones. Dos informes del radar del día 26. Contraste con 364 artículos, buscador, archivo y revisiones recientes.",
+  "sources": [
+    "https://huggingface.co/valendra/sherryomni-1.0",
+    "https://arxiv.org/abs/2612.40932",
+    "https://api-docs.deepseek.com/guides/search/",
+    "https://api-docs.deepseek.com/updates/",
+    "https://api-docs.deepseek.com/quick_start/pricing/",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "https://arxiv.org/abs/2612.41443",
+    "https://github.com/Enderfga/PixRenderer",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+    "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+    "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+    "https://openai.com/products/release-notes/",
+    "https://claude.com/changelog",
+    "https://gemini.google/release-notes/",
+    "https://x.ai/news",
+    "https://www.anthropic.com/news",
+    "https://developers.google.com/workspace/guides/quota-pricing",
+    "https://developers.google.com/workspace/guides/quota-usage-tiers"
+  ],
+  "articles": [
+    {
+      "slug": "deepseek-busqueda-imagenes-api-20261225",
+      "title": "DeepSeek permite buscar imágenes a partir de un detalle de una foto",
+      "sourceUrl": "https://api-docs.deepseek.com/guides/search/",
+      "dedup_key": "deepseek-search-api-image-search-20261225",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "DeepSeek",
+          "title": "Anuncio del 25 de diciembre",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "name": "DeepSeek",
+          "title": "Tarifas de búsqueda y consulta",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "vllm-0360-qwen4-transcripcion-20261225",
+      "title": "vLLM 0.36.0 incorpora Qwen4 MoE para equipos de NVIDIA, AMD e Intel",
+      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "dedup_key": "vllm-0360-release-20261225",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "Proyecto vLLM",
+          "title": "Versión anterior 0.35.0",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        }
+      ]
+    },
+    {
+      "slug": "sherryomni-voz-jerez-qwen4-20261224",
+      "title": "SherryOmni, un asistente de voz desarrollado en Jerez, procesa el habla sin transcripción previa",
+      "sourceUrl": "https://arxiv.org/abs/2612.40932",
+      "dedup_key": "valendra-sherryomni-10-20261225",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "name": "Valendra",
+          "title": "Modelo, voces e instrucciones de instalación",
+          "url": "https://huggingface.co/valendra/sherryomni-1.0"
+        }
+      ]
+    },
+    {
+      "slug": "pixrenderer-video-bocetos-movimiento-20261224",
+      "title": "PixRenderer transforma bocetos en movimiento en vídeo por bloques de 12 fotogramas",
+      "sourceUrl": "https://arxiv.org/abs/2612.41443",
+      "dedup_key": "pixrenderer-streaming-renderer-arxiv-2612-41443",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "name": "PixRenderer",
+          "title": "Código, ejemplos y requisitos de memoria",
+          "url": "https://github.com/Enderfga/PixRenderer"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "slug": "kimi-k32-flash-20261222",
+      "date": "2026-12-22",
+      "dedup_key": "moonshot-kimi-k32-flash",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "change": "Actualización del 26 de diciembre de 2026. Aunque ya hay precios, tanto la guía de inicio como la página de tarifas indican que K3.2 Flash aún no está disponible con carácter general en la plataforma de API de Kimi. Moonshot remite a su equipo comercial para solicitar acceso. Estas páginas tampoco confirman la disponibilidad en España ni la publicación de los pesos. El vídeo se admite como entrada.",
+      "sources": [
+        {
+          "name": "Moonshot AI",
+          "title": "Guía de acceso a Kimi K3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+        },
+        {
+          "name": "Moonshot AI",
+          "title": "Tarifas y condiciones de acceso a la API",
+          "url": "https://platform.kimi.ai/docs/pricing/chat"
+        }
+      ]
+    }
+  ],
+  "discarded": [
+    "Kimi K3.2 Flash conserva su URL y fecha del 22. DeepSeek Harness y Qwen Code ya estaban cubiertos. La búsqueda visual es distinta de la búsqueda web de octubre.",
+    "Sin cambios sustanciales verificados en ChatGPT posteriores a las entradas del 23. Se conserva la cronología.",
+    "PixRenderer y SherryOmni se fechan por los trabajos originales del 24, no por su detección posterior."
+  ],
+  "videos": {
+    "channels": [
+      {
+        "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl5-lvQyfILb-l2abPk4Ntg"
+      },
+      {
+        "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp2Zmdh40GJJJ2T5vWsMZDA"
+      },
+      {
+        "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeu3sN4T72Fka1rhQFR447A"
+      },
+      {
+        "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy5znSnfMsDwaLlROnZ7Qbg"
+      },
+      {
+        "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8LeXCWOalN8SxlrPcG-PaQ"
+      },
+      {
+        "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxPD7bsocoAMq8Dj18kmGyQ"
+      },
+      {
+        "channelId": "UC36xmz34q02JYaZYKrMwXng",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC36xmz34q02JYaZYKrMwXng"
+      },
+      {
+        "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      {
+        "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      {
+        "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "status": "ok",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+      }
+    ],
+    "identities": [
+      {
+        "id": "UCl5-lvQyfILb-l2abPk4Ntg",
+        "name": "Jon Hernández · Inteligencia Artificial",
+        "kind": "Divulgación",
+        "language": "es",
+        "maxVideos": 1,
+        "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+        "officialName": "Inteligencia Artificial"
+      },
+      {
+        "id": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "name": "Xavier Mitjana",
+        "kind": "Actualidad",
+        "language": "es",
+        "maxVideos": 1,
+        "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "officialName": "Xavier Mitjana"
+      },
+      {
+        "id": "UCeu3sN4T72Fka1rhQFR447A",
+        "name": "Xavier Mitjana - Documentando la IA",
+        "kind": "Documental",
+        "language": "es",
+        "maxVideos": 1,
+        "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
+        "officialName": "Xavier Mitjana - Documentando la IA",
+        "aliases": [
+          "Xavier Mitjana - Lab"
+        ]
+      }
+    ],
+    "method": "Atom, páginas de canal y oEmbed. Contraste de identificadores, enlaces, miniaturas e inserción de los destacados. Sin descargar vídeos.",
+    "featured": [
+      "3oZgQfKyVsI",
+      "Iomc15yAgvU",
+      "XuCgseUB3sc",
+      "K6omMhXl4yM",
+      "b4vvqyKKX4w",
+      "KklscFlqiRc",
+      "Kp_RD-ceai8",
+      "0R96QvzoPfI"
+    ],
+    "archive": [
+      "a2kwl5REDFw",
+      "CG3CnfiXE1s",
+      "Rkk84fbhru0",
+      "SvEQvY-j5sM",
+      "PWdh2rfqr0o",
+      "n-vZTywJFd8",
+      "3pDab_OCGeg",
+      "jgPRijtENYI",
+      "38XwOawsd_c",
+      "Z7DGtitGhp4",
+      "eog15BLdmh4",
+      "660frlJUsBM",
+      "8QARK6c7yR4",
+      "Q1ZCj4CJ8-o",
+      "YMuIKGqvyoQ",
+      "ZqYSUMUJFgs",
+      "l3FJZzTTXl0",
+      "1tyywaRhWck",
+      "2Ny67SAw7JA",
+      "LTjFyjJPhA0"
+    ],
+    "omitted": "LJXDQSw6bw0. La documentación de Google sobre cuotas de Workspace distingue niveles y condiciones de uso y no acredita el cobro a las dos empresas citadas. Sin repetir piezas del archivo ni clips.",
+    "related": {
+      "38XwOawsd_c": "jon-hernandez-model-7-astra-20261214"
+    }
+  },
+  "images": [
+    {
+      "slug": "deepseek-busqueda-imagenes-api-20261225",
+      "status": "pending",
+      "visualSubject": "Una silla delimitada en una fotografía de un salón junto a los resultados de la búsqueda visual de DeepSeek"
+    },
+    {
+      "slug": "vllm-0360-qwen4-transcripcion-20261225",
+      "status": "pending",
+      "visualSubject": "Un servidor vLLM con tres plataformas de aceleración para Qwen4 MoE"
+    },
+    {
+      "slug": "sherryomni-voz-jerez-qwen4-20261224",
+      "status": "pending",
+      "visualSubject": "Un diálogo hablado con SherryOmni en Jerez y la interrupción de un turno de voz"
+    },
+    {
+      "slug": "pixrenderer-video-bocetos-movimiento-20261224",
+      "status": "pending",
+      "visualSubject": "El mismo trazado de carretera visto como boceto, mapa de profundidad y plano al atardecer en PixRenderer"
+    },
+    {
+      "slug": "kimi-k32-flash-20261222",
+      "status": "retained",
+      "src": "/assets/news-visuals/kimi-k32-flash-20261222.svg",
+      "rights": "Ilustración editorial original asignada a la pieza."
+    }
+  ],
+  "xSelection": {
+    "coverage": "Parcial por búsqueda. Sin publicaciones originales nuevas verificadas. Se conserva la selección anterior.",
+    "posts": []
+  },
+  "limitations": [
+    "Sin pruebas de pago ni inferencias sobre cuentas españolas. Los resultados experimentales proceden de sus autores.",
+    "No se acreditó una imagen específica con licencia verificada. Commons devolvió resultados ajenos o errores de saturación. Tarjetas de texto y solicitudes por artículo."
+  ]
+}

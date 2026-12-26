@@ -5,6 +5,9 @@ const link = v => `https://www.youtube.com/watch?v=${esc(v.id)}`;
 const valid = v => /^[\w-]{11}$/.test(v.id) && v.title && Number.isFinite(Date.parse(v.publishedAt));
 const byline = v => `${esc(v.channel || 'Noticias IA')} · <time datetime="${esc(v.publishedAt)}">${date(v.publishedAt)}</time>`;
 
+const related = v => /^[a-z0-9-]+$/.test(v.relatedSlug || '')
+  ? ` · <a href="/noticias/${v.relatedSlug}.html">Leer el análisis de Noticias IA</a>` : '';
+
 export function videoCard(v) {
   return `<article class="channel-video" data-channel="${esc(v.channel || 'Noticias IA')}">
     <button class="video-play" data-inline-video data-youtube-id="${esc(v.id)}" aria-label="Reproducir ${esc(v.title)}">
@@ -17,9 +20,11 @@ export function videoCard(v) {
 }
 
 export function shortsSection() {
-  const recent = feed.videos.filter(valid);
+  const seen = new Set();
+  const unique = v => valid(v) && !seen.has(v.id) && seen.add(v.id);
+  const recent = feed.videos.filter(unique);
   const videos = recent.slice(0,8);
-  const archive = [...recent.slice(8), ...(feed.archive || [])].filter(valid).filter(v=>!videos.some(w=>w.id===v.id)).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+  const archive = [...recent.slice(8), ...(feed.archive || []).filter(unique)].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
   const channels = [...new Set(videos.map(v=>v.channel || 'Noticias IA'))];
   return `<section class="shorts-section" id="en60" aria-labelledby="shorts-title"><div class="wrap">
     <div class="shorts-heading"><div><div class="eyebrow">Divulgadores y fuentes originales</div>
@@ -32,6 +37,6 @@ export function shortsSection() {
     </div>
     <div id="channel-videos" class="channel-videos" role="region" aria-roledescription="carrusel" aria-label="Selección de vídeos" tabindex="0">${videos.map(videoCard).join('')}</div>
     <p id="channel-status" class="channel-status">Selección del ${date(feed.checkedAt)}. ${feed.partialCoverage?'Algunos canales no estuvieron disponibles. ':''}Cada autor firma sus opiniones. El reproductor de YouTube se carga al pulsar el vídeo.</p>
-    ${archive.length ? `<details class="video-archive"><summary>Archivo de vídeos (${archive.length})</summary><ul>${archive.map(v=>`<li><a href="${link(v)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a> <span>${byline(v)}</span></li>`).join('')}</ul></details>` : ''}
+    ${archive.length ? `<details class="video-archive"><summary>Archivo de vídeos (${archive.length})</summary><ul>${archive.map(v=>`<li><a href="${link(v)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a> <span>${byline(v)}</span>${related(v)}</li>`).join('')}</ul></details>` : ''}
   </div></section>`;
 }

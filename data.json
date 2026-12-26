@@ -1,7 +1,199 @@
 {
-  "edition": "2026-12-24T17:23:39.497Z",
-  "reviewedAt": "2026-12-24T17:23:39.497Z",
+  "edition": "2026-12-26T09:24:12.674Z",
+  "reviewedAt": "2026-12-26T09:24:12.674Z",
   "articles": [
+    {
+      "slug": "deepseek-busqueda-imagenes-api-20261225",
+      "dedup_key": "deepseek-search-api-image-search-20261225",
+      "date": "2026-12-25",
+      "company": "DeepSeek",
+      "category": "Herramientas",
+      "topic": "Búsqueda visual",
+      "tags": [
+        "DeepSeek",
+        "China"
+      ],
+      "format": "detailed",
+      "title": "DeepSeek permite buscar imágenes a partir de un detalle de una foto",
+      "summary": "La API de búsqueda admite una descripción, una imagen o una zona concreta de ella. DeepSeek cobra lo mismo que por buscar texto.",
+      "source": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/guides/search/",
+      "sourceTitle": "Guía de búsqueda por texto e imagen",
+      "sources": [
+        {
+          "name": "DeepSeek",
+          "title": "Anuncio del 25 de diciembre",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "name": "DeepSeek",
+          "title": "Tarifas de búsqueda y consulta",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ],
+      "body": [
+        "En la foto de un salón hay una silla que te interesa, pero desconoces la marca y el nombre del modelo. Una aplicación que use el buscador de DeepSeek ya puede delimitar la silla con un rectángulo y pedir imágenes parecidas. También puede añadir una indicación por escrito, por ejemplo, para buscarla en otro color.",
+        "DeepSeek incorporó la búsqueda de imágenes a su API el 25 de diciembre de 2026. Hasta entonces, el servicio permitía enviar una consulta de texto para localizar páginas web. Ahora ofrece dos formas de recuperar imágenes y devuelve cada resultado con información textual."
+      ],
+      "sections": [
+        {
+          "heading": "Qué devuelve cada consulta",
+          "body": "La opción text_to_image localiza imágenes que respondan a una descripción. Con image_to_image, la aplicación envía una foto de referencia y, si lo necesita, las coordenadas del objeto que quiere buscar. Pese al nombre de las opciones, el buscador recupera imágenes existentes. Conviene comprobar su procedencia y las condiciones de uso antes de publicarlas."
+        },
+        {
+          "heading": "Cuánto cuesta incorporarlo a una aplicación",
+          "body": "DeepSeek fija el precio de su API de búsqueda en 0,75 dólares por cada 1.000 solicitudes completadas con éxito, tanto de texto como de imagen. A esa tarifa, 10.000 búsquedas costarían 7,50 dólares. El cálculo cubre solo las consultas al buscador."
+        }
+      ],
+      "takeaway": "Un catálogo puede ofrecer una búsqueda por foto sin obligar al cliente a recortar la imagen ni a describir el objeto con palabras.",
+      "caveat": "El anuncio se refiere a la API para desarrolladores. DeepSeek no detalla el acceso por países ni confirma qué cuentas de su aplicación en España disponen de esta función.",
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "deepseek-busqueda-imagenes-api-20261225",
+      "publishedAt": "2026-12-26T09:24:12.674Z",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "detectedAt": "2026-12-26T09:24:12.674Z"
+    },
+    {
+      "slug": "vllm-0360-qwen4-transcripcion-20261225",
+      "dedup_key": "vllm-0360-release-20261225",
+      "date": "2026-12-25",
+      "company": "vLLM",
+      "category": "Herramientas",
+      "topic": "Infraestructura",
+      "tags": [
+        "Qwen",
+        "Voz y teclado"
+      ],
+      "format": "brief",
+      "title": "vLLM 0.36.0 incorpora Qwen4 MoE para equipos de NVIDIA, AMD e Intel",
+      "summary": "La actualización del programa para ejecutar modelos en servidores propios añade también dos opciones para transcribir audio.",
+      "source": "Proyecto vLLM",
+      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "sourceTitle": "Notas de la versión 0.36.0",
+      "sources": [
+        {
+          "name": "Proyecto vLLM",
+          "title": "Versión anterior 0.35.0",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        }
+      ],
+      "body": [
+        "El proyecto vLLM publicó el 25 de diciembre de 2026 la versión 0.36.0. Entre los cambios respecto a la 0.35.0 está la compatibilidad con los modelos Qwen4 de mezcla de expertos (MoE) en tres plataformas de cálculo. El equipo documenta configuraciones para CUDA de NVIDIA, ROCm de AMD y XPU de Intel.",
+        "vLLM permite que varias aplicaciones envíen consultas a un modelo alojado en un servidor propio. Quienes lo emplean para procesar grabaciones pueden integrar ahora Cohere Transcribe 2.0 y Sirocco-ASR-v1. La versión también incorpora Molmo3 para tareas multimodales y permite ejecutar Nemotron 3 Nano Omni en la CPU."
+      ],
+      "takeaway": "Antes de elegir una máquina para ejecutar Qwen4 conviene comprobar en las notas de la versión qué configuraciones se han preparado para cada plataforma.",
+      "caveat": "La descarga es de software para servidores. En España, como en otros países, la compatibilidad depende del equipo, los controladores y el modelo elegido. La actualización no modifica los planes del chat de Qwen.",
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "vllm-0360-qwen4-transcripcion-20261225",
+      "sections": [],
+      "publishedAt": "2026-12-26T09:24:12.674Z",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "detectedAt": "2026-12-26T09:24:12.674Z"
+    },
+    {
+      "slug": "sherryomni-voz-jerez-qwen4-20261224",
+      "dedup_key": "valendra-sherryomni-10-20261225",
+      "date": "2026-12-24",
+      "company": "Valendra",
+      "category": "Modelos",
+      "topic": "Asistentes de voz",
+      "tags": [
+        "Voz y teclado",
+        "Qwen"
+      ],
+      "format": "detailed",
+      "title": "SherryOmni, un asistente de voz desarrollado en Jerez, procesa el habla sin transcripción previa",
+      "summary": "El equipo de Valendra ha adaptado Qwen4 para conversar en español y otros idiomas. Los autores publican el modelo y detallan los fallos que aún encuentran en preguntas breves.",
+      "source": "José Carlos García Ortega y Marta Barea-Sepúlveda",
+      "sourceUrl": "https://arxiv.org/abs/2612.40932",
+      "sourceTitle": "Estudio preliminar sobre la adaptación de Qwen4 al diálogo hablado",
+      "sources": [
+        {
+          "name": "Valendra",
+          "title": "Modelo, voces e instrucciones de instalación",
+          "url": "https://huggingface.co/valendra/sherryomni-1.0"
+        }
+      ],
+      "body": [
+        "José Carlos García Ortega y Marta Barea-Sepúlveda han desarrollado en Jerez de la Frontera (Cádiz) un asistente que recibe la voz directamente y puede empezar a hablar mientras termina de redactar la respuesta. El 24 de diciembre de 2026 publicaron el estudio preliminar de SherryOmni 1.0 y los archivos del modelo.",
+        "Los autores mantuvieron fijos los parámetros del modelo de lenguaje Qwen4-35B-A3B y entrenaron la parte que conecta el sonido con él. Así, la conversación puede pasar de voz a texto y volver al audio sin que un programa aparte tenga que transcribir primero cada intervención. La ficha ofrece seis voces."
+      ],
+      "sections": [
+        {
+          "heading": "Qué ocurre si cambias de idea a mitad de una respuesta",
+          "body": "Imagina que preguntas por el tiempo en Vigo y, en cuanto empieza la respuesta, corriges el destino a Ourense. La aplicación debe detectar la interrupción, cortar el audio y ejecutar la nueva consulta meteorológica. SherryOmni puede pedir esa consulta e interpretar el resultado, pero el programador tiene que conectar el servicio que aporta la previsión."
+        },
+        {
+          "heading": "Las preguntas cortas aún dan problemas",
+          "body": "Los autores incluyen pruebas con peticiones habladas en español y reconocen dificultades con frases muy breves. En el ensayo de conversación en navegador solo midieron tres turnos con un guion preparado. Esa muestra deja abierta la cuestión de cuánto tardará en responder en una conversación espontánea."
+        }
+      ],
+      "takeaway": "Para evaluar un asistente en castellano merece la pena probar también correcciones de una sola palabra, cambios de turno y respuestas interrumpidas.",
+      "caveat": "Valendra distribuye archivos para desarrolladores. La guía de instalación especifica Linux, Python 3.12 y una tarjeta gráfica NVIDIA. Las pruebas publicadas son del propio equipo.",
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "sherryomni-voz-jerez-qwen4-20261224",
+      "publishedAt": "2026-12-26T09:24:12.674Z",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "detectedAt": "2026-12-26T09:24:12.674Z"
+    },
+    {
+      "slug": "pixrenderer-video-bocetos-movimiento-20261224",
+      "dedup_key": "pixrenderer-streaming-renderer-arxiv-2612-41443",
+      "date": "2026-12-24",
+      "company": "PixRenderer",
+      "category": "Modelos",
+      "topic": "Generación de vídeo",
+      "tags": [
+        "Vídeo",
+        "Wan"
+      ],
+      "format": "detailed",
+      "title": "PixRenderer transforma bocetos en movimiento en vídeo por bloques de 12 fotogramas",
+      "summary": "El proyecto permite ensayar distintas apariencias sobre una misma trayectoria de cámara. Sus autores han publicado el código y los archivos del modelo.",
+      "source": "Guian Fang y colaboradores",
+      "sourceUrl": "https://arxiv.org/abs/2612.41443",
+      "sourceTitle": "Estudio preliminar de PixRenderer",
+      "sources": [
+        {
+          "name": "PixRenderer",
+          "title": "Código, ejemplos y requisitos de memoria",
+          "url": "https://github.com/Enderfga/PixRenderer"
+        }
+      ],
+      "body": [
+        "Un recorrido por una carretera costera puede verse al atardecer o adquirir el aspecto de una pintura sin tener que animar de nuevo la cámara. Es uno de los ejemplos que acompañan a PixRenderer, un proyecto de Guian Fang y otros nueve investigadores cuyo estudio se publicó el 24 de diciembre de 2026.",
+        "El punto de partida es una secuencia que define cómo se mueve la escena. Sirven, por ejemplo, los bocetos sucesivos de una figura, los mapas de profundidad de una habitación o una maqueta de edificios creada en un motor de videojuegos. Una descripción y, de forma opcional, una imagen de referencia orientan el acabado."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo aprovecha la animación original",
+          "body": "El equipo adaptó Wan2.2-TI2V-5B para procesar la escena a medida que llegan los datos. El sistema genera cada bloque de 12 fotogramas en cuatro pasos y convierte el resultado directamente en píxeles. El usuario puede ajustar hasta qué punto debe respetar la estructura de partida."
+        },
+        {
+          "heading": "Qué se puede ejecutar hoy",
+          "body": "La guía del proyecto pide una tarjeta gráfica compatible con CUDA y 24 GB de memoria de vídeo para el procesamiento por bloques. Para la variante que trabaja con la secuencia completa indica 32 GB. El código y los pesos se distribuyen para su instalación en un equipo propio."
+        }
+      ],
+      "takeaway": "Un equipo de animación puede reutilizar una prueba de cámara para comparar estilos de iluminación y acabado antes de decidir cómo producir el plano.",
+      "caveat": "Los 25,65 fotogramas por segundo que citan los autores corresponden a una configuración con dos tarjetas gráficas y pesos de ocho bits. El equipo advierte de que ese motor aún no forma parte de la versión publicada.",
+      "kind": "news",
+      "label": "ACTUALIDAD",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "pixrenderer-video-bocetos-movimiento-20261224",
+      "publishedAt": "2026-12-26T09:24:12.674Z",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "detectedAt": "2026-12-26T09:24:12.674Z"
+    },
     {
       "slug": "tencent-hy41-flash-pesos-int4",
       "dedup_key": "tencent-hy41-flash-open-weights-20261224",
@@ -656,20 +848,25 @@
         "La API y los pesos están previstos para las próximas semanas. Moonshot sitúa a K3.1 Pro por delante en tareas más exigentes; las comparaciones proceden del proveedor."
       ],
       "takeaway": "Flash amplía las opciones de Kimi para tareas frecuentes con entradas multimodales.",
-      "caveat": "La API y los pesos no se anunciaron como disponibles en el momento del lanzamiento.",
+      "caveat": "Actualización del 26 de diciembre de 2026. Aunque ya hay precios, tanto la guía de inicio como la página de tarifas indican que K3.2 Flash aún no está disponible con carácter general en la plataforma de API de Kimi. Moonshot remite a su equipo comercial para solicitar acceso. Estas páginas tampoco confirman la disponibilidad en España ni la publicación de los pesos. El vídeo se admite como entrada.",
       "dateBasis": "Fecha del anuncio original del proveedor.",
       "sources": [
         {
           "name": "Moonshot AI",
-          "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
-          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+          "title": "Guía de acceso a Kimi K3.2 Flash",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+        },
+        {
+          "name": "Moonshot AI",
+          "title": "Tarifas y condiciones de acceso a la API",
+          "url": "https://platform.kimi.ai/docs/pricing/chat"
         }
       ],
       "dedup_key": "moonshot-kimi-k32-flash",
       "kind": "news",
       "verification": "confirmed",
       "publishedAt": "2026-12-22",
-      "modifiedAt": "2026-12-22T20:45:44.631Z",
+      "modifiedAt": "2026-12-26T09:24:12.674Z",
       "detectedAt": "2026-12-22",
       "format": "analysis",
       "label": "ACTUALIDAD",
@@ -680,8 +877,8 @@
           "body": "Kimi anuncia el despliegue en sus aplicaciones y en Code, con posibles demoras por cuenta."
         },
         {
-          "heading": "Qué queda pendiente",
-          "body": "La empresa promete acceso mediante API y publicación de pesos en las próximas semanas."
+          "heading": "Qué tarifas ha publicado Moonshot",
+          "body": "La guía identifica el modelo como kimi-k3.2-flash. Por cada millón de tokens, Moonshot indica 0,30 dólares para la entrada sin caché, 0,006 dólares para la lectura de entradas en caché y 1,20 dólares para la salida."
         }
       ],
       "tags": [
@@ -16095,6 +16292,10 @@
     }
   ],
   "selectedSlugs": [
+    "pixrenderer-video-bocetos-movimiento-20261224",
+    "sherryomni-voz-jerez-qwen4-20261224",
+    "vllm-0360-qwen4-transcripcion-20261225",
+    "deepseek-busqueda-imagenes-api-20261225",
     "microsoft-copilot-claude-56-region",
     "claude-mensajes-entre-proyectos",
     "cohere-aleph-alpha-integracion",
@@ -16497,7 +16698,7 @@
     "coverage": "Seguimiento de 29 fuentes con cobertura parcial. Cuatro publicaciones comprobadas mediante oEmbed de X."
   },
   "frontPageFeatures": [
-    "qwen-code-retomar-sesiones-20261224",
-    "deepseek-harness-carpetas-modelos-20261223"
+    "deepseek-busqueda-imagenes-api-20261225",
+    "sherryomni-voz-jerez-qwen4-20261224"
   ]
 }
