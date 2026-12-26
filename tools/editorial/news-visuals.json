@@ -4,6 +4,36 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "flashcua-latencia-pantalla",
+      "key": "flashcua-latencia-pantalla",
+      "src": "/assets/news-visuals/flashcua-latencia-pantalla.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/mouse-pointer-2.svg",
+      "prompt": "Cursor blanco sobre objetivo azul en una cuadrícula inclinada verde",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (mouse-pointer-2), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "happyshrimp-2-musica-edicion",
+      "key": "happyshrimp-2-musica-edicion",
+      "src": "/assets/news-visuals/happyshrimp-2-musica-edicion.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/audio-lines.svg",
+      "prompt": "Ondas coral y oro alrededor de una pista sonora sobre azul noche",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (audio-lines), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "ling-33-flash-contexto-multimodal",
+      "key": "ling-33-flash-contexto-multimodal",
+      "src": "/assets/news-visuals/ling-33-flash-contexto-multimodal.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/film.svg",
+      "prompt": "Órbitas turquesas y violetas que conectan película, fotografía y documentos",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (film image files), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
       "slug": "claude-opus-sonnet-56-20261221",
       "key": "claude-opus-sonnet-56",
       "src": "/assets/news-visuals/claude-opus-sonnet-56-20261221.svg",

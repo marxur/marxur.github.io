@@ -1,7 +1,139 @@
 {
-  "edition": "2026-12-26T17:24:38.180Z",
-  "reviewedAt": "2026-12-26T17:24:38.180Z",
+  "edition": "2026-12-26T20:51:57.614Z",
+  "reviewedAt": "2026-12-26T20:51:57.614Z",
   "articles": [
+    {
+      "slug": "happyshrimp-2-musica-edicion",
+      "dedup_key": "happyshrimp-2-musica-edicion",
+      "date": "2026-12-25",
+      "company": "Alibaba Cloud",
+      "category": "Herramientas",
+      "topic": "Audio generativo",
+      "label": "ACTUALIDAD",
+      "title": "HappyShrimp 2.0 permite editar música con hasta tres audios de referencia",
+      "summary": "Alibaba Cloud detalla tres formas de trabajar en Model Studio. Se puede partir de una descripción, aportar grabaciones de referencia o editar una pieza existente.",
+      "source": "Alibaba Cloud",
+      "sourceTitle": "HappyShrimp 2.0 en Model Studio",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+      "sources": [],
+      "body": [
+        "La documentación fechada el 25 de diciembre explica cómo definir el estilo, el carácter de la pieza, los instrumentos, la forma de cantar y la estructura. Quien ya tenga una letra propia puede incorporarla por separado.",
+        "Para probar una sintonía, por ejemplo, un equipo puede aportar una maqueta propia y pedir dos arreglos con distinta instrumentación. La opción de edición permite trabajar sobre el audio previo y comparar el resultado con el punto de partida."
+      ],
+      "sections": [
+        {
+          "heading": "Qué archivos entrega",
+          "body": "La ficha indica duraciones de entre diez segundos y diez minutos y salidas en MP3 y WAV a 44,1 kHz. Para quien monta un vídeo, la duración mínima importa si busca un cierre de apenas unos segundos que después tendrá que recortar."
+        }
+      ],
+      "takeaway": "El cambio práctico es poder combinar instrucciones escritas y referencias sonoras en un mismo proceso de edición.",
+      "caveat": "La ficha consultada describe la región de Pekín. No confirma el acceso desde España ni garantiza la calidad del resultado.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-26T20:51:57.614Z",
+      "modifiedAt": "2026-12-26T20:51:57.614Z",
+      "detectedAt": "2026-12-26T20:51:57.614Z",
+      "art": "happyshrimp-2-musica-edicion",
+      "tags": [
+        "Alibaba",
+        "Música",
+        "Audio"
+      ]
+    },
+    {
+      "slug": "ling-33-flash-contexto-multimodal",
+      "dedup_key": "ling-33-flash-contexto-multimodal",
+      "date": "2026-12-24",
+      "company": "inclusionAI",
+      "category": "Modelos",
+      "topic": "IA multimodal",
+      "label": "ACTUALIDAD",
+      "title": "Ling 3.3 Flash admite texto, imágenes y vídeo en un contexto de un millón de tokens",
+      "summary": "inclusionAI ha publicado los pesos del modelo con licencia MIT. La ficha distingue los 560.000 millones de parámetros totales de los 25.000 millones que se activan al procesar cada token.",
+      "source": "inclusionAI",
+      "sourceTitle": "Ling-3.3-flash",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "sources": [
+        {
+          "name": "inclusionAI",
+          "title": "Historial del modelo",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/commits/main"
+        }
+      ],
+      "body": [
+        "Un equipo que revisa una grabación junto a un manual y varias capturas puede pedir al modelo que compare los pasos descritos con lo que aparece en pantalla. El límite de un millón de tokens se reparte entre los materiales que se introducen en la misma consulta.",
+        "El repositorio registra la carga de los pesos el 24 de diciembre y actualizaciones de la documentación el día 25. La arquitectura de mezcla de expertos selecciona qué partes de la red intervienen en cada paso. El resto de los pesos sigue contando al planificar dónde alojar el modelo."
+      ],
+      "sections": [
+        {
+          "heading": "Qué cambia frente a Ling 3.2 Flash",
+          "body": "A la misma escala de parámetros, inclusionAI comunica una subida de 30 a 41 puntos en la versión 5.1.1 del índice de inteligencia de Artificial Analysis. Es una comparación publicada por el equipo del modelo. Para un archivo de vídeo importa además si recupera detalles breves y señala el momento correcto."
+        }
+      ],
+      "takeaway": "Una prueba útil consiste en pedir que localice una discrepancia entre un manual y una grabación y verificar después el fotograma.",
+      "caveat": "El contexto anunciado es el del modelo. Cada servicio puede aplicar un límite inferior.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-26T20:51:57.614Z",
+      "modifiedAt": "2026-12-26T20:51:57.614Z",
+      "detectedAt": "2026-12-26T20:51:57.614Z",
+      "art": "ling-33-flash-contexto-multimodal",
+      "tags": [
+        "Ling",
+        "China",
+        "Multimodal"
+      ]
+    },
+    {
+      "slug": "flashcua-latencia-pantalla",
+      "dedup_key": "flashcua-latencia-pantalla",
+      "date": "2026-12-22",
+      "company": "Carnegie Mellon",
+      "category": "Investigación",
+      "topic": "Agentes de ordenador",
+      "label": "ACTUALIDAD",
+      "title": "FlashCUA reduce a unos 100 milisegundos la espera entre ver la pantalla y actuar",
+      "summary": "Dos investigadores de Carnegie Mellon han medido cuánto tarda un agente en responder a los cambios de una pantalla. Su demostración permite comparar los clics con los de Skydive.",
+      "source": "Pranjal Aggarwal y Sean Welleck",
+      "sourceTitle": "Turning Open-Source VLMs into Real-Time Computer-Use",
+      "sourceUrl": "https://cmu-l3.github.io/blog/2026/flashcua/",
+      "sources": [
+        {
+          "name": "Pranjal Aggarwal y Sean Welleck",
+          "title": "Código de FlashCUA",
+          "url": "https://github.com/Pranjal2041/FlashCUA"
+        }
+      ],
+      "body": [
+        "En una cuadrícula aparece una casilla azul. Cuando el agente acierta con el ratón, se ilumina otra. El ejercicio aísla un problema que se repite al manejar programas por ordenador. Si un botón cambia de sitio mientras el modelo decide, el clic puede llegar tarde.",
+        "Aggarwal y Welleck presentan FlashCUA, un conjunto de herramientas de código abierto para ejecutar modelos de visión y lenguaje sin volver a entrenarlos. Con Qwen4-35B-A3B en una sola GPU B300, los autores sitúan la latencia de extremo a extremo en torno a una décima de segundo."
+      ],
+      "sections": [
+        {
+          "heading": "Qué mide la carrera de clics",
+          "body": "El equipo optimizó tanto la comunicación entre componentes como la forma de expresar las acciones del ratón. En su prueba de reacción, el sistema respondió aproximadamente al doble de velocidad que Skydive, de OpenAI. La publicación incluye vídeos y el código para estudiar el montaje."
+        }
+      ],
+      "takeaway": "Para evaluar un agente conviene medir el tiempo de respuesta y cuántas tareas termina correctamente.",
+      "caveat": "La prueba de reflejos no permite anticipar qué agente completará mejor una reserva o resolverá un error en un formulario.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-26T20:51:57.614Z",
+      "modifiedAt": "2026-12-26T20:51:57.614Z",
+      "detectedAt": "2026-12-26T20:51:57.614Z",
+      "art": "flashcua-latencia-pantalla",
+      "tags": [
+        "Agentes IA",
+        "FlashCUA",
+        "Qwen"
+      ]
+    },
     {
       "slug": "qwen-code-0320-panel-agentes-habilidades-20261226",
       "dedup_key": "qwen-code-v0320-20261226",
@@ -16405,6 +16537,9 @@
     }
   ],
   "selectedSlugs": [
+    "flashcua-latencia-pantalla",
+    "ling-33-flash-contexto-multimodal",
+    "happyshrimp-2-musica-edicion",
     "qwen-code-0320-panel-agentes-habilidades-20261226",
     "pixrenderer-video-bocetos-movimiento-20261224",
     "sherryomni-voz-jerez-qwen4-20261224",

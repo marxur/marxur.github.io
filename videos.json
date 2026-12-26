@@ -1,17 +1,16 @@
 {
   "videos": [
     {
-      "id": "3oZgQfKyVsI",
-      "title": "Anthropic limita a Claude (menos para ellos)",
-      "publishedAt": "2026-12-24T15:00:06+00:00",
+      "id": "LJXDQSw6bw0",
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "publishedAt": "2026-12-24T19:00:06+00:00",
       "channel": "midudev · Miguel Ángel Durán",
       "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
       "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
-      "kind": "Opinión",
+      "kind": "Demostración",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Opinión sobre las restricciones de Anthropic a la investigación del preentrenamiento de modelos de lenguaje."
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
       "id": "Iomc15yAgvU",
@@ -22,19 +21,19 @@
       "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
       "kind": "Documental",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
       "id": "XuCgseUB3sc",
-      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores?",
+      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores? - Jordi Cabot",
       "publishedAt": "2026-12-22T19:00:24+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -46,7 +45,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
       "kind": "Actualidad",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -58,7 +57,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
       "kind": "Programación",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -70,7 +69,7 @@
       "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
       "kind": "Tecnología",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -82,7 +81,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -94,9 +93,8 @@
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-24T17:17:36.694Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Guía de OpenAI con cinco ejemplos de uso de Astra en ChatGPT."
+      "verifiedAt": "2026-12-26T20:47:24.214Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
   "archive": [
@@ -298,10 +296,23 @@
       "language": "en",
       "verifiedAt": "2026-12-24T09:05:30.266Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "3oZgQfKyVsI",
+      "title": "Anthropic limita a Claude (menos para ellos)",
+      "publishedAt": "2026-12-24T15:00:06+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Opinión",
+      "language": "es",
+      "verifiedAt": "2026-12-24T17:17:36.694Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Opinión sobre las restricciones de Anthropic a la investigación del preentrenamiento de modelos de lenguaje."
     }
   ],
-  "checkedAt": "2026-12-24T17:17:36.694Z",
-  "updatedAt": "2026-12-24T17:17:36.694Z",
+  "checkedAt": "2026-12-26T20:47:24.214Z",
+  "updatedAt": "2026-12-26T20:47:24.214Z",
   "feedAvailable": true,
   "partialCoverage": false
 }
