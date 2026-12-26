@@ -278,5 +278,221 @@
   "limitations": [
     "Sin pruebas de pago ni inferencias sobre cuentas españolas. Los resultados experimentales proceden de sus autores.",
     "No se acreditó una imagen específica con licencia verificada. Commons devolvió resultados ajenos o errores de saturación. Tarjetas de texto y solicitudes por artículo."
+  ],
+  "additionalReviews": [
+    {
+      "reviewedAt": "2026-12-26T17:24:38.180Z",
+      "baseCommitSha": "4a41146bc1f5aa9fb793e2b90779298e9c394883",
+      "coverage": "Dos informes posteriores a la edición de la mañana y revisión de fuentes de los siete días anteriores. Archivo y buscador contrastados con 368 artículos.",
+      "sources": [
+        "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+        "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+        "https://github.com/QwenLM/qwen-code/pull/22323",
+        "https://github.com/QwenLM/qwen-code/pull/22225",
+        "https://github.com/QwenLM/qwen-code",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "https://platform.kimi.ai/docs/pricing/chat",
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+        "https://vercel.com/docs/ai-gateway/pricing",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+        "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+        "https://openai.com/products/release-notes/",
+        "https://claude.com/changelog",
+        "https://gemini.google/release-notes/",
+        "https://x.ai/news",
+        "https://www.anthropic.com/news",
+        "https://developers.google.com/workspace/guides/quota-pricing",
+        "https://developers.google.com/workspace/guides/quota-usage-tiers",
+        "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+      ],
+      "articles": [
+        {
+          "slug": "qwen-code-0320-panel-agentes-habilidades-20261226",
+          "dedup_key": "qwen-code-v0320-20261226",
+          "title": "Qwen Code 0.32.0 muestra qué tareas bloquean a un equipo de agentes",
+          "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+          "date": "2026-12-26",
+          "sources": [
+            {
+              "name": "Qwen Code",
+              "title": "Funcionamiento del panel de equipos",
+              "url": "https://github.com/QwenLM/qwen-code/pull/22225"
+            },
+            {
+              "name": "Qwen Code",
+              "title": "Cambios en el servidor y guía de migración",
+              "url": "https://github.com/QwenLM/qwen-code/pull/22323"
+            },
+            {
+              "name": "Qwen Code",
+              "title": "Versión 0.31.0 del 22 de diciembre",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+            },
+            {
+              "name": "Qwen Code",
+              "title": "Instalación y opciones de acceso",
+              "url": "https://github.com/QwenLM/qwen-code"
+            }
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "slug": "kimi-k32-flash-20261222",
+          "date": "2026-12-22",
+          "modifiedAt": "2026-12-26T17:24:38.180Z",
+          "change": "Actualización del 26 de diciembre de 2026. Vercel anunció el 25 de diciembre que ofrece el modelo en AI Gateway. OpenRouter también lo incluye en su catálogo. Ambas pasarelas lo identifican como moonshotai/kimi-k3.2-flash y aplican sus propias condiciones de acceso. La guía y las tarifas de Moonshot siguen indicando que el acceso directo a través de su plataforma de API requiere una solicitud comercial. Estas fuentes no confirman la disponibilidad para todas las cuentas españolas ni la publicación de los pesos. El vídeo se admite como entrada.",
+          "sources": [
+            {
+              "name": "Moonshot AI",
+              "title": "Guía de acceso a Kimi K3.2 Flash",
+              "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+            },
+            {
+              "name": "Moonshot AI",
+              "title": "Tarifas y condiciones de acceso a la API",
+              "url": "https://platform.kimi.ai/docs/pricing/chat"
+            },
+            {
+              "name": "Vercel",
+              "title": "Disponibilidad en AI Gateway desde el 25 de diciembre",
+              "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+            },
+            {
+              "name": "OpenRouter",
+              "title": "Ficha de Kimi K3.2 Flash",
+              "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+            },
+            {
+              "name": "Vercel",
+              "title": "Planes y créditos de AI Gateway",
+              "url": "https://vercel.com/docs/ai-gateway/pricing"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "slug": "qwen-code-0320-panel-agentes-habilidades-20261226",
+          "title": "Qwen Code 0.32.0 muestra qué tareas bloquean a un equipo de agentes",
+          "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+          "visualSubject": "Seguimiento de dependencias entre agentes en el panel de Qwen Code 0.32.0",
+          "prompt": "Ilustración editorial apaisada 3:2. Dos tareas de programación en paralelo y una revisión que espera a que ambas terminen. Representar la dependencia con líneas entre tarjetas, sin reproducir una interfaz.",
+          "avoid": [
+            "Logotipos sin autorización",
+            "Texto incrustado",
+            "Capturas ficticias",
+            "Ilustración compartida"
+          ],
+          "requestedAt": "2026-12-26T17:24:38.180Z",
+          "status": "pending"
+        },
+        {
+          "slug": "kimi-k32-flash-20261222",
+          "status": "retained",
+          "src": "/assets/news-visuals/kimi-k32-flash-20261222.svg",
+          "rights": "Ilustración editorial original asignada a la pieza."
+        }
+      ],
+      "discarded": [
+        "La versión 0.32.0 de Qwen Code introduce un panel y un cambio incompatible en el servidor. Se conserva aparte la prueba de recuperación de historiales del día 24 sin repetirla.",
+        "Sin novedades verificadas en la cronología de ChatGPT posteriores al día 23. DeepSeek Harness ya figura en el archivo.",
+        "Los resultados de voz de Artificial Analysis no acreditan el rendimiento en español. Los ajustes del día 24 en Antigravity y Claude Code no justifican una noticia retrospectiva."
+      ],
+      "videos": {
+        "checkedAt": "2026-12-26T17:21:01.092Z",
+        "channels": [
+          {
+            "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC36xmz34q02JYaZYKrMwXng",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+            "status": "ok"
+          }
+        ],
+        "featured": [
+          "3oZgQfKyVsI",
+          "Iomc15yAgvU",
+          "XuCgseUB3sc",
+          "K6omMhXl4yM",
+          "b4vvqyKKX4w",
+          "KklscFlqiRc",
+          "Kp_RD-ceai8",
+          "0R96QvzoPfI"
+        ],
+        "archive": [
+          "a2kwl5REDFw",
+          "CG3CnfiXE1s",
+          "Rkk84fbhru0",
+          "SvEQvY-j5sM",
+          "PWdh2rfqr0o",
+          "n-vZTywJFd8",
+          "3pDab_OCGeg",
+          "jgPRijtENYI",
+          "38XwOawsd_c",
+          "Z7DGtitGhp4",
+          "eog15BLdmh4",
+          "660frlJUsBM",
+          "8QARK6c7yR4",
+          "Q1ZCj4CJ8-o",
+          "YMuIKGqvyoQ",
+          "ZqYSUMUJFgs",
+          "l3FJZzTTXl0",
+          "1tyywaRhWck",
+          "2Ny67SAw7JA",
+          "LTjFyjJPhA0"
+        ],
+        "decision": "Sin cambios. Ningún vídeo largo nuevo desde la última selección revisada. LJXDQSw6bw0 continúa descartado por las condiciones de cobro de Google. Se verificaron los tres nombres de canal y los identificadores de la selección."
+      },
+      "xSelection": {
+        "coverage": "Consulta parcial por búsqueda, sin nuevas publicaciones originales verificadas. Se conserva el módulo anterior.",
+        "posts": []
+      },
+      "limitations": [
+        "Sin pruebas de pago ni comprobaciones de cuentas individuales.",
+        "Sin imagen autorizada para Qwen Code. Commons devolvió errores de saturación. Se mantiene la tarjeta de texto."
+      ]
+    }
   ]
 }

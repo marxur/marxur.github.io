@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-26T09:24:12.674Z",
+ "generated": "2026-12-26T17:24:38.180Z",
  "items": [
+  {
+   "title": "Qwen Code 0.32.0 muestra qué tareas bloquean a un equipo de agentes",
+   "summary": "El nuevo panel permite ver quién se ocupa de cada tarea sin salir del chat. La versión también cambia cómo se cargan las habilidades en el servidor, un ajuste que puede afectar a las integraciones existentes.",
+   "url": "/noticias/qwen-code-0320-panel-agentes-habilidades-20261226.html",
+   "category": "Herramientas",
+   "topic": "Agentes de programación",
+   "date": "2026-12-26",
+   "type": "noticia",
+   "source": "Qwen Code",
+   "slug": "qwen-code-0320-panel-agentes-habilidades-20261226"
+  },
   {
    "title": "DeepSeek permite buscar imágenes a partir de un detalle de una foto",
    "summary": "La API de búsqueda admite una descripción, una imagen o una zona concreta de ella. DeepSeek cobra lo mismo que por buscar texto.",

@@ -1,7 +1,77 @@
 {
-  "edition": "2026-12-26T09:24:12.674Z",
-  "reviewedAt": "2026-12-26T09:24:12.674Z",
+  "edition": "2026-12-26T17:24:38.180Z",
+  "reviewedAt": "2026-12-26T17:24:38.180Z",
   "articles": [
+    {
+      "slug": "qwen-code-0320-panel-agentes-habilidades-20261226",
+      "dedup_key": "qwen-code-v0320-20261226",
+      "date": "2026-12-26",
+      "company": "Alibaba",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "label": "ACTUALIDAD",
+      "title": "Qwen Code 0.32.0 muestra qué tareas bloquean a un equipo de agentes",
+      "summary": "El nuevo panel permite ver quién se ocupa de cada tarea sin salir del chat. La versión también cambia cómo se cargan las habilidades en el servidor, un ajuste que puede afectar a las integraciones existentes.",
+      "source": "Qwen Code",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "sourceTitle": "Notas de la versión 0.32.0",
+      "sources": [
+        {
+          "name": "Qwen Code",
+          "title": "Funcionamiento del panel de equipos",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22225"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Cambios en el servidor y guía de migración",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22323"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Versión 0.31.0 del 22 de diciembre",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Instalación y opciones de acceso",
+          "url": "https://github.com/QwenLM/qwen-code"
+        }
+      ],
+      "body": [
+        "Si un agente se encarga de cambiar una página y otro tiene que revisar el resultado, ¿cómo saber si el segundo sigue trabajando o espera al primero? Desde el 26 de diciembre de 2026, la versión 0.32.0 de Qwen Code permite consultar el reparto de tareas, el progreso y los bloqueos en un panel lateral de su interfaz web.",
+        "El panel se abre desde el mensaje que confirma la creación del equipo. La vista general reúne las tareas de esa sesión. Cuando el sistema facilita ambos datos, distingue entre una entrega y su verificación. La pestaña de miembros muestra la actividad de cada agente y permite abrir su conversación cuando está disponible."
+      ],
+      "sections": [
+        {
+          "heading": "Qué conviene revisar antes de actualizar el servidor",
+          "body": "Una habilidad es un conjunto de instrucciones que puede incluir programas y otros archivos. Hasta ahora, el servidor podía copiar la carpeta de una habilidad en cada turno. Si dos habilidades compartían un archivo situado fuera de esa carpeta, la copia podía perder la ruta que llevaba hasta él."
+        },
+        {
+          "heading": "Dónde se ejecutan ahora las habilidades",
+          "body": "En la versión 0.32.0, el servidor las ejecuta desde el lugar donde están instaladas. Así conserva la relación entre las carpetas. El proyecto advierte de una incompatibilidad con la versión anterior. Si una aplicación enviaba la opción pinSkills para trabajar con una copia, el servidor rechazará esa petición. La guía de migración detalla qué opciones hay que retirar."
+        },
+        {
+          "heading": "Cómo acceder desde España",
+          "body": "Qwen distribuye la actualización en su repositorio público, sin un calendario por países. Para usar el asistente, el proyecto documenta el inicio de sesión con una cuenta Qwen Plus o Pro, la conexión a un proveedor mediante una clave de API y el uso de modelos locales. El acceso a los servicios en línea depende de cada proveedor."
+        }
+      ],
+      "takeaway": "Antes de dar por terminado un cambio, comprueba en el panel quién lo entregó y si alguien lo ha verificado. Si administras el servidor, revisa las integraciones que dependían de las copias temporales.",
+      "caveat": "El panel corresponde a la conversación interactiva de la interfaz web. Una copia de la conversación exportada a HTML no incluye el seguimiento en directo.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-26T17:24:38.180Z",
+      "modifiedAt": "2026-12-26T17:24:38.180Z",
+      "detectedAt": "2026-12-26T17:24:38.180Z",
+      "art": "qwen-code-0320-panel-agentes-habilidades-20261226",
+      "tags": [
+        "Qwen",
+        "China",
+        "Agentes IA",
+        "Programación"
+      ]
+    },
     {
       "slug": "deepseek-busqueda-imagenes-api-20261225",
       "dedup_key": "deepseek-search-api-image-search-20261225",
@@ -848,7 +918,7 @@
         "La API y los pesos están previstos para las próximas semanas. Moonshot sitúa a K3.1 Pro por delante en tareas más exigentes; las comparaciones proceden del proveedor."
       ],
       "takeaway": "Flash amplía las opciones de Kimi para tareas frecuentes con entradas multimodales.",
-      "caveat": "Actualización del 26 de diciembre de 2026. Aunque ya hay precios, tanto la guía de inicio como la página de tarifas indican que K3.2 Flash aún no está disponible con carácter general en la plataforma de API de Kimi. Moonshot remite a su equipo comercial para solicitar acceso. Estas páginas tampoco confirman la disponibilidad en España ni la publicación de los pesos. El vídeo se admite como entrada.",
+      "caveat": "Actualización del 26 de diciembre de 2026. Vercel anunció el 25 de diciembre que ofrece el modelo en AI Gateway. OpenRouter también lo incluye en su catálogo. Ambas pasarelas lo identifican como moonshotai/kimi-k3.2-flash y aplican sus propias condiciones de acceso. La guía y las tarifas de Moonshot siguen indicando que el acceso directo a través de su plataforma de API requiere una solicitud comercial. Estas fuentes no confirman la disponibilidad para todas las cuentas españolas ni la publicación de los pesos. El vídeo se admite como entrada.",
       "dateBasis": "Fecha del anuncio original del proveedor.",
       "sources": [
         {
@@ -860,13 +930,28 @@
           "name": "Moonshot AI",
           "title": "Tarifas y condiciones de acceso a la API",
           "url": "https://platform.kimi.ai/docs/pricing/chat"
+        },
+        {
+          "name": "Vercel",
+          "title": "Disponibilidad en AI Gateway desde el 25 de diciembre",
+          "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+        },
+        {
+          "name": "OpenRouter",
+          "title": "Ficha de Kimi K3.2 Flash",
+          "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+        },
+        {
+          "name": "Vercel",
+          "title": "Planes y créditos de AI Gateway",
+          "url": "https://vercel.com/docs/ai-gateway/pricing"
         }
       ],
       "dedup_key": "moonshot-kimi-k32-flash",
       "kind": "news",
       "verification": "confirmed",
       "publishedAt": "2026-12-22",
-      "modifiedAt": "2026-12-26T09:24:12.674Z",
+      "modifiedAt": "2026-12-26T17:24:38.180Z",
       "detectedAt": "2026-12-22",
       "format": "analysis",
       "label": "ACTUALIDAD",
@@ -16292,6 +16377,7 @@
     }
   ],
   "selectedSlugs": [
+    "qwen-code-0320-panel-agentes-habilidades-20261226",
     "pixrenderer-video-bocetos-movimiento-20261224",
     "sherryomni-voz-jerez-qwen4-20261224",
     "vllm-0360-qwen4-transcripcion-20261225",
@@ -16698,7 +16784,7 @@
     "coverage": "Seguimiento de 29 fuentes con cobertura parcial. Cuatro publicaciones comprobadas mediante oEmbed de X."
   },
   "frontPageFeatures": [
-    "deepseek-busqueda-imagenes-api-20261225",
-    "sherryomni-voz-jerez-qwen4-20261224"
+    "qwen-code-0320-panel-agentes-habilidades-20261226",
+    "deepseek-busqueda-imagenes-api-20261225"
   ]
 }
