@@ -1,5 +1,33 @@
 [
   {
+    "name": "Elon Musk",
+    "handle": "@elonmusk",
+    "title": "Musk anuncia la arquitectura elegida para Grok 4.8 y anticipa una beta",
+    "summary": "Musk dice que el equipo ha elegido un modelo de 1,8 billones de parámetros que reutiliza capas en varias pasadas. El 24 de diciembre adelantó que esperaba ofrecer una beta después de Navidad. La documentación de xAI consultada aún no confirma su disponibilidad.",
+    "url": "https://x.com/elonmusk/status/2136222634945790377",
+    "sourceUrl": "https://docs.x.ai/developers/models",
+    "date": "2026-12-24",
+    "type": "Desarrollo",
+    "checkedAt": "2026-12-26T19:47:21.207Z",
+    "sourceDate": "2026-12-24",
+    "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+    "access": "Original verificado con oEmbed de X y contrastado con la fuente enlazada."
+  },
+  {
+    "name": "Mistral",
+    "handle": "@MistralAI",
+    "title": "Mistral mejora las puntuaciones de sus modelos de programación al cambiar Vibe",
+    "summary": "Mistral atribuye al nuevo entorno de ejecución de Vibe una subida de 31 a 42 puntos con Nano y de 43 a 47 con Flash. Artificial Analysis registra 47 puntos con Mistral 5 Flash (Max), frente a una mediana de 52 en su prueba de agentes de programación.",
+    "url": "https://x.com/MistralAI/status/2136113685974421903",
+    "sourceUrl": "https://artificialanalysis.ai/agents/coding-agents/mistral-vibe",
+    "date": "2026-12-24",
+    "type": "Programación",
+    "checkedAt": "2026-12-26T19:47:21.207Z",
+    "sourceDate": "2026-12-24",
+    "dateBasis": "Autor y fecha confirmados por X mediante oEmbed.",
+    "access": "Original verificado con oEmbed de X y contrastado con la fuente enlazada."
+  },
+  {
     "name": "Sam Altman",
     "handle": "@sama",
     "title": "Sam Altman pide que el Gobierno de EE. UU. preste más atención a la IA",
