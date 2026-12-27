@@ -37,6 +37,12 @@ if(!videos.length){console.log('No verified recent videos; published selection p
 else{
  const sort=(a,b)=>(a.language==='es'?0:1)-(b.language==='es'?0:1)||b.publishedAt.localeCompare(a.publishedAt);
  const selection=videos.sort(sort).slice(0,config.maxVideos);
+ // Preserve editorial qualifications when refreshing feed metadata.
+ for(const video of selection){
+   const prior=[...previous.videos,...(previous.archive||[])].find(v=>v.id===video.id);
+   if(prior?.context)video.context=prior.context;
+   if(prior?.contextSource)video.contextSource=prior.contextSource;
+ }
  const archive=[...(previous.archive||[]),...previous.videos].filter((v,i,a)=>a.findIndex(x=>x.id===v.id)===i&&!selection.some(x=>x.id===v.id));
  const changed=JSON.stringify(selection.map(({verifiedAt,...v})=>v))!==JSON.stringify(previous.videos.map(({verifiedAt,...v})=>v));
  const output={videos:selection,archive,checkedAt:now.toISOString(),updatedAt:changed?now.toISOString():previous.updatedAt,feedAvailable:true,partialCoverage:review.sources.some(s=>s.status!=='ok')};

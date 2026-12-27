@@ -1,6 +1,39 @@
 {
-  "generated": "2026-12-27T17:14:50.721Z",
+  "generated": "2026-12-27T20:43:20.189Z",
   "items": [
+    {
+      "title": "TensorPlay publica SoulPlay-27B con una versión para una sola tarjeta de 24 GB",
+      "summary": "El modelo de conversación en chino e inglés admite imágenes. TensorPlay ofrece los pesos completos y varias ediciones comprimidas para ejecutarlo en local.",
+      "url": "/noticias/soulplay-27b-modelo-local-vision.html",
+      "category": "Modelos",
+      "topic": "IA local",
+      "date": "2026-12-26",
+      "type": "noticia",
+      "source": "TensorPlay",
+      "slug": "soulplay-27b-modelo-local-vision"
+    },
+    {
+      "title": "LLM-jp-Live escucha mientras habla para gestionar interrupciones en japonés",
+      "summary": "El Instituto Nacional de Informática de Japón publica un modelo de voz que puede interrumpir su respuesta cuando el interlocutor retoma la palabra.",
+      "url": "/noticias/llm-jp-live-voz-simultanea.html",
+      "category": "Investigación",
+      "topic": "Voz en tiempo real",
+      "date": "2026-12-25",
+      "type": "noticia",
+      "source": "Instituto Nacional de Informática de Japón",
+      "slug": "llm-jp-live-voz-simultanea"
+    },
+    {
+      "title": "WebsiteBench pone a ocho modelos a reconstruir webs y el mejor supera el 26,1 % de las pruebas",
+      "summary": "Los investigadores dieron a cada agente 16 horas por sitio para explorar una web y crear una versión local. La mayor dificultad llegó al encadenar acciones y guardar los cambios.",
+      "url": "/noticias/websitebench-agentes-web-interacciones.html",
+      "category": "Investigación",
+      "topic": "Agentes de programación",
+      "date": "2026-12-23",
+      "type": "noticia",
+      "source": "Yuxuan Zhang y colaboradores",
+      "slug": "websitebench-agentes-web-interacciones"
+    },
     {
       "title": "SK hynix empieza a fabricar en serie memoria HBM4E de 32 GB para aceleradores de IA",
       "summary": "La primera configuración que entra en producción apila ocho capas. Los fabricantes de equipos podrán validarla antes de incorporarla a sus sistemas.",

@@ -4,6 +4,36 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "soulplay-27b-modelo-local-vision",
+      "key": "soulplay-27b-modelo-local-vision",
+      "src": "/assets/news-visuals/soulplay-27b-modelo-local-vision.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/cpu.svg",
+      "prompt": "Chip verde con imagen integrada y pistas radiales",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (cpu image), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "llm-jp-live-voz-simultanea",
+      "key": "llm-jp-live-voz-simultanea",
+      "src": "/assets/news-visuals/llm-jp-live-voz-simultanea.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/messages-square.svg",
+      "prompt": "Dos ondas simultáneas turquesa y rosa con bocadillos de diálogo",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (messages-square), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "websitebench-agentes-web-interacciones",
+      "key": "websitebench-agentes-web-interacciones",
+      "src": "/assets/news-visuals/websitebench-agentes-web-interacciones.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/panels-top-left.svg",
+      "prompt": "Ventanas de navegador superpuestas y cursor de prueba en perspectiva naranja",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (panels-top-left mouse-pointer-click), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
       "slug": "flashcua-latencia-pantalla",
       "key": "flashcua-latencia-pantalla",
       "src": "/assets/news-visuals/flashcua-latencia-pantalla.svg",

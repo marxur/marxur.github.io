@@ -1,7 +1,145 @@
 {
-  "edition": "2026-12-27T17:14:50.721Z",
-  "reviewedAt": "2026-12-27T17:14:50.721Z",
+  "edition": "2026-12-27T20:43:20.189Z",
+  "reviewedAt": "2026-12-27T20:43:20.189Z",
   "articles": [
+    {
+      "slug": "soulplay-27b-modelo-local-vision",
+      "dedup_key": "soulplay-27b-modelo-local-vision",
+      "date": "2026-12-26",
+      "company": "TensorPlay",
+      "category": "Modelos",
+      "topic": "IA local",
+      "label": "ACTUALIDAD",
+      "title": "TensorPlay publica SoulPlay-27B con una versión para una sola tarjeta de 24 GB",
+      "summary": "El modelo de conversación en chino e inglés admite imágenes. TensorPlay ofrece los pesos completos y varias ediciones comprimidas para ejecutarlo en local.",
+      "source": "TensorPlay",
+      "sourceTitle": "Introducing SoulPlay-27B",
+      "sourceUrl": "https://blog.tensorplay.cn/en/posts/soulplay-27b-tensorplay-mega/",
+      "sources": [
+        {
+          "name": "TensorPlay",
+          "title": "Ficha del modelo",
+          "url": "https://huggingface.co/AATensorPlay/SoulPlay-27B"
+        }
+      ],
+      "body": [
+        "La descarga cambia según el equipo. Los pesos completos en formato BF16 ocupan unos 52 GB. La edición W4A16 reduce ese tamaño a unos 18 GB y, según TensorPlay, funciona en una tarjeta gráfica con 24 GB de memoria mediante MegaInfer.",
+        "SoulPlay parte de Qwen3.8-27B. El equipo lo ha ajustado para mantener conversaciones cotidianas con respuestas breves y conserva la capacidad de interpretar imágenes. Ha publicado los pesos con licencia Apache 2.0."
+      ],
+      "sections": [
+        {
+          "heading": "Qué elegir si ya se usa Ollama",
+          "body": "Para Ollama y llama.cpp hay versiones GGUF con varios niveles de compresión. Para interpretar imágenes hay que contar también con el componente de visión que distribuye el proyecto. El requisito de 24 GB publicado corresponde a la edición específica de MegaInfer."
+        }
+      ],
+      "takeaway": "Antes de descargar conviene comprobar el formato compatible con el programa y la memoria disponible durante la conversación.",
+      "caveat": "Las cifras proceden de TensorPlay. No hemos medido el rendimiento en equipos de consumo ni la calidad en español.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T20:43:20.189Z",
+      "modifiedAt": "2026-12-27T20:43:20.189Z",
+      "detectedAt": "2026-12-27T20:43:20.189Z",
+      "art": "soulplay-27b-modelo-local-vision",
+      "tags": [
+        "China",
+        "Modelos locales",
+        "Qwen"
+      ]
+    },
+    {
+      "slug": "llm-jp-live-voz-simultanea",
+      "dedup_key": "llm-jp-live-voz-simultanea",
+      "date": "2026-12-25",
+      "company": "NII",
+      "category": "Investigación",
+      "topic": "Voz en tiempo real",
+      "label": "ACTUALIDAD",
+      "title": "LLM-jp-Live escucha mientras habla para gestionar interrupciones en japonés",
+      "summary": "El Instituto Nacional de Informática de Japón publica un modelo de voz que puede interrumpir su respuesta cuando el interlocutor retoma la palabra.",
+      "source": "Instituto Nacional de Informática de Japón",
+      "sourceTitle": "Presentación de LLM-jp-Live",
+      "sourceUrl": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+      "sources": [
+        {
+          "name": "Instituto Nacional de Informática de Japón",
+          "title": "Ficha del modelo",
+          "url": "https://huggingface.co/llm-jp/llm-jp-live-v1"
+        }
+      ],
+      "body": [
+        "Si alguien corrige una pregunta a mitad de la respuesta, el sistema necesita seguir escuchando para detectar el cambio. LLM-jp-Live procesa el sonido del usuario mientras genera su propio texto y audio, sin que otro programa tenga que marcar cada final de turno.",
+        "El modelo trabaja en intervalos de 80 milisegundos. Ese dato describe la frecuencia de procesamiento. El tiempo que tarda en empezar a contestar también depende de cuándo interpreta que le toca hablar."
+      ],
+      "sections": [
+        {
+          "heading": "Qué ocurre con los nombres y los números",
+          "body": "El equipo advierte que el sistema entiende peor las preguntas habladas que las escritas, en especial cuando incluyen cifras o nombres propios. También cuesta obtener explicaciones largas porque el entrenamiento favorece respuestas breves de conversación."
+        }
+      ],
+      "takeaway": "Una forma de probar el sistema es corregir una cifra mientras contesta y comprobar si incorpora la segunda versión.",
+      "caveat": "La publicación se centra en japonés y no acredita resultados equivalentes en castellano.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T20:43:20.189Z",
+      "modifiedAt": "2026-12-27T20:43:20.189Z",
+      "detectedAt": "2026-12-27T20:43:20.189Z",
+      "art": "llm-jp-live-voz-simultanea",
+      "tags": [
+        "Voz",
+        "Japón",
+        "LLM-jp"
+      ]
+    },
+    {
+      "slug": "websitebench-agentes-web-interacciones",
+      "dedup_key": "websitebench-agentes-web-interacciones",
+      "date": "2026-12-23",
+      "company": "WebsiteBench",
+      "category": "Investigación",
+      "topic": "Agentes de programación",
+      "label": "ACTUALIDAD",
+      "title": "WebsiteBench pone a ocho modelos a reconstruir webs y el mejor supera el 26,1 % de las pruebas",
+      "summary": "Los investigadores dieron a cada agente 16 horas por sitio para explorar una web y crear una versión local. La mayor dificultad llegó al encadenar acciones y guardar los cambios.",
+      "source": "Yuxuan Zhang y colaboradores",
+      "sourceTitle": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "sourceUrl": "https://arxiv.org/abs/2612.39766",
+      "sources": [
+        {
+          "name": "Yuxuan Zhang y colaboradores",
+          "title": "Resultados de WebsiteBench",
+          "url": "https://website-bench.com/"
+        }
+      ],
+      "body": [
+        "Una tienda puede parecer terminada hasta que alguien añade un producto a la cesta, cierra la sesión y vuelve a entrar. Esa diferencia entre apariencia y funcionamiento es lo que intenta medir WebsiteBench con 70 sitios preparados y revisados por especialistas.",
+        "Los agentes podían consultar la web de referencia cuantas veces quisieran, sin acceso al código fuente. Los autores usaron 46.916 pruebas ocultas. La proporción de pruebas superadas osciló entre el 7,3 % y el 26,1 % según el modelo."
+      ],
+      "sections": [
+        {
+          "heading": "Dónde se rompe la experiencia",
+          "body": "Claude Opus 5.5, el primero en la clasificación del estudio, pasó el 71,2 % de las comprobaciones de respuestas de páginas individuales y el 21,8 % de los recorridos interactivos. Los autores observaron que algunos agentes dejaron partes sin explorar o dieron por terminada la tarea antes de agotar el tiempo."
+        }
+      ],
+      "takeaway": "Al revisar una web creada con IA, conviene completar un recorrido entero y repetirlo tras reiniciar la aplicación.",
+      "caveat": "Es un trabajo preliminar. El porcentaje mide pruebas superadas en este conjunto, no la proporción de webs completas que puede construir un agente.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T20:43:20.189Z",
+      "modifiedAt": "2026-12-27T20:43:20.189Z",
+      "detectedAt": "2026-12-27T20:43:20.189Z",
+      "art": "websitebench-agentes-web-interacciones",
+      "tags": [
+        "Agentes IA",
+        "Programación",
+        "WebsiteBench"
+      ]
+    },
     {
       "slug": "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
       "dedup_key": "sk-hynix-hbm4e-production-20261227",
@@ -16837,6 +16975,9 @@
     }
   ],
   "selectedSlugs": [
+    "websitebench-agentes-web-interacciones",
+    "llm-jp-live-voz-simultanea",
+    "soulplay-27b-modelo-local-vision",
     "crewai-busqueda-semantica-excel-20261226",
     "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
     "github-proteccion-credenciales-anthropic-baseten-20261226",
