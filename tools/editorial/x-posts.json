@@ -28,6 +28,20 @@
     "access": "Original verificado con oEmbed de X y contrastado con la fuente enlazada."
   },
   {
+    "name": "Grok Build",
+    "handle": "@build",
+    "title": "Grok Build permite incorporar otro repositorio con la tarea ya en marcha",
+    "summary": "Grok Build explica que un agente en la nube puede incorporar un segundo repositorio o delegar parte del encargo en otra máquina. Su documentación detalla cómo separar los cambios de cada agente en una rama propia.",
+    "url": "https://x.com/build/status/2135786803621687596",
+    "sourceUrl": "https://docs.grok.com/build/agents-window/subagents",
+    "date": "2026-12-23",
+    "type": "Desarrollo",
+    "checkedAt": "2026-12-27T19:46:57.354Z",
+    "sourceDate": "2026-12-23",
+    "dateBasis": "Fecha del mensaje original en X, confirmada por oEmbed.",
+    "access": "Autor y contenido verificados por oEmbed. Documentación enlazada como contexto."
+  },
+  {
     "name": "Sam Altman",
     "handle": "@sama",
     "title": "Sam Altman pide que el Gobierno de EE. UU. preste más atención a la IA",
@@ -84,6 +98,20 @@
     "access": "Publicación comprobada mediante oEmbed de X"
   },
   {
+    "name": "Grok Bot",
+    "handle": "@bot",
+    "title": "Grok Bot anuncia su llegada a iMessage",
+    "summary": "Según la cuenta de Grok Bot, se puede escribir al asistente en privado o invitarlo a una conversación de grupo en iMessage. El anuncio no concreta países ni planes. La guía móvil describe la aplicación propia y no confirma el acceso en España.",
+    "url": "https://x.com/bot/status/2135437161763844393",
+    "sourceUrl": "https://docs.grok.com/grok-bot/mobile",
+    "date": "2026-12-22",
+    "type": "Anuncio",
+    "checkedAt": "2026-12-27T19:46:57.354Z",
+    "sourceDate": "2026-12-22",
+    "dateBasis": "Fecha del mensaje original en X, confirmada por oEmbed.",
+    "access": "Autor y contenido verificados por oEmbed. Documentación enlazada como contexto."
+  },
+  {
     "name": "Sam Altman",
     "handle": "@sama",
     "title": "Sam Altman propone colaborar con la comunidad criptográfica",
@@ -96,6 +124,20 @@
     "sourceDate": "2026-12-22",
     "dateBasis": "Fecha y autor confirmados por oEmbed oficial de X.",
     "access": "Publicación original comprobada mediante oEmbed oficial de X; declaración atribuida al autor."
+  },
+  {
+    "name": "Google DeepMind",
+    "handle": "@GoogleDeepMind",
+    "title": "DeepMind explica cómo usó Gemini para mejorar las predicciones de AlphaFold 3",
+    "summary": "En 15 casos difíciles de la competición CASP17, los agentes de Gemini buscaron secuencias relacionadas con cada proteína. Según Google, las predicciones que alcanzaron una similitud estructural de al menos 0,90 pasaron de 5 a 10 sobre esos 15 casos. El informe es del 15 de diciembre y DeepMind lo destacó en X el día 21.",
+    "url": "https://x.com/GoogleDeepMind/status/2135015337699451109",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "2026-12-21",
+    "type": "Investigación",
+    "checkedAt": "2026-12-27T19:46:57.354Z",
+    "sourceDate": "2026-12-21",
+    "dateBasis": "Fecha del mensaje original en X, confirmada por oEmbed.",
+    "access": "Autor y contenido verificados por oEmbed. Documentación enlazada como contexto."
   },
   {
     "name": "Anthropic",
