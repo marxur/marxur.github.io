@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-26T20:51:57.614Z",
+  "generated": "2026-12-27T09:17:35.689Z",
   "items": [
+    {
+      "title": "Uni-Merge reúne diez adaptaciones de Qwen4 en un solo modelo descargable",
+      "summary": "inclusionAI combina versiones especializadas en programación, escritura y otras tareas. La descarga más pequeña ocupa 41,1 GiB y necesita un archivo adicional para analizar imágenes.",
+      "url": "/noticias/uni-merge-qwen4-diez-especialidades-20261227.html",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "date": "2026-12-27",
+      "type": "noticia",
+      "source": "inclusionAI",
+      "slug": "uni-merge-qwen4-diez-especialidades-20261227"
+    },
+    {
+      "title": "GitHub amplía el bloqueo de credenciales de Anthropic antes de publicar código",
+      "summary": "La protección de envíos incorpora tres tipos de credenciales de Anthropic. Para las claves de Baseten, GitHub añade alertas y un aviso al proveedor si la exposición es pública.",
+      "url": "/noticias/github-proteccion-credenciales-anthropic-baseten-20261226.html",
+      "category": "Herramientas",
+      "topic": "Seguridad de aplicaciones",
+      "date": "2026-12-26",
+      "type": "noticia",
+      "source": "GitHub",
+      "slug": "github-proteccion-credenciales-anthropic-baseten-20261226"
+    },
     {
       "title": "HappyShrimp 2.0 permite editar música con hasta tres audios de referencia",
       "summary": "Alibaba Cloud detalla tres formas de trabajar en Model Studio. Se puede partir de una descripción, aportar grabaciones de referencia o editar una pieza existente.",

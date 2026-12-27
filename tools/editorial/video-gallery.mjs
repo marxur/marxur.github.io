@@ -9,12 +9,15 @@ const related = v => /^[a-z0-9-]+$/.test(v.relatedSlug || '')
   ? ` · <a href="/noticias/${v.relatedSlug}.html">Leer el análisis de Noticias IA</a>` : '';
 
 export function videoCard(v) {
+  const source = v.contextSource;
+  const more = source?.title && source.url?.startsWith('https://')
+    ? ` <a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title)}</a>` : '';
   return `<article class="channel-video" data-channel="${esc(v.channel || 'Noticias IA')}">
     <button class="video-play" data-inline-video data-youtube-id="${esc(v.id)}" aria-label="Reproducir ${esc(v.title)}">
       <img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
       <span class="play-badge">▶</span><span class="video-platform">${v.language==='en'?'En inglés':'En español'}</span>
     </button>
-    <div><p class="video-author">${byline(v)}</p><h3>${esc(v.title)}</h3>${v.context ? `<p class="video-context">${esc(v.context)}</p>` : ""}
+    <div><p class="video-author">${byline(v)}</p><h3>${esc(v.title)}</h3>${v.context ? `<p class="video-context">${esc(v.context)}${more}</p>` : ""}
     <a href="${link(v)}" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a></div>
   </article>`;
 }

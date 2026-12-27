@@ -1,7 +1,131 @@
 {
-  "edition": "2026-12-26T20:51:57.614Z",
-  "reviewedAt": "2026-12-26T20:51:57.614Z",
+  "edition": "2026-12-27T09:17:35.689Z",
+  "reviewedAt": "2026-12-27T09:17:35.689Z",
   "articles": [
+    {
+      "slug": "uni-merge-qwen4-diez-especialidades-20261227",
+      "dedup_key": "inclusionai-unimerge-qwen4-35b-general-10in1-20261227",
+      "date": "2026-12-27",
+      "company": "inclusionAI",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "tags": [
+        "Qwen",
+        "China",
+        "IA abierta"
+      ],
+      "title": "Uni-Merge reúne diez adaptaciones de Qwen4 en un solo modelo descargable",
+      "summary": "inclusionAI combina versiones especializadas en programación, escritura y otras tareas. La descarga más pequeña ocupa 41,1 GiB y necesita un archivo adicional para analizar imágenes.",
+      "source": "inclusionAI",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "sourceTitle": "Ficha de Uni-Merge Qwen4-35B-A3B General 10in1",
+      "sources": [
+        {
+          "name": "inclusionAI",
+          "title": "Archivos y tamaños de las versiones GGUF",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/tree/main/gguf"
+        },
+        {
+          "name": "inclusionAI",
+          "title": "Historial de publicación",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commits/main"
+        },
+        {
+          "name": "arXiv",
+          "title": "Estudio sobre el método de fusión CalibFlow",
+          "url": "https://arxiv.org/abs/2612.38977"
+        },
+        {
+          "name": "Qwen",
+          "title": "Modelo de partida Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ],
+      "body": [
+        "Un equipo que quiere usar el mismo asistente para revisar código, interpretar capturas de pantalla y redactar documentación suele tener que elegir entre un modelo general y varios especializados. El 27 de diciembre de 2026, inclusionAI publicó una alternativa que combina diez adaptaciones de Qwen4-35B-A3B en una sola descarga.",
+        "Las diez parten del mismo modelo de Qwen. Tres son versiones completas y las otras siete son ajustes que modifican una parte del modelo original. Mediante un método llamado CalibFlow, el equipo integró esos cambios en un único conjunto de pesos. Quien lo instala puede utilizar el resultado sin mantener diez modelos en ejecución."
+      ],
+      "sections": [
+        {
+          "heading": "Qué archivo elegir para probarlo en tu equipo",
+          "body": "Además de los pesos originales de la fusión, el repositorio ofrece dos versiones en formato GGUF que reducen el espacio necesario al guardar los valores con menos precisión. La opción Q4_K_M ocupa unos 41,1 GiB repartidos en dos archivos. La Q8_0 ronda los 55,3 GiB y consta de tres partes."
+        },
+        {
+          "heading": "Por qué hay otro archivo para las imágenes",
+          "body": "Si quieres que el asistente interprete una captura, necesitas también el componente de visión mmproj-F16.gguf, de unos 858 MiB. El tamaño de la descarga indica el espacio que ocuparán los archivos en disco. La memoria necesaria para usarlos depende también del programa y de la longitud de la conversación."
+        }
+      ],
+      "takeaway": "Para comparar esta fusión con Qwen4, prueba la misma tarea de principio a fin en ambos. Por ejemplo, entrega una captura de un error, pide una corrección y comprueba si la explicación en castellano coincide con el cambio propuesto.",
+      "caveat": "Los archivos se distribuyen en un repositorio público con licencia Apache 2.0. La descarga desde España no depende de un plan de chat de Qwen. Las evaluaciones de inclusionAI no permiten anticipar el resultado en castellano ni en un ordenador concreto.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T09:17:35.689Z",
+      "modifiedAt": "2026-12-27T09:17:35.689Z",
+      "detectedAt": "2026-12-27T09:17:35.689Z",
+      "art": "uni-merge-qwen4-diez-especialidades-20261227"
+    },
+    {
+      "slug": "github-proteccion-credenciales-anthropic-baseten-20261226",
+      "dedup_key": "github-secret-scanning-anthropic-baseten-20261226",
+      "date": "2026-12-26",
+      "company": "GitHub",
+      "category": "Herramientas",
+      "topic": "Seguridad de aplicaciones",
+      "tags": [
+        "Anthropic",
+        "Programación"
+      ],
+      "title": "GitHub amplía el bloqueo de credenciales de Anthropic antes de publicar código",
+      "summary": "La protección de envíos incorpora tres tipos de credenciales de Anthropic. Para las claves de Baseten, GitHub añade alertas y un aviso al proveedor si la exposición es pública.",
+      "source": "GitHub",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "sourceTitle": "Nuevos detectores para Anthropic y Baseten",
+      "sources": [
+        {
+          "name": "GitHub",
+          "title": "Cómo funciona la protección de envíos",
+          "url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection"
+        },
+        {
+          "name": "GitHub",
+          "title": "Análisis de credenciales expuestas",
+          "url": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"
+        },
+        {
+          "name": "GitHub",
+          "title": "Qué hacer si se ha filtrado una credencial",
+          "url": "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret"
+        }
+      ],
+      "body": [
+        "Una aplicación que se conecta a Anthropic puede dejar por descuido una credencial en un archivo de configuración. Desde el 26 de diciembre de 2026, GitHub incluye por defecto tres tipos de credenciales de Anthropic en el control que detiene el envío de código al repositorio cuando la protección está activada.",
+        "El cambio cubre los tokens de acceso y de renovación de OAuth, además del secreto que identifica a la aplicación cliente. El bloqueo da al equipo la oportunidad de retirar esos datos antes de compartir el cambio."
+      ],
+      "sections": [
+        {
+          "heading": "Qué ocurre con las claves de Baseten",
+          "body": "GitHub también ha añadido un detector de claves de API de Baseten. Si localiza una en un repositorio público, avisa al proveedor para que pueda revocarla o sustituirla. La lista de nuevos bloqueos automáticos de este anuncio solo incluye las tres credenciales de Anthropic."
+        },
+        {
+          "heading": "Qué repositorios están cubiertos",
+          "body": "Las novedades son gratuitas para los repositorios públicos. En los privados e internos de una organización se requiere GitHub Secret Protection. GitHub no señala un calendario distinto para España. La cobertura depende de la configuración en GitHub, con independencia del plan que se utilice en Claude."
+        }
+      ],
+      "takeaway": "Si una clave ya quedó expuesta, revócala y sustitúyela. Borrar la línea de la versión actual del archivo deja las copias anteriores en el historial.",
+      "caveat": "Un aviso de detección y un envío bloqueado tienen efectos distintos. Si recibes una alerta, comprueba si la credencial llegó a publicarse antes de dar el incidente por resuelto.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T09:17:35.689Z",
+      "modifiedAt": "2026-12-27T09:17:35.689Z",
+      "detectedAt": "2026-12-27T09:17:35.689Z",
+      "art": "github-proteccion-credenciales-anthropic-baseten-20261226"
+    },
     {
       "slug": "happyshrimp-2-musica-edicion",
       "dedup_key": "happyshrimp-2-musica-edicion",
@@ -751,19 +875,30 @@
       "source": "DeepSeek",
       "sourceTitle": "DeepSeek Harness · dsh-v0.4.0-alpha.1",
       "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
-      "sources": [],
+      "sources": [
+        {
+          "name": "DeepSeek",
+          "title": "Búsqueda en la versión alfa 2",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2"
+        },
+        {
+          "name": "DeepSeek",
+          "title": "Primera versión candidata de Harness 0.4.0",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+        }
+      ],
       "body": [
         "Un equipo que guarda el código en una carpeta y los manuales en otra ya puede configurar ambas en un único espacio de DeepSeek Harness. Así puede comparar los nombres que aparecen en la aplicación con los de la documentación sin reorganizar los archivos.",
         "La actualización del 23 de diciembre añade una segunda decisión. El usuario elige qué modelo auxiliar se encarga de los títulos, la traducción, la cronología o la revisión automática. También hay mejoras para previsualizar documentos PDF y de Office extensos."
       ],
       "takeaway": "Empieza con dos carpetas de prueba y comprueba qué materiales necesita consultar el asistente. Mantén fuera las carpetas con información ajena al encargo.",
-      "caveat": "La versión 0.4.0-alpha.1 está en pruebas. La actualización corresponde al programa que organiza el trabajo con los modelos.",
+      "caveat": "La versión 0.4.0-rc.1 sigue en pruebas. La búsqueda corresponde a las sesiones de Harness. El anuncio no modifica los planes del chat de DeepSeek ni las condiciones de su API.",
       "kind": "news",
       "format": "brief",
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-12-24T09:08:26.316Z",
-      "modifiedAt": "2026-12-24T09:08:26.316Z",
+      "modifiedAt": "2026-12-27T09:17:35.689Z",
       "detectedAt": "2026-12-24T09:08:26.316Z",
       "dedup_key": "deepseek-harness-carpetas-modelos-20261223",
       "art": "deepseek-harness-carpetas-modelos-20261223",
@@ -772,7 +907,12 @@
         "China",
         "Agentes IA"
       ],
-      "sections": []
+      "sections": [
+        {
+          "heading": "Actualización del 27 de diciembre de 2026",
+          "body": "El 26 de diciembre, DeepSeek añadió la búsqueda en el historial de sesiones en la versión alfa 2 y la incluyó también en la primera versión candidata de Harness 0.4.0. Desde la barra lateral se puede localizar una conversación por el texto de un mensaje o por una llamada a una herramienta, aunque no se recuerde el título. Por ejemplo, se puede buscar el nombre de un archivo mencionado en una consulta anterior."
+        }
+      ]
     },
     {
       "slug": "qwen-code-retomar-sesiones-20261224",
@@ -16537,6 +16677,8 @@
     }
   ],
   "selectedSlugs": [
+    "github-proteccion-credenciales-anthropic-baseten-20261226",
+    "uni-merge-qwen4-diez-especialidades-20261227",
     "flashcua-latencia-pantalla",
     "ling-33-flash-contexto-multimodal",
     "happyshrimp-2-musica-edicion",
@@ -16947,7 +17089,7 @@
     "coverage": "29 fuentes revisadas con cobertura parcial. Dos publicaciones nuevas verificadas mediante oEmbed de X."
   },
   "frontPageFeatures": [
-    "qwen-code-0320-panel-agentes-habilidades-20261226",
-    "deepseek-busqueda-imagenes-api-20261225"
+    "uni-merge-qwen4-diez-especialidades-20261227",
+    "github-proteccion-credenciales-anthropic-baseten-20261226"
   ]
 }

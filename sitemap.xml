@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.ianoticias.org/</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/sobre.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/editorial.html</loc><lastmod>2026-10-27T22:17:01Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/privacidad.html</loc><lastmod>2026-10-17T19:31:15Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/contacto.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/openai.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/anthropic.html</loc><lastmod>2026-12-24T17:23:39.497Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/anthropic.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/google.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/xai.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/agentes-ia.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/china.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/china.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/deepseek.html</loc><lastmod>2026-12-26T09:24:12.674Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/qwen.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/qwen.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/kimi.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/voz-y-teclado.html</loc><lastmod>2026-12-26T09:24:12.674Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/claude-code-modernization-contexto.html</loc><lastmod>2026-10-17T19:31:15Z</lastmod></url>
@@ -375,7 +375,7 @@
   <url><loc>https://www.ianoticias.org/noticias/video-producto-ia-primer-encargo.html</loc><lastmod>2026-12-22T22:42:58.818Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/servicios-ia-demanda-automatizacion-transcripcion.html</loc><lastmod>2026-12-22T22:42:58.818Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-code-retomar-sesiones-20261224.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/noticias/deepseek-harness-carpetas-modelos-20261223.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/deepseek-harness-carpetas-modelos-20261223.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/openai-sonido-chatgpt-codex-20261223.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/kimi-web-dictado-chino-ingles-20261221.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/catalogo-comercio-fichas-producto-ia.html</loc><lastmod>2026-12-24T09:08:26.316Z</lastmod></url>
@@ -392,4 +392,6 @@
   <url><loc>https://www.ianoticias.org/noticias/flashcua-latencia-pantalla.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/ling-33-flash-contexto-multimodal.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/happyshrimp-2-musica-edicion.html</loc><lastmod>2026-12-26T20:51:57.614Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/uni-merge-qwen4-diez-especialidades-20261227.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/github-proteccion-credenciales-anthropic-baseten-20261226.html</loc><lastmod>2026-12-27T09:17:35.689Z</lastmod></url>
 </urlset>

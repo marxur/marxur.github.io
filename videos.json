@@ -10,7 +10,12 @@
       "kind": "Demostración",
       "language": "es",
       "verifiedAt": "2026-12-26T20:47:24.214Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "contextSource": {
+        "title": "Condiciones de Google Workspace",
+        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+      }
     },
     {
       "id": "Iomc15yAgvU",

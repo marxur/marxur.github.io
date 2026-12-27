@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-27",
+  "reviewedAt": "2026-12-27T09:17:35.689Z",
+  "baseCommitSha": "e17554efa5fbc6807441a07a7d0e234e27120188",
+  "coverage": "Desde la revisión e17554e del 26 de diciembre. Revisión de fuentes desde el día 20. Tres informes del radar y un acumulado, buscador, archivo y 372 artículos.",
+  "sources": [
+    "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+    "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+    "https://developers.google.com/workspace/guides/quota-pricing",
+    "https://developers.google.com/workspace/guides/quota-usage-tiers",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/raw/main/README.md",
+    "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commits/main",
+    "https://github.com/deepseek-ai/deepseek-harness/releases",
+    "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/tree/main/gguf",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commits/main",
+    "https://arxiv.org/abs/2612.38977",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2",
+    "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/tree/main/gguf",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+    "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+    "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+    "https://openai.com/products/release-notes/",
+    "https://claude.com/changelog",
+    "https://gemini.google/release-notes/",
+    "https://x.ai/news",
+    "https://www.anthropic.com/news",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  ],
+  "articles": [
+    {
+      "slug": "uni-merge-qwen4-diez-especialidades-20261227",
+      "dedup_key": "inclusionai-unimerge-qwen4-35b-general-10in1-20261227",
+      "title": "Uni-Merge reúne diez adaptaciones de Qwen4 en un solo modelo descargable",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "name": "inclusionAI",
+          "title": "Archivos y tamaños de las versiones GGUF",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/tree/main/gguf"
+        },
+        {
+          "name": "inclusionAI",
+          "title": "Historial de publicación",
+          "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1/commits/main"
+        },
+        {
+          "name": "arXiv",
+          "title": "Estudio sobre el método de fusión CalibFlow",
+          "url": "https://arxiv.org/abs/2612.38977"
+        },
+        {
+          "name": "Qwen",
+          "title": "Modelo de partida Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "slug": "github-proteccion-credenciales-anthropic-baseten-20261226",
+      "dedup_key": "github-secret-scanning-anthropic-baseten-20261226",
+      "title": "GitHub amplía el bloqueo de credenciales de Anthropic antes de publicar código",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "date": "2026-12-26",
+      "sources": [
+        {
+          "name": "GitHub",
+          "title": "Cómo funciona la protección de envíos",
+          "url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection"
+        },
+        {
+          "name": "GitHub",
+          "title": "Análisis de credenciales expuestas",
+          "url": "https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning"
+        },
+        {
+          "name": "GitHub",
+          "title": "Qué hacer si se ha filtrado una credencial",
+          "url": "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "slug": "deepseek-harness-carpetas-modelos-20261223",
+      "date": "2026-12-23",
+      "modifiedAt": "2026-12-27T09:17:35.689Z",
+      "change": "El 26 de diciembre, DeepSeek añadió la búsqueda en el historial de sesiones en la versión alfa 2 y la incluyó también en la primera versión candidata de Harness 0.4.0. Desde la barra lateral se puede localizar una conversación por el texto de un mensaje o por una llamada a una herramienta, aunque no se recuerde el título. Por ejemplo, se puede buscar el nombre de un archivo mencionado en una consulta anterior.",
+      "sources": [
+        {
+          "name": "DeepSeek",
+          "title": "Búsqueda en la versión alfa 2",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2"
+        },
+        {
+          "name": "DeepSeek",
+          "title": "Primera versión candidata de Harness 0.4.0",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "slug": "uni-merge-qwen4-diez-especialidades-20261227",
+      "title": "Uni-Merge reúne diez adaptaciones de Qwen4 en un solo modelo descargable",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "visualSubject": "Diez adaptaciones de Qwen4 que se combinan en un modelo local con un componente de visión separado",
+      "prompt": "Ilustración editorial apaisada 3:2. Diez adaptaciones de Qwen4 que se combinan en un modelo local con un componente de visión separado. Sin texto ni interfaces inventadas.",
+      "avoid": [
+        "Logotipos sin permiso",
+        "Imágenes compartidas",
+        "Datos personales o claves reales"
+      ],
+      "requestedAt": "2026-12-27T09:17:35.689Z",
+      "status": "pending"
+    },
+    {
+      "slug": "github-proteccion-credenciales-anthropic-baseten-20261226",
+      "title": "GitHub amplía el bloqueo de credenciales de Anthropic antes de publicar código",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "visualSubject": "Control de GitHub que detiene el envío de un archivo con credenciales de Anthropic antes de que llegue al repositorio",
+      "prompt": "Ilustración editorial apaisada 3:2. Control de GitHub que detiene el envío de un archivo con credenciales de Anthropic antes de que llegue al repositorio. Sin texto ni interfaces inventadas.",
+      "avoid": [
+        "Logotipos sin permiso",
+        "Imágenes compartidas",
+        "Datos personales o claves reales"
+      ],
+      "requestedAt": "2026-12-27T09:17:35.689Z",
+      "status": "pending"
+    },
+    {
+      "slug": "deepseek-harness-carpetas-modelos-20261223",
+      "status": "retained",
+      "rights": "Diagrama original ya asignado a esta noticia."
+    }
+  ],
+  "discarded": [
+    "Sin cambios sustanciales en ChatGPT posteriores al 23 de diciembre. La API directa de Kimi sigue sin acceso general documentado.",
+    "DeepSeek Harness se amplía en su URL original. Qwen Code, Ling, HappyShrimp y FlashCUA ya están en el archivo.",
+    "Codestral queda pendiente de aclarar fechas de retirada. Se omiten ajustes menores, recuperaciones antiguas, asuntos excluidos y cifras sin contraste suficiente."
+  ],
+  "videos": {
+    "checkedAt": "2026-12-27T09:14:26.511Z",
+    "channels": [
+      {
+        "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+        "status": "ok"
+      },
+      {
+        "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+        "status": "ok"
+      },
+      {
+        "channelId": "UC36xmz34q02JYaZYKrMwXng",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "status": "ok"
+      }
+    ],
+    "featured": [
+      "LJXDQSw6bw0",
+      "Iomc15yAgvU",
+      "XuCgseUB3sc",
+      "K6omMhXl4yM",
+      "b4vvqyKKX4w",
+      "KklscFlqiRc",
+      "Kp_RD-ceai8",
+      "0R96QvzoPfI"
+    ],
+    "archive": [
+      "a2kwl5REDFw",
+      "CG3CnfiXE1s",
+      "Rkk84fbhru0",
+      "SvEQvY-j5sM",
+      "PWdh2rfqr0o",
+      "n-vZTywJFd8",
+      "3pDab_OCGeg",
+      "jgPRijtENYI",
+      "38XwOawsd_c",
+      "Z7DGtitGhp4",
+      "eog15BLdmh4",
+      "660frlJUsBM",
+      "8QARK6c7yR4",
+      "Q1ZCj4CJ8-o",
+      "YMuIKGqvyoQ",
+      "ZqYSUMUJFgs",
+      "l3FJZzTTXl0",
+      "1tyywaRhWck",
+      "2Ny67SAw7JA",
+      "LTjFyjJPhA0",
+      "3oZgQfKyVsI"
+    ],
+    "decision": "Selección sin cambios. Se añade contexto y enlace al calendario de Google junto al vídeo LJXDQSw6bw0. Título y autor originales conservados.",
+    "sources": [
+      "https://developers.google.com/workspace/guides/quota-pricing",
+      "https://developers.google.com/workspace/guides/quota-usage-tiers"
+    ]
+  },
+  "xSelection": {
+    "coverage": "Parcial por búsqueda, sin originales nuevos verificados. Se conserva el módulo anterior.",
+    "posts": []
+  },
+  "limitations": [
+    "Sin pruebas de pago ni de rendimiento.",
+    "Sin imagen autorizada para las dos piezas nuevas. Sin coincidencias específicas en Commons. Tarjetas de texto y solicitudes por noticia.",
+    "Acceso directo a x.ai/news con error 403. Consulta alternativa del índice de noticias oficial."
+  ]
+}
