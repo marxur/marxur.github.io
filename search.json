@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-27T09:17:35.689Z",
+  "generated": "2026-12-27T17:14:50.721Z",
   "items": [
+    {
+      "title": "SK hynix empieza a fabricar en serie memoria HBM4E de 32 GB para aceleradores de IA",
+      "summary": "La primera configuración que entra en producción apila ocho capas. Los fabricantes de equipos podrán validarla antes de incorporarla a sus sistemas.",
+      "url": "/noticias/sk-hynix-hbm4e-produccion-ocho-capas-20261227.html",
+      "category": "Hardware",
+      "topic": "Memoria para IA",
+      "date": "2026-12-27",
+      "type": "noticia",
+      "source": "SK hynix",
+      "slug": "sk-hynix-hbm4e-produccion-ocho-capas-20261227"
+    },
+    {
+      "title": "CrewAI permite a los agentes buscar por significado en archivos de Excel",
+      "summary": "La herramienta experimental de CrewAI 1.15.55 admite libros XLSX y XLSM. La configuración predeterminada utiliza servicios de OpenAI para procesar el contenido.",
+      "url": "/noticias/crewai-busqueda-semantica-excel-20261226.html",
+      "category": "Herramientas",
+      "topic": "Hojas de cálculo",
+      "date": "2026-12-26",
+      "type": "noticia",
+      "source": "CrewAI",
+      "slug": "crewai-busqueda-semantica-excel-20261226"
+    },
     {
       "title": "Uni-Merge reúne diez adaptaciones de Qwen4 en un solo modelo descargable",
       "summary": "inclusionAI combina versiones especializadas en programación, escritura y otras tareas. La descarga más pequeña ocupa 41,1 GiB y necesita un archivo adicional para analizar imágenes.",

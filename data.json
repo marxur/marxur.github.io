@@ -1,7 +1,125 @@
 {
-  "edition": "2026-12-27T09:17:35.689Z",
-  "reviewedAt": "2026-12-27T09:17:35.689Z",
+  "edition": "2026-12-27T17:14:50.721Z",
+  "reviewedAt": "2026-12-27T17:14:50.721Z",
   "articles": [
+    {
+      "slug": "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
+      "dedup_key": "sk-hynix-hbm4e-production-20261227",
+      "date": "2026-12-27",
+      "company": "SK hynix",
+      "category": "Hardware",
+      "topic": "Memoria para IA",
+      "tags": [
+        "Hardware",
+        "Centros de datos"
+      ],
+      "title": "SK hynix empieza a fabricar en serie memoria HBM4E de 32 GB para aceleradores de IA",
+      "summary": "La primera configuración que entra en producción apila ocho capas. Los fabricantes de equipos podrán validarla antes de incorporarla a sus sistemas.",
+      "source": "SK hynix",
+      "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "sourceTitle": "Inicio de la producción en serie de HBM4E",
+      "sources": [
+        {
+          "name": "SK hynix",
+          "title": "Muestras de doce capas del 18 de junio",
+          "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/"
+        },
+        {
+          "name": "Reuters",
+          "title": "Qué implica el inicio de la producción para los clientes",
+          "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
+        }
+      ],
+      "body": [
+        "SK hynix anunció el 27 de diciembre de 2026 que ha empezado a fabricar en serie su memoria HBM4E de ocho capas. Cada módulo tiene 32 GB de capacidad. La compañía surcoreana prevé suministrar las primeras unidades a fabricantes que necesitan comprobar cómo funcionan junto a sus procesadores de inteligencia artificial.",
+        "La elección puede parecer extraña. El 18 de junio, SK hynix ya había enviado muestras de 48 GB. Aquella versión reunía doce capas de memoria. La empresa preparó en paralelo una variante de ocho y asegura que ha adelantado su producción porque varios clientes prefieren esa configuración."
+      ],
+      "sections": [
+        {
+          "heading": "Qué significan los 32 GB",
+          "body": "Cada una de las ocho capas almacena 32 gigabits. En conjunto suman 256 gigabits, equivalentes a 32 gigabytes. Esa cifra corresponde a un módulo. Un acelerador puede integrar varios, así que para conocer su memoria total hace falta saber cuántos lleva y de qué capacidad."
+        },
+        {
+          "heading": "Por qué importa la velocidad de la memoria",
+          "body": "Cuando un procesador necesita leer una y otra vez los parámetros de un modelo, puede pasar parte del tiempo esperando a que lleguen los datos. SK hynix atribuye a la nueva HBM4E una velocidad superior a 16 gigabits por segundo por pin y una mejora de más del 20 % en eficiencia energética frente a HBM4. Son cifras del fabricante para la memoria. El rendimiento de una aplicación depende también del procesador y de la tarea."
+        }
+      ],
+      "takeaway": "Para comparar dos aceleradores conviene separar la capacidad total, que condiciona qué modelos caben en memoria, del ancho de banda, que indica cuántos datos pueden moverse por segundo.",
+      "caveat": "SK hynix no ha precisado cuándo empezarán las entregas a gran escala ni qué equipos se venderán en España con esta memoria. La validación por los fabricantes es un paso previo a la venta de los sistemas terminados.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T17:14:50.721Z",
+      "modifiedAt": "2026-12-27T17:14:50.721Z",
+      "detectedAt": "2026-12-27T17:14:50.721Z",
+      "art": "sk-hynix-hbm4e-produccion-ocho-capas-20261227"
+    },
+    {
+      "slug": "crewai-busqueda-semantica-excel-20261226",
+      "dedup_key": "crewai-11555-xlsx-mcp-20261226",
+      "date": "2026-12-26",
+      "company": "CrewAI",
+      "category": "Herramientas",
+      "topic": "Hojas de cálculo",
+      "tags": [
+        "Agentes IA",
+        "Programación"
+      ],
+      "title": "CrewAI permite a los agentes buscar por significado en archivos de Excel",
+      "summary": "La herramienta experimental de CrewAI 1.15.55 admite libros XLSX y XLSM. La configuración predeterminada utiliza servicios de OpenAI para procesar el contenido.",
+      "source": "CrewAI",
+      "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+      "sourceTitle": "Cambios de la versión 1.15.55",
+      "sources": [
+        {
+          "name": "CrewAI",
+          "title": "Formatos compatibles y configuración de la búsqueda",
+          "url": "https://docs.crewai.com/v1.15.55/en/tools/file-document/xlsxsearchtool"
+        },
+        {
+          "name": "CrewAI",
+          "title": "Cómo se leen las hojas y sus encabezados",
+          "url": "https://github.com/crewAIInc/crewAI/blob/1.15.55/lib/crewai-tools/src/crewai_tools/rag/loaders/xlsx_loader.py"
+        },
+        {
+          "name": "CrewAI",
+          "title": "Versión anterior 1.15.54",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54"
+        },
+        {
+          "name": "PyPI",
+          "title": "Paquete de Python 1.15.55",
+          "url": "https://pypi.org/project/crewai/1.15.55/"
+        }
+      ],
+      "body": [
+        "En un registro de incidencias, un empleado anota «el paquete llegó tarde» y otro escribe «entrega fuera de plazo». Buscar la palabra «retraso» puede dejar fuera ambos casos. La nueva herramienta de CrewAI permite pedirle a un agente que busque por el significado de la consulta, aunque las filas empleen otras palabras.",
+        "CrewAI publicó el 26 de diciembre de 2026 la versión 1.15.55 de su software para crear agentes. Respecto a la 1.15.54, incorpora XLSXSearchTool al paquete de herramientas y sustituye el cliente que empleaba para conectarse a servidores MCP por uno propio."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo preparar la hoja",
+          "body": "El lector toma la primera fila de cada hoja como encabezado y asocia los valores de las filas siguientes con esos nombres de columna. Si el libro empieza con un título general y varias filas vacías, conviene preparar una copia con los encabezados al principio. La herramienta admite archivos XLSX y XLSM sin ejecutar macros. Los libros antiguos en formato XLS quedan fuera."
+        },
+        {
+          "heading": "Qué revisar antes de usar datos internos",
+          "body": "Aunque el archivo esté en tu ordenador, la configuración predeterminada utiliza OpenAI para representar el texto en forma de vectores y elaborar los resúmenes. El desarrollador puede cambiar esos servicios. Antes de trabajar con datos internos, comprueba a qué proveedor se enviará el contenido y prueba la búsqueda con una copia que contenga datos ficticios."
+        }
+      ],
+      "takeaway": "Usa la búsqueda para localizar posibles coincidencias y vuelve a las filas originales para comprobarlas. Si necesitas contar todos los retrasos, conviene aplicar después un criterio preciso sobre las fechas de entrega.",
+      "caveat": "La función sigue en pruebas. Se instala con las herramientas de Python de CrewAI y no aparece en el menú de Excel. El paquete se publica sin un calendario por países. En España, el acceso a los modelos y su coste dependen del proveedor configurado.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-27T17:14:50.721Z",
+      "modifiedAt": "2026-12-27T17:14:50.721Z",
+      "detectedAt": "2026-12-27T17:14:50.721Z",
+      "art": "crewai-busqueda-semantica-excel-20261226"
+    },
     {
       "slug": "uni-merge-qwen4-diez-especialidades-20261227",
       "dedup_key": "inclusionai-unimerge-qwen4-35b-general-10in1-20261227",
@@ -16677,6 +16795,8 @@
     }
   ],
   "selectedSlugs": [
+    "crewai-busqueda-semantica-excel-20261226",
+    "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
     "github-proteccion-credenciales-anthropic-baseten-20261226",
     "uni-merge-qwen4-diez-especialidades-20261227",
     "flashcua-latencia-pantalla",
@@ -17089,7 +17209,7 @@
     "coverage": "29 fuentes revisadas con cobertura parcial. Dos publicaciones nuevas verificadas mediante oEmbed de X."
   },
   "frontPageFeatures": [
-    "uni-merge-qwen4-diez-especialidades-20261227",
-    "github-proteccion-credenciales-anthropic-baseten-20261226"
+    "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
+    "crewai-busqueda-semantica-excel-20261226"
   ]
 }

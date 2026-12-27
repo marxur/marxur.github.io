@@ -245,5 +245,212 @@
     "Sin pruebas de pago ni de rendimiento.",
     "Sin imagen autorizada para las dos piezas nuevas. Sin coincidencias específicas en Commons. Tarjetas de texto y solicitudes por noticia.",
     "Acceso directo a x.ai/news con error 403. Consulta alternativa del índice de noticias oficial."
+  ],
+  "additionalReviews": [
+    {
+      "reviewedAt": "2026-12-27T17:14:50.721Z",
+      "baseCommitSha": "802a7a5972304e47a3d47bb40ee2a2210fefa48a",
+      "coverage": "Dos informes tras la revisión matinal y fuentes desde el día 20. Archivo, buscador y 374 artículos.",
+      "sources": [
+        "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+        "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+        "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+        "https://docs.crewai.com/v1.15.55/en/tools/file-document/xlsxsearchtool",
+        "https://github.com/crewAIInc/crewAI/blob/1.15.55/lib/crewai-tools/src/crewai_tools/rag/loaders/xlsx_loader.py",
+        "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+        "https://pypi.org/project/crewai/1.15.55/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "https://platform.kimi.ai/docs/pricing/chat",
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "https://x.ai/news",
+        "https://api-docs.deepseek.com/updates/",
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+        "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+        "https://openai.com/products/release-notes/",
+        "https://claude.com/changelog",
+        "https://gemini.google/release-notes/",
+        "https://www.anthropic.com/news"
+      ],
+      "articles": [
+        {
+          "slug": "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
+          "dedup_key": "sk-hynix-hbm4e-production-20261227",
+          "title": "SK hynix empieza a fabricar en serie memoria HBM4E de 32 GB para aceleradores de IA",
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "date": "2026-12-27",
+          "sources": [
+            {
+              "name": "SK hynix",
+              "title": "Muestras de doce capas del 18 de junio",
+              "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/"
+            },
+            {
+              "name": "Reuters",
+              "title": "Qué implica el inicio de la producción para los clientes",
+              "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
+            }
+          ]
+        },
+        {
+          "slug": "crewai-busqueda-semantica-excel-20261226",
+          "dedup_key": "crewai-11555-xlsx-mcp-20261226",
+          "title": "CrewAI permite a los agentes buscar por significado en archivos de Excel",
+          "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+          "date": "2026-12-26",
+          "sources": [
+            {
+              "name": "CrewAI",
+              "title": "Formatos compatibles y configuración de la búsqueda",
+              "url": "https://docs.crewai.com/v1.15.55/en/tools/file-document/xlsxsearchtool"
+            },
+            {
+              "name": "CrewAI",
+              "title": "Cómo se leen las hojas y sus encabezados",
+              "url": "https://github.com/crewAIInc/crewAI/blob/1.15.55/lib/crewai-tools/src/crewai_tools/rag/loaders/xlsx_loader.py"
+            },
+            {
+              "name": "CrewAI",
+              "title": "Versión anterior 1.15.54",
+              "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54"
+            },
+            {
+              "name": "PyPI",
+              "title": "Paquete de Python 1.15.55",
+              "url": "https://pypi.org/project/crewai/1.15.55/"
+            }
+          ]
+        }
+      ],
+      "corrections": [],
+      "images": [
+        {
+          "slug": "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
+          "title": "SK hynix empieza a fabricar en serie memoria HBM4E de 32 GB para aceleradores de IA",
+          "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "visualSubject": "Módulo HBM4E de SK hynix con ocho capas de memoria apiladas sobre un chip base, corte esquemático",
+          "prompt": "Ilustración editorial apaisada 3:2. Módulo HBM4E de SK hynix con ocho capas de memoria apiladas sobre un chip base, corte esquemático. Sin texto ni interfaces inventadas.",
+          "avoid": [
+            "Logotipos sin permiso",
+            "Imágenes compartidas",
+            "Datos personales"
+          ],
+          "requestedAt": "2026-12-27T17:14:50.721Z",
+          "status": "pending"
+        },
+        {
+          "slug": "crewai-busqueda-semantica-excel-20261226",
+          "title": "CrewAI permite a los agentes buscar por significado en archivos de Excel",
+          "sourceUrl": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+          "visualSubject": "Búsqueda semántica de CrewAI en una hoja de cálculo con dos filas de incidencias relacionadas entre sí",
+          "prompt": "Ilustración editorial apaisada 3:2. Búsqueda semántica de CrewAI en una hoja de cálculo con dos filas de incidencias relacionadas entre sí. Sin texto ni interfaces inventadas.",
+          "avoid": [
+            "Logotipos sin permiso",
+            "Imágenes compartidas",
+            "Datos personales"
+          ],
+          "requestedAt": "2026-12-27T17:14:50.721Z",
+          "status": "pending"
+        }
+      ],
+      "discarded": [
+        "Sin cambios sustanciales en ChatGPT posteriores al 23 de diciembre. La API directa de Kimi sigue sin acceso general documentado.",
+        "DeepSeek Harness y Qwen Code ya están cubiertos. Los datos semanales de OpenCode no indican usuarios únicos. El parche de Vercel afecta a un caso limitado.",
+        "Sin acceso directo al estudio sobre referencias inexistentes en Nature. Se omiten recuperaciones antiguas, anuncios sin fecha verificable y publicaciones sociales sin confirmar."
+      ],
+      "videos": {
+        "checkedAt": "2026-12-27T17:11:25.522Z",
+        "channels": [
+          {
+            "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC36xmz34q02JYaZYKrMwXng",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+            "status": "ok"
+          }
+        ],
+        "featured": [
+          "LJXDQSw6bw0",
+          "Iomc15yAgvU",
+          "XuCgseUB3sc",
+          "K6omMhXl4yM",
+          "b4vvqyKKX4w",
+          "KklscFlqiRc",
+          "Kp_RD-ceai8",
+          "0R96QvzoPfI"
+        ],
+        "archive": [
+          "a2kwl5REDFw",
+          "CG3CnfiXE1s",
+          "Rkk84fbhru0",
+          "SvEQvY-j5sM",
+          "PWdh2rfqr0o",
+          "n-vZTywJFd8",
+          "3pDab_OCGeg",
+          "jgPRijtENYI",
+          "38XwOawsd_c",
+          "Z7DGtitGhp4",
+          "eog15BLdmh4",
+          "660frlJUsBM",
+          "8QARK6c7yR4",
+          "Q1ZCj4CJ8-o",
+          "YMuIKGqvyoQ",
+          "ZqYSUMUJFgs",
+          "l3FJZzTTXl0",
+          "1tyywaRhWck",
+          "2Ny67SAw7JA",
+          "LTjFyjJPhA0",
+          "3oZgQfKyVsI"
+        ],
+        "decision": "Sin cambios en los identificadores tras la revisión de los diez canales. Se conserva la aclaración sobre Google y el enlace del archivo al análisis de Jon Hernández. El nuevo corto sobre portafolios no se destaca."
+      },
+      "xSelection": {
+        "coverage": "Parcial por búsqueda, sin originales nuevos verificados. Se conserva el módulo anterior.",
+        "posts": []
+      },
+      "limitations": [
+        "Sin pruebas de pago ni de rendimiento.",
+        "Sin imagen autorizada para las dos piezas nuevas. Commons no aportó recursos específicos y una búsqueda falló. Tarjetas de texto y solicitudes por noticia.",
+        "Acceso directo a x.ai/news con error 403. Consulta alternativa del índice de noticias oficial. Reuters leído en su distribución en Investing.com."
+      ]
+    }
   ]
 }
