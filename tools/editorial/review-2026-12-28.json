@@ -1,0 +1,242 @@
+{
+  "reviewedAt": "2026-12-28T09:23:02.869Z",
+  "baseCommitSha": "a3ab3009c10efcf5a652917682a3911abaf6c34d",
+  "coverage": "Tres informes y acumulado desde el 27 por la tarde. Revisión del 21 al 28 de diciembre sobre 379 artículos y archivo.",
+  "sources": [
+    "https://docs.perplexity.ai/docs/resources/changelog",
+    "https://docs.perplexity.ai/docs/orchestrator/models",
+    "https://docs.perplexity.ai/docs/orchestrator/quickstart",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+    "https://github.com/QwenLM/qwen-code/pull/22473",
+    "https://github.com/QwenLM/qwen-code/pull/22550",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+    "https://github.com/QwenLM/qwen-code",
+    "https://registry.npmjs.org/@qwen-code/qwen-code/latest",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "https://api-docs.deepseek.com/updates/",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+    "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+    "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+    "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+    "https://openai.com/products/release-notes/",
+    "https://claude.com/changelog",
+    "https://gemini.google/release-notes/",
+    "https://www.anthropic.com/news",
+    "https://blog.tensorplay.cn/en/posts/soulplay-27b-tensorplay-mega/",
+    "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+    "https://arxiv.org/abs/2612.39766",
+    "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+    "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+    "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+    "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "https://cmu-l3.github.io/blog/2026/flashcua/",
+    "https://api-docs.deepseek.com/guides/search/",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "https://arxiv.org/abs/2612.40932",
+    "https://arxiv.org/abs/2612.41443",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "https://github.com/OpenBMB/MiniCPM-o",
+    "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "https://claude.com/changelog/projects-can-message-each-other",
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+    "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+    "https://proton.me/blog/proton-translate",
+    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "https://openai.com/index/voyager/",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://chatgpt.com/pricing/",
+    "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+    "https://www.kimi.com/en/product-updates/",
+    "https://github.com/deepseek-ai/deepseek-harness/releases",
+    "https://github.com/QwenLM/qwen-code/releases",
+    "https://huggingface.co/blog"
+  ],
+  "articles": [
+    {
+      "slug": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
+      "dedup_key": "perplexity-orchestrator-deepseek-v41-flash-1017-sunset-1214",
+      "title": "Perplexity retirará una versión de DeepSeek V4.1 Flash el 15 de enero de 2027",
+      "sourceUrl": "https://docs.perplexity.ai/docs/resources/changelog",
+      "date": "2026-12-28",
+      "dateBasis": "detected",
+      "sources": [
+        {
+          "name": "Perplexity",
+          "title": "Identificadores, límites y tarifas de Orchestrator",
+          "url": "https://docs.perplexity.ai/docs/orchestrator/models"
+        },
+        {
+          "name": "Perplexity",
+          "title": "Acceso a Orchestrator con una clave de API",
+          "url": "https://docs.perplexity.ai/docs/orchestrator/quickstart"
+        }
+      ]
+    },
+    {
+      "slug": "qwen-code-0331-editar-identificador-modelo",
+      "dedup_key": "qwen-code-0-33-1-model-id-reference-migration",
+      "title": "Qwen Code 0.33.1 permite cambiar el identificador de un modelo sin borrar su configuración",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "date": "2026-12-28",
+      "dateBasis": "source",
+      "sources": [
+        {
+          "name": "Qwen Code",
+          "title": "Edición del identificador y migración de referencias",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22473"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Permisos y preguntas en sesiones gestionadas",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22550"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Notas de la versión 0.32.0",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Instalación y proveedores compatibles",
+          "url": "https://github.com/QwenLM/qwen-code"
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "images": [
+    {
+      "slug": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
+      "title": "Perplexity retirará una versión de DeepSeek V4.1 Flash el 15 de enero de 2027",
+      "sourceUrl": "https://docs.perplexity.ai/docs/resources/changelog",
+      "visualSubject": "Dos rutas de configuración de DeepSeek V4.1 Flash en Perplexity Orchestrator, con migración de 1017 a 1214",
+      "prompt": "Ilustración editorial apaisada 3:2. Dos rutas de configuración de DeepSeek V4.1 Flash en Perplexity Orchestrator, con migración de 1017 a 1214. Sin texto ni interfaces inventadas.",
+      "avoid": [
+        "Logotipos sin permiso",
+        "Imágenes compartidas",
+        "Datos personales"
+      ],
+      "requestedAt": "2026-12-28T09:23:02.869Z",
+      "status": "pending"
+    },
+    {
+      "slug": "qwen-code-0331-editar-identificador-modelo",
+      "title": "Qwen Code 0.33.1 permite cambiar el identificador de un modelo sin borrar su configuración",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "visualSubject": "Qwen Code y conexiones entre un modelo predeterminado y sus modelos de reserva al cambiar un identificador",
+      "prompt": "Ilustración editorial apaisada 3:2. Qwen Code y conexiones entre un modelo predeterminado y sus modelos de reserva al cambiar un identificador. Sin texto ni interfaces inventadas.",
+      "avoid": [
+        "Logotipos sin permiso",
+        "Imágenes compartidas",
+        "Datos personales"
+      ],
+      "requestedAt": "2026-12-28T09:23:02.869Z",
+      "status": "pending"
+    }
+  ],
+  "discarded": [
+    "ChatGPT sin cambios sustanciales posteriores al 23. Kimi mantiene el aviso en la guía. Harness rc.1 ya cubierto.",
+    "Se agrupan el límite y la retirada en Orchestrator. Qwen Code 0.33.1 sustituye a la pista nocturna. Se omiten parches menores, adelantos de Grok y Google sin acceso general documentado y promociones.",
+    "FLUX Video Upscale V2 sin fecha precisa en la documentación consultada."
+  ],
+  "videos": {
+    "checkedAt": "2026-12-28T09:19:46.034Z",
+    "channels": [
+      {
+        "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+        "status": "ok"
+      },
+      {
+        "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+        "status": "ok"
+      },
+      {
+        "channelId": "UC36xmz34q02JYaZYKrMwXng",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status": "ok"
+      },
+      {
+        "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "status": "ok"
+      }
+    ],
+    "featured": [
+      "UsMKoY-e6nY",
+      "LJXDQSw6bw0",
+      "Iomc15yAgvU",
+      "XuCgseUB3sc",
+      "b4vvqyKKX4w",
+      "KklscFlqiRc",
+      "Kp_RD-ceai8",
+      "0R96QvzoPfI"
+    ],
+    "archive": [
+      "a2kwl5REDFw",
+      "CG3CnfiXE1s",
+      "Rkk84fbhru0",
+      "SvEQvY-j5sM",
+      "PWdh2rfqr0o",
+      "n-vZTywJFd8",
+      "3pDab_OCGeg",
+      "jgPRijtENYI",
+      "38XwOawsd_c",
+      "Z7DGtitGhp4",
+      "eog15BLdmh4",
+      "660frlJUsBM",
+      "8QARK6c7yR4",
+      "Q1ZCj4CJ8-o",
+      "YMuIKGqvyoQ",
+      "ZqYSUMUJFgs",
+      "l3FJZzTTXl0",
+      "1tyywaRhWck",
+      "2Ny67SAw7JA",
+      "LTjFyjJPhA0",
+      "3oZgQfKyVsI",
+      "K6omMhXl4yM"
+    ],
+    "decision": "Los diez canales responden, mismos ocho destacados y 22 archivados. Se conserva el contexto y los enlaces relacionados."
+  },
+  "xSelection": {
+    "coverage": "Parcial por búsqueda, sin originales nuevos verificados. Se conserva el módulo anterior.",
+    "posts": []
+  },
+  "limitations": [
+    "Sin pruebas de pago ni de rendimiento.",
+    "Sin imagen autorizada para las dos piezas nuevas. Commons no aportó recursos específicos y una búsqueda falló. Tarjetas de texto y solicitudes por noticia.",
+    "Acceso directo a x.ai y a perfiles de X limitado por HTTP 403. Consulta parcial por búsqueda. Fecha del aviso de Perplexity disponible solo por mes, se registra la detección y la fecha exacta de retirada."
+  ]
+}

@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-27T20:43:20.189Z",
+  "generated": "2026-12-28T09:23:02.869Z",
   "items": [
+    {
+      "title": "Perplexity retirará una versión de DeepSeek V4.1 Flash el 15 de enero de 2027",
+      "summary": "El identificador sin sufijo de la API Orchestrator sigue apuntando a la versión que se retira. Quienes lo usen en sus aplicaciones deben cambiarlo antes de esa fecha.",
+      "url": "/noticias/perplexity-orchestrator-deepseek-v41-flash-migracion-1214.html",
+      "category": "Herramientas",
+      "topic": "API de modelos",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Perplexity",
+      "slug": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214"
+    },
+    {
+      "title": "Qwen Code 0.33.1 permite cambiar el identificador de un modelo sin borrar su configuración",
+      "summary": "La interfaz web actualiza las referencias al modelo en los ajustes que dependen de él. También permite distinguir cuándo un agente espera una autorización y cuándo necesita una respuesta.",
+      "url": "/noticias/qwen-code-0331-editar-identificador-modelo.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Qwen Code",
+      "slug": "qwen-code-0331-editar-identificador-modelo"
+    },
     {
       "title": "TensorPlay publica SoulPlay-27B con una versión para una sola tarjeta de 24 GB",
       "summary": "El modelo de conversación en chino e inglés admite imágenes. TensorPlay ofrece los pesos completos y varias ediciones comprimidas para ejecutarlo en local.",

@@ -1,7 +1,128 @@
 {
-  "edition": "2026-12-27T20:43:20.189Z",
-  "reviewedAt": "2026-12-27T20:43:20.189Z",
+  "edition": "2026-12-28T09:23:02.869Z",
+  "reviewedAt": "2026-12-28T09:23:02.869Z",
   "articles": [
+    {
+      "slug": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
+      "dedup_key": "perplexity-orchestrator-deepseek-v41-flash-1017-sunset-1214",
+      "dateBasis": "detected",
+      "company": "Perplexity",
+      "category": "Herramientas",
+      "topic": "API de modelos",
+      "tags": [
+        "DeepSeek",
+        "Perplexity",
+        "API"
+      ],
+      "title": "Perplexity retirará una versión de DeepSeek V4.1 Flash el 15 de enero de 2027",
+      "summary": "El identificador sin sufijo de la API Orchestrator sigue apuntando a la versión que se retira. Quienes lo usen en sus aplicaciones deben cambiarlo antes de esa fecha.",
+      "source": "Perplexity",
+      "sourceUrl": "https://docs.perplexity.ai/docs/resources/changelog",
+      "sourceTitle": "Registro de cambios de la API de Perplexity",
+      "sources": [
+        {
+          "name": "Perplexity",
+          "title": "Identificadores, límites y tarifas de Orchestrator",
+          "url": "https://docs.perplexity.ai/docs/orchestrator/models"
+        },
+        {
+          "name": "Perplexity",
+          "title": "Acceso a Orchestrator con una clave de API",
+          "url": "https://docs.perplexity.ai/docs/orchestrator/quickstart"
+        }
+      ],
+      "body": [
+        "Una aplicación puede estar usando la versión de DeepSeek que Perplexity va a retirar aunque su configuración no mencione ningún número de revisión. En la API Orchestrator, el nombre perplexity/deepseek-v4.1-flash corresponde a la edición 1017, publicada por DeepSeek el 17 de octubre de 2026.",
+        "Perplexity ha fijado el fin del servicio para esa versión el 15 de enero de 2027. En su registro de diciembre pide sustituir el identificador anterior por perplexity/deepseek-v4.1-flash-1214 antes de esa fecha. El sufijo 1214 identifica la edición del 14 de diciembre."
+      ],
+      "sections": [
+        {
+          "heading": "Qué cambia al pasar a la versión 1214",
+          "body": "Perplexity mantiene el precio por millón de tokens en 0,30 dólares para la entrada y 1,20 dólares para la salida. Lo que puede cambiar es el tamaño de la respuesta. El proveedor ha elevado el máximo de la versión 1214 de 65.536 a 393.216 tokens, incluido el razonamiento. Si la aplicación no especifica un límite, se mantienen los 32.000 de partida."
+        },
+        {
+          "heading": "Cómo calcular el espacio disponible",
+          "body": "La consulta y la respuesta comparten una capacidad de 1.048.576 tokens. Para reservar los 393.216 de salida, la entrada completa, incluido el historial, debe ocupar como máximo 655.360. Una respuesta más larga puede aumentar el coste aunque la tarifa por token sea la misma."
+        }
+      ],
+      "takeaway": "Busca el identificador completo en la configuración de cada aplicación y en las tareas programadas. Si ya termina en -1214, esa integración ya usa la versión de destino.",
+      "caveat": "El cambio afecta a la API de Perplexity. Ambas versiones figuran desde el nivel de uso Tier 0 y requieren una clave de API. El aviso no distingue países ni anuncia condiciones específicas para España. Quienes se conectan directamente a DeepSeek deben consultar el calendario de ese proveedor.",
+      "date": "2026-12-28",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-28T09:23:02.869Z",
+      "modifiedAt": "2026-12-28T09:23:02.869Z",
+      "detectedAt": "2026-12-28T09:23:02.869Z",
+      "art": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214"
+    },
+    {
+      "slug": "qwen-code-0331-editar-identificador-modelo",
+      "dedup_key": "qwen-code-0-33-1-model-id-reference-migration",
+      "dateBasis": "source",
+      "company": "Alibaba",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "tags": [
+        "Qwen",
+        "Agentes IA",
+        "Programación",
+        "China"
+      ],
+      "title": "Qwen Code 0.33.1 permite cambiar el identificador de un modelo sin borrar su configuración",
+      "summary": "La interfaz web actualiza las referencias al modelo en los ajustes que dependen de él. También permite distinguir cuándo un agente espera una autorización y cuándo necesita una respuesta.",
+      "source": "Qwen Code",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "sourceTitle": "Notas de la versión 0.33.1",
+      "sources": [
+        {
+          "name": "Qwen Code",
+          "title": "Edición del identificador y migración de referencias",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22473"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Permisos y preguntas en sesiones gestionadas",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22550"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Notas de la versión 0.32.0",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Instalación y proveedores compatibles",
+          "url": "https://github.com/QwenLM/qwen-code"
+        }
+      ],
+      "body": [
+        "Si un proveedor cambia el nombre con el que una aplicación solicita un modelo, modificar la etiqueta visible en pantalla no basta. Hasta ahora, los usuarios de la interfaz web de Qwen Code tenían que borrar la entrada y crearla de nuevo para cambiar ese identificador. Podían perder, por ejemplo, la selección del modelo predeterminado.",
+        "Qwen Code publicó el 28 de diciembre de 2026 la versión 0.33.1. En los ajustes del proveedor ya se puede editar el identificador en la misma ficha. El programa comprueba que no esté repetido y actualiza las referencias afectadas, entre ellas las que eligen un modelo auxiliar o uno de reserva."
+      ],
+      "sections": [
+        {
+          "heading": "Qué ocurre cuando un agente se queda esperando",
+          "body": "La versión 0.32.0 mostraba las tareas y los bloqueos del equipo. Ahora, en la lista de sesiones gestionadas de la interfaz web, el propietario puede saber si hace falta aprobar una acción, contestar a una pregunta o ambas cosas. El aviso no concede permisos ni muestra el contenido de la acción pendiente."
+        },
+        {
+          "heading": "Acceso desde España",
+          "body": "La versión está publicada en el repositorio público del proyecto y en el registro de paquetes npm, sin un calendario de distribución por países. Se puede configurar un modelo local, usar una clave de otro proveedor o iniciar sesión con una suscripción Qwen Plus o Pro. La disponibilidad de cada servicio en línea en España depende del proveedor elegido."
+        }
+      ],
+      "takeaway": "Después de editar el identificador, abre una sesión de prueba y revisa qué modelo aparece seleccionado y cuál se usaría si el primero fallase.",
+      "caveat": "Los indicadores de preguntas y autorizaciones son opcionales. Si faltan, se desconoce el estado de la sesión. Conviene abrirla antes de dar por hecho que el agente sigue trabajando.",
+      "date": "2026-12-28",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-28T09:23:02.869Z",
+      "modifiedAt": "2026-12-28T09:23:02.869Z",
+      "detectedAt": "2026-12-28T09:23:02.869Z",
+      "art": "qwen-code-0331-editar-identificador-modelo"
+    },
     {
       "slug": "soulplay-27b-modelo-local-vision",
       "dedup_key": "soulplay-27b-modelo-local-vision",
@@ -16975,6 +17096,8 @@
     }
   ],
   "selectedSlugs": [
+    "qwen-code-0331-editar-identificador-modelo",
+    "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
     "websitebench-agentes-web-interacciones",
     "llm-jp-live-voz-simultanea",
     "soulplay-27b-modelo-local-vision",
@@ -17392,7 +17515,7 @@
     "coverage": "Revisión parcial de 29 fuentes. Tres publicaciones recuperadas con oEmbed del 21 al 23 de diciembre. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
-    "sk-hynix-hbm4e-produccion-ocho-capas-20261227",
-    "crewai-busqueda-semantica-excel-20261226"
+    "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
+    "qwen-code-0331-editar-identificador-modelo"
   ]
 }
