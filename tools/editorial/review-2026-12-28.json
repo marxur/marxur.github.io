@@ -238,5 +238,288 @@
     "Sin pruebas de pago ni de rendimiento.",
     "Sin imagen autorizada para las dos piezas nuevas. Commons no aportó recursos específicos y una búsqueda falló. Tarjetas de texto y solicitudes por noticia.",
     "Acceso directo a x.ai y a perfiles de X limitado por HTTP 403. Consulta parcial por búsqueda. Fecha del aviso de Perplexity disponible solo por mes, se registra la detección y la fecha exacta de retirada."
+  ],
+  "additionalReviews": [
+    {
+      "reviewedAt": "2026-12-28T17:24:44.685Z",
+      "baseCommitSha": "9d96fafa941ba7e79a1d33fa19e23db4458c1293",
+      "coverage": "Dos informes posteriores al pase de la mañana y revisión del 21 al 28 de diciembre. Comparación con 381 artículos, buscador, archivo y revisiones anteriores.",
+      "sources": [
+        "https://github.com/ant-research/DT-OCR",
+        "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+        "https://huggingface.co/inclusionAI/DT-OCR-1.0/tree/main",
+        "https://raw.githubusercontent.com/ant-research/DT-OCR/main/MODEL_CARD.md",
+        "https://github.com/ant-research/DT-OCR/blob/main/CHANGELOG.md",
+        "https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/",
+        "https://docs.netlify.com/build/build-with-ai/agent-runners/make-changes-with-agent-runners/",
+        "https://docs.netlify.com/build/build-with-ai/agent-runners/overview/",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "https://platform.kimi.ai/docs/pricing/chat",
+        "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+        "https://vercel.com/docs/ai-gateway/pricing",
+        "https://platform.kimi.ai/docs/platform-changelog",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "https://api-docs.deepseek.com/updates/",
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes",
+        "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+        "https://openai.com/products/release-notes/",
+        "https://claude.com/changelog",
+        "https://gemini.google/release-notes/",
+        "https://www.anthropic.com/news",
+        "https://docs.perplexity.ai/docs/resources/changelog",
+        "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+        "https://blog.tensorplay.cn/en/posts/soulplay-27b-tensorplay-mega/",
+        "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+        "https://arxiv.org/abs/2612.39766",
+        "https://news.skhynix.com/en/mass-production-hbm4e/",
+        "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+        "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+        "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+        "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "https://cmu-l3.github.io/blog/2026/flashcua/",
+        "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+        "https://api-docs.deepseek.com/guides/search/",
+        "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "https://arxiv.org/abs/2612.40932",
+        "https://arxiv.org/abs/2612.41443",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "https://github.com/OpenBMB/MiniCPM-o",
+        "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+        "https://claude.com/changelog/projects-can-message-each-other",
+        "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+        "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+        "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+        "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0-nightly.20261224.20d1005c",
+        "https://proton.me/blog/proton-translate",
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://openai.com/index/voyager/",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://chatgpt.com/pricing/",
+        "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+        "https://www.kimi.com/en/product-updates/",
+        "https://github.com/deepseek-ai/deepseek-harness/releases",
+        "https://github.com/QwenLM/qwen-code/releases",
+        "https://huggingface.co/blog",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13744",
+        "https://github.com/ggml-org/llama.cpp/pull/35898",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13745",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13747",
+        "https://github.com/inclusionAI/Duo",
+        "https://huggingface.co/inclusionAI/Duo-1.2-distill",
+        "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.136",
+        "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137",
+        "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+        "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
+        "https://raw.githubusercontent.com/ant-research/DT-OCR/main/CHANGELOG.md",
+        "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+        "https://huggingface.co/inclusionAI/Duo-1.2-distill/tree/main",
+        "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant/tree/main",
+        "https://www.netlify.com/pricing/",
+        "https://huggingface.co/inclusionAI/Duo-1.2-causal-base/tree/main"
+      ],
+      "articles": [
+        {
+          "slug": "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
+          "dedup_key": "ant-digital-dt-ocr-1-0-code-weights-release",
+          "title": "Ant publica el código y los pesos de DT-OCR 1.0 para extraer tablas y fórmulas de documentos",
+          "sourceUrl": "https://github.com/ant-research/DT-OCR",
+          "date": "2026-12-28",
+          "dateBasis": "source",
+          "sources": [
+            {
+              "name": "inclusionAI",
+              "title": "Ficha del modelo en Hugging Face",
+              "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+            },
+            {
+              "name": "inclusionAI",
+              "title": "Archivos publicados y pesos del modelo",
+              "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0/tree/main"
+            },
+            {
+              "name": "Ant Digital Technologies",
+              "title": "Formatos, requisitos y límites del reconocimiento",
+              "url": "https://raw.githubusercontent.com/ant-research/DT-OCR/main/MODEL_CARD.md"
+            },
+            {
+              "name": "Ant Digital Technologies",
+              "title": "Historial de la versión 1.0",
+              "url": "https://github.com/ant-research/DT-OCR/blob/main/CHANGELOG.md"
+            }
+          ]
+        },
+        {
+          "slug": "netlify-agent-runners-instrucciones-cola-tareas",
+          "dedup_key": "netlify-agent-runners-steer-queue-prompts",
+          "title": "Netlify permite corregir una tarea en marcha y dejar otras tres en cola en Agent Runners",
+          "sourceUrl": "https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/",
+          "date": "2026-12-28",
+          "dateBasis": "source",
+          "sources": [
+            {
+              "name": "Netlify",
+              "title": "Cómo dirigir una tarea o añadir otra a la cola",
+              "url": "https://docs.netlify.com/build/build-with-ai/agent-runners/make-changes-with-agent-runners/"
+            },
+            {
+              "name": "Netlify",
+              "title": "Planes y permisos de Agent Runners",
+              "url": "https://docs.netlify.com/build/build-with-ai/agent-runners/overview/"
+            }
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "slug": "kimi-k32-flash-20261222",
+          "date": "2026-12-22",
+          "modifiedAt": "2026-12-28T17:24:44.685Z",
+          "change": "Se actualiza la condición de acceso directo a la API. La guía indica clave y saldo. Se conserva la fecha original y se aclara el cambio en el resumen y en el texto.",
+          "sources": [
+            "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+            "https://platform.kimi.ai/docs/pricing/chat",
+            "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+            "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+            "https://vercel.com/docs/ai-gateway/pricing",
+            "https://platform.kimi.ai/docs/platform-changelog"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "slug": "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
+          "title": "Ant publica el código y los pesos de DT-OCR 1.0 para extraer tablas y fórmulas de documentos",
+          "sourceUrl": "https://github.com/ant-research/DT-OCR",
+          "visualSubject": "Documento escaneado que se divide en regiones de texto, tablas y fórmulas",
+          "prompt": "Ilustración editorial apaisada 3:2. Documento escaneado que se divide en regiones de texto, tablas y fórmulas. Sin texto ni interfaces inventadas.",
+          "avoid": [
+            "Logotipos sin permiso",
+            "Imágenes compartidas",
+            "Datos personales"
+          ],
+          "requestedAt": "2026-12-28T17:24:44.685Z",
+          "status": "pending"
+        },
+        {
+          "slug": "netlify-agent-runners-instrucciones-cola-tareas",
+          "title": "Netlify permite corregir una tarea en marcha y dejar otras tres en cola en Agent Runners",
+          "sourceUrl": "https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/",
+          "visualSubject": "Una tarea de edición de una galería de fotos en marcha y otras tres pendientes",
+          "prompt": "Ilustración editorial apaisada 3:2. Una tarea de edición de una galería de fotos en marcha y otras tres pendientes. Sin texto ni interfaces inventadas.",
+          "avoid": [
+            "Logotipos sin permiso",
+            "Imágenes compartidas",
+            "Datos personales"
+          ],
+          "requestedAt": "2026-12-28T17:24:44.685Z",
+          "status": "pending"
+        }
+      ],
+      "discarded": [
+        "ChatGPT sin cambios sustanciales posteriores al 23. DeepSeek Harness y Qwen Code ya tratados.",
+        "Se descartan revisiones menores de herramientas, variantes técnicas de Duo sin suficiente información sobre su efecto y novedades sin confirmación suficiente."
+      ],
+      "videos": {
+        "checkedAt": "2026-12-28T17:19:33.642Z",
+        "channels": [
+          {
+            "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+            "status": "ok"
+          },
+          {
+            "channelId": "UC36xmz34q02JYaZYKrMwXng",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+            "status": "ok"
+          },
+          {
+            "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+            "status": "ok"
+          }
+        ],
+        "featured": [
+          "UsMKoY-e6nY",
+          "LJXDQSw6bw0",
+          "Iomc15yAgvU",
+          "XuCgseUB3sc",
+          "b4vvqyKKX4w",
+          "KklscFlqiRc",
+          "Kp_RD-ceai8",
+          "0R96QvzoPfI"
+        ],
+        "archive": [
+          "a2kwl5REDFw",
+          "CG3CnfiXE1s",
+          "Rkk84fbhru0",
+          "SvEQvY-j5sM",
+          "PWdh2rfqr0o",
+          "n-vZTywJFd8",
+          "3pDab_OCGeg",
+          "jgPRijtENYI",
+          "38XwOawsd_c",
+          "Z7DGtitGhp4",
+          "eog15BLdmh4",
+          "660frlJUsBM",
+          "8QARK6c7yR4",
+          "Q1ZCj4CJ8-o",
+          "YMuIKGqvyoQ",
+          "ZqYSUMUJFgs",
+          "l3FJZzTTXl0",
+          "1tyywaRhWck",
+          "2Ny67SAw7JA",
+          "LTjFyjJPhA0",
+          "3oZgQfKyVsI",
+          "K6omMhXl4yM"
+        ],
+        "decision": "Responden los diez canales. Sin novedades seleccionadas. Tres cortos promocionales y dos sin suficiente contexto. Los nombres oficiales de los tres canales prioritarios coinciden con el registro. Se conservan ocho destacados, 22 archivados y los enlaces relacionados."
+      },
+      "xSelection": {
+        "coverage": "Parcial por búsqueda, sin originales nuevos verificados. Se conserva el módulo anterior.",
+        "posts": []
+      },
+      "limitations": [
+        "Sin pruebas de pago ni de rendimiento.",
+        "Sin imagen autorizada para las dos piezas nuevas. No se localizaron recursos específicos con licencia comprobada. Tarjetas de texto y solicitudes por noticia.",
+        "Acceso directo a x.ai limitado por HTTP 403. Consulta parcial por búsqueda."
+      ]
+    }
   ]
 }

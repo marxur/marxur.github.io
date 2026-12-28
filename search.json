@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-28T09:23:02.869Z",
+  "generated": "2026-12-28T17:24:44.685Z",
   "items": [
+    {
+      "title": "Ant publica el código y los pesos de DT-OCR 1.0 para extraer tablas y fórmulas de documentos",
+      "summary": "La herramienta convierte imágenes y archivos PDF en texto editable y conserva las coordenadas de cada bloque. Permite cotejar una cifra con su posición en la página original.",
+      "url": "/noticias/ant-dt-ocr-10-codigo-pesos-tablas-formulas.html",
+      "category": "Modelos",
+      "topic": "Reconocimiento de documentos",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Ant Digital Technologies",
+      "slug": "ant-dt-ocr-10-codigo-pesos-tablas-formulas"
+    },
+    {
+      "title": "Netlify permite corregir una tarea en marcha y dejar otras tres en cola en Agent Runners",
+      "summary": "En la nueva interfaz, una instrucción puede cambiar el trabajo que el agente ya ha empezado o esperar su turno como encargo independiente. La diferencia importa incluso si se cierra la pestaña.",
+      "url": "/noticias/netlify-agent-runners-instrucciones-cola-tareas.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Netlify",
+      "slug": "netlify-agent-runners-instrucciones-cola-tareas"
+    },
     {
       "title": "Perplexity retirará una versión de DeepSeek V4.1 Flash el 15 de enero de 2027",
       "summary": "El identificador sin sufijo de la API Orchestrator sigue apuntando a la versión que se retira. Quienes lo usen en sus aplicaciones deben cambiarlo antes de esa fecha.",
@@ -345,7 +367,7 @@
     {
       "slug": "kimi-k32-flash-20261222",
       "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
-      "summary": "El modelo de Moonshot admite imágenes y vídeo. La compañía inicia su despliegue en Kimi y prevé publicar la API y los pesos más adelante.",
+      "summary": "Moonshot presentó K3.2 Flash el 22 de diciembre con entrada de imágenes y vídeo. Su guía ya explica cómo solicitar el modelo por API con una clave y saldo disponible.",
       "category": "Modelos",
       "topic": "Clasificación multimodal",
       "source": "Moonshot AI",

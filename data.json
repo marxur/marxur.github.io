@@ -1,7 +1,128 @@
 {
-  "edition": "2026-12-28T09:23:02.869Z",
-  "reviewedAt": "2026-12-28T09:23:02.869Z",
+  "edition": "2026-12-28T17:24:44.685Z",
+  "reviewedAt": "2026-12-28T17:24:44.685Z",
   "articles": [
+    {
+      "slug": "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
+      "dedup_key": "ant-digital-dt-ocr-1-0-code-weights-release",
+      "dateBasis": "source",
+      "company": "Ant Digital Technologies",
+      "category": "Modelos",
+      "topic": "Reconocimiento de documentos",
+      "tags": [
+        "IA abierta",
+        "OCR",
+        "Qwen",
+        "China"
+      ],
+      "title": "Ant publica el código y los pesos de DT-OCR 1.0 para extraer tablas y fórmulas de documentos",
+      "summary": "La herramienta convierte imágenes y archivos PDF en texto editable y conserva las coordenadas de cada bloque. Permite cotejar una cifra con su posición en la página original.",
+      "source": "Ant Digital Technologies",
+      "sourceUrl": "https://github.com/ant-research/DT-OCR",
+      "sourceTitle": "DT-OCR 1.0 y calendario de publicación",
+      "sources": [
+        {
+          "name": "inclusionAI",
+          "title": "Ficha del modelo en Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+        },
+        {
+          "name": "inclusionAI",
+          "title": "Archivos publicados y pesos del modelo",
+          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0/tree/main"
+        },
+        {
+          "name": "Ant Digital Technologies",
+          "title": "Formatos, requisitos y límites del reconocimiento",
+          "url": "https://raw.githubusercontent.com/ant-research/DT-OCR/main/MODEL_CARD.md"
+        },
+        {
+          "name": "Ant Digital Technologies",
+          "title": "Historial de la versión 1.0",
+          "url": "https://github.com/ant-research/DT-OCR/blob/main/CHANGELOG.md"
+        }
+      ],
+      "body": [
+        "Al digitalizar una tabla, un número bien leído puede acabar en la columna equivocada. DT-OCR 1.0 permite conservar, junto al texto extraído, las coordenadas y el orden de lectura de los bloques. Así, quien revisa un documento puede localizar la tabla en el original y comprobar a qué encabezado corresponde cada cifra.",
+        "Ant Digital Technologies publicó el 28 de diciembre de 2026 el código y los pesos del modelo bajo licencia Apache 2.0. El 21 de diciembre había presentado la primera versión con herramientas de línea de comandos, una biblioteca para Python y una interfaz HTTP. Ahora los equipos técnicos pueden descargar el modelo y desplegarlo en su propia infraestructura."
+      ],
+      "sections": [
+        {
+          "heading": "De una página escaneada a una tabla editable",
+          "body": "Para procesar una página completa, PP-DocLayoutV4 delimita las zonas de texto, las tablas y las fórmulas. DT-OCR, basado en Qwen3.5, lee cada recorte. El resultado se puede guardar en Markdown, con las tablas en HTML y las expresiones matemáticas en LaTeX. Un archivo JSON recoge las posiciones de los bloques."
+        },
+        {
+          "heading": "Cuándo basta con un recorte",
+          "body": "Si solo interesa una ecuación de un manual, se puede enviar esa parte de la imagen al modelo de reconocimiento sin analizar el resto de la página. Para un documento completo hay que configurar también el detector de bloques y un servicio de inferencia con vLLM."
+        }
+      ],
+      "takeaway": "Antes de importar una tabla a una hoja de cálculo, revisa los decimales, los signos y la primera fila tras cada salto de página.",
+      "caveat": "El sistema procesa los documentos página a página. La evaluación de Ant no cubre la unión de tablas que continúan en la página siguiente. El proyecto ofrece archivos para instalación propia, sin planes de suscripción ni calendario por países. No hemos verificado la precisión con documentos en castellano.",
+      "date": "2026-12-28",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-28T17:24:44.685Z",
+      "modifiedAt": "2026-12-28T17:24:44.685Z",
+      "detectedAt": "2026-12-28T17:24:44.685Z",
+      "art": "ant-dt-ocr-10-codigo-pesos-tablas-formulas"
+    },
+    {
+      "slug": "netlify-agent-runners-instrucciones-cola-tareas",
+      "dedup_key": "netlify-agent-runners-steer-queue-prompts",
+      "dateBasis": "source",
+      "company": "Netlify",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "tags": [
+        "Agentes IA",
+        "Netlify",
+        "Programación"
+      ],
+      "title": "Netlify permite corregir una tarea en marcha y dejar otras tres en cola en Agent Runners",
+      "summary": "En la nueva interfaz, una instrucción puede cambiar el trabajo que el agente ya ha empezado o esperar su turno como encargo independiente. La diferencia importa incluso si se cierra la pestaña.",
+      "source": "Netlify",
+      "sourceUrl": "https://www.netlify.com/changelog/2026-12-28-agent-runners-steer-and-queue-prompts/",
+      "sourceTitle": "Anuncio del 28 de diciembre sobre las instrucciones en curso y en cola",
+      "sources": [
+        {
+          "name": "Netlify",
+          "title": "Cómo dirigir una tarea o añadir otra a la cola",
+          "url": "https://docs.netlify.com/build/build-with-ai/agent-runners/make-changes-with-agent-runners/"
+        },
+        {
+          "name": "Netlify",
+          "title": "Planes y permisos de Agent Runners",
+          "url": "https://docs.netlify.com/build/build-with-ai/agent-runners/overview/"
+        }
+      ],
+      "body": [
+        "Imagina que un agente está creando la galería de una web y has olvidado pedirle que añada los pies de foto. Desde el 28 de diciembre de 2026, la nueva interfaz de Netlify permite incorporar esa indicación en plena tarea sin empezar de nuevo. Si lo que quieres es añadir un buscador después, puedes dejarlo en cola como un trabajo aparte.",
+        "En Agent Runners, al pulsar Intro, el agente interrumpe el paso en curso, lee la indicación y continúa con el contexto y los cambios que ya había hecho. Si aún no puede recibir la instrucción, Netlify la deja en cola."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo separar un encargo del siguiente",
+          "body": "La opción Queue reserva la instrucción para cuando termine la tarea actual. También se activa con Ctrl e Intro en Windows y Linux, o con Comando e Intro en macOS. Se admiten hasta tres encargos pendientes por ejecución. Se inician por orden aunque cierres la pestaña."
+        },
+        {
+          "heading": "Quién puede usarlo",
+          "body": "Las dos opciones funcionan en los modos Build y Ask de la nueva interfaz, salvo durante la primera ejecución de un proyecto nuevo. Netlify exige un plan con créditos disponibles y las funciones de IA activadas. Entre los planes compatibles figuran Free, Personal y Pro. Los perfiles admitidos son Team Owner, Developer, Internal Builder y Publisher."
+        }
+      ],
+      "takeaway": "Para incorporar un encargo pendiente a la tarea actual, pulsa Send now. Si solo quieres cambiar el texto de una instrucción en cola, elimínala y vuelve a añadirla.",
+      "caveat": "Netlify no detalla un calendario por países. En España, además de comprobar el plan y los permisos, hace falta verificar que la cuenta ya muestra la nueva interfaz.",
+      "date": "2026-12-28",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-28T17:24:44.685Z",
+      "modifiedAt": "2026-12-28T17:24:44.685Z",
+      "detectedAt": "2026-12-28T17:24:44.685Z",
+      "art": "netlify-agent-runners-instrucciones-cola-tareas"
+    },
     {
       "slug": "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
       "dedup_key": "perplexity-orchestrator-deepseek-v41-flash-1017-sunset-1214",
@@ -1558,16 +1679,16 @@
       "category": "Modelos",
       "topic": "Clasificación multimodal",
       "title": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
-      "summary": "El modelo de Moonshot admite imágenes y vídeo. La compañía inicia su despliegue en Kimi y prevé publicar la API y los pesos más adelante.",
+      "summary": "Moonshot presentó K3.2 Flash el 22 de diciembre con entrada de imágenes y vídeo. Su guía ya explica cómo solicitar el modelo por API con una clave y saldo disponible.",
       "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
       "sourceTitle": "Kimi presenta K3.2 Flash con un millón de tokens de contexto",
       "body": [
         "Moonshot AI presentó Kimi K3.2 Flash como un modelo más pequeño orientado a velocidad y coste. La ficha anuncia una ventana de contexto de un millón de tokens y entrada nativa de imágenes y vídeo.",
         "El despliegue comienza en Kimi.com, la aplicación, Work y Code. La empresa estima hasta doce horas para llegar a todos los usuarios.",
-        "La API y los pesos están previstos para las próximas semanas. Moonshot sitúa a K3.1 Pro por delante en tareas más exigentes; las comparaciones proceden del proveedor."
+        "En el anuncio del 22 de diciembre, Moonshot dejó para más adelante la API y los pesos del modelo. La compañía ya ha actualizado la guía de la API. Moonshot sitúa a K3.1 Pro por delante en tareas más exigentes; las comparaciones proceden del proveedor."
       ],
       "takeaway": "Flash amplía las opciones de Kimi para tareas frecuentes con entradas multimodales.",
-      "caveat": "Actualización del 26 de diciembre de 2026. Vercel anunció el 25 de diciembre que ofrece el modelo en AI Gateway. OpenRouter también lo incluye en su catálogo. Ambas pasarelas lo identifican como moonshotai/kimi-k3.2-flash y aplican sus propias condiciones de acceso. La guía y las tarifas de Moonshot siguen indicando que el acceso directo a través de su plataforma de API requiere una solicitud comercial. Estas fuentes no confirman la disponibilidad para todas las cuentas españolas ni la publicación de los pesos. El vídeo se admite como entrada.",
+      "caveat": "Actualización del 28 de diciembre de 2026. La guía y las tarifas de Moonshot ya no incluyen el requisito de solicitud comercial que recogimos el día 26. El registro de cambios de diciembre incluye kimi-k3.2-flash y la guía de la API indica que hace falta una clave y saldo disponible. La documentación no confirma el acceso para todas las cuentas españolas ni la publicación de los pesos. El vídeo se admite como entrada. Vercel anunció el 25 de diciembre que ofrece el modelo en AI Gateway. OpenRouter también lo incluye en su catálogo. Ambas pasarelas lo identifican como moonshotai/kimi-k3.2-flash y aplican sus propias condiciones de acceso.",
       "dateBasis": "Fecha del anuncio original del proveedor.",
       "sources": [
         {
@@ -1594,13 +1715,18 @@
           "name": "Vercel",
           "title": "Planes y créditos de AI Gateway",
           "url": "https://vercel.com/docs/ai-gateway/pricing"
+        },
+        {
+          "name": "Moonshot AI",
+          "title": "Registro de cambios de la plataforma de Kimi en diciembre",
+          "url": "https://platform.kimi.ai/docs/platform-changelog"
         }
       ],
       "dedup_key": "moonshot-kimi-k32-flash",
       "kind": "news",
       "verification": "confirmed",
       "publishedAt": "2026-12-22",
-      "modifiedAt": "2026-12-26T17:24:38.180Z",
+      "modifiedAt": "2026-12-28T17:24:44.685Z",
       "detectedAt": "2026-12-22",
       "format": "analysis",
       "label": "ACTUALIDAD",
@@ -17096,6 +17222,8 @@
     }
   ],
   "selectedSlugs": [
+    "netlify-agent-runners-instrucciones-cola-tareas",
+    "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
     "qwen-code-0331-editar-identificador-modelo",
     "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
     "websitebench-agentes-web-interacciones",
@@ -17515,7 +17643,7 @@
     "coverage": "Revisión parcial de 29 fuentes. Tres publicaciones recuperadas con oEmbed del 21 al 23 de diciembre. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
-    "perplexity-orchestrator-deepseek-v41-flash-migracion-1214",
-    "qwen-code-0331-editar-identificador-modelo"
+    "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
+    "netlify-agent-runners-instrucciones-cola-tareas"
   ]
 }
