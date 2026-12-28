@@ -4,6 +4,36 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "llama-cpp-cache-alternar-conversaciones",
+      "key": "llama-cpp-cache-alternar-conversaciones",
+      "src": "/assets/news-visuals/llama-cpp-cache-alternar-conversaciones.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/database.svg",
+      "prompt": "Dos conversaciones conectadas a una caché central con sendas rutas turquesas",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (database message-circle), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "duo-12-pesos-video-conversacion",
+      "key": "duo-12-pesos-video-conversacion",
+      "src": "/assets/news-visuals/duo-12-pesos-video-conversacion.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/video.svg",
+      "prompt": "Cámara central rodeada por ondas continuas de entrada y salida en magenta y oro",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (video), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "perplexity-programacion-revision-varios-modelos",
+      "key": "perplexity-programacion-revision-varios-modelos",
+      "src": "/assets/news-visuals/perplexity-programacion-revision-varios-modelos.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/git-pull-request.svg",
+      "prompt": "Tres líneas de revisión en distintos colores convergen sobre la misma propuesta de código",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (git-pull-request check), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
       "slug": "soulplay-27b-modelo-local-vision",
       "key": "soulplay-27b-modelo-local-vision",
       "src": "/assets/news-visuals/soulplay-27b-modelo-local-vision.svg",

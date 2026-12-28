@@ -1,6 +1,18 @@
 {
   "videos": [
     {
+      "id": "PO1qMmwywZU",
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "publishedAt": "2026-12-28T19:00:24+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
       "id": "UsMKoY-e6nY",
       "title": "La IA está a punto de CAMBIAR tu VIDA (7 grandes predicciones para 2027)",
       "publishedAt": "2026-12-27T18:30:30+00:00",
@@ -9,7 +21,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
       "kind": "Actualidad",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -21,7 +33,7 @@
       "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
       "kind": "Demostración",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
       "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
       "contextSource": {
@@ -38,19 +50,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
       "kind": "Documental",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "XuCgseUB3sc",
-      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores? - Jordi Cabot",
-      "publishedAt": "2026-12-22T19:00:24+00:00",
-      "channel": "Jon Hernández · Inteligencia Artificial",
-      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
-      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
-      "kind": "Divulgación",
-      "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -62,7 +62,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
       "kind": "Programación",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -74,7 +74,7 @@
       "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
       "kind": "Tecnología",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -86,7 +86,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
       "kind": "Análisis",
       "language": "es",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -98,7 +98,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
       "kind": "Fuente oficial",
       "language": "en",
-      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
@@ -326,10 +326,22 @@
       "language": "es",
       "verifiedAt": "2026-12-26T20:47:24.214Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "XuCgseUB3sc",
+      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores? - Jordi Cabot",
+      "publishedAt": "2026-12-22T19:00:24+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-27T20:42:21.151Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-27T20:42:21.151Z",
-  "updatedAt": "2026-12-27T20:42:21.151Z",
+  "checkedAt": "2026-12-28T20:42:03.860Z",
+  "updatedAt": "2026-12-28T20:42:03.860Z",
   "feedAvailable": true,
   "partialCoverage": false
 }

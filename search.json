@@ -1,6 +1,39 @@
 {
-  "generated": "2026-12-28T17:24:44.685Z",
+  "generated": "2026-12-28T20:44:37.450Z",
   "items": [
+    {
+      "title": "llama.cpp corrige una pérdida de caché al alternar conversaciones con instrucciones comunes",
+      "summary": "La versión b13744 del servidor corrige un fallo que obligaba a repetir parte del procesamiento cuando dos chats compartían un mensaje inicial largo.",
+      "url": "/noticias/llama-cpp-cache-alternar-conversaciones.html",
+      "category": "Herramientas",
+      "topic": "IA local",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "llama.cpp",
+      "slug": "llama-cpp-cache-alternar-conversaciones"
+    },
+    {
+      "title": "Duo 1.2 publica dos variantes de su generador de vídeo para conversaciones en tiempo real",
+      "summary": "inclusionAI distribuye los archivos del componente visual de Duo 1.2 en una versión destilada y otra de precisión reducida. El sistema está pensado para seguir escuchando y viendo mientras responde.",
+      "url": "/noticias/duo-12-pesos-video-conversacion.html",
+      "category": "Modelos",
+      "topic": "Vídeo interactivo",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "inclusionAI",
+      "slug": "duo-12-pesos-video-conversacion"
+    },
+    {
+      "title": "Perplexity permite cambiar de modelo al programar y pedir varias revisiones del mismo código",
+      "summary": "El entorno de programación de Perplexity permite encargar el plan a un modelo, la implementación a otro y la revisión a un tercero sin reiniciar la tarea.",
+      "url": "/noticias/perplexity-programacion-revision-varios-modelos.html",
+      "category": "Herramientas",
+      "topic": "Programación",
+      "date": "2026-12-27",
+      "type": "noticia",
+      "source": "Perplexity",
+      "slug": "perplexity-programacion-revision-varios-modelos"
+    },
     {
       "title": "Ant publica el código y los pesos de DT-OCR 1.0 para extraer tablas y fórmulas de documentos",
       "summary": "La herramienta convierte imágenes y archivos PDF en texto editable y conserva las coordenadas de cada bloque. Permite cotejar una cifra con su posición en la página original.",

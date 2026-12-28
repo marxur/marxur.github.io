@@ -1,7 +1,150 @@
 {
-  "edition": "2026-12-28T17:24:44.685Z",
-  "reviewedAt": "2026-12-28T17:24:44.685Z",
+  "edition": "2026-12-28T20:44:37.450Z",
+  "reviewedAt": "2026-12-28T20:44:37.450Z",
   "articles": [
+    {
+      "slug": "llama-cpp-cache-alternar-conversaciones",
+      "dedup_key": "llama-cpp-cache-alternar-conversaciones",
+      "date": "2026-12-28",
+      "company": "llama.cpp",
+      "category": "Herramientas",
+      "topic": "IA local",
+      "label": "ACTUALIDAD",
+      "title": "llama.cpp corrige una pérdida de caché al alternar conversaciones con instrucciones comunes",
+      "summary": "La versión b13744 del servidor corrige un fallo que obligaba a repetir parte del procesamiento cuando dos chats compartían un mensaje inicial largo.",
+      "source": "llama.cpp",
+      "sourceTitle": "Versión b13744",
+      "sourceUrl": "https://github.com/ggml-org/llama.cpp/releases/tag/b13744",
+      "sources": [
+        {
+          "name": "llama.cpp",
+          "title": "Cambio 35898 y discusión técnica",
+          "url": "https://github.com/ggml-org/llama.cpp/pull/35898"
+        }
+      ],
+      "body": [
+        "Imagina un asistente local con un manual de estilo extenso. En un chat prepara un informe y en otro revisa un texto distinto. Al cambiar de tarea, el servidor reconoce que las instrucciones iniciales coinciden y trata de reutilizar el trabajo anterior.",
+        "El problema estaba en cómo decidía guardar la conversación saliente. Hasta ahora, en el caso descrito por los desarrolladores, solo la guardaba cuando conservaba menos de la mitad de los tokens. Un manual largo podía superar ese umbral aunque las peticiones del usuario fueran distintas."
+      ],
+      "sections": [
+        {
+          "heading": "Cuándo se guarda la conversación",
+          "body": "La corrección comprueba si la nueva entrada omite el último mensaje del usuario de la conversación anterior. Si además se perderían al menos 256 tokens, guarda el estado saliente en la caché para que se pueda reutilizar al volver."
+        }
+      ],
+      "takeaway": "Quienes alternen consultas con las mismas instrucciones pueden comprobar el cambio midiendo el tiempo hasta la primera respuesta al volver al chat inicial.",
+      "caveat": "Esta caché permite reutilizar cálculos. No sustituye al historial permanente de conversaciones ni garantiza la misma mejora para todos los equipos.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-28T20:44:37.450Z",
+      "modifiedAt": "2026-12-28T20:44:37.450Z",
+      "detectedAt": "2026-12-28T20:44:37.450Z",
+      "art": "llama-cpp-cache-alternar-conversaciones",
+      "tags": [
+        "llama.cpp",
+        "IA local",
+        "Programación"
+      ]
+    },
+    {
+      "slug": "duo-12-pesos-video-conversacion",
+      "dedup_key": "duo-12-pesos-video-conversacion",
+      "date": "2026-12-28",
+      "company": "inclusionAI",
+      "category": "Modelos",
+      "topic": "Vídeo interactivo",
+      "label": "ACTUALIDAD",
+      "title": "Duo 1.2 publica dos variantes de su generador de vídeo para conversaciones en tiempo real",
+      "summary": "inclusionAI distribuye los archivos del componente visual de Duo 1.2 en una versión destilada y otra de precisión reducida. El sistema está pensado para seguir escuchando y viendo mientras responde.",
+      "source": "inclusionAI",
+      "sourceTitle": "Duo v1.2",
+      "sourceUrl": "https://github.com/inclusionAI/Duo",
+      "sources": [
+        {
+          "name": "inclusionAI",
+          "title": "Pesos destilados",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill"
+        },
+        {
+          "name": "inclusionAI",
+          "title": "Variante FP8",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill-quant"
+        }
+      ],
+      "body": [
+        "En una videollamada, el interlocutor puede interrumpir una respuesta o enseñar un objeto distinto a mitad de una frase. Duo intenta incorporar esas señales mientras produce audio y vídeo. El equipo presenta la continuidad visual y los cambios de turno como dos de los objetivos de esta versión.",
+        "El proyecto señala el 28 de diciembre como fecha de distribución de los pesos. Los repositorios de Hugging Face registran cargas iniciales el día 27 y ajustes el 28. Los archivos corresponden a Realization, el componente que genera la salida audiovisual."
+      ],
+      "sections": [
+        {
+          "heading": "Qué distingue a las dos descargas",
+          "body": "La variante destilada realiza la generación en cuatro pasos. El proyecto también ofrece una variante FP8 que representa los pesos con menor precisión. La guía de instalación especifica qué opción emplear para cada una y qué otros componentes requiere el sistema."
+        }
+      ],
+      "takeaway": "Una prueba útil consiste en cambiar el objeto que aparece en cámara durante la respuesta y observar si el modelo incorpora el cambio sin perder continuidad.",
+      "caveat": "Los archivos por sí solos no constituyen una aplicación de videollamadas. No hemos medido la calidad ni la latencia en sesiones largas.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-28T20:44:37.450Z",
+      "modifiedAt": "2026-12-28T20:44:37.450Z",
+      "detectedAt": "2026-12-28T20:44:37.450Z",
+      "art": "duo-12-pesos-video-conversacion",
+      "tags": [
+        "China",
+        "Vídeo",
+        "Multimodal"
+      ]
+    },
+    {
+      "slug": "perplexity-programacion-revision-varios-modelos",
+      "dedup_key": "perplexity-programacion-revision-varios-modelos",
+      "date": "2026-12-27",
+      "company": "Perplexity",
+      "category": "Herramientas",
+      "topic": "Programación",
+      "label": "ACTUALIDAD",
+      "title": "Perplexity permite cambiar de modelo al programar y pedir varias revisiones del mismo código",
+      "summary": "El entorno de programación de Perplexity permite encargar el plan a un modelo, la implementación a otro y la revisión a un tercero sin reiniciar la tarea.",
+      "source": "Perplexity",
+      "sourceTitle": "Code with multiple models at once in Perplexity",
+      "sourceUrl": "https://community.perplexity.ai/t/code-with-multiple-models-at-once-in-perplexity/7184",
+      "sources": [
+        {
+          "name": "Perplexity",
+          "title": "Programación con varios modelos",
+          "url": "https://www.perplexity.ai/hub/solutions/engineering"
+        }
+      ],
+      "body": [
+        "El anuncio del 27 de diciembre describe dos maneras de repartir el trabajo. Se puede cambiar de modelo entre mensajes o pedir que varios examinen las diferencias entre el código original y la versión propuesta antes de enviar el cambio al equipo.",
+        "Según la documentación de Perplexity, al cambiar de modelo se mantienen las herramientas y el contexto de la tarea. La idea es evitar que el programador tenga que trasladar manualmente las instrucciones y los archivos cada vez que busca una segunda opinión."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo aprovechar dos revisiones",
+          "body": "En un cambio en el buscador de una tienda, por ejemplo, un modelo podría comprobar qué ocurre cuando no hay coincidencias y otro revisar si se mantienen los filtros al avanzar de página. Para decidir si una objeción es válida, el equipo puede pedir un ejemplo que reproduzca el fallo y convertirlo en una prueba."
+        }
+      ],
+      "takeaway": "El punto práctico es comparar observaciones sobre el mismo conjunto de cambios antes de incorporarlos.",
+      "caveat": "El anuncio no aporta una comparación independiente de errores detectados ni garantiza que todos los modelos estén disponibles en cada plan.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-28T20:44:37.450Z",
+      "modifiedAt": "2026-12-28T20:44:37.450Z",
+      "detectedAt": "2026-12-28T20:44:37.450Z",
+      "art": "perplexity-programacion-revision-varios-modelos",
+      "tags": [
+        "Perplexity",
+        "Programación",
+        "Agentes IA"
+      ]
+    },
     {
       "slug": "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
       "dedup_key": "ant-digital-dt-ocr-1-0-code-weights-release",
@@ -17250,6 +17393,9 @@
     }
   ],
   "selectedSlugs": [
+    "perplexity-programacion-revision-varios-modelos",
+    "duo-12-pesos-video-conversacion",
+    "llama-cpp-cache-alternar-conversaciones",
     "netlify-agent-runners-instrucciones-cola-tareas",
     "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
     "qwen-code-0331-editar-identificador-modelo",
