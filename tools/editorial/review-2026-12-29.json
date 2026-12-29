@@ -308,5 +308,62 @@
     "Sin pruebas de pago ni de rendimiento.",
     "X y x.ai devolvieron 403. Sin acceso completo a cronologías.",
     "Commons no respondió a las búsquedas. Se revisaron dos diagramas originales."
+  ],
+  "additionalReviews": [
+    {
+      "reviewedAt": "2026-12-29T10:58:37.378Z",
+      "baseCommitSha": "f4fda72ed7d8cccad36d3bc60bbef27ff3c7f755",
+      "scope": "Videoteca, navegación por temas y actualización de un artículo, sin alterar la fecha de publicación ni la promoción editorial.",
+      "correction": "zai-glm54-loop-transformer-20261123",
+      "change": "Actualizamos la información sobre la API de GLM-5.4 y aclaramos los límites de contexto y salida y el ajuste max.",
+      "sources": [
+        "https://z.ai/blog/glm-5.4",
+        "https://docs.z.ai/guides/llm/glm-5.4",
+        "https://docs.z.ai/devpack/overview",
+        "https://docs.z.ai/guides/overview/pricing"
+      ],
+      "visual": "Ilustración editorial anterior revisada, misma asignación y derechos. Se precisa el texto alternativo.",
+      "videos": {
+        "added": [
+          {
+            "url": "https://www.youtube.com/watch?v=Ewnez0mp9lQ",
+            "channel": "hdeleon.net",
+            "channelId": "UCDUdeFslCNoM29MAlZOfdWQ",
+            "date": "2026-12-28T14:48:18+00:00",
+            "context": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=bdr2ttnrrq8",
+            "channel": "Dot CSV Lab",
+            "channelId": "UCOTko-zmnQTcOxSRdg5_uOQ",
+            "date": "2026-12-15T18:37:52+00:00",
+            "context": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9n3OBCU11ek",
+            "channel": "codigofacilito",
+            "channelId": "UCLXRGxAzeaLDGaOphqapzmg",
+            "date": "2026-12-12T19:47:02+00:00",
+            "context": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube."
+          }
+        ],
+        "archived": [
+          "KklscFlqiRc",
+          "Kp_RD-ceai8",
+          "0R96QvzoPfI"
+        ],
+        "excluded": "2El36Mm0i5I, directo sin emitir en el momento de la consulta.",
+        "method": "Feeds de YouTube, ficha del canal, título, descripción, oEmbed, permiso de inserción y miniaturas de los nuevos vídeos. Archivo cotejado con oEmbed. Sin descarga ni reproducción íntegra. Reproductor oficial bajo demanda y enlaces al original."
+      },
+      "x": {
+        "tested": [
+          "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "https://x.com/elonmusk/status/2137246492700094800"
+        ],
+        "result": "Tres publicaciones originales verificables con oEmbed. Los perfiles y la lectura directa devolvieron HTTP 403. Sin cambios en la selección."
+      },
+      "checks": "Vista móvil de 390 px y escritorio de 1366 px, buscador general, filtros de texto y canal, carga de la inserción al pulsar y enlaces internos."
+    }
   ]
 }

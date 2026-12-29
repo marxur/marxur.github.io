@@ -18,6 +18,19 @@
       }
     },
     {
+      "id": "Ewnez0mp9lQ",
+      "title": "¿La IA está matando mi negocio de software?",
+      "publishedAt": "2026-12-28T14:48:18+00:00",
+      "channel": "hdeleon.net",
+      "channelId": "UCDUdeFslCNoM29MAlZOfdWQ",
+      "channelUrl": "https://www.youtube.com/channel/UCDUdeFslCNoM29MAlZOfdWQ",
+      "language": "es",
+      "kind": "Opinión",
+      "context": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal.",
+      "verifiedAt": "2026-12-29T10:52:33.357Z",
+      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
+    },
+    {
       "id": "UsMKoY-e6nY",
       "title": "La IA está a punto de CAMBIAR tu VIDA (7 grandes predicciones para 2027)",
       "publishedAt": "2026-12-27T18:30:30+00:00",
@@ -71,40 +84,30 @@
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "KklscFlqiRc",
-      "title": "Me metí DENTRO de una gráfica con IA (pero no es tan fácil como parece)",
-      "publishedAt": "2026-12-08T19:46:58+00:00",
-      "channel": "Nate Gentile",
-      "channelId": "UC36xmz34q02JYaZYKrMwXng",
-      "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
-      "kind": "Tecnología",
+      "id": "bdr2ttnrrq8",
+      "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
+      "publishedAt": "2026-12-15T18:37:52+00:00",
+      "channel": "Dot CSV Lab",
+      "channelId": "UCOTko-zmnQTcOxSRdg5_uOQ",
+      "channelUrl": "https://www.youtube.com/channel/UCOTko-zmnQTcOxSRdg5_uOQ",
       "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "kind": "Demostración",
+      "context": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13.",
+      "verifiedAt": "2026-12-29T10:52:33.357Z",
+      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
     },
     {
-      "id": "Kp_RD-ceai8",
-      "title": "La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?",
-      "publishedAt": "2026-12-08T15:44:06+00:00",
-      "channel": "Dot CSV",
-      "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
-      "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
-      "kind": "Análisis",
+      "id": "9n3OBCU11ek",
+      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
+      "publishedAt": "2026-12-12T19:47:02+00:00",
+      "channel": "codigofacilito",
+      "channelId": "UCLXRGxAzeaLDGaOphqapzmg",
+      "channelUrl": "https://www.youtube.com/channel/UCLXRGxAzeaLDGaOphqapzmg",
       "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "0R96QvzoPfI",
-      "title": "Get the most out of GPT-6.3 Astra",
-      "publishedAt": "2026-12-24T17:00:02+00:00",
-      "channel": "OpenAI",
-      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
-      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
-      "kind": "Fuente oficial",
-      "language": "en",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "kind": "Tutorial",
+      "context": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
+      "verifiedAt": "2026-12-29T10:52:33.357Z",
+      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
     }
   ],
   "archive": [
@@ -343,10 +346,46 @@
       "language": "es",
       "verifiedAt": "2026-12-27T20:42:21.151Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "KklscFlqiRc",
+      "title": "Me metí DENTRO de una gráfica con IA (pero no es tan fácil como parece)",
+      "publishedAt": "2026-12-08T19:46:58+00:00",
+      "channel": "Nate Gentile",
+      "channelId": "UC36xmz34q02JYaZYKrMwXng",
+      "channelUrl": "https://www.youtube.com/channel/UC36xmz34q02JYaZYKrMwXng",
+      "kind": "Tecnología",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "Kp_RD-ceai8",
+      "title": "La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?",
+      "publishedAt": "2026-12-08T15:44:06+00:00",
+      "channel": "Dot CSV",
+      "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+      "channelUrl": "https://www.youtube.com/channel/UCy5znSnfMsDwaLlROnZ7Qbg",
+      "kind": "Análisis",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "publishedAt": "2026-12-24T17:00:02+00:00",
+      "channel": "OpenAI",
+      "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "channelUrl": "https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A",
+      "kind": "Fuente oficial",
+      "language": "en",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-28T20:42:03.860Z",
-  "updatedAt": "2026-12-28T20:42:03.860Z",
+  "checkedAt": "2026-12-29T10:52:33.357Z",
+  "updatedAt": "2026-12-29T10:52:33.357Z",
   "feedAvailable": true,
   "partialCoverage": false
 }

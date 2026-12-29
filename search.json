@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:20:01.401Z",
+  "generated": "2026-12-29T10:52:33.357Z",
   "items": [
     {
       "title": "Qwen Code 0.34.0 permite ejecutar un plan sin arrastrar todo el historial del chat",
@@ -1774,8 +1774,8 @@
     },
     {
       "slug": "zai-glm54-loop-transformer-20261123",
-      "title": "Z.ai presenta GLM‑5.4 con capas reutilizadas y acceso en Coding Plan",
-      "summary": "El nuevo modelo adopta una arquitectura Loop Transformer para profundizar el cálculo sin añadir parámetros a cada pasada.",
+      "title": "GLM-5.4 de Z.ai admite un millón de tokens de contexto y hasta 128K de salida",
+      "summary": "La ventana de contexto de GLM-5.4 es de un millón de tokens. Z.ai fija un límite de 128K para la respuesta y documenta qué cambia al elegir el ajuste «max».",
       "category": "Modelos",
       "topic": "Modelos",
       "source": "Z.ai",
@@ -4282,7 +4282,7 @@
     },
     {
       "slug": "tema-anthropic",
-      "title": "Noticias de Anthropic",
+      "title": "Noticias de Claude y Anthropic",
       "summary": "Noticias de Anthropic y Claude: modelos, programación, agentes y actualizaciones, con contexto y enlaces a los documentos y anuncios originales.",
       "category": "Tema",
       "topic": "anthropic",
@@ -4315,7 +4315,7 @@
     },
     {
       "slug": "tema-google",
-      "title": "Noticias de Google",
+      "title": "Noticias de Gemini y Google",
       "summary": "Noticias de inteligencia artificial de Google: Gemini, búsqueda, herramientas y agentes, con fechas, contexto y acceso a sus fuentes originales.",
       "category": "Tema",
       "topic": "google",
@@ -4337,7 +4337,7 @@
     },
     {
       "slug": "tema-openai",
-      "title": "Noticias de OpenAI",
+      "title": "Noticias de ChatGPT y OpenAI",
       "summary": "Noticias de OpenAI y ChatGPT en español: modelos, funciones, agentes y cambios de acceso, con fechas, contexto y enlaces a los anuncios originales.",
       "category": "Tema",
       "topic": "openai",
@@ -4370,7 +4370,7 @@
     },
     {
       "slug": "tema-xai",
-      "title": "Noticias de xAI",
+      "title": "Noticias de Grok y xAI",
       "summary": "Noticias de xAI y Grok en español: modelos, agentes y nuevas funciones, con el contexto de cada anuncio y enlaces a sus fuentes originales.",
       "category": "Tema",
       "topic": "xai",
@@ -4378,6 +4378,355 @@
       "date": "",
       "url": "/temas/xai.html",
       "type": "tema"
+    },
+    {
+      "title": "Vídeos de inteligencia artificial en español",
+      "url": "/videos.html",
+      "summary": "Tutoriales, análisis y demostraciones de inteligencia artificial por canal",
+      "category": "IA en vídeo",
+      "topic": "Videoteca",
+      "source": "Noticias IA",
+      "type": "videoteca"
+    },
+    {
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "url": "/videos.html#video-PO1qMmwywZU",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-28",
+      "type": "video-ia"
+    },
+    {
+      "title": "¿La IA está matando mi negocio de software?",
+      "summary": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal.",
+      "url": "/videos.html#video-Ewnez0mp9lQ",
+      "category": "IA en vídeo",
+      "topic": "Opinión",
+      "source": "hdeleon.net",
+      "date": "2026-12-28",
+      "type": "video-ia"
+    },
+    {
+      "title": "La IA está a punto de CAMBIAR tu VIDA (7 grandes predicciones para 2027)",
+      "summary": "",
+      "url": "/videos.html#video-UsMKoY-e6nY",
+      "category": "IA en vídeo",
+      "topic": "Actualidad",
+      "source": "Xavier Mitjana",
+      "date": "2026-12-27",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "url": "/videos.html#video-LJXDQSw6bw0",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-24",
+      "type": "video-ia"
+    },
+    {
+      "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
+      "summary": "",
+      "url": "/videos.html#video-Iomc15yAgvU",
+      "category": "IA en vídeo",
+      "topic": "Documental",
+      "source": "Xavier Mitjana - Documentando la IA",
+      "date": "2026-12-23",
+      "type": "video-ia"
+    },
+    {
+      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
+      "summary": "",
+      "url": "/videos.html#video-b4vvqyKKX4w",
+      "category": "IA en vídeo",
+      "topic": "Programación",
+      "source": "MoureDev · Brais Moure",
+      "date": "2026-12-17",
+      "type": "video-ia"
+    },
+    {
+      "title": "¡IMPRESIONANTE SKYDIVE y GPT ASTRA 6.3! OpenAI vuelve a la carga",
+      "summary": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13.",
+      "url": "/videos.html#video-bdr2ttnrrq8",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "Dot CSV Lab",
+      "date": "2026-12-15",
+      "type": "video-ia"
+    },
+    {
+      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
+      "summary": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
+      "url": "/videos.html#video-9n3OBCU11ek",
+      "category": "IA en vídeo",
+      "topic": "Tutorial",
+      "source": "codigofacilito",
+      "date": "2026-12-12",
+      "type": "video-ia"
+    },
+    {
+      "title": "Claude Sheets, Whiteboards, Data y Meetings #NoticiasIAes",
+      "summary": "",
+      "url": "/videos.html#video-a2kwl5REDFw",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "OpenAI abre en beta Businesses in ChatGPT #NoticiasIAes",
+      "summary": "",
+      "url": "/videos.html#video-CG3CnfiXE1s",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google DeepMind presenta Gemini Robotics 2.5 #NoticiasIAes",
+      "summary": "",
+      "url": "/videos.html#video-Rkk84fbhru0",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "Adobe y Disney: alianza plurianual con Firefly Foundry",
+      "summary": "",
+      "url": "/videos.html#video-SvEQvY-j5sM",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-10",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google TPU 8tx y TPU 8i Max: confidencial y más contexto",
+      "summary": "",
+      "url": "/videos.html#video-PWdh2rfqr0o",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-10",
+      "type": "video-ia"
+    },
+    {
+      "title": "Meta Muse Ember, su modelo más pequeño y eficiente",
+      "summary": "",
+      "url": "/videos.html#video-n-vZTywJFd8",
+      "category": "IA en vídeo",
+      "topic": "Vídeo",
+      "source": "Noticias IA",
+      "date": "2026-11-10",
+      "type": "video-ia"
+    },
+    {
+      "title": "🤖 Sin datos no hay IA 🤖 #ia #datos #redesneuronales",
+      "summary": "",
+      "url": "/videos.html#video-3pDab_OCGeg",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "GPT-6.3 Astra at work",
+      "summary": "",
+      "url": "/videos.html#video-jgPRijtENYI",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "OpenAI",
+      "date": "2026-12-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "NOTICIAS IA: Model 7 de Anthropic es una puñetera bestia y no estamos preparados",
+      "summary": "",
+      "url": "/videos.html#video-38XwOawsd_c",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-14",
+      "type": "video-ia"
+    },
+    {
+      "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+      "summary": "",
+      "url": "/videos.html#video-Z7DGtitGhp4",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "OpenAI",
+      "date": "2026-12-14",
+      "type": "video-ia"
+    },
+    {
+      "title": "What could AI help us discover?",
+      "summary": "",
+      "url": "/videos.html#video-eog15BLdmh4",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "Anthropic",
+      "date": "2026-12-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "summary": "",
+      "url": "/videos.html#video-660frlJUsBM",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "Google DeepMind",
+      "date": "2026-12-11",
+      "type": "video-ia"
+    },
+    {
+      "title": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
+      "summary": "",
+      "url": "/videos.html#video-8QARK6c7yR4",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-21",
+      "type": "video-ia"
+    },
+    {
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "summary": "",
+      "url": "/videos.html#video-Q1ZCj4CJ8-o",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "type": "video-ia"
+    },
+    {
+      "title": "NUEVO PODCAST 🎙️  Un programador júnior con IA podría quitarle el trabajo a un sénior - Jordi Cabot",
+      "summary": "",
+      "url": "/videos.html#video-YMuIKGqvyoQ",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-22",
+      "type": "video-ia"
+    },
+    {
+      "title": "🤖 El espacio, cosa de robots 🤖 #ia #espacio #robots",
+      "summary": "",
+      "url": "/videos.html#video-ZqYSUMUJFgs",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-23",
+      "type": "video-ia"
+    },
+    {
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "summary": "",
+      "url": "/videos.html#video-l3FJZzTTXl0",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "Google DeepMind",
+      "date": "2026-12-17",
+      "type": "video-ia"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "summary": "",
+      "url": "/videos.html#video-1tyywaRhWck",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "Anthropic",
+      "date": "2026-12-17",
+      "type": "video-ia"
+    },
+    {
+      "title": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+      "summary": "",
+      "url": "/videos.html#video-2Ny67SAw7JA",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-23",
+      "type": "video-ia"
+    },
+    {
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "summary": "",
+      "url": "/videos.html#video-LTjFyjJPhA0",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "type": "video-ia"
+    },
+    {
+      "title": "Anthropic limita a Claude (menos para ellos)",
+      "summary": "Opinión sobre las restricciones de Anthropic a la investigación del preentrenamiento de modelos de lenguaje.",
+      "url": "/videos.html#video-3oZgQfKyVsI",
+      "category": "IA en vídeo",
+      "topic": "Opinión",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-24",
+      "type": "video-ia"
+    },
+    {
+      "title": "El nuevo Opus 5.6 es otro salto ESPECTACULAR. Open AI responde con GPT Ada",
+      "summary": "",
+      "url": "/videos.html#video-K6omMhXl4yM",
+      "category": "IA en vídeo",
+      "topic": "Actualidad",
+      "source": "Xavier Mitjana",
+      "date": "2026-12-21",
+      "type": "video-ia"
+    },
+    {
+      "title": "La IA ya programa tan bien como yo. ¿Cuánto tiempo nos queda a los programadores? - Jordi Cabot",
+      "summary": "",
+      "url": "/videos.html#video-XuCgseUB3sc",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-22",
+      "type": "video-ia"
+    },
+    {
+      "title": "Me metí DENTRO de una gráfica con IA (pero no es tan fácil como parece)",
+      "summary": "",
+      "url": "/videos.html#video-KklscFlqiRc",
+      "category": "IA en vídeo",
+      "topic": "Tecnología",
+      "source": "Nate Gentile",
+      "date": "2026-12-08",
+      "type": "video-ia"
+    },
+    {
+      "title": "La IA es cada vez más DIFÍCIL de CONTROLAR... ¿Por qué?",
+      "summary": "",
+      "url": "/videos.html#video-Kp_RD-ceai8",
+      "category": "IA en vídeo",
+      "topic": "Análisis",
+      "source": "Dot CSV",
+      "date": "2026-12-08",
+      "type": "video-ia"
+    },
+    {
+      "title": "Get the most out of GPT-6.3 Astra",
+      "summary": "",
+      "url": "/videos.html#video-0R96QvzoPfI",
+      "category": "IA en vídeo",
+      "topic": "Fuente oficial",
+      "source": "OpenAI",
+      "date": "2026-12-24",
+      "type": "video-ia"
     }
   ]
 }

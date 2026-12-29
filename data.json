@@ -7272,30 +7272,39 @@
       "source": "Z.ai",
       "topic": "Modelos",
       "category": "Modelos",
-      "title": "Z.ai presenta GLM‑5.4 con capas reutilizadas y acceso en Coding Plan",
-      "summary": "El nuevo modelo adopta una arquitectura Loop Transformer para profundizar el cálculo sin añadir parámetros a cada pasada.",
+      "title": "GLM-5.4 de Z.ai admite un millón de tokens de contexto y hasta 128K de salida",
+      "summary": "La ventana de contexto de GLM-5.4 es de un millón de tokens. Z.ai fija un límite de 128K para la respuesta y documenta qué cambia al elegir el ajuste «max».",
       "sourceUrl": "https://z.ai/blog/glm-5.4",
       "body": [
-        "Z.ai presentó el 23 de noviembre GLM‑5.4, que reutiliza un bloque de capas durante varias pasadas. La compañía lo orienta a programación y tareas que combinan código con diseño, vídeo o entornos tridimensionales.",
-        "La documentación de Coding Plan ya incluye GLM‑5.4 entre los modelos disponibles. El anuncio sitúa la API general como próxima y los pesos como un compromiso futuro, condicionado a completar medidas de seguridad."
+        "Z.ai distingue dos límites en la ficha de GLM-5.4. El modelo puede manejar hasta un millón de tokens de contexto, pero una respuesta tiene un máximo de 128K tokens. Si le das a leer un proyecto de software completo, puedes pedirle que lo analice sin esperar que lo devuelva entero en un solo mensaje.",
+        "Z.ai presentó el 23 de noviembre de 2026 GLM-5.4, que reutiliza un bloque de capas durante varias pasadas. La compañía lo orienta a programación y tareas que combinan código con diseño, vídeo o entornos tridimensionales."
       ],
-      "takeaway": "Los suscriptores pueden evaluar el modelo en el canal de acceso documentado.",
-      "caveat": "Las comparaciones de rendimiento son del proveedor. No se han reproducido aquí; Z.ai reconoce que el modelo puede prolongar demasiado su razonamiento. No se anuncia disponibilidad actual de pesos.",
+      "takeaway": "Para revisar un proyecto largo, pide primero un índice de los problemas detectados. Después solicita los cambios por archivo o por módulo para que cada respuesta quepa en el límite de salida.",
+      "caveat": "Actualización del 29 de diciembre de 2026. La versión del 23 de noviembre presentaba la API como futura. Hemos actualizado el acceso y añadido los límites de contexto y salida según la ficha técnica. Z.ai no especifica en estas fuentes un calendario para España.",
       "extra": "https://docs.z.ai/devpack/overview",
       "date": "2026-11-23",
       "dedup_key": "zai-glm54-loop-transformer-20261123",
-      "sourceTitle": "Z.ai presenta GLM‑5.4 con capas reutilizadas y acceso en Coding Plan",
+      "sourceTitle": "Presentación de GLM-5.4 y arquitectura Loop Transformer",
       "company": "Z.ai",
       "kind": "news",
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-11-23T20:53:30.538Z",
-      "modifiedAt": "2026-11-23T20:53:30.538Z",
+      "modifiedAt": "2026-12-29T10:52:33.357Z",
       "detectedAt": "2026-11-23",
-      "format": "brief",
+      "format": "detailed",
       "label": "ACTUALIDAD",
       "art": "general",
-      "sections": [],
+      "sections": [
+        {
+          "heading": "Qué significa «max» en GLM-5.4",
+          "body": "En la documentación de la API, el identificador del modelo es glm-5.4. La opción max corresponde al parámetro reasoning_effort, que regula el esfuerzo de razonamiento. Z.ai no indica que elegirla amplíe la ventana de contexto ni el máximo de salida."
+        },
+        {
+          "heading": "Dónde se puede usar",
+          "body": "Z.ai incluye GLM-5.4 en todos los planes de GLM Coding Plan. También documenta el acceso por API y publica tarifas por uso. Si utilizas un editor o un proveedor externo, comprueba los límites que aplica a la conversación antes de enviar archivos largos."
+        }
+      ],
       "tags": [
         "Z.ai",
         "Modelos"
@@ -7303,13 +7312,18 @@
       "sources": [
         {
           "name": "Z.ai",
-          "title": "Z.ai presenta GLM‑5.4 con capas reutilizadas y acceso en Coding Plan",
-          "url": "https://z.ai/blog/glm-5.4"
+          "title": "Ficha técnica, límites y parámetros de GLM-5.4",
+          "url": "https://docs.z.ai/guides/llm/glm-5.4"
         },
         {
           "name": "Z.ai",
           "title": "Documentación y disponibilidad",
           "url": "https://docs.z.ai/devpack/overview"
+        },
+        {
+          "name": "Z.ai",
+          "title": "Tarifas de la API",
+          "url": "https://docs.z.ai/guides/overview/pricing"
         }
       ]
     },

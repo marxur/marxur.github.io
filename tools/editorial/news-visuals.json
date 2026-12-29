@@ -825,7 +825,8 @@
       "attribution": "Noticias IA / OpenAI Image Generation",
       "provenance": "Ilustración conceptual generada y revisada visualmente el 23 de noviembre. No es una fotografía, captura del producto ni diagrama técnico exacto.",
       "rights": "Recurso generado para uso editorial de Noticias IA",
-      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-1d99fb09-90e0-4f3b-9d6e-3e5393e4cd2f.png"
+      "original": "C:\\Users\\USUARIO\\.codex\\generated_images\\01a19b5e-16e6-7672-9f73-baf9d15c54a4\\exec-1d99fb09-90e0-4f3b-9d6e-3e5393e4cd2f.png",
+      "alt": "Ilustración de las capas de GLM-5.4 y dos recorridos de cálculo sobre el mismo bloque."
     },
     {
       "slug": "llamaindex-ocria-nano-cpu-20261123",

@@ -61,6 +61,33 @@
       "maxVideos": 1
     },
     {
+      "id": "UCDUdeFslCNoM29MAlZOfdWQ",
+      "name": "hdeleon.net",
+      "kind": "Opinión",
+      "language": "es",
+      "maxVideos": 1,
+      "officialName": "hdeleon.net",
+      "channelUrl": "https://www.youtube.com/channel/UCDUdeFslCNoM29MAlZOfdWQ"
+    },
+    {
+      "id": "UCOTko-zmnQTcOxSRdg5_uOQ",
+      "name": "Dot CSV Lab",
+      "kind": "Demostración",
+      "language": "es",
+      "maxVideos": 1,
+      "officialName": "Dot CSV Lab",
+      "channelUrl": "https://www.youtube.com/channel/UCOTko-zmnQTcOxSRdg5_uOQ"
+    },
+    {
+      "id": "UCLXRGxAzeaLDGaOphqapzmg",
+      "name": "codigofacilito",
+      "kind": "Tutorial",
+      "language": "es",
+      "maxVideos": 1,
+      "officialName": "codigofacilito",
+      "channelUrl": "https://www.youtube.com/channel/UCLXRGxAzeaLDGaOphqapzmg"
+    },
+    {
       "id": "UCXZCJLdBC09xxGZ6gcdrc6A",
       "name": "OpenAI",
       "kind": "Fuente oficial",
