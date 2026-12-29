@@ -4,6 +4,46 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "microsoft-agensh-16-equipos",
+      "key": "microsoft-agensh-16-equipos",
+      "src": "/assets/news-visuals/microsoft-agensh-16-equipos.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bot.svg",
+      "prompt": "Cuatro agentes conectados a un flujo de trabajo violeta y cian",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (bot workflow), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "aws-bedrock-agentes-openai-preview",
+      "key": "aws-bedrock-agentes-openai-preview",
+      "src": "/assets/news-visuals/aws-bedrock-agentes-openai-preview.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/cloud.svg",
+      "prompt": "Nube sobre capas de servidores con bordes de luz ámbar",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (cloud), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "indramind-acuerdo-graphext-datos",
+      "key": "indramind-acuerdo-graphext-datos",
+      "src": "/assets/news-visuals/indramind-acuerdo-graphext-datos.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-no-axes-combined.svg",
+      "prompt": "Red de grupos de datos esmeralda conectados a un gráfico central",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (chart-no-axes-combined), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "sand-ai-magi-2-video-sonido",
+      "key": "sand-ai-magi-2-video-sonido",
+      "src": "/assets/news-visuals/sand-ai-magi-2-video-sonido.svg",
+      "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/film.svg",
+      "prompt": "Fotograma central y onda de sonido de coral a ámbar",
+      "kind": "illustration",
+      "attribution": "Composición SVG original con Lucide (film audio-lines), ISC/MIT, /assets/news-visuals/lucide-LICENSE.txt",
+      "position": "50% 50%"
+    },
+    {
       "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva",
       "key": "qwen-code-0340-ejecutar-plan-sesion-nueva",
       "src": "/assets/news-visuals/qwen-code-0340-ejecutar-plan-sesion-nueva.svg",

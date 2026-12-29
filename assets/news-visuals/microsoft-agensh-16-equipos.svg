@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700"><defs><radialGradient id="a"><stop stop-color="#5624b5"/><stop offset="1" stop-color="#090e24"/></radialGradient></defs><rect width="1200" height="700" fill="url(#a)"/><path d="M600 350H220V155" stroke="#a398ff" fill="none" stroke-width="9"/><circle cx="220" cy="155" r="107" fill="#4336a8" stroke="#ac8cff" stroke-width="6"/><g transform="translate(148 83) scale(6)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</g><path d="M600 350H980V155" stroke="#a398ff" fill="none" stroke-width="9"/><circle cx="980" cy="155" r="107" fill="#4336a8" stroke="#ac8cff" stroke-width="6"/><g transform="translate(908 83) scale(6)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</g><path d="M600 350H220V545" stroke="#a398ff" fill="none" stroke-width="9"/><circle cx="220" cy="545" r="107" fill="#4336a8" stroke="#ac8cff" stroke-width="6"/><g transform="translate(148 473) scale(6)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</g><path d="M600 350H980V545" stroke="#a398ff" fill="none" stroke-width="9"/><circle cx="980" cy="545" r="107" fill="#4336a8" stroke="#ac8cff" stroke-width="6"/><g transform="translate(908 473) scale(6)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</g><rect x="466" y="216" width="268" height="268" rx="55" fill="#1d123e" stroke="#58e1ff" stroke-width="6"/><g transform="translate(504 254) scale(8)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</g></svg>

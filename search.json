@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-29T17:22:00.753Z",
+  "generated": "2026-12-29T20:43:59.859Z",
   "items": [
+    {
+      "title": "Microsoft amplía Agensh 1.6 para que equipos de agentes colaboren también fuera del código",
+      "summary": "La nueva versión permite encargar trabajos como la redacción de un informe desde Claude Code, Codex o Copilot y seguir las aportaciones de cada agente.",
+      "url": "/noticias/microsoft-agensh-16-equipos.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "Microsoft Research",
+      "slug": "microsoft-agensh-16-equipos"
+    },
+    {
+      "title": "AWS abre una prueba de agentes de OpenAI en Amazon Bedrock",
+      "summary": "El servicio conserva la sesión del agente en Bedrock y deja que las empresas ejecuten las herramientas en infraestructura que controlan.",
+      "url": "/noticias/aws-bedrock-agentes-openai-preview.html",
+      "category": "Herramientas",
+      "topic": "Agentes en la nube",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "AWS",
+      "slug": "aws-bedrock-agentes-openai-preview"
+    },
+    {
+      "title": "IndraMind acuerda adquirir los activos tecnológicos de la madrileña Graphext",
+      "summary": "El acuerdo contempla integrar herramientas de análisis visual, derechos de propiedad intelectual y personal especializado en la filial de Indra Group.",
+      "url": "/noticias/indramind-acuerdo-graphext-datos.html",
+      "category": "Empresas",
+      "topic": "IA en España",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Indra Group",
+      "slug": "indramind-acuerdo-graphext-datos"
+    },
+    {
+      "title": "Sand.ai publica MAGI-2 para generar vídeo y sonido en una sola pasada",
+      "summary": "El equipo ha publicado los pesos del modelo base y el código para ejecutarlo. MAGI-2 puede partir de una descripción, una imagen inicial o varias referencias audiovisuales.",
+      "url": "/noticias/sand-ai-magi-2-video-sonido.html",
+      "category": "Modelos",
+      "topic": "Vídeo generativo",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "Sand.ai",
+      "slug": "sand-ai-magi-2-video-sonido"
+    },
     {
       "title": "OpenAI detalla tres niveles de ChatGPT Pro y una cuota semanal compartida con Codex",
       "summary": "La documentación oficial describe Pro 100, Pro 200 y Pro 500. Los tres comparten el uso semanal entre ChatGPT y Codex y se diferencian por la cantidad incluida y el acceso a Ultrafast.",
@@ -4400,6 +4444,16 @@
       "type": "videoteca"
     },
     {
+      "title": "Por qué tantas empresas fracasan al implementar la IA - Katy George",
+      "summary": "",
+      "url": "/videos.html#video-nFEnuJPz_F4",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
       "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
       "summary": "",
       "url": "/videos.html#video-RufVNkfHYsU",
@@ -4420,16 +4474,6 @@
       "type": "video-ia"
     },
     {
-      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
-      "url": "/videos.html#video-PO1qMmwywZU",
-      "category": "IA en vídeo",
-      "topic": "Divulgación",
-      "source": "Jon Hernández · Inteligencia Artificial",
-      "date": "2026-12-28",
-      "type": "video-ia"
-    },
-    {
       "title": "¿La IA está matando mi negocio de software?",
       "summary": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal.",
       "url": "/videos.html#video-Ewnez0mp9lQ",
@@ -4447,6 +4491,16 @@
       "topic": "Actualidad",
       "source": "Xavier Mitjana",
       "date": "2026-12-27",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "url": "/videos.html#video-LJXDQSw6bw0",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-24",
       "type": "video-ia"
     },
     {
@@ -4740,16 +4794,6 @@
       "type": "video-ia"
     },
     {
-      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
-      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
-      "url": "/videos.html#video-LJXDQSw6bw0",
-      "category": "IA en vídeo",
-      "topic": "Demostración",
-      "source": "midudev · Miguel Ángel Durán",
-      "date": "2026-12-24",
-      "type": "video-ia"
-    },
-    {
       "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
       "summary": "",
       "url": "/videos.html#video-b4vvqyKKX4w",
@@ -4767,6 +4811,16 @@
       "topic": "Tutorial",
       "source": "codigofacilito",
       "date": "2026-12-12",
+      "type": "video-ia"
+    },
+    {
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "url": "/videos.html#video-PO1qMmwywZU",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-28",
       "type": "video-ia"
     }
   ]

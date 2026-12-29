@@ -1,7 +1,178 @@
 {
-  "edition": "2026-12-29T18:20:00+01:00",
-  "reviewedAt": "2026-12-29T18:20:00+01:00",
+  "edition": "2026-12-29T20:43:59.859Z",
+  "reviewedAt": "2026-12-29T20:43:59.859Z",
   "articles": [
+    {
+      "slug": "microsoft-agensh-16-equipos",
+      "dedup_key": "microsoft-agensh-16-equipos",
+      "date": "2026-12-29",
+      "company": "Microsoft",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "label": "ACTUALIDAD",
+      "title": "Microsoft amplía Agensh 1.6 para que equipos de agentes colaboren también fuera del código",
+      "summary": "La nueva versión permite encargar trabajos como la redacción de un informe desde Claude Code, Codex o Copilot y seguir las aportaciones de cada agente.",
+      "source": "Microsoft Research",
+      "sourceTitle": "Agensh 1.6",
+      "sourceUrl": "https://github.com/microsoft/Agensh",
+      "sources": [],
+      "body": [
+        "En el ejemplo publicado por Microsoft, tres agentes preparan un informe sobre la evolución de la inteligencia artificial en 2026. El cambio de la versión 1.6 consiste en abrir a otras tareas el sistema de coordinación que ya se utilizaba para desarrollar software.",
+        "Una vez instalada la integración, el usuario describe el encargo desde su herramienta habitual. Agensh pone en marcha al equipo y proporciona enlaces para consultar el avance. Cada tarea tiene su propio espacio de trabajo en Gitea."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo revisar un informe hecho entre varios agentes",
+          "body": "La vista de archivos muestra el documento consolidado. Las propuestas de cambio recogen lo que aporta cada participante y las incidencias señalan problemas abiertos. Si dos apartados dan cifras incompatibles, el revisor puede rastrear de dónde salió cada una antes de aceptar la corrección."
+        }
+      ],
+      "takeaway": "El valor de ese historial está en poder revisar las aportaciones por separado, incluso después de que el equipo termine.",
+      "caveat": "El ejemplo del proyecto ilustra el procedimiento. No demuestra que añadir agentes mejore siempre la precisión o reduzca el tiempo de trabajo.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-29T20:43:59.859Z",
+      "modifiedAt": "2026-12-29T20:43:59.859Z",
+      "detectedAt": "2026-12-29T20:43:59.859Z",
+      "art": "microsoft-agensh-16-equipos",
+      "tags": [
+        "Microsoft",
+        "Agentes IA",
+        "Codex"
+      ]
+    },
+    {
+      "slug": "aws-bedrock-agentes-openai-preview",
+      "dedup_key": "aws-bedrock-agentes-openai-preview",
+      "date": "2026-12-28",
+      "company": "Amazon",
+      "category": "Herramientas",
+      "topic": "Agentes en la nube",
+      "label": "ACTUALIDAD",
+      "title": "AWS abre una prueba de agentes de OpenAI en Amazon Bedrock",
+      "summary": "El servicio conserva la sesión del agente en Bedrock y deja que las empresas ejecuten las herramientas en infraestructura que controlan.",
+      "source": "AWS",
+      "sourceTitle": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "sources": [],
+      "body": [
+        "Un agente que revisa una factura detecta una diferencia con el pedido original. Horas después llega una corrección. En el ejemplo de AWS, el agente vuelve a comprobarla dentro de la misma sesión, sin empezar el trámite desde cero.",
+        "Amazon Bedrock Managed Agents for OpenAI utiliza el sistema de ejecución de Codex para organizar los pasos de la tarea. Bedrock mantiene el contexto de la sesión y procesa las consultas al modelo. Las herramientas que leen registros o realizan acciones se ejecutan en los recursos que el cliente habilita."
+      ],
+      "sections": [
+        {
+          "heading": "Qué necesita controlar el cliente",
+          "body": "Para probar el flujo de la factura, el equipo debe decidir qué documentos puede leer el agente y qué acciones requieren intervención humana. La separación permite, por ejemplo, darle acceso de lectura a los pedidos sin concederle permiso para modificarlos."
+        }
+      ],
+      "takeaway": "La primera decisión al preparar una prueba es delimitar qué puede hacer cada herramienta con los datos de la empresa.",
+      "caveat": "La vista previa se limita a determinadas regiones. AWS indica que se facturan el uso de los modelos y los recursos empleados, aunque la prueba no tenga un cargo independiente.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-29T20:43:59.859Z",
+      "modifiedAt": "2026-12-29T20:43:59.859Z",
+      "detectedAt": "2026-12-29T20:43:59.859Z",
+      "art": "aws-bedrock-agentes-openai-preview",
+      "tags": [
+        "AWS",
+        "OpenAI",
+        "Agentes IA"
+      ]
+    },
+    {
+      "slug": "indramind-acuerdo-graphext-datos",
+      "dedup_key": "indramind-acuerdo-graphext-datos",
+      "date": "2026-12-28",
+      "company": "IndraMind",
+      "category": "Empresas",
+      "topic": "IA en España",
+      "label": "ACTUALIDAD",
+      "title": "IndraMind acuerda adquirir los activos tecnológicos de la madrileña Graphext",
+      "summary": "El acuerdo contempla integrar herramientas de análisis visual, derechos de propiedad intelectual y personal especializado en la filial de Indra Group.",
+      "source": "Indra Group",
+      "sourceTitle": "IndraMind adquiere los activos de Graphext",
+      "sourceUrl": "https://www.indragroup.com/es/noticias/indramind-adquiere-los-activos-de-graphext-para-ampliar-sus-capacidades-en-la-ia-agentica-y-el-analisis-avanzado-de-datos",
+      "sources": [],
+      "body": [
+        "Graphext, fundada en Madrid, desarrolla herramientas para explorar conjuntos de datos sin tener que programar. Sus visualizaciones permiten localizar grupos y relaciones que pueden pasar inadvertidos al leer una tabla fila por fila.",
+        "Indra Group comunicó el 28 de diciembre que había alcanzado un acuerdo para incorporar esos activos a IndraMind. Entre los usos que menciona figuran el análisis empresarial y el estudio de recursos estratégicos."
+      ],
+      "sections": [
+        {
+          "heading": "Qué aporta visualizar los datos",
+          "body": "Un equipo que examina miles de incidencias puede agruparlas por lugar y momento, seleccionar un grupo atípico y volver a los registros de origen. Esa última comprobación permite distinguir una pauta que merece investigación de una coincidencia. Es un ejemplo de uso, no un despliegue anunciado."
+        }
+      ],
+      "takeaway": "La operación reúne herramientas de exploración visual y el trabajo de IndraMind en agentes que ayudan a analizar información.",
+      "caveat": "El comunicado describe un acuerdo sobre activos tecnológicos. No acredita la compra de toda la sociedad ni fija una fecha de integración para cada producto.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-29T20:43:59.859Z",
+      "modifiedAt": "2026-12-29T20:43:59.859Z",
+      "detectedAt": "2026-12-29T20:43:59.859Z",
+      "art": "indramind-acuerdo-graphext-datos",
+      "tags": [
+        "España",
+        "IndraMind",
+        "Datos"
+      ]
+    },
+    {
+      "slug": "sand-ai-magi-2-video-sonido",
+      "dedup_key": "sand-ai-magi-2-video-sonido",
+      "date": "2026-12-28",
+      "company": "Sand.ai",
+      "category": "Modelos",
+      "topic": "Vídeo generativo",
+      "label": "ACTUALIDAD",
+      "title": "Sand.ai publica MAGI-2 para generar vídeo y sonido en una sola pasada",
+      "summary": "El equipo ha publicado los pesos del modelo base y el código para ejecutarlo. MAGI-2 puede partir de una descripción, una imagen inicial o varias referencias audiovisuales.",
+      "source": "Sand.ai",
+      "sourceTitle": "MAGI-2: código de inferencia",
+      "sourceUrl": "https://github.com/SandAI-org/MAGI-2",
+      "sources": [
+        {
+          "name": "Sand.ai",
+          "title": "Ficha del modelo y condiciones de uso",
+          "url": "https://huggingface.co/sand-ai/MAGI-2"
+        },
+        {
+          "name": "Sand.ai",
+          "title": "Anuncio del 28 de diciembre",
+          "url": "https://x.com/SandAI_HQ/status/2137579376325886436"
+        }
+      ],
+      "body": [
+        "Si una puerta se cierra al final de un plano, el golpe debería oírse en ese mismo instante. MAGI-2 genera la secuencia de imágenes y el audio juntos. Comprobar si ambos coinciden en acciones breves es una forma sencilla de evaluar el resultado.",
+        "El anuncio de Sand.ai del 28 de diciembre enlaza al código y a los archivos del modelo. Según el repositorio, el sistema produce clips en 540p o 720p, a 25 o 12,5 fotogramas por segundo. El usuario puede fijar el primer fotograma para controlar cómo empieza la escena."
+      ],
+      "sections": [
+        {
+          "heading": "Qué implica descargar los pesos",
+          "body": "El modelo contiene 482.000 millones de parámetros y activa unos 27.000 millones por token. La segunda cifra describe la parte que interviene en cada paso y no basta para calcular la memoria que exige alojar el modelo completo."
+        }
+      ],
+      "takeaway": "Para comparar resultados, se puede mantener la imagen inicial y variar una sola acción en la descripción.",
+      "caveat": "La ficha de Sand.ai especifica que el uso comercial requiere una licencia escrita aparte.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-29T20:43:59.859Z",
+      "modifiedAt": "2026-12-29T20:43:59.859Z",
+      "detectedAt": "2026-12-29T20:43:59.859Z",
+      "art": "sand-ai-magi-2-video-sonido",
+      "tags": [
+        "Vídeo",
+        "Audio",
+        "MAGI-2"
+      ]
+    },
     {
       "slug": "chatgpt-pro-niveles-20261229",
       "dedup_key": "openai-chatgpt-pro-100-200-500-shared-weekly-usage-20261229",
@@ -9,25 +180,52 @@
       "company": "OpenAI",
       "category": "Planes y acceso",
       "topic": "OpenAI",
-      "tags": ["OpenAI", "ChatGPT", "Codex", "Planes"],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Planes"
+      ],
       "title": "OpenAI detalla tres niveles de ChatGPT Pro y una cuota semanal compartida con Codex",
       "summary": "La documentación oficial describe Pro 100, Pro 200 y Pro 500. Los tres comparten el uso semanal entre ChatGPT y Codex y se diferencian por la cantidad incluida y el acceso a Ultrafast.",
       "source": "OpenAI",
       "sourceUrl": "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers",
       "sourceTitle": "Acerca de los niveles de ChatGPT Pro",
       "sources": [
-        {"name":"OpenAI","title":"Acerca de los niveles de ChatGPT Pro","url":"https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers"},
-        {"name":"OpenAI","title":"Planes y precios de ChatGPT","url":"https://chatgpt.com/es-ES/pricing/?openaicom_referred=true"},
-        {"name":"OpenAI","title":"Países y territorios compatibles","url":"https://help.openai.com/es-es/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"},
-        {"name":"OpenAI","title":"Facturación multidivisa","url":"https://help.openai.com/es-es/articles/10421635-multicurrency-billing"}
+        {
+          "name": "OpenAI",
+          "title": "Acerca de los niveles de ChatGPT Pro",
+          "url": "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Planes y precios de ChatGPT",
+          "url": "https://chatgpt.com/es-ES/pricing/?openaicom_referred=true"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Países y territorios compatibles",
+          "url": "https://help.openai.com/es-es/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Facturación multidivisa",
+          "url": "https://help.openai.com/es-es/articles/10421635-multicurrency-billing"
+        }
       ],
       "body": [
         "OpenAI ha actualizado el 29 de diciembre de 2026 la documentación de ChatGPT Pro para describir tres niveles de suscripción: Pro 100, Pro 200 y Pro 500. La página explica que incluyen modelos avanzados, investigación avanzada, creación de imágenes, memoria y carga de archivos.",
         "La modificación importante afecta a la forma de medir el uso. Los tres niveles comparten una cuota semanal entre ChatGPT y Codex y la documentación indica que esa cuota no tiene un límite separado de cinco horas. Chat y Work aparecen integrados en una misma conversación para las cuentas Pro."
       ],
       "sections": [
-        {"heading":"Qué distingue a cada nivel","body":"Pro 100 ofrece la cuota semanal más baja y no incluye Ultrafast. Pro 200 añade Ultrafast para GPT-6.2 Sol en Work. Pro 500 ofrece la cuota más alta y amplía Ultrafast a GPT-6.2 Sol y hasta tres modelos adicionales cuando están disponibles. En Codex, GPT-6.2 Sol conserva ese mismo nombre."},
-        {"heading":"Disponibilidad desde España","body":"España figura en la lista oficial de países donde ChatGPT está disponible. La página de precios y la ayuda de facturación indican que el importe y la moneda que se muestran pueden depender del país y del canal de compra. La confirmación válida para cada cuenta es la oferta que aparece al abrir la página de precios con el país correcto."}
+        {
+          "heading": "Qué distingue a cada nivel",
+          "body": "Pro 100 ofrece la cuota semanal más baja y no incluye Ultrafast. Pro 200 añade Ultrafast para GPT-6.2 Sol en Work. Pro 500 ofrece la cuota más alta y amplía Ultrafast a GPT-6.2 Sol y hasta tres modelos adicionales cuando están disponibles. En Codex, GPT-6.2 Sol conserva ese mismo nombre."
+        },
+        {
+          "heading": "Disponibilidad desde España",
+          "body": "España figura en la lista oficial de países donde ChatGPT está disponible. La página de precios y la ayuda de facturación indican que el importe y la moneda que se muestran pueden depender del país y del canal de compra. La confirmación válida para cada cuenta es la oferta que aparece al abrir la página de precios con el país correcto."
+        }
       ],
       "takeaway": "Si usas ChatGPT y Codex con una cuenta Pro, revisa Settings > Usage para saber cuánto de la cuota semanal compartida queda disponible. Comprar créditos no activa Ultrafast en Pro 100.",
       "caveat": "La información procede de la documentación de OpenAI y describe planes, límites y disponibilidad publicados por el proveedor. No es una prueba independiente de rendimiento ni una confirmación de que todas las funciones aparezcan al mismo tiempo en cada cuenta.",
@@ -17587,6 +17785,10 @@
     }
   ],
   "selectedSlugs": [
+    "sand-ai-magi-2-video-sonido",
+    "indramind-acuerdo-graphext-datos",
+    "aws-bedrock-agentes-openai-preview",
+    "microsoft-agensh-16-equipos",
     "codex-cloud-vista-previa-iphone-ipad",
     "qwen-code-0340-ejecutar-plan-sesion-nueva",
     "perplexity-programacion-revision-varios-modelos",

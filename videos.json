@@ -1,6 +1,18 @@
 {
   "videos": [
     {
+      "id": "nFEnuJPz_F4",
+      "title": "Por qué tantas empresas fracasan al implementar la IA - Katy George",
+      "publishedAt": "2026-12-29T19:00:13+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
       "id": "RufVNkfHYsU",
       "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
       "publishedAt": "2026-12-29T15:00:15+00:00",
@@ -9,7 +21,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
       "kind": "Programación",
       "language": "es",
-      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -25,34 +37,17 @@
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "PO1qMmwywZU",
-      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-      "publishedAt": "2026-12-28T19:00:24+00:00",
-      "channel": "Jon Hernández · Inteligencia Artificial",
-      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
-      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
-      "kind": "Divulgación",
-      "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
-      "contextSource": {
-        "title": "Anuncio de Anthropic",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-      }
-    },
-    {
       "id": "Ewnez0mp9lQ",
       "title": "¿La IA está matando mi negocio de software?",
       "publishedAt": "2026-12-28T14:48:18+00:00",
       "channel": "hdeleon.net",
       "channelId": "UCDUdeFslCNoM29MAlZOfdWQ",
       "channelUrl": "https://www.youtube.com/channel/UCDUdeFslCNoM29MAlZOfdWQ",
-      "language": "es",
       "kind": "Opinión",
-      "context": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal.",
-      "verifiedAt": "2026-12-29T10:52:33.357Z",
-      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
+      "language": "es",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Héctor de León explica cómo ha cambiado su trabajo al vender y mantener sus propios programas. Es su experiencia personal."
     },
     {
       "id": "UsMKoY-e6nY",
@@ -63,8 +58,25 @@
       "channelUrl": "https://www.youtube.com/channel/UCp2Zmdh40GJJJ2T5vWsMZDA",
       "kind": "Actualidad",
       "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "LJXDQSw6bw0",
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "publishedAt": "2026-12-24T19:00:06+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "contextSource": {
+        "title": "Condiciones de Google Workspace",
+        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+      }
     },
     {
       "id": "Iomc15yAgvU",
@@ -75,7 +87,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
       "kind": "Documental",
       "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
@@ -85,12 +97,14 @@
       "channel": "Dot CSV Lab",
       "channelId": "UCOTko-zmnQTcOxSRdg5_uOQ",
       "channelUrl": "https://www.youtube.com/channel/UCOTko-zmnQTcOxSRdg5_uOQ",
-      "language": "es",
       "kind": "Demostración",
-      "context": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13.",
-      "verifiedAt": "2026-12-29T10:52:33.357Z",
-      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
-    },
+      "language": "es",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13."
+    }
+  ],
+  "archive": [
     {
       "id": "zyw9Dkrzmik",
       "title": "Clase 2: La correspondencia de Santa- conecta tu código con Gemini y convierte al modelo en Santa",
@@ -100,11 +114,9 @@
       "channelUrl": "https://www.youtube.com/channel/UCLXRGxAzeaLDGaOphqapzmg",
       "kind": "Tutorial",
       "language": "es",
-      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "a2kwl5REDFw",
       "title": "Claude Sheets, Whiteboards, Data y Meetings #NoticiasIAes",
@@ -378,23 +390,6 @@
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "LJXDQSw6bw0",
-      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
-      "publishedAt": "2026-12-24T19:00:06+00:00",
-      "channel": "midudev · Miguel Ángel Durán",
-      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
-      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
-      "kind": "Demostración",
-      "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
-      "contextSource": {
-        "title": "Condiciones de Google Workspace",
-        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
-      }
-    },
-    {
       "id": "b4vvqyKKX4w",
       "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
       "publishedAt": "2026-12-17T09:00:19+00:00",
@@ -418,10 +413,27 @@
       "context": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
       "verifiedAt": "2026-12-29T10:52:33.357Z",
       "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
+    },
+    {
+      "id": "PO1qMmwywZU",
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "publishedAt": "2026-12-28T19:00:24+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "contextSource": {
+        "title": "Anuncio de Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
     }
   ],
-  "checkedAt": "2026-12-29T17:22:00.753Z",
-  "updatedAt": "2026-12-29T17:22:00.753Z",
+  "checkedAt": "2026-12-29T20:41:23.351Z",
+  "updatedAt": "2026-12-29T20:41:23.351Z",
   "feedAvailable": true,
   "partialCoverage": false
 }
