@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img"><title>Del historial de planificación a otra sesión con el plan aprobado</title>
+<rect width="1200" height="720" fill="#241b46"/><g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="636" cy="360" r="450" fill="#31255d"/><circle cx="636" cy="360" r="340" fill="#403177"/>
+<rect x="140" y="106" width="395" height="506" rx="45" fill="#9075e2"/><rect x="665" y="106" width="395" height="506" rx="45" fill="#141333" stroke="#9683e4" stroke-width="5"/>
+<g transform="translate(180 151)"><rect width="280" height="74" rx="22" fill="#ece8ff"/><circle cx="40" cy="37" r="13" fill="#744cb9"/><path d="M75 30h155M75 48h98" stroke="#573d83" stroke-width="8"/></g><g transform="translate(215 244)"><rect width="280" height="74" rx="22" fill="#c7b5ff"/><circle cx="40" cy="37" r="13" fill="#744cb9"/><path d="M75 30h155M75 48h98" stroke="#573d83" stroke-width="8"/></g>
+<path d="M380 446 H832 V323" fill="none" stroke="#71ebd3" stroke-width="17"/><path d="M795 340l37-42 37 42" stroke="#71ebd3" fill="none" stroke-width="17"/>
+<g transform="translate(191 356)"><rect width="264" height="205" rx="24" fill="#f3efff"/><path d="M32 52l10 10 20-23" stroke="#008671" stroke-width="10" fill="none"/><path d="M88 52h133" stroke="#4e398d" stroke-width="12"/><path d="M32 103l10 10 20-23" stroke="#008671" stroke-width="10" fill="none"/><path d="M88 103h133" stroke="#4e398d" stroke-width="12"/><path d="M32 154l10 10 20-23" stroke="#008671" stroke-width="10" fill="none"/><path d="M88 154h133" stroke="#4e398d" stroke-width="12"/></g>
+<circle cx="595" cy="446" r="53" fill="#71ebd3"/><path d="M573 446h42m-17-20 20 20-20 20" fill="none" stroke="#201745" stroke-width="12"/>
+<path d="M794 189l-42 36 42 36m139-72 42 36-42 36m-53-82-32 92" fill="none" stroke="#faf7ff" stroke-width="17"/><path d="M744 536h102m30 0h84" stroke="#6752a2" stroke-width="16"/></g></svg>

@@ -4,6 +4,34 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva",
+      "key": "qwen-code-0340-ejecutar-plan-sesion-nueva",
+      "src": "/assets/news-visuals/qwen-code-0340-ejecutar-plan-sesion-nueva.svg",
+      "width": 1200,
+      "height": 720,
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "kind": "illustration",
+      "alt": "El plan aprobado pasa del historial de conversación a otra sesión de programación.",
+      "caption": "Ilustración de Noticias IA. El plan aprobado pasa del historial de conversación a otra sesión de programación.",
+      "attribution": "Diagrama vectorial original de Noticias IA",
+      "license": "Creación propia para Noticias IA",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "codex-cloud-vista-previa-iphone-ipad",
+      "key": "codex-cloud-vista-previa-iphone-ipad",
+      "src": "/assets/news-visuals/codex-cloud-vista-previa-iphone-ipad.svg",
+      "width": 1200,
+      "height": 720,
+      "sourceUrl": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "kind": "illustration",
+      "alt": "El navegador muestra la conversación junto a la aplicación móvil y permite pulsar sus controles.",
+      "caption": "Ilustración de Noticias IA. El navegador muestra la conversación junto a la aplicación móvil y permite pulsar sus controles.",
+      "attribution": "Diagrama vectorial original de Noticias IA",
+      "license": "Creación propia para Noticias IA",
+      "position": "50% 50%"
+    },
+    {
       "slug": "llama-cpp-cache-alternar-conversaciones",
       "key": "llama-cpp-cache-alternar-conversaciones",
       "src": "/assets/news-visuals/llama-cpp-cache-alternar-conversaciones.svg",

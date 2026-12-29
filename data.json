@@ -1,7 +1,134 @@
 {
-  "edition": "2026-12-28T20:44:37.450Z",
-  "reviewedAt": "2026-12-28T20:44:37.450Z",
+  "edition": "2026-12-29T09:20:01.401Z",
+  "reviewedAt": "2026-12-29T09:20:01.401Z",
   "articles": [
+    {
+      "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva",
+      "dedup_key": "qwen-code-0-34-0-web-shell-plan-only-subsession",
+      "date": "2026-12-29",
+      "company": "Alibaba",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "tags": [
+        "Qwen",
+        "Agentes IA",
+        "Programación",
+        "China"
+      ],
+      "title": "Qwen Code 0.34.0 permite ejecutar un plan sin arrastrar todo el historial del chat",
+      "summary": "La interfaz web ofrece dos opciones al aprobar un plan. El agente puede seguir en la conversación original o empezar otra con las instrucciones aprobadas. En ambos casos trabaja sobre los mismos archivos.",
+      "source": "Qwen Code",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "sourceTitle": "Notas de la versión 0.34.0",
+      "sources": [
+        {
+          "name": "Qwen Code",
+          "title": "Cómo se elige la sesión que ejecuta el plan",
+          "url": "https://github.com/QwenLM/qwen-code/pull/22386"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Versión anterior 0.33.1",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Versión 0.1.64 de la biblioteca para TypeScript",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Instalación y opciones de acceso",
+          "url": "https://qwenlm.github.io/qwen-code-docs/en/users/quickstart/"
+        }
+      ],
+      "body": [
+        "Tras una conversación larga con un agente de programación, el historial puede contener tres soluciones descartadas y una sola que interesa aplicar. Desde el 29 de diciembre de 2026, Qwen Code permite enviar a otra sesión únicamente el plan aprobado y conservar el debate en el hilo original.",
+        "La versión 0.33.1 ya mostraba cuándo un agente esperaba una respuesta o un permiso. La 0.34.0 añade la elección de dónde ejecutar el plan en los espacios compatibles de la interfaz web. La opción predeterminada sigue siendo continuar la planificación."
+      ],
+      "sections": [
+        {
+          "heading": "Qué conviene incluir en el plan",
+          "body": "Si durante el debate pediste conservar los enlaces antiguos de una web, asegúrate de que esa condición figure en el plan final. Al elegir «Run in new sub-session (plan only)», la nueva sesión recibe el plan sin los mensajes anteriores. Si necesitas que el agente consulte esos mensajes, elige «Run in this session»."
+        },
+        {
+          "heading": "Cómo comprobar la versión",
+          "body": "Quienes integran Qwen Code mediante la biblioteca para TypeScript pueden comprobar si usan la versión 0.1.64, que incluye la herramienta de línea de comandos 0.34.0. El selector de sesión descrito por el equipo pertenece a la interfaz web."
+        }
+      ],
+      "takeaway": "La sesión nueva comparte el directorio de trabajo con la original. Si quieres comparar dos soluciones sobre copias distintas del código, separa primero los archivos.",
+      "caveat": "La guía de inicio admite una cuenta de Qwen con suscripción Plus o Pro y otras vías, como la clave de un proveedor compatible. Las notas no detallan un despliegue por países ni confirman el acceso desde España para cada proveedor.",
+      "dateBasis": "source",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-29T09:20:01.401Z",
+      "modifiedAt": "2026-12-29T09:20:01.401Z",
+      "detectedAt": "2026-12-29T09:20:01.401Z",
+      "art": "qwen-code-0340-ejecutar-plan-sesion-nueva"
+    },
+    {
+      "slug": "codex-cloud-vista-previa-iphone-ipad",
+      "dedup_key": "openai-codex-cloud-ios-live-preview-20261228",
+      "date": "2026-12-28",
+      "company": "OpenAI",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "Agentes IA",
+        "Programación"
+      ],
+      "title": "Codex Cloud permite probar aplicaciones de iPhone y iPad desde el navegador",
+      "summary": "La vista previa permite pulsar botones, pedir cambios y volver a probar la aplicación desde el móvil. Para instalar la versión nativa sigue haciendo falta un Mac con Xcode.",
+      "source": "OpenAI",
+      "sourceUrl": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "sourceTitle": "Anuncio de las vistas previas para iPhone y iPad",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "title": "Cómo abrir la vista previa privada en Codex Cloud",
+          "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Acceso a Codex Cloud según el plan de ChatGPT",
+          "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Países con acceso a ChatGPT y a la API de OpenAI",
+          "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+        }
+      ],
+      "body": [
+        "OpenAI anunció el 28 de diciembre de 2026 que las tareas de Codex Cloud permiten probar una aplicación de iPhone o iPad junto a la conversación. Hasta ahora se podía delegar una tarea de programación en la nube y revisar los cambios en el código. La vista previa añade la posibilidad de interactuar con la aplicación sin configurar Xcode para esa primera prueba.",
+        "Por ejemplo, si estás preparando una agenda, puedes abrir una cita, comprobar si el teclado tapa el botón de guardar y pedir a Codex que lo mueva. Después puedes repetir la prueba en la misma tarea."
+      ],
+      "sections": [
+        {
+          "heading": "Cómo abrir la prueba en el móvil",
+          "body": "Selecciona un entorno de nube en Codex, describe la aplicación y pide una vista previa. Para abrirla en el teléfono, inicia sesión con la cuenta propietaria del entorno y sigue el enlace privado de la conversación. Abrir ese enlace no instala la aplicación."
+        },
+        {
+          "heading": "Qué cuentas pueden usarla en España",
+          "body": "OpenAI incluye a España entre los países compatibles con ChatGPT. Para esta vista previa, la guía cita las cuentas Plus, Pro y Business que ya tengan acceso a Codex Cloud. La empresa no publica un calendario específico para España. En espacios gestionados, el administrador también controla el acceso a la nube."
+        }
+      ],
+      "takeaway": "Comprueba que puedes seleccionar un entorno de nube en Codex. Tener acceso a Codex en los planes Free o Go no incluye Codex Cloud.",
+      "caveat": "El anuncio se refiere a Codex Cloud. No añade esta función al chat general de ChatGPT ni a la API. La vista previa excluye Android y Apple Watch. Para compilar, firmar e instalar la aplicación nativa, OpenAI indica que se necesita un Mac con Xcode.",
+      "dateBasis": "source",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-29T09:20:01.401Z",
+      "modifiedAt": "2026-12-29T09:20:01.401Z",
+      "detectedAt": "2026-12-29T09:20:01.401Z",
+      "art": "codex-cloud-vista-previa-iphone-ipad"
+    },
     {
       "slug": "llama-cpp-cache-alternar-conversaciones",
       "dedup_key": "llama-cpp-cache-alternar-conversaciones",
@@ -17393,6 +17520,8 @@
     }
   ],
   "selectedSlugs": [
+    "codex-cloud-vista-previa-iphone-ipad",
+    "qwen-code-0340-ejecutar-plan-sesion-nueva",
     "perplexity-programacion-revision-varios-modelos",
     "duo-12-pesos-video-conversacion",
     "llama-cpp-cache-alternar-conversaciones",
@@ -17817,7 +17946,7 @@
     "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
-    "ant-dt-ocr-10-codigo-pesos-tablas-formulas",
-    "netlify-agent-runners-instrucciones-cola-tareas"
+    "qwen-code-0340-ejecutar-plan-sesion-nueva",
+    "codex-cloud-vista-previa-iphone-ipad"
   ]
 }

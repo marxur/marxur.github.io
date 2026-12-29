@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-28T20:44:37.450Z",
+  "generated": "2026-12-29T09:20:01.401Z",
   "items": [
+    {
+      "title": "Qwen Code 0.34.0 permite ejecutar un plan sin arrastrar todo el historial del chat",
+      "summary": "La interfaz web ofrece dos opciones al aprobar un plan. El agente puede seguir en la conversación original o empezar otra con las instrucciones aprobadas. En ambos casos trabaja sobre los mismos archivos.",
+      "url": "/noticias/qwen-code-0340-ejecutar-plan-sesion-nueva.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "Qwen Code",
+      "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva"
+    },
+    {
+      "title": "Codex Cloud permite probar aplicaciones de iPhone y iPad desde el navegador",
+      "summary": "La vista previa permite pulsar botones, pedir cambios y volver a probar la aplicación desde el móvil. Para instalar la versión nativa sigue haciendo falta un Mac con Xcode.",
+      "url": "/noticias/codex-cloud-vista-previa-iphone-ipad.html",
+      "category": "Herramientas",
+      "topic": "Agentes de programación",
+      "date": "2026-12-28",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "codex-cloud-vista-previa-iphone-ipad"
+    },
     {
       "title": "llama.cpp corrige una pérdida de caché al alternar conversaciones con instrucciones comunes",
       "summary": "La versión b13744 del servidor corrige un fallo que obligaba a repetir parte del procesamiento cuando dos chats compartían un mensaje inicial largo.",

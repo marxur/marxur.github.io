@@ -10,7 +10,12 @@
       "kind": "Divulgación",
       "language": "es",
       "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "contextSource": {
+        "title": "Anuncio de Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
     },
     {
       "id": "UsMKoY-e6nY",
