@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.ianoticias.org/</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/</loc><lastmod>2026-12-29T18:20:00+01:00</lastmod></url>
   <url><loc>https://www.ianoticias.org/sobre.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/editorial.html</loc><lastmod>2026-10-27T22:17:01Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/privacidad.html</loc><lastmod>2026-10-17T19:31:15Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/contacto.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/openai.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2026-12-29T18:20:00+01:00</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/openai.html</loc><lastmod>2026-12-29T18:20:00+01:00</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/anthropic.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/google.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/xai.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
@@ -408,5 +408,6 @@
   <url><loc>https://www.ianoticias.org/noticias/llama-cpp-cache-alternar-conversaciones.html</loc><lastmod>2026-12-28T20:44:37.450Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-code-0340-ejecutar-plan-sesion-nueva.html</loc><lastmod>2026-12-29T09:20:01.401Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/codex-cloud-vista-previa-iphone-ipad.html</loc><lastmod>2026-12-29T09:20:01.401Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/videos.html</loc><lastmod>2026-12-29T10:52:33.357Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/videos.html</loc><lastmod>2026-12-29T17:22:00.753Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/chatgpt-pro-niveles-20261229.html</loc><lastmod>2026-12-29T18:20:00+01:00</lastmod></url>
 </urlset>

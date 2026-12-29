@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-29T10:52:33.357Z",
+  "generated": "2026-12-29T17:22:00.753Z",
   "items": [
+    {
+      "title": "OpenAI detalla tres niveles de ChatGPT Pro y una cuota semanal compartida con Codex",
+      "summary": "La documentación oficial describe Pro 100, Pro 200 y Pro 500. Los tres comparten el uso semanal entre ChatGPT y Codex y se diferencian por la cantidad incluida y el acceso a Ultrafast.",
+      "url": "/noticias/chatgpt-pro-niveles-20261229.html",
+      "category": "Planes y acceso",
+      "topic": "OpenAI",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "OpenAI",
+      "slug": "chatgpt-pro-niveles-20261229"
+    },
     {
       "title": "Qwen Code 0.34.0 permite ejecutar un plan sin arrastrar todo el historial del chat",
       "summary": "La interfaz web ofrece dos opciones al aprobar un plan. El agente puede seguir en la conversación original o empezar otra con las instrucciones aprobadas. En ambos casos trabaja sobre los mismos archivos.",
@@ -4389,6 +4400,26 @@
       "type": "videoteca"
     },
     {
+      "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+      "summary": "",
+      "url": "/videos.html#video-RufVNkfHYsU",
+      "category": "IA en vídeo",
+      "topic": "Programación",
+      "source": "MoureDev · Brais Moure",
+      "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
+      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
+      "summary": "",
+      "url": "/videos.html#video-2El36Mm0i5I",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
       "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
       "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
       "url": "/videos.html#video-PO1qMmwywZU",
@@ -4419,16 +4450,6 @@
       "type": "video-ia"
     },
     {
-      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
-      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
-      "url": "/videos.html#video-LJXDQSw6bw0",
-      "category": "IA en vídeo",
-      "topic": "Demostración",
-      "source": "midudev · Miguel Ángel Durán",
-      "date": "2026-12-24",
-      "type": "video-ia"
-    },
-    {
       "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
       "summary": "",
       "url": "/videos.html#video-Iomc15yAgvU",
@@ -4436,16 +4457,6 @@
       "topic": "Documental",
       "source": "Xavier Mitjana - Documentando la IA",
       "date": "2026-12-23",
-      "type": "video-ia"
-    },
-    {
-      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
-      "summary": "",
-      "url": "/videos.html#video-b4vvqyKKX4w",
-      "category": "IA en vídeo",
-      "topic": "Programación",
-      "source": "MoureDev · Brais Moure",
-      "date": "2026-12-17",
       "type": "video-ia"
     },
     {
@@ -4459,13 +4470,13 @@
       "type": "video-ia"
     },
     {
-      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
-      "summary": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
-      "url": "/videos.html#video-9n3OBCU11ek",
+      "title": "Clase 2: La correspondencia de Santa- conecta tu código con Gemini y convierte al modelo en Santa",
+      "summary": "",
+      "url": "/videos.html#video-zyw9Dkrzmik",
       "category": "IA en vídeo",
       "topic": "Tutorial",
       "source": "codigofacilito",
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "type": "video-ia"
     },
     {
@@ -4726,6 +4737,36 @@
       "topic": "Fuente oficial",
       "source": "OpenAI",
       "date": "2026-12-24",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "url": "/videos.html#video-LJXDQSw6bw0",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-24",
+      "type": "video-ia"
+    },
+    {
+      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
+      "summary": "",
+      "url": "/videos.html#video-b4vvqyKKX4w",
+      "category": "IA en vídeo",
+      "topic": "Programación",
+      "source": "MoureDev · Brais Moure",
+      "date": "2026-12-17",
+      "type": "video-ia"
+    },
+    {
+      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
+      "summary": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
+      "url": "/videos.html#video-9n3OBCU11ek",
+      "category": "IA en vídeo",
+      "topic": "Tutorial",
+      "source": "codigofacilito",
+      "date": "2026-12-12",
       "type": "video-ia"
     }
   ]

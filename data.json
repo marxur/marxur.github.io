@@ -1,7 +1,46 @@
 {
-  "edition": "2026-12-29T09:20:01.401Z",
-  "reviewedAt": "2026-12-29T09:20:01.401Z",
+  "edition": "2026-12-29T18:20:00+01:00",
+  "reviewedAt": "2026-12-29T18:20:00+01:00",
   "articles": [
+    {
+      "slug": "chatgpt-pro-niveles-20261229",
+      "dedup_key": "openai-chatgpt-pro-100-200-500-shared-weekly-usage-20261229",
+      "date": "2026-12-29",
+      "company": "OpenAI",
+      "category": "Planes y acceso",
+      "topic": "OpenAI",
+      "tags": ["OpenAI", "ChatGPT", "Codex", "Planes"],
+      "title": "OpenAI detalla tres niveles de ChatGPT Pro y una cuota semanal compartida con Codex",
+      "summary": "La documentación oficial describe Pro 100, Pro 200 y Pro 500. Los tres comparten el uso semanal entre ChatGPT y Codex y se diferencian por la cantidad incluida y el acceso a Ultrafast.",
+      "source": "OpenAI",
+      "sourceUrl": "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers",
+      "sourceTitle": "Acerca de los niveles de ChatGPT Pro",
+      "sources": [
+        {"name":"OpenAI","title":"Acerca de los niveles de ChatGPT Pro","url":"https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers"},
+        {"name":"OpenAI","title":"Planes y precios de ChatGPT","url":"https://chatgpt.com/es-ES/pricing/?openaicom_referred=true"},
+        {"name":"OpenAI","title":"Países y territorios compatibles","url":"https://help.openai.com/es-es/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"},
+        {"name":"OpenAI","title":"Facturación multidivisa","url":"https://help.openai.com/es-es/articles/10421635-multicurrency-billing"}
+      ],
+      "body": [
+        "OpenAI ha actualizado el 29 de diciembre de 2026 la documentación de ChatGPT Pro para describir tres niveles de suscripción: Pro 100, Pro 200 y Pro 500. La página explica que incluyen modelos avanzados, investigación avanzada, creación de imágenes, memoria y carga de archivos.",
+        "La modificación importante afecta a la forma de medir el uso. Los tres niveles comparten una cuota semanal entre ChatGPT y Codex y la documentación indica que esa cuota no tiene un límite separado de cinco horas. Chat y Work aparecen integrados en una misma conversación para las cuentas Pro."
+      ],
+      "sections": [
+        {"heading":"Qué distingue a cada nivel","body":"Pro 100 ofrece la cuota semanal más baja y no incluye Ultrafast. Pro 200 añade Ultrafast para GPT-6.2 Sol en Work. Pro 500 ofrece la cuota más alta y amplía Ultrafast a GPT-6.2 Sol y hasta tres modelos adicionales cuando están disponibles. En Codex, GPT-6.2 Sol conserva ese mismo nombre."},
+        {"heading":"Disponibilidad desde España","body":"España figura en la lista oficial de países donde ChatGPT está disponible. La página de precios y la ayuda de facturación indican que el importe y la moneda que se muestran pueden depender del país y del canal de compra. La confirmación válida para cada cuenta es la oferta que aparece al abrir la página de precios con el país correcto."}
+      ],
+      "takeaway": "Si usas ChatGPT y Codex con una cuenta Pro, revisa Settings > Usage para saber cuánto de la cuota semanal compartida queda disponible. Comprar créditos no activa Ultrafast en Pro 100.",
+      "caveat": "La información procede de la documentación de OpenAI y describe planes, límites y disponibilidad publicados por el proveedor. No es una prueba independiente de rendimiento ni una confirmación de que todas las funciones aparezcan al mismo tiempo en cada cuenta.",
+      "dateBasis": "source",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "publishedAt": "2026-12-29T18:20:00+01:00",
+      "modifiedAt": "2026-12-29T18:20:00+01:00",
+      "detectedAt": "2026-12-29T18:20:00+01:00",
+      "art": "chatgpt-pro-niveles-20261229"
+    },
     {
       "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva",
       "dedup_key": "qwen-code-0-34-0-web-shell-plan-only-subsession",
@@ -17960,6 +17999,7 @@
     "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
+    "chatgpt-pro-niveles-20261229",
     "qwen-code-0340-ejecutar-plan-sesion-nueva",
     "codex-cloud-vista-previa-iphone-ipad"
   ]

@@ -364,6 +364,30 @@
         "result": "Tres publicaciones originales verificables con oEmbed. Los perfiles y la lectura directa devolvieron HTTP 403. Sin cambios en la selección."
       },
       "checks": "Vista móvil de 390 px y escritorio de 1366 px, buscador general, filtros de texto y canal, carga de la inserción al pulsar y enlaces internos."
+    },
+    {
+      "reviewedAt": "2026-12-29T18:20:00+01:00",
+      "baseCommitSha": "a2a506d3f7f9bb498db2d49efda951380d9d157b",
+      "scope": "Revisión independiente de noticias y IA en vídeo desde el último pase correcto.",
+      "published": ["chatgpt-pro-niveles-20261229"],
+      "newsDecision": "La documentación oficial de OpenAI actualizada el 29 de diciembre detalla Pro 100, Pro 200 y Pro 500, la cuota semanal compartida entre ChatGPT y Codex y las diferencias de Ultrafast. La ficha no es una prueba de rendimiento. España figura en la lista general de países compatibles y la página de precios exige comprobar la oferta de cada cuenta.",
+      "sources": [
+        "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers",
+        "https://chatgpt.com/es-ES/pricing/?openaicom_referred=true",
+        "https://help.openai.com/es-es/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+        "https://help.openai.com/es-es/articles/10421635-multicurrency-billing",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "deduplication": "No había artículo anterior sobre los tres niveles Pro. Se conserva la fecha de la fuente y se separa ChatGPT y Codex de la API.",
+      "videos": {
+        "selected": ["RufVNkfHYsU", "2El36Mm0i5I"],
+        "archived": ["LJXDQSw6bw0", "b4vvqyKKX4w", "9n3OBCU11ek"],
+        "rejected": [{"id":"IU4K1jKNTWI","reason":"Fuera del tema o promoción"}],
+        "method": "Feeds Atom oficiales, oEmbed, autor, título, fecha, miniatura y permiso de inserción. Sin descarga ni reproducción íntegra. El título de los vídeos no se presenta como hecho verificado.",
+        "coverage": "13 de 13 fuentes configuradas disponibles."
+      },
+      "x": {"coverage":"Parcial","result":"No se modificó el módulo. La lectura directa de perfiles sigue limitada y no se publicaron mensajes."},
+      "checks": "Validación de JSON, render de artículo, archivo, portada, sección OpenAI, RSS, sitemap, vídeos y controles de recursos visuales."
     }
   ]
 }

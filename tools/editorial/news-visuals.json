@@ -2638,6 +2638,20 @@
       "attribution": "Diagrama vectorial original de Noticias IA, preparado para este artículo.",
       "license": "Creación propia para Noticias IA",
       "position": "50% 50%"
+    },
+    {
+      "slug": "chatgpt-pro-niveles-20261229",
+      "key": "chatgpt-pro-niveles-20261229",
+      "src": "/assets/news-visuals/chatgpt-pro-niveles-20261229.svg",
+      "width": 1200,
+      "height": 720,
+      "sourceUrl": "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers",
+      "kind": "illustration",
+      "alt": "Tres niveles de ChatGPT Pro comparten una cuota semanal con Codex.",
+      "caption": "Esquema de Noticias IA. Tres niveles de ChatGPT Pro comparten una cuota semanal con Codex.",
+      "attribution": "Diagrama vectorial original de Noticias IA, preparado para este artículo.",
+      "license": "Creación propia para Noticias IA",
+      "position": "50% 50%"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."

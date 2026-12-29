@@ -1,6 +1,30 @@
 {
   "videos": [
     {
+      "id": "RufVNkfHYsU",
+      "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+      "publishedAt": "2026-12-29T15:00:15+00:00",
+      "channel": "MoureDev · Brais Moure",
+      "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+      "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
+      "kind": "Programación",
+      "language": "es",
+      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "2El36Mm0i5I",
+      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
+      "publishedAt": "2026-12-29T09:57:44+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
       "id": "PO1qMmwywZU",
       "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
       "publishedAt": "2026-12-28T19:00:24+00:00",
@@ -43,23 +67,6 @@
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "LJXDQSw6bw0",
-      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
-      "publishedAt": "2026-12-24T19:00:06+00:00",
-      "channel": "midudev · Miguel Ángel Durán",
-      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
-      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
-      "kind": "Demostración",
-      "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
-      "contextSource": {
-        "title": "Condiciones de Google Workspace",
-        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
-      }
-    },
-    {
       "id": "Iomc15yAgvU",
       "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
       "publishedAt": "2026-12-23T19:10:39+00:00",
@@ -67,18 +74,6 @@
       "channelId": "UCeu3sN4T72Fka1rhQFR447A",
       "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
       "kind": "Documental",
-      "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
-      "id": "b4vvqyKKX4w",
-      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
-      "publishedAt": "2026-12-17T09:00:19+00:00",
-      "channel": "MoureDev · Brais Moure",
-      "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
-      "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
-      "kind": "Programación",
       "language": "es",
       "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
@@ -97,17 +92,16 @@
       "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
     },
     {
-      "id": "9n3OBCU11ek",
-      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
-      "publishedAt": "2026-12-12T19:47:02+00:00",
+      "id": "zyw9Dkrzmik",
+      "title": "Clase 2: La correspondencia de Santa- conecta tu código con Gemini y convierte al modelo en Santa",
+      "publishedAt": "2026-12-15T00:39:45+00:00",
       "channel": "codigofacilito",
       "channelId": "UCLXRGxAzeaLDGaOphqapzmg",
       "channelUrl": "https://www.youtube.com/channel/UCLXRGxAzeaLDGaOphqapzmg",
-      "language": "es",
       "kind": "Tutorial",
-      "context": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
-      "verifiedAt": "2026-12-29T10:52:33.357Z",
-      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
+      "language": "es",
+      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
   "archive": [
@@ -382,10 +376,52 @@
       "language": "en",
       "verifiedAt": "2026-12-28T20:42:03.860Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "LJXDQSw6bw0",
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "publishedAt": "2026-12-24T19:00:06+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "contextSource": {
+        "title": "Condiciones de Google Workspace",
+        "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+      }
+    },
+    {
+      "id": "b4vvqyKKX4w",
+      "title": "El 99% usa mal Claude Code (10 buenas prácticas)",
+      "publishedAt": "2026-12-17T09:00:19+00:00",
+      "channel": "MoureDev · Brais Moure",
+      "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+      "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
+      "kind": "Programación",
+      "language": "es",
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "9n3OBCU11ek",
+      "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
+      "publishedAt": "2026-12-12T19:47:02+00:00",
+      "channel": "codigofacilito",
+      "channelId": "UCLXRGxAzeaLDGaOphqapzmg",
+      "channelUrl": "https://www.youtube.com/channel/UCLXRGxAzeaLDGaOphqapzmg",
+      "language": "es",
+      "kind": "Tutorial",
+      "context": "Introducción al asistente de Google Cloud para quienes empiezan a trabajar con servicios en la nube.",
+      "verifiedAt": "2026-12-29T10:52:33.357Z",
+      "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
     }
   ],
-  "checkedAt": "2026-12-29T10:52:33.357Z",
-  "updatedAt": "2026-12-29T10:52:33.357Z",
+  "checkedAt": "2026-12-29T17:22:00.753Z",
+  "updatedAt": "2026-12-29T17:22:00.753Z",
   "feedAvailable": true,
   "partialCoverage": false
 }
