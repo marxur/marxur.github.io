@@ -16050,6 +16050,20 @@
   ],
   "xPosts": [
     {
+      "name": "Tencent Hy",
+      "handle": "@TencentHunyuan",
+      "title": "Tencent conecta agentes de programación con robots mediante cinco herramientas",
+      "summary": "Hypa permite usar el mismo agente para escribir código y dirigir un robot. Según Tencent, con esta adaptación la tasa media de éxito de Hy4 pasó del 34 % al 64,7 % en las pruebas de simulación RoboDojo-Sim y RoboTwin 2.0. Es una medición del equipo en esos dos entornos.",
+      "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+      "sourceUrl": "https://hy.tencent.com/research/hypa?langVersion=zh",
+      "date": "2026-12-28",
+      "type": "Investigación",
+      "checkedAt": "2026-12-29T19:48:54.281Z",
+      "sourceDate": "2026-12-28",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor y contenido verificados por oEmbed. Contraste con la publicación de Tencent sobre Hypa."
+    },
+    {
       "name": "Logan Kilpatrick",
       "handle": "@OfficialLoganK",
       "title": "Google prueba el despliegue en AI Studio desde agentes externos de programación",
@@ -17995,7 +18009,7 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-28T19:44:59.129Z",
+    "checkedAt": "2026-12-29T19:48:54.281Z",
     "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
