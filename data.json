@@ -1,7 +1,196 @@
 {
-  "edition": "2026-12-30T18:05:00+01:00",
-  "reviewedAt": "2026-12-30T18:05:00+01:00",
+  "edition": "2026-12-30T20:53:51.394Z",
+  "reviewedAt": "2026-12-30T20:53:51.394Z",
   "articles": [
+    {
+      "slug": "openbmb-minicpm-o-55-pesos-20261229",
+      "dedup_key": "openbmb-minicpm-o-55-pesos-20261229",
+      "date": "2026-12-29",
+      "company": "OpenBMB",
+      "category": "Modelos",
+      "topic": "IA multimodal",
+      "label": "ACTUALIDAD",
+      "title": "OpenBMB publica los pesos de MiniCPM-o 5.5 para ejecutarlo en equipos propios",
+      "summary": "Seis días después de abrir la API, el equipo ofrece los archivos del modelo multimodal, versiones comprimidas y guías para desplegarlo.",
+      "source": "OpenBMB",
+      "sourceTitle": "MiniCPM-o 5.5 · News and released resources",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o",
+      "sources": [
+        {
+          "name": "OpenBMB",
+          "title": "MiniCPM-o 5.5 · News and released resources",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "name": "OpenBMB en Hugging Face",
+          "title": "MiniCPM-o-5_5",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+        }
+      ],
+      "body": [
+        "El anuncio del 23 de diciembre permitía conectar una aplicación al servicio de OpenBMB. La publicación del día 29 añade otra vía para trabajar con MiniCPM-o 5.5, un modelo que combina voz, imagen y texto. Ahora se pueden descargar sus parámetros y elegir dónde ejecutar el modelo.",
+        "El repositorio enlaza los archivos en formato BF16 y variantes cuantizadas en GGUF, AWQ y GPTQ. Estas últimas representan los parámetros con menos precisión para reducir la memoria necesaria."
+      ],
+      "sections": [
+        {
+          "heading": "¿Qué conviene probar antes de cambiar?",
+          "body": "Para un asistente de voz, una prueba útil consiste en medir cuánto tarda en contestar y cómo reacciona al interrumpirlo mientras analiza una imagen. Repetir la misma conversación con dos versiones permite comprobar si el ahorro de memoria afecta a la respuesta."
+        }
+      ],
+      "takeaway": "Los equipos que usaban la API pueden comparar el servicio alojado con un despliegue bajo su control.",
+      "caveat": "La disponibilidad de los archivos no garantiza que todas las funciones trabajen en tiempo real en cualquier ordenador.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-30T20:53:51.394Z",
+      "modifiedAt": "2026-12-30T20:53:51.394Z",
+      "detectedAt": "2026-12-30T20:53:51.394Z",
+      "art": "openbmb-minicpm-o-55-pesos-20261229",
+      "tags": [
+        "OpenBMB",
+        "MiniCPM",
+        "Multimodal"
+      ]
+    },
+    {
+      "slug": "1x-neo-primeras-entregas-20261229",
+      "dedup_key": "1x-neo-primeras-entregas-20261229",
+      "date": "2026-12-29",
+      "company": "1X",
+      "category": "Productos",
+      "topic": "Robótica doméstica",
+      "label": "ACTUALIDAD",
+      "title": "1X empieza a entregar el robot NEO a familiares y amigos de su equipo",
+      "summary": "Las primeras unidades llegan a personas con reserva en la bahía de San Francisco. La empresa prevé dar paso a desarrolladores en 2027 y deja sin fecha el reparto general.",
+      "source": "1X",
+      "sourceTitle": "1X Delivery Update",
+      "sourceUrl": "https://www.1x.tech/discover/1x-delivery-update",
+      "sources": [
+        {
+          "name": "1X",
+          "title": "1X Delivery Update",
+          "url": "https://www.1x.tech/discover/1x-delivery-update"
+        }
+      ],
+      "body": [
+        "Quienes reservaron un NEO ya pueden saber a quién está llegando el robot doméstico de 1X. La compañía explica que las primeras entregas de 2026 se han limitado a familiares y amigos del equipo que ya tenían una reserva.",
+        "Los participantes reciben una versión temprana del producto y acceso al kit de desarrollo. A cambio, trasladan a la empresa sus experiencias con el robot y con el servicio que acompaña a la entrega."
+      ],
+      "sections": [
+        {
+          "heading": "¿Qué pasa con el resto de las reservas?",
+          "body": "1X prevé abrir la segunda fase a desarrolladores en 2027. También vincula la expansión a Los Ángeles a la apertura prevista de otro centro de servicio. El público general queda para una tercera fase sin calendario anunciado."
+        }
+      ],
+      "takeaway": "Una reserva ordinaria todavía no permite calcular cuándo llegará el robot a casa.",
+      "caveat": "La actualización del 29 de diciembre no concreta cuántas unidades se han entregado ni acredita su rendimiento cotidiano.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-30T20:53:51.394Z",
+      "modifiedAt": "2026-12-30T20:53:51.394Z",
+      "detectedAt": "2026-12-30T20:53:51.394Z",
+      "art": "1x-neo-primeras-entregas-20261229",
+      "tags": [
+        "1X",
+        "NEO",
+        "Robótica"
+      ]
+    },
+    {
+      "slug": "bytedance-seedworld-escenarios-programables-20261229",
+      "dedup_key": "bytedance-seedworld-escenarios-programables-20261229",
+      "date": "2026-12-29",
+      "company": "ByteDance",
+      "category": "Modelos",
+      "topic": "Simulación",
+      "label": "ACTUALIDAD",
+      "title": "ByteDance presenta SeedWorld para controlar objetos, cámaras y eventos en una simulación",
+      "summary": "La versión preliminar permite arrastrar un objeto para marcar su trayectoria y cambiar el punto de vista de la cámara. El acceso inicial queda reservado a empresas invitadas.",
+      "source": "ByteDance Seed",
+      "sourceTitle": "World Model SeedWorld Launch",
+      "sourceUrl": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "sources": [
+        {
+          "name": "ByteDance Seed",
+          "title": "World Model SeedWorld Launch",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+        }
+      ],
+      "body": [
+        "Imagina que quieres ver cómo cruza una pelota una habitación desde dos ángulos distintos. Con SeedWorld, el equipo de ByteDance propone definir por separado el recorrido del objeto y la posición del observador. Así se puede cambiar el encuadre sin volver a describir la escena entera.",
+        "El sistema genera también sonido y admite instrucciones en lenguaje natural, teclado y ratón. Otra de sus funciones permite establecer reglas sobre lo que debe ocurrir en la escena cuando se produce un evento."
+      ],
+      "sections": [
+        {
+          "heading": "¿Qué aporta a la robótica?",
+          "body": "El equipo de Seed afirma que entrenó sistemas de control en una versión adaptada del simulador y que después mejoró su tasa de éxito en tareas físicas. Para valorar el resultado en otro robot habría que repetir las pruebas con sus sensores, movimientos y entorno de trabajo."
+        }
+      ],
+      "takeaway": "La separación entre cámara y movimiento permite comparar distintas vistas de una misma acción.",
+      "caveat": "Los resultados proceden del desarrollador. La lista de espera de SeedWorld 1.0 Preview no da acceso inmediato.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-30T20:53:51.394Z",
+      "modifiedAt": "2026-12-30T20:53:51.394Z",
+      "detectedAt": "2026-12-30T20:53:51.394Z",
+      "art": "bytedance-seedworld-escenarios-programables-20261229",
+      "tags": [
+        "ByteDance",
+        "SeedWorld",
+        "Robótica"
+      ]
+    },
+    {
+      "slug": "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230",
+      "dedup_key": "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230",
+      "date": "2026-12-30",
+      "company": "SETT",
+      "category": "Tecnología",
+      "topic": "IA en España",
+      "label": "ACTUALIDAD",
+      "title": "España presenta su candidatura para una gigafactoría europea de IA en Móra la Nova",
+      "summary": "El consorcio propone instalar en Tarragona una infraestructura de cálculo para entrenar y utilizar modelos de IA. La Unión Europea aún debe decidir qué proyectos selecciona.",
+      "source": "SETT",
+      "sourceTitle": "España presenta su candidatura para liderar la transformación de la IA en Europa",
+      "sourceUrl": "https://sett.gob.es/espana-presenta-su-candidatura-para-liderar-la-transformacion-de-la-ia-en-europa/",
+      "sources": [
+        {
+          "name": "SETT",
+          "title": "España presenta su candidatura para liderar la transformación de la IA en Europa",
+          "url": "https://sett.gob.es/espana-presenta-su-candidatura-para-liderar-la-transformacion-de-la-ia-en-europa/"
+        }
+      ],
+      "body": [
+        "La Sociedad Española para la Transformación Tecnológica (SETT) ha hecho pública el 30 de diciembre la candidatura española al proceso europeo de selección de gigafactorías de inteligencia artificial. La propuesta sitúa la sede en Móra la Nova, en la provincia de Tarragona.",
+        "Participan ACS, Banco Santander, la Generalitat de Catalunya a través de INCASÒL, Multiverse Computing, la propia SETT y Telefónica. La alianza aspira a ofrecer capacidad de cálculo tanto a empresas como a administraciones públicas."
+      ],
+      "sections": [
+        {
+          "heading": "¿Quién utilizaría esa capacidad?",
+          "body": "Una empresa de robótica podría entrenar modelos sin tener que construir un centro de cálculo propio. El Gobierno también contempla comprar servicios si prospera la candidatura. Esa posible compra es independiente de su participación en el consorcio."
+        }
+      ],
+      "takeaway": "Para las empresas que quieran usar la infraestructura, la siguiente decisión relevante es la selección europea.",
+      "caveat": "La presentación de la candidatura no garantiza la adjudicación ni fija una fecha de apertura.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-30T20:53:51.394Z",
+      "modifiedAt": "2026-12-30T20:53:51.394Z",
+      "detectedAt": "2026-12-30T20:53:51.394Z",
+      "art": "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230",
+      "tags": [
+        "España",
+        "EuroHPC",
+        "Infraestructura"
+      ]
+    },
     {
       "slug": "kimi-paquete-investigacion-biomedica-20261230",
       "dedup_key": "kimi-life-science-plugin-20-skills-20261230",
@@ -266,16 +455,16 @@
           "name": "Sand.ai",
           "title": "Anuncio del 28 de diciembre",
           "url": "https://x.com/SandAI_HQ/status/2137579376325886436"
-      },
-      {
-        "name": "Alissonerdx",
-        "title": "MAGI-2-ComfyUI",
-        "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI"
-      },
-      {
-        "name": "mesmerlord",
-        "title": "ComfyUI-MAGI2Wrapper",
-        "url": "https://github.com/mesmerlord/ComfyUI-MAGI2Wrapper"
+        },
+        {
+          "name": "Alissonerdx",
+          "title": "MAGI-2-ComfyUI",
+          "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI"
+        },
+        {
+          "name": "mesmerlord",
+          "title": "ComfyUI-MAGI2Wrapper",
+          "url": "https://github.com/mesmerlord/ComfyUI-MAGI2Wrapper"
         }
       ],
       "body": [
@@ -286,20 +475,20 @@
         {
           "heading": "Qué implica descargar los pesos",
           "body": "El modelo contiene 482.000 millones de parámetros y activa unos 27.000 millones por token. La segunda cifra describe la parte que interviene en cada paso y no basta para calcular la memoria que exige alojar el modelo completo."
-    },
-    {
-      "heading": "El hardware documentado no es un mínimo universal",
-      "body": "La ficha oficial de Hugging Face documenta 965 GB para el transformador en BF16 y una inferencia original con ocho GPU de unos 240 GB. Existen derivados comunitarios con otras cifras, pero no son equivalentes: MAGI-2-ComfyUI describe QTIP-1.5-Mix de 105 GiB más unos 20 GB auxiliares y una muestra en una RTX 5090; MAGI2Wrapper publica un modo INT4 de 244,85 GB sin componentes auxiliares y pruebas que sus autores califican como no verificadas para ciertos renders. Estas cifras no demuestran un requisito mínimo para cualquier equipo."
+        },
+        {
+          "heading": "El hardware documentado no es un mínimo universal",
+          "body": "La ficha oficial de Hugging Face documenta 965 GB para el transformador en BF16 y una inferencia original con ocho GPU de unos 240 GB. Existen derivados comunitarios con otras cifras, pero no son equivalentes: MAGI-2-ComfyUI describe QTIP-1.5-Mix de 105 GiB más unos 20 GB auxiliares y una muestra en una RTX 5090; MAGI2Wrapper publica un modo INT4 de 244,85 GB sin componentes auxiliares y pruebas que sus autores califican como no verificadas para ciertos renders. Estas cifras no demuestran un requisito mínimo para cualquier equipo."
         }
       ],
       "takeaway": "Para comparar resultados, se puede mantener la imagen inicial y variar una sola acción en la descripción.",
-  "caveat": "La ficha de Sand.ai especifica que el uso comercial requiere una licencia escrita aparte. La aclaración de memoria procede de la ficha oficial y de dos proyectos comunitarios; no se ha descargado ni ejecutado el modelo y no se infiere rendimiento en equipos concretos.",
+      "caveat": "La ficha de Sand.ai especifica que el uso comercial requiere una licencia escrita aparte. La aclaración de memoria procede de la ficha oficial y de dos proyectos comunitarios; no se ha descargado ni ejecutado el modelo y no se infiere rendimiento en equipos concretos.",
       "kind": "news",
       "format": "detailed",
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-12-29T20:43:59.859Z",
-  "modifiedAt": "2026-12-30T18:05:00+01:00",
+      "modifiedAt": "2026-12-30T18:05:00+01:00",
       "detectedAt": "2026-12-29T20:43:59.859Z",
       "art": "sand-ai-magi-2-video-sonido",
       "tags": [
@@ -17948,6 +18137,10 @@
     }
   ],
   "selectedSlugs": [
+    "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230",
+    "bytedance-seedworld-escenarios-programables-20261229",
+    "1x-neo-primeras-entregas-20261229",
+    "openbmb-minicpm-o-55-pesos-20261229",
     "kimi-paquete-investigacion-biomedica-20261230",
     "sand-ai-magi-2-video-sonido",
     "indramind-acuerdo-graphext-datos",

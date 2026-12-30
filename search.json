@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-30T18:05:00+01:00",
+  "generated": "2026-12-30T20:53:51.394Z",
   "items": [
+    {
+      "title": "OpenBMB publica los pesos de MiniCPM-o 5.5 para ejecutarlo en equipos propios",
+      "summary": "Seis días después de abrir la API, el equipo ofrece los archivos del modelo multimodal, versiones comprimidas y guías para desplegarlo.",
+      "url": "/noticias/openbmb-minicpm-o-55-pesos-20261229.html",
+      "category": "Modelos",
+      "topic": "IA multimodal",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "OpenBMB",
+      "slug": "openbmb-minicpm-o-55-pesos-20261229"
+    },
+    {
+      "title": "1X empieza a entregar el robot NEO a familiares y amigos de su equipo",
+      "summary": "Las primeras unidades llegan a personas con reserva en la bahía de San Francisco. La empresa prevé dar paso a desarrolladores en 2027 y deja sin fecha el reparto general.",
+      "url": "/noticias/1x-neo-primeras-entregas-20261229.html",
+      "category": "Productos",
+      "topic": "Robótica doméstica",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "1X",
+      "slug": "1x-neo-primeras-entregas-20261229"
+    },
+    {
+      "title": "ByteDance presenta SeedWorld para controlar objetos, cámaras y eventos en una simulación",
+      "summary": "La versión preliminar permite arrastrar un objeto para marcar su trayectoria y cambiar el punto de vista de la cámara. El acceso inicial queda reservado a empresas invitadas.",
+      "url": "/noticias/bytedance-seedworld-escenarios-programables-20261229.html",
+      "category": "Modelos",
+      "topic": "Simulación",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "ByteDance Seed",
+      "slug": "bytedance-seedworld-escenarios-programables-20261229"
+    },
+    {
+      "title": "España presenta su candidatura para una gigafactoría europea de IA en Móra la Nova",
+      "summary": "El consorcio propone instalar en Tarragona una infraestructura de cálculo para entrenar y utilizar modelos de IA. La Unión Europea aún debe decidir qué proyectos selecciona.",
+      "url": "/noticias/espana-candidatura-gigafactoria-ia-mora-la-nova-20261230.html",
+      "category": "Tecnología",
+      "topic": "IA en España",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "SETT",
+      "slug": "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230"
+    },
     {
       "title": "Kimi activa un paquete de investigación biomédica con 20 habilidades y más de 10 bases de datos",
       "summary": "El paquete Kimi Life Science ya está disponible en Kimi Work y Kimi.com. La empresa lo presenta como una primera versión y no detalla en su anuncio la disponibilidad por países.",
