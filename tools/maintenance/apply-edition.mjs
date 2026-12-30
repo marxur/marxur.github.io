@@ -56,3 +56,5 @@ console.log(JSON.stringify({newArticles:added,preservedArticles:before.size,xPos
 
 // Refresh the feed after an approved edition without changing article dates.
 await import("../generate-rss.mjs");
+
+await import('../especiales.mjs');

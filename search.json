@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:53:51.394Z",
+  "generated": "2026-12-30T21:03:01.807Z",
   "items": [
     {
       "title": "OpenBMB publica los pesos de MiniCPM-o 5.5 para ejecutarlo en equipos propios",
@@ -4908,6 +4908,56 @@
       "source": "midudev · Miguel Ángel Durán",
       "date": "2026-12-24",
       "type": "video-ia"
+    },
+    {
+      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
+      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
+      "url": "/herramientas-ia-gratis.html",
+      "category": "Especiales",
+      "topic": "Herramientas de IA gratis",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "herramientas-ia-gratis"
+    },
+    {
+      "title": "ChatGPT vs. Claude vs. Gemini",
+      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
+      "url": "/chatgpt-vs-claude-vs-gemini.html",
+      "category": "Especiales",
+      "topic": "Comparativa",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "chatgpt-vs-claude-vs-gemini"
+    },
+    {
+      "title": "Inteligencia artificial en España",
+      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
+      "url": "/ia-en-espana.html",
+      "category": "Especiales",
+      "topic": "IA en España",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ia-en-espana"
+    },
+    {
+      "title": "Robótica e inteligencia artificial",
+      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
+      "url": "/robotica.html",
+      "category": "Especiales",
+      "topic": "Robótica",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "robotica"
+    },
+    {
+      "title": "Cómo ganar dinero con IA ofreciendo servicios",
+      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
+      "url": "/ingresos-con-ia.html",
+      "category": "Especiales",
+      "topic": "Ingresos con IA",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ingresos-con-ia"
     }
   ]
 }
