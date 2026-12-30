@@ -59,7 +59,22 @@
   const toggleSaved = slug => { const wasSaved = saved.includes(slug); saved = wasSaved ? saved.filter(v => v !== slug) : [...saved, slug]; persistSaved(); syncSaved(); renderSaved(); toast(storageOK ? (wasSaved ? 'Artículo retirado de guardados' : 'Artículo guardado para leer con calma') : 'Guardado en esta sesión. El navegador no permite conservarlo.'); };
   const resultMarkup = article => `<a class="search-result" href="${escape(article.url || '/noticias/' + article.slug + '.html')}"><span class="tag">${escape(article.category)} · ${escape(article.topic)}</span><h3>${escape(article.title)}</h3><span class="meta">${escape(article.source)}${article.date ? ' · ' + date(article.date) : ''}</span></a>`;
   const renderSaved = () => { const list = $('#saved-results'); if (!list) return; const items = data.filter(a => saved.includes(a.slug)); list.innerHTML = items.length ? items.map(a => `<div class="result-item">${resultMarkup(a)}<button class="icon-button" data-save="${escape(a.slug)}" aria-label="Quitar de guardados" aria-pressed="true">${icons.close}</button></div>`).join('') : '<div class="empty-state">Tu próxima lectura puede esperar aquí.<br>Guarda un artículo con el icono de marcador.</div>'; };
-  const renderSearch = () => { const value = normalise($('#search-input')?.value.trim() || ''); const results = data.filter(a => normalise([a.title,a.summary,a.category,a.topic,a.source].join(' ')).includes(value)); const target = $('#search-results'); if (!target) return; target.innerHTML = results.length ? results.map(resultMarkup).join('') : '<div class="empty-state">No encontramos esa búsqueda en la selección.<br>Prueba con OpenAI, agentes, DeepSeek, Notebook o voz.</div>'; $('#search-count').textContent = value ? `${results.length} ${results.length === 1 ? 'resultado' : 'resultados'}` : 'Explora la selección o escribe un tema'; };
+  // Inicio búsqueda por palabras
+  function buscar(items,query){
+    if(!query)return items;
+    const words=query.split(/\s+/).filter(Boolean);
+    const matches=[];
+    for(const a of items){
+      const title=normalise(a.title);
+      const all=normalise([a.title,a.summary,a.category,a.topic,a.source,(a.slug||'').replaceAll('-',' ')].join(' '));
+      if(!words.every(w=>all.includes(w)))continue;
+      const score=(title.includes(query)?5:0)+(all.includes(query)?2:0)+words.filter(w=>title.includes(w)).length;
+      matches.push({a,score});
+    }
+    return matches.sort((a,b)=>b.score-a.score).map(m=>m.a);
+  }
+  // Fin búsqueda por palabras
+  const renderSearch = () => { const value = normalise($('#search-input')?.value.trim() || ''); const results = buscar(data,value); const target = $('#search-results'); if (!target) return; target.innerHTML = results.length ? results.map(resultMarkup).join('') : '<div class="empty-state">No encontramos esa búsqueda en la selección.<br>Prueba con OpenAI, agentes, DeepSeek, Notebook o voz.</div>'; $('#search-count').textContent = value ? `${results.length} ${results.length === 1 ? 'resultado' : 'resultados'}` : 'Explora la selección o escribe un tema'; };
   const dataPromise = fetch('/search.json').then(response => { if (!response.ok) throw new Error('Datos no disponibles'); return response.json(); }).then(json => { data = json.items; renderSearch(); renderSaved(); }).catch(() => { $('#search-results').innerHTML = '<div class="empty-state">La búsqueda no se ha podido cargar. Puedes seguir leyendo desde la portada.</div>'; $('#saved-results').innerHTML = '<div class="empty-state">No se ha podido cargar la lista. Recarga la página para intentarlo de nuevo.</div>'; });
   let searchTimer,searchSequence=0;
   $('#search-input')?.addEventListener('input', () => { renderSearch(); });

@@ -1,0 +1,7 @@
+id,producto,unidades,estado
+P01,Cuaderno,4,confirmado
+P02,Lápiz,3,confirmado
+P02,Lápiz,3,confirmado
+P03,Cuaderno,1,cancelado
+P04,Cuaderno,2,confirmado
+P05,Lápiz,1,confirmado

@@ -1,0 +1,8 @@
+Noticias IA · Taller práctico
+https://www.ianoticias.org/taller-ia.html
+
+1. Lee el CSV separado por comas. Cuenta solo los pedidos confirmados. Si dos filas son idénticas, cuenta una sola vez. Agrupa las unidades por producto, indica el total y enumera los identificadores excluidos y el motivo. Si hay dos versiones distintas del mismo pedido, pregúntame antes de decidir.
+
+2. Viernes, 19 h, lectura en la biblioteca, sala pendiente. Sábado, 12 h, taller en el patio, reserva por confirmar. Redacta dos avisos de menos de 25 palabras cada uno. Separa en otra lista las preguntas pendientes para la organización. No añadas precios ni enlaces.
+
+3. Una tienda solo confirma que abre de lunes a viernes de 10 a 14 h. Clasifica estas consultas como respondibles o pendientes y redacta una respuesta breve para cada una. A. ¿Abrís el jueves a las 11? B. ¿Hay talla M? C. ¿Puede llegar mañana? No deduzcas existencias ni plazos.

@@ -10,7 +10,9 @@ const pages=[
  ['chatgpt-vs-claude-vs-gemini','Comparativa','ChatGPT vs. Claude vs. Gemini','Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos.'],
  ['ia-en-espana','IA en España','Inteligencia artificial en España','Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español.'],
  ['robotica','Robótica','Robótica e inteligencia artificial','Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él.'],
- ['ingresos-con-ia','Ingresos con IA','Cómo ganar dinero con IA ofreciendo servicios','Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo.']
+ ['ingresos-con-ia','Ingresos con IA','Cómo ganar dinero con IA ofreciendo servicios','Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo.'],
+ ['taller-ia','Taller','Tutoriales de IA con ejemplos y soluciones','Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo.'],
+ ['semana-ia','La semana','Noticias de IA de la semana','Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales.']
 ];
 const nav='<nav class="labnav" aria-label="Guías y especiales">'+pages.map(([id,n])=>'<a href="/'+id+'.html">'+n+'</a>').join('')+'</nav>';
 const tools=[
@@ -45,26 +47,45 @@ const save=(path,s)=>{if(!fs.existsSync(path)||read(path)!==s){fs.writeFileSync(
 const robots=s=>s.replace('name="robots" content="index,follow"','name="robots" content="index,follow,max-image-preview:large"');
 const strip=s=>s.replace(/<!--especiales-->[\s\S]*?<!--fin-especiales-->/g,'');
 const block=s=>'<!--especiales-->'+s+'<!--fin-especiales-->';
-const contents=[directory,comparison,collection(true),collection(false),income];
+const workshop=read('tools/editorial/taller.html');
+const latest=data.articles.filter(a=>a.kind==='news'&&a.verification==='confirmed'&&a.publishedAt).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt));
+const madrid=date=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date(date));
+const day=madrid(latest[0].publishedAt);
+const start=new Date(Date.parse(day)-6*86400000).toISOString().slice(0,10);
+const recent=latest.filter(a=>madrid(a.publishedAt)>=start);
+const brief='<h2>Los siete días hasta el '+day.split('-').reverse().join('/')+'</h2><p>Noticias confirmadas que incorporamos en esos siete días, agrupadas por fecha de publicación en Noticias IA, hora de Madrid. Cada ficha conserva la fecha de su fuente. <a href="/rss.xml">Seguir por RSS</a> · <a href="/archivo.html">Archivo completo</a></p>'+[...new Set(recent.map(a=>madrid(a.publishedAt)))].map(date=>'<h3><time datetime="'+date+'">'+date.split('-').reverse().join('/')+'</time></h3><ul>'+recent.filter(a=>madrid(a.publishedAt)===date).map(a=>'<li><a href="/noticias/'+a.slug+'.html">'+esc(a.title)+'</a></li>').join('')+'</ul>').join('');
+const front='<section class="desk" aria-labelledby="desk-title"><div><span class="eyebrow">Cuaderno de IA</span><h2 id="desk-title">¿Qué quieres hacer hoy?</h2></div><div class="desklinks">'+[
+ ['/semana-ia.html','Ponerte al día','Las noticias de los últimos siete días de edición'],
+ ['/taller-ia.html','Aprender con ejemplos','Tres ejercicios con soluciones y archivos'],
+ ['/chatgpt-vs-claude-vs-gemini.html','Comparar asistentes','Una prueba para ChatGPT, Claude y Gemini'],
+ ['/ingresos-con-ia.html','Preparar un encargo','Servicios para comercios y pequeñas empresas']
+].map(([href,title,desc])=>'<a href="'+href+'"><strong>'+title+' ↗</strong><span>'+desc+'</span></a>').join('')+'</div></section>';
+const contents=[directory,comparison,collection(true),collection(false),income,workshop,brief];
 for(const [i,[id,name,title,desc]] of pages.entries()){
  const file=id+'.html',url='/'+file;
  const schema={'@context':'https://schema.org','@type':i===1?'WebPage':'CollectionPage',name:title,description:desc,url:origin+url,inLanguage:'es-ES',publisher:{'@type':'Organization',name:'Noticias IA',url:origin+'/sobre.html'}};
  let s=robots(css(template)).replace(/<title>.*?<\/title>/,'<title>'+title+' · Noticias IA</title>').replace(/<meta (?:name="description"|property="og:description") content="[^"]*">/g,m=>m.replace(/content="[^"]*"/,'content="'+desc+'"')).replace(/<meta property="og:title"[^>]+>/,'<meta property="og:title" content="'+title+' · Noticias IA">').replaceAll(origin+'/ingresos-con-ia.html',origin+url).replace(/<script type="application\/ld\+json">.*?<\/script>/,'<script type="application/ld+json">'+JSON.stringify(schema)+'</script>').replace('<meta property="og:image" content="'+origin+'/assets/logo.png">','');
- const body='<div class="labbody">'+contents[i]+'<p class="labcredit">Guía de <a href="/sobre.html">Noticias IA</a> · Revisión editorial del <time datetime="2026-12-30">30 de diciembre de 2026</time></p>'+nav+'</div>';
+ const body='<div class="labbody">'+contents[i]+(i===4?'<p><a href="/taller-ia.html">Practicar con tres encargos y sus soluciones →</a></p>':'')+'<p class="labcredit">Edición de <a href="/sobre.html">Noticias IA</a>'+(i===6?'':' · Revisión editorial del <time datetime="2026-12-30">30 de diciembre de 2026</time>')+'</p>'+nav+'</div>';
  if(i===4){
   s=strip(s).replace(/<div class="topic-heading">[\s\S]*?<\/div>/,'<div class="topic-heading"><h1>'+title+'</h1><p>'+desc+'</p></div>').replace('</main>',block(body)+'</main>');
  }else{
   s=s.replace('href="/ingresos-con-ia.html" aria-current="page"','href="/ingresos-con-ia.html"').replace(/<main\b[\s\S]*?<\/main>/,'<main id="main" class="wrap"><div class="breadcrumb"><a href="/">Inicio</a> / '+name+'</div><div class="topic-heading"><h1>'+title+'</h1><p>'+desc+'</p></div>'+body+'</main>');
  }
  save(file,s);
- const entry={title,summary:desc+' '+['Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot','Comparar asistentes de IA','IA en España','Nuevos robots humanoides','Ingresos con IA'][i],url,category:'Especiales',topic:name,type:'especial',source:'Noticias IA',slug:id};
+ const entry={title,summary:desc+' '+['Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot','Comparar asistentes de IA','IA en España','Nuevos robots humanoides','Ingresos con IA','Tutoriales pedidos ejemplos soluciones IA para autónomos','Resumen semanal actualidad IA'][i],url,category:'Especiales',topic:name,type:'especial',source:'Noticias IA',slug:id};
  const old=search.items.find(a=>a.url===url);
  if(old) Object.assign(old,entry);else search.items.push(entry);
 }
 for(const [path,marker] of [['index.html','<section class="section" id="actualidad"'],['utilidades.html','<nav class="lab-links"'],...['openai','google','anthropic'].map(n=>['temas/'+n+'.html','</main>'])]){
  const s=css(strip(read(path)));
  if(!s.includes(marker))throw Error('Missing section in '+path);
- save(path,s.replace(marker,block(nav)+marker));
+ let result=s.replace(marker,block(nav)+marker);
+ if(path==='index.html'){
+  const lead='<section class="primary-news"';
+  if(!s.includes(lead))throw Error('Missing lead');
+  result=result.replace(lead,block(front)+lead);
+ }
+ save(path,result);
 }
 for(const a of data.articles){
  const file='noticias/'+a.slug+'.html';
