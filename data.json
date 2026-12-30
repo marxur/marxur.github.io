@@ -16383,6 +16383,34 @@
   ],
   "xPosts": [
     {
+      "name": "Qwen",
+      "handle": "@Alibaba_Qwen",
+      "title": "Qwen presenta Image 3.5 para editar una imagen en varios pasos",
+      "summary": "El modelo de Alibaba permite crear una imagen a partir de texto o partir de una foto y encadenar instrucciones. Por ejemplo, se puede pedir primero un cambio de fondo y después ajustar la iluminación sobre el resultado.",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "date": "2026-12-30",
+      "type": "Lanzamiento",
+      "checkedAt": "2026-12-30T19:47:09.935Z",
+      "sourceDate": "2026-12-30",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor y contenido verificados por oEmbed. Contraste con la fuente enlazada."
+    },
+    {
+      "name": "MiniMax",
+      "handle": "@MiniMax__AI",
+      "title": "MiniMax comparte las primeras pruebas de M4 con 960 sesiones simultáneas",
+      "summary": "En una prueba con equipos NVIDIA GB300 NVL72, MiniMax comunica unos 900 tokens por segundo para una sola sesión y más de 130 por usuario con 960 sesiones a la vez. InferenceX publicó la prueba con SGLang. El rendimiento depende del equipo y de la carga.",
+      "url": "https://x.com/MiniMax__AI/status/2137724823216517544",
+      "sourceUrl": "https://inferencex.semianalysis.com/news/2026-12-28-minimax-m4-gb300-official-preview-sglang",
+      "date": "2026-12-29",
+      "type": "Rendimiento",
+      "checkedAt": "2026-12-30T19:47:09.935Z",
+      "sourceDate": "2026-12-29",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor y contenido verificados por oEmbed. Contraste con la fuente enlazada."
+    },
+    {
       "name": "Tencent Hy",
       "handle": "@TencentHunyuan",
       "title": "Tencent conecta agentes de programación con robots mediante cinco herramientas",
@@ -18347,7 +18375,7 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-29T19:48:54.281Z",
+    "checkedAt": "2026-12-30T19:47:09.935Z",
     "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
