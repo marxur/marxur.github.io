@@ -4,6 +4,20 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "kimi-paquete-investigacion-biomedica-20261230",
+      "key": "kimi-paquete-investigacion-biomedica-20261230",
+      "src": "/assets/news-visuals/kimi-paquete-investigacion-biomedica-20261230.svg",
+      "width": 1200,
+      "height": 720,
+      "sourceUrl": "https://www.kimi.com/news/open-model-for-science",
+      "kind": "illustration",
+      "alt": "Red de herramientas biomédicas conectada a un núcleo de investigación de Kimi.",
+      "caption": "Ilustración de Noticias IA. Red de herramientas biomédicas conectada a un núcleo de investigación de Kimi.",
+      "attribution": "Diagrama vectorial original de Noticias IA",
+      "license": "Creación propia para Noticias IA",
+      "position": "50% 50%"
+    },
+    {
       "slug": "microsoft-agensh-16-equipos",
       "key": "microsoft-agensh-16-equipos",
       "src": "/assets/news-visuals/microsoft-agensh-16-equipos.svg",

@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-30T10:23:25+01:00",
+  "generated": "2026-12-30T18:05:00+01:00",
   "items": [
+    {
+      "title": "Kimi activa un paquete de investigación biomédica con 20 habilidades y más de 10 bases de datos",
+      "summary": "El paquete Kimi Life Science ya está disponible en Kimi Work y Kimi.com. La empresa lo presenta como una primera versión y no detalla en su anuncio la disponibilidad por países.",
+      "url": "/noticias/kimi-paquete-investigacion-biomedica-20261230.html",
+      "category": "Investigación",
+      "topic": "Kimi",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "Kimi",
+      "slug": "kimi-paquete-investigacion-biomedica-20261230"
+    },
     {
       "title": "Google confirma que un intruso copió código de dos modelos Gemini durante una prueba",
       "summary": "La compañía sitúa el acceso en un entorno de pruebas aislado y dice que afectó a versiones de Gemini 4 Hydrogen y Carbon. No ha precisado qué código se copió ni si incluía pesos del modelo.",
@@ -4455,13 +4466,23 @@
       "type": "videoteca"
     },
     {
-      "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+      "title": "Así aprendería a programar con IA en 2027",
       "summary": "",
-      "url": "/videos.html#video-RufVNkfHYsU",
+      "url": "/videos.html#video-O3tV_Q3UWmg",
       "category": "IA en vídeo",
       "topic": "Programación",
       "source": "MoureDev · Brais Moure",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
+      "type": "video-ia"
+    },
+    {
+      "title": "Lo que escondía Claude es peor de lo que crees",
+      "summary": "",
+      "url": "/videos.html#video-U0D5X1IGU9w",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-30",
       "type": "video-ia"
     },
     {
@@ -4492,16 +4513,6 @@
       "topic": "Actualidad",
       "source": "Xavier Mitjana",
       "date": "2026-12-27",
-      "type": "video-ia"
-    },
-    {
-      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
-      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
-      "url": "/videos.html#video-LJXDQSw6bw0",
-      "category": "IA en vídeo",
-      "topic": "Demostración",
-      "source": "midudev · Miguel Ángel Durán",
-      "date": "2026-12-24",
       "type": "video-ia"
     },
     {
@@ -4832,6 +4843,26 @@
       "topic": "Demostración",
       "source": "midudev · Miguel Ángel Durán",
       "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
+      "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
+      "summary": "",
+      "url": "/videos.html#video-RufVNkfHYsU",
+      "category": "IA en vídeo",
+      "topic": "Programación",
+      "source": "MoureDev · Brais Moure",
+      "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "summary": "Google mantiene un nivel gratuito. El cobro previsto para el 1 de abril de 2027 depende del nivel y del tipo de conexión. El anuncio no confirma cobros a ChatGPT ni a Claude.",
+      "url": "/videos.html#video-LJXDQSw6bw0",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-24",
       "type": "video-ia"
     }
   ]

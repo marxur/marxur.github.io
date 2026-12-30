@@ -453,6 +453,38 @@
         "result": "No se modificó el módulo. No se publicaron mensajes."
       },
       "checks": "Validación de JSON, claves y URLs, render de IA en vídeo, archivo, portada, tema Google, RSS, sitemap y recursos visuales. La captura visual real de móvil/escritorio depende de Chromium."
+    },
+    {
+      "reviewedAt": "2026-12-30T18:05:00+01:00",
+      "baseCommitSha": "7d8ef2a1c0df163576a1de8a0463f37660181ce3",
+      "scope": "Segundo pase independiente del 30 de diciembre: noticias y sección IA en vídeo.",
+      "published": ["kimi-paquete-investigacion-biomedica-20261230"],
+      "updated": ["sand-ai-magi-2-video-sonido"],
+      "newsDecision": "Kimi anunció el paquete Kimi Life Science el 30 de diciembre. Se publicó porque hay un cambio concreto de disponibilidad en Kimi Work y Kimi.com, con contraste de Yicai. Se separó la solicitud de API de Kimi for Science y no se afirmó disponibilidad en España. La ficha de MAGI-2 recibió una aclaración de memoria y derivados comunitarios, conservando URL y fecha original.",
+      "sources": [
+        "https://www.kimi.com/news/open-model-for-science",
+        "https://www.yicai.com/news/103513134.html",
+        "https://huggingface.co/sand-ai/MAGI-2",
+        "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+        "https://github.com/mesmerlord/ComfyUI-MAGI2Wrapper",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://www.anthropic.com/news",
+        "https://claude.com/changelog",
+        "https://deepmind.google/discover/blog/",
+        "https://docs.x.ai/developers/release-notes",
+        "https://api-docs.deepseek.com/updates/",
+        "https://github.com/QwenLM/qwen-code/releases"
+      ],
+      "deduplication": "No existía una pieza sobre Kimi Life Science. Se conserva la fecha de anuncio y se distingue la disponibilidad en interfaz de la solicitud de API. MAGI-2 se actualiza sin crear una segunda noticia.",
+      "videos": {
+        "selected": ["O3tV_Q3UWmg", "U0D5X1IGU9w", "PO1qMmwywZU", "Ewnez0mp9lQ", "UsMKoY-e6nY", "Iomc15yAgvU", "bdr2ttnrrq8", "zyw9Dkrzmik"],
+        "archived": ["RufVNkfHYsU", "LJXDQSw6bw0"],
+        "rejected": [],
+        "method": "Feeds Atom oficiales y YouTube oEmbed; se validaron ID, autor, título, fecha, miniatura y enlace. Sin descarga ni publicación en YouTube.",
+        "coverage": "13 de 13 fuentes configuradas disponibles. 8 destacados y 40 ID únicos entre destacados y archivo."
+      },
+      "x": {"coverage": "Parcial", "result": "No se modificó el módulo ni se publicaron mensajes."},
+      "checks": "JSON, dedup_key, URL canónica, páginas de artículo/archivo/temas, RSS, sitemap, vídeos y recursos visuales. La captura real móvil/escritorio no se ejecutó por falta de Chromium en el entorno."
     }
   ]
 }
