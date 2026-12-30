@@ -1,6 +1,17 @@
 {
-  "generated": "2026-12-29T20:43:59.859Z",
+  "generated": "2026-12-30T10:23:25+01:00",
   "items": [
+    {
+      "title": "Google confirma que un intruso copió código de dos modelos Gemini durante una prueba",
+      "summary": "La compañía sitúa el acceso en un entorno de pruebas aislado y dice que afectó a versiones de Gemini 4 Hydrogen y Carbon. No ha precisado qué código se copió ni si incluía pesos del modelo.",
+      "url": "/noticias/google-gemini-code-exfiltration-20261229.html",
+      "category": "Seguridad",
+      "topic": "Google",
+      "date": "2026-12-29",
+      "type": "noticia",
+      "source": "Google",
+      "slug": "google-gemini-code-exfiltration-20261229"
+    },
     {
       "title": "Microsoft amplía Agensh 1.6 para que equipos de agentes colaboren también fuera del código",
       "summary": "La nueva versión permite encargar trabajos como la redacción de un informe desde Claude Code, Codex o Copilot y seguir las aportaciones de cada agente.",
@@ -4444,16 +4455,6 @@
       "type": "videoteca"
     },
     {
-      "title": "Por qué tantas empresas fracasan al implementar la IA - Katy George",
-      "summary": "",
-      "url": "/videos.html#video-nFEnuJPz_F4",
-      "category": "IA en vídeo",
-      "topic": "Divulgación",
-      "source": "Jon Hernández · Inteligencia Artificial",
-      "date": "2026-12-29",
-      "type": "video-ia"
-    },
-    {
       "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
       "summary": "",
       "url": "/videos.html#video-RufVNkfHYsU",
@@ -4464,13 +4465,13 @@
       "type": "video-ia"
     },
     {
-      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
-      "summary": "",
-      "url": "/videos.html#video-2El36Mm0i5I",
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "url": "/videos.html#video-PO1qMmwywZU",
       "category": "IA en vídeo",
-      "topic": "Demostración",
-      "source": "midudev · Miguel Ángel Durán",
-      "date": "2026-12-29",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-28",
       "type": "video-ia"
     },
     {
@@ -4814,13 +4815,23 @@
       "type": "video-ia"
     },
     {
-      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
-      "url": "/videos.html#video-PO1qMmwywZU",
+      "title": "La Vicepresidenta de Microsoft explica qué pasará con tu trabajo",
+      "summary": "",
+      "url": "/videos.html#video-nFEnuJPz_F4",
       "category": "IA en vídeo",
       "topic": "Divulgación",
       "source": "Jon Hernández · Inteligencia Artificial",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "type": "video-ia"
+    },
+    {
+      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
+      "summary": "",
+      "url": "/videos.html#video-2El36Mm0i5I",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-29",
       "type": "video-ia"
     }
   ]

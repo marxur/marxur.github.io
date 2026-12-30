@@ -369,7 +369,9 @@
       "reviewedAt": "2026-12-29T18:20:00+01:00",
       "baseCommitSha": "a2a506d3f7f9bb498db2d49efda951380d9d157b",
       "scope": "Revisión independiente de noticias y IA en vídeo desde el último pase correcto.",
-      "published": ["chatgpt-pro-niveles-20261229"],
+      "published": [
+        "chatgpt-pro-niveles-20261229"
+      ],
       "newsDecision": "La documentación oficial de OpenAI actualizada el 29 de diciembre detalla Pro 100, Pro 200 y Pro 500, la cuota semanal compartida entre ChatGPT y Codex y las diferencias de Ultrafast. La ficha no es una prueba de rendimiento. España figura en la lista general de países compatibles y la página de precios exige comprobar la oferta de cada cuenta.",
       "sources": [
         "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers",
@@ -380,14 +382,77 @@
       ],
       "deduplication": "No había artículo anterior sobre los tres niveles Pro. Se conserva la fecha de la fuente y se separa ChatGPT y Codex de la API.",
       "videos": {
-        "selected": ["RufVNkfHYsU", "2El36Mm0i5I"],
-        "archived": ["LJXDQSw6bw0", "b4vvqyKKX4w", "9n3OBCU11ek"],
-        "rejected": [{"id":"IU4K1jKNTWI","reason":"Fuera del tema o promoción"}],
+        "selected": [
+          "RufVNkfHYsU",
+          "2El36Mm0i5I"
+        ],
+        "archived": [
+          "LJXDQSw6bw0",
+          "b4vvqyKKX4w",
+          "9n3OBCU11ek"
+        ],
+        "rejected": [
+          {
+            "id": "IU4K1jKNTWI",
+            "reason": "Fuera del tema o promoción"
+          }
+        ],
         "method": "Feeds Atom oficiales, oEmbed, autor, título, fecha, miniatura y permiso de inserción. Sin descarga ni reproducción íntegra. El título de los vídeos no se presenta como hecho verificado.",
         "coverage": "13 de 13 fuentes configuradas disponibles."
       },
-      "x": {"coverage":"Parcial","result":"No se modificó el módulo. La lectura directa de perfiles sigue limitada y no se publicaron mensajes."},
+      "x": {
+        "coverage": "Parcial",
+        "result": "No se modificó el módulo. La lectura directa de perfiles sigue limitada y no se publicaron mensajes."
+      },
       "checks": "Validación de JSON, render de artículo, archivo, portada, sección OpenAI, RSS, sitemap, vídeos y controles de recursos visuales."
+    },
+    {
+      "reviewedAt": "2026-12-30T10:23:25+01:00",
+      "baseCommitSha": "285316dbed24ff16dc6d49fd676bc6be13b11c4a",
+      "scope": "Revisión independiente de noticias y IA en vídeo desde la edición publicada del 29 de diciembre.",
+      "published": [
+        "google-gemini-code-exfiltration-20261229"
+      ],
+      "newsDecision": "Google confirmó el 29 de diciembre una intrusión en un entorno de pruebas independiente que permitió copiar código de versiones de Gemini 4 Hydrogen y Gemini 4 Carbon. La fuente primaria, el 8-K de Alphabet y Reuters coinciden en los hechos básicos; se mantiene como desconocido el alcance del código y si incluía pesos.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+        "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "https://www.anthropic.com/news",
+        "https://claude.com/changelog",
+        "https://deepmind.google/discover/blog/",
+        "https://docs.x.ai/developers/release-notes",
+        "https://api-docs.deepseek.com/updates/",
+        "https://github.com/QwenLM/qwen-code/releases",
+        "https://www.kimi.com/en/product-updates/",
+        "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
+      ],
+      "deduplication": "No existía una pieza sobre esta intrusión. Se mantiene la fecha del anuncio y se distingue código copiado de pesos, datos de usuarios y disponibilidad de Gemini.",
+      "videos": {
+        "selected": [
+          "RufVNkfHYsU",
+          "PO1qMmwywZU",
+          "Ewnez0mp9lQ",
+          "UsMKoY-e6nY",
+          "LJXDQSw6bw0",
+          "Iomc15yAgvU",
+          "bdr2ttnrrq8",
+          "zyw9Dkrzmik"
+        ],
+        "archived": [
+          "nFEnuJPz_F4",
+          "2El36Mm0i5I"
+        ],
+        "rejected": [],
+        "method": "Feeds Atom oficiales, oEmbed, autor, título, fecha, miniatura y permiso de inserción. Se cotejó el cambio de título de nFEnuJPz_F4 con el feed y oEmbed. Sin descarga ni reproducción íntegra. Los títulos y afirmaciones de los vídeos no se presentan como hechos verificados.",
+        "coverage": "13 de 13 fuentes configuradas disponibles."
+      },
+      "x": {
+        "coverage": "Parcial",
+        "result": "No se modificó el módulo. No se publicaron mensajes."
+      },
+      "checks": "Validación de JSON, claves y URLs, render de IA en vídeo, archivo, portada, tema Google, RSS, sitemap y recursos visuales. La captura visual real de móvil/escritorio depende de Chromium."
     }
   ]
 }

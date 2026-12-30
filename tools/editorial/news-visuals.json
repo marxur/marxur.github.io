@@ -2692,6 +2692,20 @@
       "attribution": "Diagrama vectorial original de Noticias IA, preparado para este artículo.",
       "license": "Creación propia para Noticias IA",
       "position": "50% 50%"
+    },
+    {
+      "slug": "google-gemini-code-exfiltration-20261229",
+      "key": "google-gemini-code-exfiltration-20261229",
+      "src": "/assets/news-visuals/google-gemini-code-exfiltration-20261229.svg",
+      "width": 1200,
+      "height": 720,
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "kind": "illustration",
+      "alt": "Un entorno de pruebas de Gemini recibe una intrusión y Google bloquea el acceso externo.",
+      "caption": "Esquema de Noticias IA. Intrusión en un entorno de pruebas que alojaba código de Gemini.",
+      "attribution": "Diagrama vectorial original de Noticias IA, preparado para este artículo.",
+      "license": "Creación propia para Noticias IA",
+      "position": "50% 50%"
     }
   ],
   "policy": "Exact article assignments only; no topic fallback or shared illustration between different articles."

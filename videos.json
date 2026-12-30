@@ -1,18 +1,6 @@
 {
   "videos": [
     {
-      "id": "nFEnuJPz_F4",
-      "title": "Por qué tantas empresas fracasan al implementar la IA - Katy George",
-      "publishedAt": "2026-12-29T19:00:13+00:00",
-      "channel": "Jon Hernández · Inteligencia Artificial",
-      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
-      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
-      "kind": "Divulgación",
-      "language": "es",
-      "verifiedAt": "2026-12-29T20:41:23.351Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
-    {
       "id": "RufVNkfHYsU",
       "title": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
       "publishedAt": "2026-12-29T15:00:15+00:00",
@@ -25,16 +13,21 @@
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     },
     {
-      "id": "2El36Mm0i5I",
-      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
-      "publishedAt": "2026-12-29T09:57:44+00:00",
-      "channel": "midudev · Miguel Ángel Durán",
-      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
-      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
-      "kind": "Demostración",
+      "id": "PO1qMmwywZU",
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "publishedAt": "2026-12-28T19:00:24+00:00",
+      "channel": "Jon Hernández · Inteligencia Artificial",
+      "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+      "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
+      "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-29T17:22:00.753Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "verifiedAt": "2026-12-28T20:42:03.860Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "contextSource": {
+        "title": "Anuncio de Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
     },
     {
       "id": "Ewnez0mp9lQ",
@@ -102,9 +95,7 @@
       "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
       "context": "Dot CSV Lab prueba la edición de vídeo con Skydive desde el minuto 4:49 y la animación 3D con Astra desde el 17:13."
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "zyw9Dkrzmik",
       "title": "Clase 2: La correspondencia de Santa- conecta tu código con Gemini y convierte al modelo en Santa",
@@ -116,7 +107,9 @@
       "language": "es",
       "verifiedAt": "2026-12-29T20:41:23.351Z",
       "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "a2kwl5REDFw",
       "title": "Claude Sheets, Whiteboards, Data y Meetings #NoticiasIAes",
@@ -415,25 +408,32 @@
       "verification": "Feed oficial, autor y título por oEmbed, miniatura y permiso de inserción. Revisión de metadatos y descripción."
     },
     {
-      "id": "PO1qMmwywZU",
-      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-      "publishedAt": "2026-12-28T19:00:24+00:00",
+      "id": "nFEnuJPz_F4",
+      "title": "La Vicepresidenta de Microsoft explica qué pasará con tu trabajo",
+      "publishedAt": "2026-12-29T19:00:13+00:00",
       "channel": "Jon Hernández · Inteligencia Artificial",
       "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
       "channelUrl": "https://www.youtube.com/channel/UCl5-lvQyfILb-l2abPk4Ntg",
       "kind": "Divulgación",
       "language": "es",
-      "verifiedAt": "2026-12-28T20:42:03.860Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
-      "context": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
-      "contextSource": {
-        "title": "Anuncio de Anthropic",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-      }
+      "verifiedAt": "2026-12-29T20:41:23.351Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+    },
+    {
+      "id": "2El36Mm0i5I",
+      "title": "Han hackeado a Google + Claude te espía + React usará Rust + nuevo lenguaje de programación Blood",
+      "publishedAt": "2026-12-29T09:57:44+00:00",
+      "channel": "midudev · Miguel Ángel Durán",
+      "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+      "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+      "kind": "Demostración",
+      "language": "es",
+      "verifiedAt": "2026-12-29T17:22:00.753Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
     }
   ],
-  "checkedAt": "2026-12-29T20:41:23.351Z",
-  "updatedAt": "2026-12-29T20:41:23.351Z",
+  "checkedAt": "2026-12-30T09:21:22.828Z",
+  "updatedAt": "2026-12-30T09:21:22.828Z",
   "feedAvailable": true,
   "partialCoverage": false
 }
