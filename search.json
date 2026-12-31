@@ -1,6 +1,50 @@
 {
-  "generated": "2026-12-31T09:17:11.174Z",
+  "generated": "2026-12-31T20:54:10.733Z",
   "items": [
+    {
+      "title": "Anthropic pide revisar ciertos análisis estadísticos hechos con Claude Desktop",
+      "summary": "La aplicación podía devolver resultados erróneos sin mostrar un aviso al calcular algunas regresiones con NumPy. La actualización del 31 de diciembre corrige muchos de esos casos.",
+      "url": "/noticias/claude-desktop-calculos-numpy-20261231.html",
+      "category": "Herramientas",
+      "topic": "Claude",
+      "date": "2026-12-31",
+      "type": "noticia",
+      "source": "Anthropic",
+      "slug": "claude-desktop-calculos-numpy-20261231"
+    },
+    {
+      "title": "ByteDance publica DreamLite2 para generar y editar imágenes en el móvil",
+      "summary": "Ya se pueden descargar las variantes Base y Mobile. En las pruebas de ByteDance, crear una imagen llevó unos dos segundos, pero combinar cuatro fotos llegó a exigir casi 45.",
+      "url": "/noticias/bytedance-dreamlite2-movil-20261230.html",
+      "category": "Modelos",
+      "topic": "IA en el dispositivo",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "ByteDance",
+      "slug": "bytedance-dreamlite2-movil-20261230"
+    },
+    {
+      "title": "Banyan ayuda a los agentes de IA a encontrar más de 125.000 variables públicas",
+      "summary": "Hugging Face integra un catálogo que indica qué mide cada variable y dónde consultar el dato original. Incluye series de Eurostat, el Banco Mundial y las oficinas de estadística de varios países.",
+      "url": "/noticias/hugging-face-banyan-datos-publicos-20261230.html",
+      "category": "Herramientas",
+      "topic": "Agentes IA",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "Hugging Face",
+      "slug": "hugging-face-banyan-datos-publicos-20261230"
+    },
+    {
+      "title": "LLaDA 3.0 Air genera texto en paralelo y revisa sus propios borradores",
+      "summary": "El equipo de Ant Group ha publicado una versión preliminar que procesa texto e imágenes. Genera varios fragmentos a la vez y comprueba la secuencia sin recurrir a un segundo modelo.",
+      "url": "/noticias/llada-3-air-borradores-paralelos-20261230.html",
+      "category": "Modelos",
+      "topic": "IA multimodal",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "inclusionAI",
+      "slug": "llada-3-air-borradores-paralelos-20261230"
+    },
     {
       "title": "Qwen-Image 3.5 incorpora un modo para editar imágenes sin alterar el resto de la composición",
       "summary": "La API de Alibaba permite solicitar cambios sucesivos sobre una misma imagen y documenta cuándo se puede forzar una salida transparente.",
