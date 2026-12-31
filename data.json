@@ -1,7 +1,130 @@
 {
-  "edition": "2026-12-30T20:53:51.394Z",
-  "reviewedAt": "2026-12-30T20:53:51.394Z",
+  "edition": "2026-12-31T09:17:11.174Z",
+  "reviewedAt": "2026-12-31T09:17:11.174Z",
   "articles": [
+    {
+      "slug": "qwen-image-35-edicion-iterativa-20261230",
+      "dedup_key": "qwen-image-35-edicion-iterativa-20261230",
+      "date": "2026-12-30",
+      "company": "Alibaba",
+      "category": "Modelos",
+      "topic": "Qwen",
+      "label": "ACTUALIDAD",
+      "title": "Qwen-Image 3.5 incorpora un modo para editar imágenes sin alterar el resto de la composición",
+      "summary": "La API de Alibaba permite solicitar cambios sucesivos sobre una misma imagen y documenta cuándo se puede forzar una salida transparente.",
+      "source": "Alibaba Cloud",
+      "sourceTitle": "Ficha de Qwen-Image 3.5",
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "sources": [
+        {
+          "name": "Alibaba Cloud",
+          "title": "Ficha de Qwen-Image 3.5",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5"
+        },
+        {
+          "name": "Qwen",
+          "title": "Presentación de Qwen-Image 3.5",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "title": "Referencia de la API de generación y edición",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+        }
+      ],
+      "body": [
+        "Alibaba presentó Qwen-Image 3.5 el 30 de diciembre de 2026. La versión 2.1 ya permitía generar y editar imágenes con transparencia y combinar hasta diez referencias. La nueva versión busca facilitar el retoque sucesivo de una escena sin que cada cambio vuelva a dibujar elementos que el usuario quería conservar.",
+        "La API incorpora el parámetro opcional consistent_edit, desactivado por defecto. Con una imagen de referencia, el modelo intenta respetar las zonas ajenas al cambio solicitado. El resultado de cada edición puede utilizarse como punto de partida para la siguiente. Esto puede servir, por ejemplo, para modificar el color de un producto sin cambiar el encuadre de una fotografía."
+      ],
+      "sections": [
+        {
+          "heading": "Dos modos que no se pueden combinar",
+          "body": "La documentación advierte de que consistent_edit no se puede activar junto con force_rgba, la opción que fuerza una salida de cuatro canales con transparencia. Si se necesita un elemento sin fondo, conviene separar esa operación de las ediciones sucesivas. Qwen atribuye al modelo la capacidad de mantener la composición durante más de cien retoques, pero no hemos comprobado ese resultado."
+        },
+        {
+          "heading": "Disponibilidad y coste en la API",
+          "body": "Model Studio ofrece despliegues internacionales y globales, incluido Fráncfort para el servicio global. En esa región, la tarifa publicada es de 0,007067 USD por cada imagen de entrada y 0,011307 USD por cada salida 1K, o 0,022613 USD por salida 2K. Son precios del servicio de Alibaba, no de una suscripción a Qwen ni de otros proveedores. No hemos verificado el acceso efectivo desde una cuenta española."
+        }
+      ],
+      "takeaway": "El cambio más útil para diseño y fotografía es poder activar un modo específico de edición sucesiva y conocer sus límites antes de integrarlo.",
+      "caveat": "La documentación confirma la API, pero no una distribución pública de los pesos ni disponibilidad general en una aplicación de consumo en España.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-31T09:17:11.174Z",
+      "modifiedAt": "2026-12-31T09:17:11.174Z",
+      "detectedAt": "2026-12-31T09:17:11.174Z",
+      "art": "qwen-image-35-edicion-iterativa-20261230",
+      "tags": [
+        "Qwen",
+        "Imagen",
+        "Edición",
+        "API"
+      ]
+    },
+    {
+      "slug": "qwen-audio-4-voz-transcripcion-20261230",
+      "dedup_key": "qwen-audio-4-voz-transcripcion-20261230",
+      "date": "2026-12-30",
+      "company": "Alibaba",
+      "category": "Modelos",
+      "topic": "Voz e IA",
+      "label": "ACTUALIDAD",
+      "title": "Qwen Audio 4 añade identificación de hablantes en directo y nuevas opciones para asistentes de voz",
+      "summary": "La familia de servicios de Alibaba separa transcripción de grabaciones, subtítulos en directo, síntesis y conversación bidireccional.",
+      "source": "Alibaba Cloud",
+      "sourceTitle": "Catálogo de lanzamientos del 30 de diciembre",
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "sources": [
+        {
+          "name": "Alibaba Cloud",
+          "title": "Catálogo de lanzamientos del 30 de diciembre",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "title": "Guía de Qwen-Audio-Live",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "title": "Tarifas de modelos de audio",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing"
+        }
+      ],
+      "body": [
+        "El 30 de diciembre de 2026, Alibaba incorporó cuatro servicios Qwen Audio 4 a su catálogo Model Studio. Están destinados principalmente a desarrolladores que quieran añadir reconocimiento de voz, generación de locuciones o conversación oral a sus propias aplicaciones.",
+        "La novedad más práctica de qwen-audio-4-asr-streaming frente a la generación anterior es la opción de asociar los fragmentos de una transcripción en directo a distintos hablantes. El servicio qwen-audio-4-asr, reservado a grabaciones, ofrece también marcas temporales y separación de voces. Para una entrevista o una reunión, eso puede reducir el trabajo de organizar el texto antes de revisarlo."
+      ],
+      "sections": [
+        {
+          "heading": "Asistentes que siguen hablando mientras trabajan",
+          "body": "Qwen-Audio-4-Live amplía la interacción de voz de la versión 3.1: el usuario puede interrumpir al asistente o añadir instrucciones mientras se ejecuta una tarea remitida a otro modelo o a la propia aplicación. La API incorpora asimismo un modo de espera para las conexiones prolongadas. El cuarto servicio, qwen-audio-4-tts, amplía el control de la voz sintetizada, por ejemplo sobre el estilo y la duración de la locución."
+        },
+        {
+          "heading": "Regiones y condiciones de acceso",
+          "body": "El catálogo recoge los cuatro servicios en Singapur. La transcripción de grabaciones qwen-audio-4-asr también aparece en Fráncfort, con ámbito de despliegue de la Unión Europea. No se debe extrapolar esa cobertura a las otras tres API. El servicio Live exige credenciales y un espacio de trabajo; su tarifa depende del tiempo activo o en espera y el procesamiento del modelo de fondo puede facturarse por separado."
+        }
+      ],
+      "takeaway": "Cada modalidad resuelve una tarea distinta: transcribir, atribuir intervenciones, producir voz o conversar mientras una aplicación ejecuta acciones.",
+      "caveat": "No hemos probado la precisión con castellano o gallego ni el acceso desde España. La separación de hablantes requiere revisión humana, y la síntesis de voz debe respetar el consentimiento de las personas.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2026-12-31T09:17:11.174Z",
+      "modifiedAt": "2026-12-31T09:17:11.174Z",
+      "detectedAt": "2026-12-31T09:17:11.174Z",
+      "art": "qwen-audio-4-voz-transcripcion-20261230",
+      "tags": [
+        "Qwen",
+        "Voz",
+        "Transcripción",
+        "Asistentes",
+        "API"
+      ]
+    },
     {
       "slug": "openbmb-minicpm-o-55-pesos-20261229",
       "dedup_key": "openbmb-minicpm-o-55-pesos-20261229",
@@ -18137,6 +18260,8 @@
     }
   ],
   "selectedSlugs": [
+    "qwen-audio-4-voz-transcripcion-20261230",
+    "qwen-image-35-edicion-iterativa-20261230",
     "espana-candidatura-gigafactoria-ia-mora-la-nova-20261230",
     "bytedance-seedworld-escenarios-programables-20261229",
     "1x-neo-primeras-entregas-20261229",

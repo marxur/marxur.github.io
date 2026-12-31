@@ -2,15 +2,16 @@
   "videos": [
     {
       "id": "O3tV_Q3UWmg",
-      "title": "Así aprendería a programar con IA en 2027",
+      "title": "El nuevo camino para ser programador en 2027",
       "publishedAt": "2026-12-30T15:00:18+00:00",
       "channel": "MoureDev · Brais Moure",
       "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
       "channelUrl": "https://www.youtube.com/channel/UCxPD7bsocoAMq8Dj18kmGyQ",
       "kind": "Programación",
       "language": "es",
-      "verifiedAt": "2026-12-30T17:13:05.252Z",
-      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified."
+      "verifiedAt": "2026-12-31T09:17:11.174Z",
+      "verification": "Official Atom publication date and YouTube oEmbed; content not independently verified.",
+      "context": "Brais Moure propone una hoja de ruta de aprendizaje de programación con IA desde el primer día. Es su enfoque formativo, no una predicción comprobada."
     },
     {
       "id": "U0D5X1IGU9w",
@@ -456,8 +457,8 @@
       }
     }
   ],
-  "checkedAt": "2026-12-30T17:13:05.252Z",
-  "updatedAt": "2026-12-30T17:13:05.252Z",
+  "checkedAt": "2026-12-31T09:17:11.174Z",
+  "updatedAt": "2026-12-31T09:17:11.174Z",
   "feedAvailable": true,
   "partialCoverage": false
 }

@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-30T21:09:31.610Z",
+  "generated": "2026-12-31T09:17:11.174Z",
   "items": [
+    {
+      "title": "Qwen-Image 3.5 incorpora un modo para editar imágenes sin alterar el resto de la composición",
+      "summary": "La API de Alibaba permite solicitar cambios sucesivos sobre una misma imagen y documenta cuándo se puede forzar una salida transparente.",
+      "url": "/noticias/qwen-image-35-edicion-iterativa-20261230.html",
+      "category": "Modelos",
+      "topic": "Qwen",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "Alibaba Cloud",
+      "slug": "qwen-image-35-edicion-iterativa-20261230"
+    },
+    {
+      "title": "Qwen Audio 4 añade identificación de hablantes en directo y nuevas opciones para asistentes de voz",
+      "summary": "La familia de servicios de Alibaba separa transcripción de grabaciones, subtítulos en directo, síntesis y conversación bidireccional.",
+      "url": "/noticias/qwen-audio-4-voz-transcripcion-20261230.html",
+      "category": "Modelos",
+      "topic": "Voz e IA",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "Alibaba Cloud",
+      "slug": "qwen-audio-4-voz-transcripcion-20261230"
+    },
     {
       "title": "OpenBMB publica los pesos de MiniCPM-o 5.5 para ejecutarlo en equipos propios",
       "summary": "Seis días después de abrir la API, el equipo ofrece los archivos del modelo multimodal, versiones comprimidas y guías para desplegarlo.",
@@ -4501,6 +4523,76 @@
       "type": "tema"
     },
     {
+      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
+      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
+      "url": "/herramientas-ia-gratis.html",
+      "category": "Especiales",
+      "topic": "Herramientas de IA gratis",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "herramientas-ia-gratis"
+    },
+    {
+      "title": "ChatGPT vs. Claude vs. Gemini",
+      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
+      "url": "/chatgpt-vs-claude-vs-gemini.html",
+      "category": "Especiales",
+      "topic": "Comparativa",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "chatgpt-vs-claude-vs-gemini"
+    },
+    {
+      "title": "Inteligencia artificial en España",
+      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
+      "url": "/ia-en-espana.html",
+      "category": "Especiales",
+      "topic": "IA en España",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ia-en-espana"
+    },
+    {
+      "title": "Robótica e inteligencia artificial",
+      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
+      "url": "/robotica.html",
+      "category": "Especiales",
+      "topic": "Robótica",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "robotica"
+    },
+    {
+      "title": "Cómo ganar dinero con IA ofreciendo servicios",
+      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
+      "url": "/ingresos-con-ia.html",
+      "category": "Especiales",
+      "topic": "Ingresos con IA",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ingresos-con-ia"
+    },
+    {
+      "title": "Tutoriales de IA con ejemplos y soluciones",
+      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
+      "url": "/taller-ia.html",
+      "category": "Especiales",
+      "topic": "Taller",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "taller-ia"
+    },
+    {
+      "title": "Noticias de IA de la semana",
+      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
+      "url": "/semana-ia.html",
+      "category": "Especiales",
+      "topic": "La semana",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "semana-ia"
+    },
+    {
       "title": "Vídeos de inteligencia artificial en español",
       "url": "/videos.html",
       "summary": "Tutoriales, análisis y demostraciones de inteligencia artificial por canal",
@@ -4510,8 +4602,8 @@
       "type": "videoteca"
     },
     {
-      "title": "Así aprendería a programar con IA en 2027",
-      "summary": "",
+      "title": "El nuevo camino para ser programador en 2027",
+      "summary": "Brais Moure propone una hoja de ruta de aprendizaje de programación con IA desde el primer día. Es su enfoque formativo, no una predicción comprobada.",
       "url": "/videos.html#video-O3tV_Q3UWmg",
       "category": "IA en vídeo",
       "topic": "Programación",
@@ -4908,76 +5000,6 @@
       "source": "midudev · Miguel Ángel Durán",
       "date": "2026-12-24",
       "type": "video-ia"
-    },
-    {
-      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
-      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
-      "url": "/herramientas-ia-gratis.html",
-      "category": "Especiales",
-      "topic": "Herramientas de IA gratis",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "herramientas-ia-gratis"
-    },
-    {
-      "title": "ChatGPT vs. Claude vs. Gemini",
-      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
-      "url": "/chatgpt-vs-claude-vs-gemini.html",
-      "category": "Especiales",
-      "topic": "Comparativa",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "chatgpt-vs-claude-vs-gemini"
-    },
-    {
-      "title": "Inteligencia artificial en España",
-      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
-      "url": "/ia-en-espana.html",
-      "category": "Especiales",
-      "topic": "IA en España",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ia-en-espana"
-    },
-    {
-      "title": "Robótica e inteligencia artificial",
-      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
-      "url": "/robotica.html",
-      "category": "Especiales",
-      "topic": "Robótica",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "robotica"
-    },
-    {
-      "title": "Cómo ganar dinero con IA ofreciendo servicios",
-      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
-      "url": "/ingresos-con-ia.html",
-      "category": "Especiales",
-      "topic": "Ingresos con IA",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ingresos-con-ia"
-    },
-    {
-      "title": "Tutoriales de IA con ejemplos y soluciones",
-      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
-      "url": "/taller-ia.html",
-      "category": "Especiales",
-      "topic": "Taller",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "taller-ia"
-    },
-    {
-      "title": "Noticias de IA de la semana",
-      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
-      "url": "/semana-ia.html",
-      "category": "Especiales",
-      "topic": "La semana",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "semana-ia"
     }
   ]
 }

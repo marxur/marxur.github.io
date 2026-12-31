@@ -1,0 +1,206 @@
+{
+  "reviewedAt": "2026-12-31T09:17:11.174Z",
+  "baseCommitSha": "39e406ed8cd7fff7c9209cb4c7cbb5418c99e1ab",
+  "coverage": "Pase matinal del 31/12 tras edición del 30/12 por la noche; comparación del archivo y buscador completos, 399 artículos previos, antecedentes de los últimos siete días y radar público de X.",
+  "sources": [
+    "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+    "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+    "https://qwen.ai/blog?id=qwen-image-3.5",
+    "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live",
+    "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://claude.com/changelog",
+    "https://www.anthropic.com/news",
+    "https://deepmind.google/discover/blog/",
+    "https://gemini.google/release-notes/",
+    "https://docs.x.ai/developers/release-notes",
+    "https://api-docs.deepseek.com/updates/",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+  ],
+  "published": [
+    "qwen-audio-4-voz-transcripcion-20261230",
+    "qwen-image-35-edicion-iterativa-20261230"
+  ],
+  "updated": [],
+  "deduplication": "Dos acontecimientos nuevos respecto a data.json, search.json y archivo. Image 3.5 ya aparecía como breve en el módulo X, no como artículo: se conserva el breve original y se desarrolla el cambio técnico, con comparación con 2.1; no se presenta la transparencia ni las diez referencias como primicias. Audio 4 agrupado en una noticia.",
+  "discarded": [
+    {
+      "candidate": "ChatGPT, Claude, Gemini, Grok, DeepSeek",
+      "reason": "Sin cambio nuevo sustancial confirmado respecto del archivo y cronologías; no actualizar sellos."
+    },
+    {
+      "candidate": "Kimi K3.2 Flash",
+      "reason": "Guía y ficha de precios reconsultadas; artículo existente ya recoge el cambio documental del día 28. No se verificó cuenta ni acceso efectivo por API; no hay una corrección incremental confirmada."
+    },
+    {
+      "candidate": "Qwen Code 0.35.0",
+      "reason": "Revisión de la versión publicada el 30/12; se reserva la cobertura adicional de cambios en Managed Agent y Swarm experimental hasta una guía o un cambio sustancial de interés general, sin duplicar la serie de actualizaciones recientes."
+    },
+    {
+      "candidate": "MAGI-2, Artlist y Runway",
+      "reason": "MAGI-2 ya recibió la aclaración el 30/12. Sin revisión editorial útil de la comparativa audiovisual en el pase; no se fuerza una publicación de tarifas."
+    }
+  ],
+  "images": [
+    {
+      "slug": "qwen-audio-4-voz-transcripcion-20261230",
+      "status": "text-card",
+      "reason": "Sin recurso específico con derechos aprobados; solicitud local preparada conforme a EDITOR.md."
+    },
+    {
+      "slug": "qwen-image-35-edicion-iterativa-20261230",
+      "status": "text-card",
+      "reason": "Sin recurso específico con derechos aprobados; solicitud local preparada conforme a EDITOR.md."
+    }
+  ],
+  "videos": {
+    "coverage": "13/13 feeds Atom disponibles. oEmbed confirmado; metadatos de candidatos y descripción del vídeo de MoureDev. Sin visionado íntegro ni descarga.",
+    "selected": [
+      "O3tV_Q3UWmg",
+      "U0D5X1IGU9w",
+      "PO1qMmwywZU",
+      "Ewnez0mp9lQ",
+      "UsMKoY-e6nY",
+      "Iomc15yAgvU",
+      "bdr2ttnrrq8",
+      "zyw9Dkrzmik"
+    ],
+    "archiveCount": 32,
+    "newSelection": [],
+    "corrected": {
+      "id": "O3tV_Q3UWmg",
+      "title": "El nuevo camino para ser programador en 2027",
+      "reason": "Título exacto confirmado tanto en feed como oEmbed; contexto formativo para el lector, fecha original conservada."
+    },
+    "rejected": [
+      {
+        "id": "RufVNkfHYsU",
+        "reason": "Ya archivado, no volver a destacar."
+      }
+    ],
+    "registry": "IDs oficiales de Jon y ambos Xavier cotejados con Atom y oEmbed. Nombres presentes coinciden; se mantiene alias Lab sin afirmar un renombre.",
+    "sources": [
+      {
+        "channel": "Jon Hernández · Inteligencia Artificial",
+        "channelId": "UCl5-lvQyfILb-l2abPk4Ntg",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl5-lvQyfILb-l2abPk4Ntg",
+        "status": "ok",
+        "selected": [
+          "PO1qMmwywZU"
+        ]
+      },
+      {
+        "channel": "Xavier Mitjana",
+        "channelId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp2Zmdh40GJJJ2T5vWsMZDA",
+        "status": "ok",
+        "selected": [
+          "UsMKoY-e6nY"
+        ]
+      },
+      {
+        "channel": "Xavier Mitjana - Documentando la IA",
+        "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeu3sN4T72Fka1rhQFR447A",
+        "status": "ok",
+        "selected": [
+          "Iomc15yAgvU"
+        ]
+      },
+      {
+        "channel": "Dot CSV",
+        "channelId": "UCy5znSnfMsDwaLlROnZ7Qbg",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy5znSnfMsDwaLlROnZ7Qbg",
+        "status": "ok",
+        "selected": []
+      },
+      {
+        "channel": "midudev · Miguel Ángel Durán",
+        "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8LeXCWOalN8SxlrPcG-PaQ",
+        "status": "ok",
+        "selected": [
+          "U0D5X1IGU9w"
+        ]
+      },
+      {
+        "channel": "MoureDev · Brais Moure",
+        "channelId": "UCxPD7bsocoAMq8Dj18kmGyQ",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxPD7bsocoAMq8Dj18kmGyQ",
+        "status": "ok",
+        "selected": [
+          "RufVNkfHYsU"
+        ]
+      },
+      {
+        "channel": "Nate Gentile",
+        "channelId": "UC36xmz34q02JYaZYKrMwXng",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC36xmz34q02JYaZYKrMwXng",
+        "status": "ok",
+        "selected": []
+      },
+      {
+        "channel": "hdeleon.net",
+        "channelId": "UCDUdeFslCNoM29MAlZOfdWQ",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDUdeFslCNoM29MAlZOfdWQ",
+        "status": "ok",
+        "selected": [
+          "Ewnez0mp9lQ"
+        ]
+      },
+      {
+        "channel": "Dot CSV Lab",
+        "channelId": "UCOTko-zmnQTcOxSRdg5_uOQ",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOTko-zmnQTcOxSRdg5_uOQ",
+        "status": "ok",
+        "selected": [
+          "bdr2ttnrrq8"
+        ]
+      },
+      {
+        "channel": "codigofacilito",
+        "channelId": "UCLXRGxAzeaLDGaOphqapzmg",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLXRGxAzeaLDGaOphqapzmg",
+        "status": "ok",
+        "selected": [
+          "zyw9Dkrzmik"
+        ]
+      },
+      {
+        "channel": "OpenAI",
+        "channelId": "UCXZCJLdBC09xxGZ6gcdrc6A",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+        "status": "ok",
+        "selected": [
+          "0R96QvzoPfI"
+        ]
+      },
+      {
+        "channel": "Google DeepMind",
+        "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+        "status": "ok",
+        "selected": [
+          "l3FJZzTTXl0"
+        ]
+      },
+      {
+        "channel": "Anthropic",
+        "channelId": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
+        "status": "ok",
+        "selected": [
+          "1tyywaRhWck"
+        ]
+      }
+    ]
+  },
+  "x": {
+    "coverage": "Parcial, no cronologías completas; el mensaje de Qwen ya existente se revalidó por oEmbed HTTP 200 y fuente primaria. No se añadió duplicado ni se publicó en redes."
+  },
+  "checks": "Generadores vigentes, 401 artículos y 40 vídeos únicos, títulos y claves únicos, todos los artículos originales y X conservados, enlaces/anclas sin nuevos errores, RSS/sitemap/buscador/coherencia portada, 1.978 tarjetas y 228 imágenes aprobadas verificadas, git diff --check. Metadatos responsive y alt comprobados; Chromium local no ejecutable, revisión visual real pendiente."
+}
