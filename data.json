@@ -1,7 +1,317 @@
 {
-  "edition": "2027-01-01T17:28:11.431Z",
-  "reviewedAt": "2027-01-01T17:28:11.431Z",
+  "edition": "2027-01-01T21:00:20.977Z",
+  "reviewedAt": "2027-01-01T21:00:20.977Z",
   "articles": [
+    {
+      "slug": "hermes-agent-113-transcripcion-local-agentes-20270101",
+      "dedup_key": "hermes-agent-113-transcripcion-local-agentes",
+      "date": "2027-01-01",
+      "company": "Nous Research",
+      "category": "Agentes",
+      "topic": "Agentes IA",
+      "tags": [
+        "Hermes Agent",
+        "Dictado",
+        "IA local"
+      ],
+      "title": "Hermes Agent incorpora 13 asistentes y pasa a transcribir la voz en el ordenador",
+      "summary": "La versión 1.1.3 permite añadir un tutor o un gestor de correo con sus propios chats. El nuevo motor de dictado descarga el modelo del idioma que necesita.",
+      "source": "Nous Research",
+      "sourceTitle": "Notas de la versión 1.1.3 de Hermes Agent",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
+      "sources": [],
+      "body": [
+        "Quien quiera probar un agente para organizar el correo sin mezclarlo con sus sesiones de estudio ya puede crear dos espacios separados en Hermes Agent. Nous Research ha incorporado 13 agentes configurados de antemano al catálogo de la aplicación. Entre ellos hay un tutor, un gestor de la bandeja de entrada y un estudio de videojuegos.",
+        "Al elegir uno, el usuario obtiene una copia con sus propios ajustes y conversaciones. Las rutinas llegan en pausa y el usuario decide si quiere copiar la clave de acceso al modelo. Así puede revisar qué va a hacer el agente antes de dejarlo actuar en un horario determinado."
+      ],
+      "sections": [
+        {
+          "heading": "Qué pasa cuando dictas un mensaje",
+          "body": "La aplicación de escritorio utiliza por defecto TinyASR para convertir voz en texto en el propio equipo. Según Nous Research, el motor detecta 75 idiomas y descarga solo el modelo que necesita para el idioma identificado, de unos 35 MB. Si ya elegiste otro motor de transcripción, la actualización respeta esa elección."
+        },
+        {
+          "heading": "Cómo elegir cuándo trabaja el asistente",
+          "body": "También se pueden crear rutinas escribiendo la tarea y la frecuencia en lenguaje natural. Por ejemplo, se le puede pedir que prepare cada viernes un resumen de los mensajes pendientes. Para poder hacerlo seguirá necesitando acceso al correo correspondiente."
+        }
+      ],
+      "takeaway": "Antes de activar una rutina, revisa qué cuenta utiliza la copia del agente, a qué servicios puede acceder y cuándo se ejecutará.",
+      "caveat": "Que el dictado se haga en el ordenador solo describe la conversión de voz en texto. El mensaje escrito y las acciones posteriores pueden depender de servicios externos.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "hermes-agent-113-transcripcion-local-agentes-20270101",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
+    {
+      "slug": "arcee-neo-flash-lite-pesos-20270101",
+      "dedup_key": "arcee-neo-flash-lite-pesos",
+      "date": "2027-01-01",
+      "company": "Arcee AI",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "tags": [
+        "Arcee AI",
+        "Neo",
+        "Modelos de lenguaje"
+      ],
+      "title": "Arcee publica Neo Flash y Lite. ¿Cómo consigue Flash 96 pasos con 48 capas?",
+      "summary": "Neo Flash recorre tres veces el mismo bloque central. Arcee también ha publicado los pesos de Neo Lite, que activa 4.070 millones de parámetros por cada unidad de texto.",
+      "source": "Arcee AI",
+      "sourceTitle": "Arquitectura de Neo-Flash-Base",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "sources": [
+        {
+          "name": "Arcee AI",
+          "title": "Ficha y pesos de Neo-Lite-Base",
+          "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Publicación de los archivos de Flash",
+          "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/commits/main"
+        }
+      ],
+      "body": [
+        "Arcee AI ha estrenado su segunda generación de modelos de lenguaje con dos descargas para desarrolladores e investigadores. Neo-Flash-Base suma 426.000 millones de parámetros y Neo-Lite-Base alcanza los 206.000 millones. La diferencia más interesante está en el recorrido que sigue cada fragmento de texto por el modelo grande.",
+        "En Flash, cada unidad de texto o token pasa por las 12 primeras capas, recorre tres veces las 24 centrales y atraviesa una vez las 12 finales. La suma da 96 pasos de procesamiento. El bloque central usa los mismos pesos en las tres vueltas, aunque el sistema puede variar cuánto conserva de cada resultado."
+      ],
+      "sections": [
+        {
+          "heading": "Qué se ahorra al volver a usar las capas",
+          "body": "Flash consigue un recorrido más largo sin almacenar tres copias de ese bloque. Las vueltas adicionales también requieren cálculo. Por eso la profundidad efectiva, por sí sola, dice poco sobre lo que tardará el sistema en contestar o cuánto costará ejecutarlo."
+        },
+        {
+          "heading": "Qué ofrece el modelo más pequeño",
+          "body": "Lite admite una ventana de contexto de 512K tokens, según Arcee. Para cada token, el sistema selecciona cuatro expertos especializados y utiliza otro compartido. En total activa 4.070 millones de parámetros por token. El equipo que lo ejecute sigue necesitando acceso a los demás pesos."
+        }
+      ],
+      "takeaway": "Los dos repositorios permiten estudiar y adaptar los modelos base. Arcee indica que las versiones con entrenamiento posterior llegarán más adelante.",
+      "caveat": "Las características son las publicadas por Arcee, que identifica la licencia como OpenMDW 1.1. Faltan pruebas independientes que permitan comparar su rendimiento en tareas reales en castellano.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "arcee-neo-flash-lite-pesos-20270101",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
+    {
+      "slug": "deepseek-harness-busqueda-por-imagen-20270101",
+      "dedup_key": "deepseek-harness-busqueda-por-imagen",
+      "date": "2027-01-01",
+      "company": "DeepSeek",
+      "category": "Herramientas",
+      "topic": "Búsqueda visual",
+      "tags": [
+        "DeepSeek",
+        "Harness",
+        "Imágenes"
+      ],
+      "title": "DeepSeek Harness ya permite buscar en la web a partir de una imagen en su versión alfa",
+      "summary": "La actualización muestra miniaturas de los resultados y permite editar archivos de texto en el panel lateral. También cambia qué se borra al eliminar una sesión.",
+      "source": "DeepSeek",
+      "sourceTitle": "DeepSeek Harness 0.4.1-alpha.2",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
+      "sources": [],
+      "body": [
+        "Si tienes una fotografía de referencia, pero desconoces el nombre de lo que aparece en ella, la nueva versión de prueba de DeepSeek Harness permite usar la propia imagen para iniciar una búsqueda web. También acepta descripciones escritas y muestra miniaturas para comparar resultados antes de abrirlos.",
+        "El cambio llega a la aplicación Harness en la versión 0.4.1-alpha.2. Una posible aplicación es preparar un reportaje con material visual. Se puede partir de una imagen, localizar páginas que muestran contenido parecido y abrirlas para comprobar su procedencia. Una coincidencia visual por sí sola no acredita quién hizo la fotografía ni quién autoriza su uso."
+      ],
+      "sections": [
+        {
+          "heading": "Los archivos se pueden corregir sin salir del panel",
+          "body": "El panel lateral permite modificar y guardar directamente archivos de texto codificados en UTF-8. Esto facilita, por ejemplo, ir anotando las fuentes en un borrador de Markdown mientras se comparan las imágenes."
+        },
+        {
+          "heading": "Qué conviene revisar antes de borrar una sesión",
+          "body": "La eliminación de una sesión alcanza también a los subagentes, las conversaciones secundarias y las tareas programadas que dependen de ella. Si dejaste una búsqueda recurrente en marcha, comprueba dónde está programada antes de hacer limpieza."
+        }
+      ],
+      "takeaway": "El cambio interesa especialmente a quien organiza referencias visuales y notas dentro de un mismo proyecto en Harness.",
+      "caveat": "DeepSeek ha marcado esta entrega como preliminar. Las notas corresponden a Harness y no anuncian un nuevo modelo ni garantizan que la función esté en el chat general.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "deepseek-harness-busqueda-por-imagen-20270101",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
+    {
+      "slug": "meta-spacetimer-camara-tiempo-video-20261231",
+      "dedup_key": "meta-spacetimer-camara-tiempo-video",
+      "date": "2026-12-31",
+      "company": "Meta",
+      "category": "Investigación",
+      "topic": "Vídeo generativo",
+      "tags": [
+        "Meta",
+        "Spacetimer",
+        "Vídeo",
+        "NVIDIA"
+      ],
+      "title": "Meta publica Spacetimer para mover la cámara mientras se congela la acción en un vídeo",
+      "summary": "El sistema genera otra perspectiva a partir de una sola toma. Las dos versiones publicadas necesitan modelos de NVIDIA y tienen licencia de investigación no comercial.",
+      "source": "Meta AI",
+      "sourceTitle": "Spacetimer, modelo y requisitos de ejecución",
+      "sourceUrl": "https://huggingface.co/facebook/spacetimer",
+      "sources": [
+        {
+          "name": "Meta AI",
+          "title": "Versión Spacetimer-Nano",
+          "url": "https://huggingface.co/facebook/spacetimer-nano"
+        },
+        {
+          "name": "Meta AI",
+          "title": "Ejemplos de movimiento de cámara y tiempo",
+          "url": "https://facebookresearch.github.io/spacetimer/"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Historial de publicación de los pesos",
+          "url": "https://huggingface.co/facebook/spacetimer/commits/main"
+        }
+      ],
+      "body": [
+        "Imagina que grabas un lanzamiento a canasta desde la grada. Quieres que la pelota quede inmóvil en el aire mientras la cámara se desplaza a su alrededor y que después el tiro continúe. Spacetimer permite plantear esos dos cambios a partir de una sola grabación. Meta publicó el 31 de diciembre los archivos de ajuste del modelo y de su variante Nano.",
+        "El sistema recibe una descripción de la escena y dos instrucciones distintas. Una marca por dónde se moverá la cámara virtual. La otra indica qué instante de la grabación original debe corresponder a cada fotograma del resultado. Al mantener fijo ese instante durante varios fotogramas, el punto de vista puede cambiar mientras la acción se detiene."
+      ],
+      "sections": [
+        {
+          "heading": "Qué partes de la nueva toma son inventadas",
+          "body": "Una cámara situada en la grada no registró lo que había detrás del jugador. Al desplazarse a una posición nueva, el modelo tiene que generar esos detalles. Por eso el resultado puede servir para ensayar un plano creativo, pero no para resolver qué ocurrió en una zona oculta de la grabación."
+        },
+        {
+          "heading": "Qué necesita quien quiera probarlo",
+          "body": "El proceso documentado trabaja con 81 fotogramas a 480p. Meta distribuye los cambios aplicados a Cosmos3-Super o Cosmos3-Nano, de NVIDIA. Para preparar vídeos propios con la herramienta del proyecto también hay que solicitar acceso a VGGT-Omega. La versión grande requiere, entre otras configuraciones posibles, dos GPU de 80 GB cada una."
+        }
+      ],
+      "takeaway": "En la página de demostraciones puedes comparar la toma de entrada con la recreación y fijarte en qué sucede cuando se oculta un objeto.",
+      "caveat": "Meta distribuye estos ajustes para investigación no comercial. Los modelos base tienen condiciones de uso propias.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "meta-spacetimer-camara-tiempo-video-20261231",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
+    {
+      "slug": "realtime-venus-omni-15-turnos-voz-20261231",
+      "dedup_key": "realtime-venus-omni-15-turnos-voz",
+      "date": "2026-12-31",
+      "company": "Ant Group y Universidad Tsinghua",
+      "category": "Modelos",
+      "topic": "Voz en tiempo real",
+      "tags": [
+        "Ant Group",
+        "Voz",
+        "Vídeo",
+        "IA multimodal"
+      ],
+      "title": "Venus Omni 1.5 decide cada medio segundo si debe hablar, escuchar o ceder la palabra",
+      "summary": "El modelo de Ant Group y Tsinghua puede consultar herramientas durante una videollamada. Sus autores distinguen la velocidad del modelo de la espera real al teléfono.",
+      "source": "Equipo Venus",
+      "sourceTitle": "Realtime-Venus-Omni-1.5, funcionamiento y pruebas",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5",
+      "sources": [
+        {
+          "name": "Equipo Venus",
+          "title": "Ejemplos del proyecto",
+          "url": "https://realtime-venus.github.io/"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Publicación de los pesos de la versión 1.5",
+          "url": "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5/commits/main"
+        }
+      ],
+      "body": [
+        "Cuando interrumpes a un asistente de voz para corregirle un dato, ¿cuánto tarda en dejarte hablar? Ant Group y la Universidad Tsinghua han reducido de un segundo a medio segundo el intervalo con el que su modelo evalúa quién debe tomar la palabra. El 31 de diciembre publicaron los pesos de Realtime-Venus-Omni-1.5.",
+        "La nueva versión mantiene los 9.000 millones de parámetros de la anterior. Al recibir cada bloque de sonido y vídeo, una parte del modelo evalúa el contexto de la conversación y otra genera la voz. Ahora puede encargar una consulta a una herramienta y seguir hablando mientras espera el resultado."
+      ],
+      "sections": [
+        {
+          "heading": "Una consulta mientras continúa la conversación",
+          "body": "Los autores ilustran el cambio con un trayecto. El asistente puede seguir leyendo carteles visibles en la cámara mientras otro proceso calcula el tiempo de llegada. Cuando termina el cálculo, la respuesta vuelve a la misma conversación."
+        },
+        {
+          "heading": "Por qué hay dos cifras de espera",
+          "body": "En Full-Duplex-Bench, el equipo midió una caída de la latencia media al tomar el turno de 1,87 a 0,82 segundos. En otra prueba con teléfonos, usó micrófonos externos para medir desde el final de la pregunta hasta la primera respuesta audible en el altavoz. Ahí registró 1,824 segundos de media. Cada prueba mide una parte distinta de la experiencia."
+        }
+      ],
+      "takeaway": "Si comparas asistentes de voz, importa tanto que sepan detenerse al interrumpirlos como el tiempo que tardas en oír su respuesta.",
+      "caveat": "Las cifras proceden de los autores. La ficha identifica inglés y chino, y los resultados publicados no permiten anticipar el rendimiento en castellano.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "realtime-venus-omni-15-turnos-voz-20261231",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
+    {
+      "slug": "xiaomi-robotics-2-cajas-fabrica-20261230",
+      "dedup_key": "xiaomi-robotics-2-cajas-fabrica",
+      "date": "2026-12-30",
+      "company": "Xiaomi",
+      "category": "Tecnología",
+      "topic": "Robótica",
+      "tags": [
+        "Robótica",
+        "Xiaomi",
+        "Industria"
+      ],
+      "title": "Xiaomi pone a sus robots a plegar cajas durante 20 horas con Robotics-2",
+      "summary": "La compañía presenta una prueba de resistencia en fábrica y otra de adaptación a más de 200 tareas. Cada ensayo responde a una pregunta distinta sobre la utilidad de los robots.",
+      "source": "Xiaomi Robotics",
+      "sourceTitle": "Xiaomi-Robotics-2, pruebas y vídeos de manipulación",
+      "sourceUrl": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "sources": [
+        {
+          "name": "Xiaomi Robotics",
+          "title": "Proyectos de investigación del equipo",
+          "url": "https://robotics.xiaomi.com/"
+        }
+      ],
+      "body": [
+        "Plegar una caja una vez exige colocar bien las pinzas y doblar las solapas en orden. Repetir la maniobra durante un turno prolongado añade otra dificultad. Una pequeña desviación en la posición del cartón puede estropear la siguiente operación. Xiaomi afirma que sus robots plegaron cajas durante 20 horas seguidas en una línea de fábrica con su modelo Robotics-2.",
+        "En el informe que publicó el 30 de diciembre, la compañía separa esa prueba de continuidad de un segundo ensayo en entornos que el modelo no había visto durante el entrenamiento. Según Xiaomi, con los mismos pesos y sin ajuste adicional, los robots completaron más de 200 tareas mediante instrucciones de lenguaje natural, entre ellas manipular objetos flexibles y usar herramientas."
+      ],
+      "sections": [
+        {
+          "heading": "Cuánto entrenamiento exige una tarea nueva",
+          "body": "Para otro grupo de seis tareas complejas, Xiaomi sí ajustó los modelos. Con menos de dos horas de datos por tarea de media, Robotics-2 superó en más del doble la tasa media de éxito de Xiaomi-Robotics-1 y de π0.5, según los investigadores. Esas dos horas se refieren a los ejemplos recogidos para el ajuste, no al tiempo que tarda el robot en aprender."
+        },
+        {
+          "heading": "De la línea de montaje al hogar",
+          "body": "Xiaomi también enseña a un robot que carga y guarda ropa en una secuencia doméstica de más de 25 minutos. La ropa cambia de forma al cogerla y obliga a adaptar el agarre. Es una prueba distinta de la repetición industrial con cajas."
+        }
+      ],
+      "takeaway": "Para valorar una demostración de robótica conviene preguntar cuánto tiempo puede repetir la tarea y qué ocurre si cambian los objetos. Xiaomi ha presentado pruebas separadas para ambas cuestiones.",
+      "caveat": "Las pruebas proceden de Xiaomi. Las 20 horas de plegado no bastan para calcular cuántas cajas se descartan ni cuánto costaría mantener el sistema en una fábrica distinta.",
+      "label": "ACTUALIDAD",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "art": "xiaomi-robotics-2-cajas-fabrica-20261230",
+      "publishedAt": "2027-01-01T21:00:20.977Z",
+      "modifiedAt": "2027-01-01T21:00:20.977Z",
+      "detectedAt": "2027-01-01T21:00:20.977Z"
+    },
     {
       "slug": "river-1-base-pesos-modelo-base-20261231",
       "dedup_key": "river-ai-river-1-base-publicacion-pesos",
@@ -18853,6 +19163,12 @@
     }
   ],
   "selectedSlugs": [
+    "hermes-agent-113-transcripcion-local-agentes-20270101",
+    "arcee-neo-flash-lite-pesos-20270101",
+    "deepseek-harness-busqueda-por-imagen-20270101",
+    "meta-spacetimer-camara-tiempo-video-20261231",
+    "realtime-venus-omni-15-turnos-voz-20261231",
+    "xiaomi-robotics-2-cajas-fabrica-20261230",
     "river-1-base-pesos-modelo-base-20261231",
     "agnes-31-flash-pro-pesos-20261231",
     "unsloth-creative-studio-multimedia-local-20261230",

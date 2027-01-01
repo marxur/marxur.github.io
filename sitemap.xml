@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.ianoticias.org/</loc><lastmod>2027-01-01T17:28:22.516Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/</loc><lastmod>2027-01-01T21:01:25.054Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/sobre.html</loc><lastmod>2026-12-31T00:54:51.835Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/editorial.html</loc><lastmod>2026-10-27T22:17:01Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/privacidad.html</loc><lastmod>2026-10-17T19:31:15Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/contacto.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/openai.html</loc><lastmod>2027-01-01T17:28:22.516Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/anthropic.html</loc><lastmod>2026-12-31T20:54:12.059Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/google.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/xai.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/agentes-ia.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/china.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/deepseek.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/agentes-ia.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/china.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/deepseek.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/qwen.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/kimi.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/voz-y-teclado.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
@@ -408,7 +408,7 @@
   <url><loc>https://www.ianoticias.org/noticias/llama-cpp-cache-alternar-conversaciones.html</loc><lastmod>2026-12-28T20:44:37.450Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-code-0340-ejecutar-plan-sesion-nueva.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/codex-cloud-vista-previa-iphone-ipad.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/videos.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/videos.html</loc><lastmod>2027-01-01T20:49:24.589Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/chatgpt-pro-niveles-20261229.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/sand-ai-magi-2-video-sonido.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/indramind-acuerdo-graphext-datos.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
@@ -423,9 +423,9 @@
   <url><loc>https://www.ianoticias.org/herramientas-ia-gratis.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/chatgpt-vs-claude-vs-gemini.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/ia-en-espana.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/robotica.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/robotica.html</loc><lastmod>2027-01-01T21:00:31.312Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/taller-ia.html</loc><lastmod>2026-12-30T21:10:21.433Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/semana-ia.html</loc><lastmod>2027-01-01T17:28:22.516Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/semana-ia.html</loc><lastmod>2027-01-01T21:00:31.312Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-audio-4-voz-transcripcion-20261230.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-image-35-edicion-iterativa-20261230.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/llada-3-air-borradores-paralelos-20261230.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
@@ -437,4 +437,10 @@
   <url><loc>https://www.ianoticias.org/noticias/agnes-31-flash-pro-pesos-20261231.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/unsloth-creative-studio-multimedia-local-20261230.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/meshy-t3-mallas-3d-20261230.html</loc><lastmod>2027-01-01T17:28:11.431Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/xiaomi-robotics-2-cajas-fabrica-20261230.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/realtime-venus-omni-15-turnos-voz-20261231.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/meta-spacetimer-camara-tiempo-video-20261231.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/deepseek-harness-busqueda-por-imagen-20270101.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/arcee-neo-flash-lite-pesos-20270101.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/hermes-agent-113-transcripcion-local-agentes-20270101.html</loc><lastmod>2027-01-01T21:00:20.977Z</lastmod></url>
 </urlset>

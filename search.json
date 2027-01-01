@@ -1,6 +1,72 @@
 {
-  "generated": "2027-01-01T17:28:22.516Z",
+  "generated": "2027-01-01T21:00:20.977Z",
   "items": [
+    {
+      "title": "Hermes Agent incorpora 13 asistentes y pasa a transcribir la voz en el ordenador",
+      "summary": "La versión 1.1.3 permite añadir un tutor o un gestor de correo con sus propios chats. El nuevo motor de dictado descarga el modelo del idioma que necesita.",
+      "url": "/noticias/hermes-agent-113-transcripcion-local-agentes-20270101.html",
+      "category": "Agentes",
+      "topic": "Agentes IA",
+      "date": "2027-01-01",
+      "type": "noticia",
+      "source": "Nous Research",
+      "slug": "hermes-agent-113-transcripcion-local-agentes-20270101"
+    },
+    {
+      "title": "Arcee publica Neo Flash y Lite. ¿Cómo consigue Flash 96 pasos con 48 capas?",
+      "summary": "Neo Flash recorre tres veces el mismo bloque central. Arcee también ha publicado los pesos de Neo Lite, que activa 4.070 millones de parámetros por cada unidad de texto.",
+      "url": "/noticias/arcee-neo-flash-lite-pesos-20270101.html",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "date": "2027-01-01",
+      "type": "noticia",
+      "source": "Arcee AI",
+      "slug": "arcee-neo-flash-lite-pesos-20270101"
+    },
+    {
+      "title": "DeepSeek Harness ya permite buscar en la web a partir de una imagen en su versión alfa",
+      "summary": "La actualización muestra miniaturas de los resultados y permite editar archivos de texto en el panel lateral. También cambia qué se borra al eliminar una sesión.",
+      "url": "/noticias/deepseek-harness-busqueda-por-imagen-20270101.html",
+      "category": "Herramientas",
+      "topic": "Búsqueda visual",
+      "date": "2027-01-01",
+      "type": "noticia",
+      "source": "DeepSeek",
+      "slug": "deepseek-harness-busqueda-por-imagen-20270101"
+    },
+    {
+      "title": "Meta publica Spacetimer para mover la cámara mientras se congela la acción en un vídeo",
+      "summary": "El sistema genera otra perspectiva a partir de una sola toma. Las dos versiones publicadas necesitan modelos de NVIDIA y tienen licencia de investigación no comercial.",
+      "url": "/noticias/meta-spacetimer-camara-tiempo-video-20261231.html",
+      "category": "Investigación",
+      "topic": "Vídeo generativo",
+      "date": "2026-12-31",
+      "type": "noticia",
+      "source": "Meta AI",
+      "slug": "meta-spacetimer-camara-tiempo-video-20261231"
+    },
+    {
+      "title": "Venus Omni 1.5 decide cada medio segundo si debe hablar, escuchar o ceder la palabra",
+      "summary": "El modelo de Ant Group y Tsinghua puede consultar herramientas durante una videollamada. Sus autores distinguen la velocidad del modelo de la espera real al teléfono.",
+      "url": "/noticias/realtime-venus-omni-15-turnos-voz-20261231.html",
+      "category": "Modelos",
+      "topic": "Voz en tiempo real",
+      "date": "2026-12-31",
+      "type": "noticia",
+      "source": "Equipo Venus",
+      "slug": "realtime-venus-omni-15-turnos-voz-20261231"
+    },
+    {
+      "title": "Xiaomi pone a sus robots a plegar cajas durante 20 horas con Robotics-2",
+      "summary": "La compañía presenta una prueba de resistencia en fábrica y otra de adaptación a más de 200 tareas. Cada ensayo responde a una pregunta distinta sobre la utilidad de los robots.",
+      "url": "/noticias/xiaomi-robotics-2-cajas-fabrica-20261230.html",
+      "category": "Tecnología",
+      "topic": "Robótica",
+      "date": "2026-12-30",
+      "type": "noticia",
+      "source": "Xiaomi Robotics",
+      "slug": "xiaomi-robotics-2-cajas-fabrica-20261230"
+    },
     {
       "slug": "river-1-base-pesos-modelo-base-20261231",
       "title": "River-1-Base publica sus pesos: 2,66 billones de parámetros y qué significa esa cifra",
@@ -4701,6 +4767,16 @@
       "type": "videoteca"
     },
     {
+      "title": "Lo que va a pasar con la IA en 2027",
+      "summary": "Jon Hernández comparte sus previsiones para 2027. Una mirada de autor sobre el año que empieza.",
+      "url": "/videos.html#video-Eqn5sJknnjo",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2027-01-01",
+      "type": "video-ia"
+    },
+    {
       "title": "China presenta una gráfica con 96 GB (y nadie sabe el precio)",
       "summary": "Análisis de la MTT S180 y del interés de sus 96 GB de memoria para ejecutar modelos en local. Presentada el 29 de diciembre; aún sin precio, fecha de venta ni disponibilidad confirmados en España. Las comparativas del fabricante no equivalen a pruebas independientes.",
       "url": "/videos.html#video-yGKnYwNc-3I",
@@ -4728,16 +4804,6 @@
       "topic": "Programación",
       "source": "MoureDev · Brais Moure",
       "date": "2026-12-30",
-      "type": "video-ia"
-    },
-    {
-      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
-      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
-      "url": "/videos.html#video-PO1qMmwywZU",
-      "category": "IA en vídeo",
-      "topic": "Divulgación",
-      "source": "Jon Hernández · Inteligencia Artificial",
-      "date": "2026-12-28",
       "type": "video-ia"
     },
     {
@@ -4778,6 +4844,16 @@
       "topic": "Tutorial",
       "source": "codigofacilito",
       "date": "2026-12-15",
+      "type": "video-ia"
+    },
+    {
+      "title": "NOTICIAS IA: El nuevo Claude 5.6 podría llamarse Claude 6 y Sonnet 5.6 es GRATIS",
+      "summary": "Anthropic anunció el 21 de diciembre que Sonnet 5.6 es el modelo predeterminado del plan gratuito. El posible cambio de nombre a Claude 6 es una hipótesis del vídeo.",
+      "url": "/videos.html#video-PO1qMmwywZU",
+      "category": "IA en vídeo",
+      "topic": "Divulgación",
+      "source": "Jon Hernández · Inteligencia Artificial",
+      "date": "2026-12-28",
       "type": "video-ia"
     },
     {
