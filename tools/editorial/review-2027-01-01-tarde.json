@@ -1,0 +1,196 @@
+{
+  "reviewedAt": "2027-01-01T17:28:11.431Z",
+  "baseCommitSha": "22d98d0b49389bcb9cc9c900eeeb18333d3d7495",
+  "coverage": "Pase de tarde del 1 de enero de 2027, Madrid; desde el pase matinal y búsqueda de anuncios/correcciones de los siete días anteriores, con atención especial al 29–31 de diciembre. Base: 406 noticias, 464 resultados de búsqueda, ocho destacados de vídeo y 32 archivados.",
+  "audit": "Comparación por hecho, versión, slug, clave, título, URL y artículo completo con data.json, search.json, archivo y revisión de la mañana; se conservan todos los elementos anteriores excepto las ampliaciones señaladas, que mantienen URL y fecha original.",
+  "publishedCandidates": [
+    {
+      "slug": "river-1-base-pesos-modelo-base-20261231",
+      "date": "2026-12-31",
+      "source": "https://river.ai/river-1-base",
+      "sources": [
+        {
+          "name": "River AI · Hugging Face",
+          "title": "Ficha del modelo, arquitectura y licencia",
+          "url": "https://huggingface.co/riverai-org/River-1-Base"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Inventario de archivos del modelo",
+          "url": "https://huggingface.co/riverai-org/River-1-Base/tree/main"
+        }
+      ],
+      "access": "No se ha comprobado una API general de inferencia de este modelo, planes de consumo ni acceso efectivo desde España. Las métricas de entrenamiento y las comparativas del anuncio proceden de River AI, no de una prueba independiente."
+    },
+    {
+      "slug": "agnes-31-flash-pro-pesos-20261231",
+      "date": "2026-12-31",
+      "source": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "sources": [
+        {
+          "name": "Agnes-AI",
+          "title": "Ficha de Agnes 3.1 Pro",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+        },
+        {
+          "name": "Agnes-AI",
+          "title": "Ficha de Agnes 3.0 Flash",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash"
+        }
+      ],
+      "access": "La publicación de los pesos no confirma el acceso general a una API comercial, un plan ni disponibilidad específica en España. Las fichas destacan inglés y chino; no contamos con una prueba independiente de castellano."
+    },
+    {
+      "slug": "unsloth-creative-studio-multimedia-local-20261230",
+      "date": "2026-12-30",
+      "source": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+      "sources": [
+        {
+          "name": "Unsloth",
+          "title": "Creative Studio: funciones y descargas",
+          "url": "https://unsloth.ai/creative"
+        }
+      ],
+      "access": "Se trata de una beta descargable, sin restricciones geográficas anunciadas para el acceso local. No hemos instalado la aplicación ni medido su rendimiento en equipos españoles. La licencia de la aplicación no sustituye las condiciones de cada modelo."
+    },
+    {
+      "slug": "meshy-t3-mallas-3d-20261230",
+      "date": "2026-12-30",
+      "source": "https://www.meshy.ai/es/blog/meshy-t3",
+      "sources": [
+        {
+          "name": "Meshy",
+          "title": "Meshy T3 Preview, anuncio del 9 de diciembre",
+          "url": "https://www.meshy.ai/es/blog/meshy-t3-preview"
+        }
+      ],
+      "access": "Meshy no precisa en el anuncio qué planes o países reciben cada modalidad. No se ha comprobado el acceso desde España, el consumo real de una cuenta ni la calidad comparada de las mallas."
+    }
+  ],
+  "updated": [
+    {
+      "slug": "chatgpt-pro-niveles-20261229",
+      "reason": "Importes en euros publicados, cuota de voz y modelos/multiplicadores de Ultrarrápido, según la ayuda actualizada; nota cronológica del 29/12 con comprobación fechada, sin adelantar despliegue.",
+      "source": "https://help.openai.com/es-es/articles/9793128-about-chatgpt-pro-tiers"
+    },
+    {
+      "slug": "qwen-code-0340-ejecutar-plan-sesion-nueva",
+      "reason": "Qwen Code 0.36.0, recarga de configuración y control de permisos y razonamiento en sesiones, sin duplicar la noticia previa.",
+      "source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+    },
+    {
+      "section": "temas/openai.html#novedades-chatgpt",
+      "reason": "Nota Pro y aclaración verificada de acceso a Chat y Work según plan de ChatGPT, no lanzamiento nuevo de la API ni de Codex.",
+      "source": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+    }
+  ],
+  "otherSources": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://openai.com/news/",
+    "https://www.anthropic.com/news",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://gemini.google/release-notes/",
+    "https://ai.google.dev/gemini-api/docs/changelog",
+    "https://spacexsi.com/news/grok-5",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://api-docs.deepseek.com/updates/",
+    "https://github.com/deepseek-ai/DeepSeek-Harness/releases",
+    "https://github.com/QwenLM/qwen-code/releases"
+  ],
+  "discarded": [
+    [
+      "ChatGPT",
+      "Notas generales sin otra novedad importante desde el último pase; actualizaciones documentales incorporadas a la ficha y cronología."
+    ],
+    [
+      "Grok 5 y Claude Desktop",
+      "Ya publicados; no duplicar."
+    ],
+    [
+      "Kimi K3.2 Flash",
+      "La guía de plataforma mantiene la salvedad de disponibilidad que ya figura en el artículo."
+    ],
+    [
+      "DeepSeek y Qwen Audio",
+      "Sin ampliación importante adicional verificada."
+    ],
+    [
+      "Runway, Artlist y MAGI-2",
+      "No se fuerza una pieza nueva ni una revisión de guía sin cambio incremental pertinente."
+    ],
+    [
+      "Otros proveedores",
+      "Búsqueda de anuncios oficiales recientes de Microsoft, NVIDIA, Mistral, Meta y Hugging Face sin otro candidato confirmado que justifique nueva ficha."
+    ]
+  ],
+  "radar": {
+    "latest": "2026-12-30 19:33 Madrid",
+    "coverage": "Inventario de Dropbox revisado; sin informe posterior localizado. Pistas cotejadas con anuncios y fichas primarias."
+  },
+  "x": "Cobertura parcial de fuentes públicas; no se puede certificar lectura completa de cronologías X; se conserva módulo y fechas vigentes.",
+  "youtube": {
+    "feedsVerified": 13,
+    "registry": "Jon Hernández y los dos canales de Xavier Mitjana comprobados por ID, nombre visible y oEmbed; se conservan alias existentes y no se duplican fuentes.",
+    "featured": 8,
+    "archive": 34,
+    "added": [
+      {
+        "id": "yGKnYwNc-3I",
+        "title": "China presenta una gráfica con 96 GB (y nadie sabe el precio)",
+        "publishedAt": "2027-01-01T14:30:32+00:00",
+        "channel": "midudev · Miguel Ángel Durán",
+        "channelId": "UC8LeXCWOalN8SxlrPcG-PaQ",
+        "channelUrl": "https://www.youtube.com/channel/UC8LeXCWOalN8SxlrPcG-PaQ",
+        "kind": "Actualidad",
+        "language": "es",
+        "verifiedAt": "2027-01-01T17:28:11.431Z",
+        "verification": "Fecha del feed oficial, identidad y título de YouTube oEmbed, miniatura y metadatos de reproducción comprobados; no es una verificación independiente de cada afirmación del vídeo.",
+        "context": "Análisis de la MTT S180 y del interés de sus 96 GB de memoria para ejecutar modelos en local. Presentada el 29 de diciembre; aún sin precio, fecha de venta ni disponibilidad confirmados en España. Las comparativas del fabricante no equivalen a pruebas independientes.",
+        "contextSource": {
+          "title": "Contexto técnico: Tom’s Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        }
+      },
+      {
+        "id": "hnalrrBxMqs",
+        "title": "Elon Musk repite la historia que sucedió hace 168 años",
+        "publishedAt": "2027-01-01T14:02:38+00:00",
+        "channel": "Xavier Mitjana - Documentando la IA",
+        "channelId": "UCeu3sN4T72Fka1rhQFR447A",
+        "channelUrl": "https://www.youtube.com/channel/UCeu3sN4T72Fka1rhQFR447A",
+        "kind": "Documental",
+        "language": "es",
+        "verifiedAt": "2027-01-01T17:28:11.431Z",
+        "verification": "Fecha del feed oficial, identidad y título de YouTube oEmbed, miniatura y metadatos de reproducción comprobados; no es una verificación independiente de cada afirmación del vídeo.",
+        "context": "Documental que compara el primer cable transatlántico con los proyectos de infraestructura de IA de SpaceX. Es una interpretación histórica y tecnológica del autor; no una constatación de que los centros de datos orbitales ya funcionen ni una recomendación de inversión."
+      }
+    ],
+    "movedToArchive": [
+      "Iomc15yAgvU",
+      "U0D5X1IGU9w"
+    ],
+    "rejectedAlreadyArchived": [
+      "RufVNkfHYsU",
+      "0R96QvzoPfI"
+    ],
+    "rejectedAlreadyLinked": [
+      "jL8TOX4IxLQ"
+    ],
+    "primaryGPU": "https://epaper.cs.com.cn/zgzqb/html/2026-12/29/nw.D110000zgzqb_20261229_3-B134.htm",
+    "validation": "13 feeds oficiales; oEmbed y miniatura HTTP 200 para los diez IDs evaluados, ambos nuevos con watch 200, metadatos de reproducción OK y no directo. 42 IDs únicos globales, cero solapamientos, máximo ocho en portada, autores y fechas del feed contrastados. No se descargan ni se simula visionado completo. Filtro y generación bajo demanda de iframe youtube-nocookie comprobados en navegador local."
+  },
+  "visuals": {
+    "approved": [
+      "unsloth-creative-studio-multimedia-local-20261230",
+      "river-1-base-pesos-modelo-base-20261231"
+    ],
+    "type": "Ilustraciones conceptuales originales generadas con herramienta integrada; revisadas, atribuibles y optimizadas; no son capturas ni instalaciones reales.",
+    "pending": [
+      "agnes-31-flash-pro-pesos-20261231",
+      "meshy-t3-mallas-3d-20261230"
+    ],
+    "fallback": "Tarjetas de texto, solicitudes locales registradas; sin fondo genérico."
+  },
+  "validation": "410 artículos, 470 entradas de búsqueda, 437 URLs únicas en sitemap, 42 vídeos únicos; fechas, títulos, claves, URLs, archivo, RSS, anclas y enlaces de las 11 páginas HTML nuevas/modificadas verificados. Se restauraron 52 páginas cuyo texto principal no cambió y sus lastmod de sitemap. node tools/verify-news-visuals.mjs: 234 imágenes y 2017 tarjetas, sin fondo genérico. git diff --check correcto. Portada, cuatro noticias, dos fichas, cronología y vídeos a 1440 y 390 píxeles: HTTP 200 local, sin desbordamientos ni recursos locales rotos; revisión visual. Solicitudes externas bloqueadas en prueba visual y metadatos de vídeos comprobados por separado. Libro y contenidos previos preservados."
+}

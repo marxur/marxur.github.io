@@ -1,7 +1,222 @@
 {
-  "edition": "2027-01-01T09:18:56.020Z",
-  "reviewedAt": "2027-01-01T09:18:56.020Z",
+  "edition": "2027-01-01T17:28:11.431Z",
+  "reviewedAt": "2027-01-01T17:28:11.431Z",
   "articles": [
+    {
+      "slug": "river-1-base-pesos-modelo-base-20261231",
+      "dedup_key": "river-ai-river-1-base-publicacion-pesos",
+      "date": "2026-12-31",
+      "company": "River AI",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "label": "ACTUALIDAD",
+      "title": "River-1-Base publica sus pesos: 2,66 billones de parámetros y qué significa esa cifra",
+      "summary": "El modelo base de River combina una gran capacidad total con una fracción de parámetros activos por token. Sus archivos originales ocupan varios terabytes.",
+      "source": "River AI",
+      "sourceTitle": "Presentación de River-1-Base",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "sources": [
+        {
+          "name": "River AI · Hugging Face",
+          "title": "Ficha del modelo, arquitectura y licencia",
+          "url": "https://huggingface.co/riverai-org/River-1-Base"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Inventario de archivos del modelo",
+          "url": "https://huggingface.co/riverai-org/River-1-Base/tree/main"
+        }
+      ],
+      "body": [
+        "River AI publicó el 31 de diciembre de 2026 los pesos de River-1-Base, un modelo de lenguaje que emplea una arquitectura de mezcla de expertos. Suma 2,66 billones de parámetros, pero utiliza 52.800 millones por cada token que procesa. Su contexto nativo anunciado alcanza un millón de tokens.",
+        "Respecto al modelo experimental River-0-Base, que empleaba 23.350 millones de parámetros activos, el nuevo modelo aumenta la capacidad activa. La distinción entre parámetros totales y activos importa: no todos intervienen en cada operación, aunque los pesos que no se activan en ese instante también tienen que estar disponibles en la infraestructura."
+      ],
+      "sections": [
+        {
+          "heading": "Un modelo base, no un chat listo para el público",
+          "body": "El repositorio permite estudiar y descargar los pesos. La versión Base está orientada al preentrenamiento y a la adaptación posterior, por lo que no equivale a un asistente afinado para seguir instrucciones. Para integrarlo en una aplicación conversacional se deben evaluar las etapas de adaptación y la seguridad del resultado. River ofrece a equipos técnicos una API de adaptación de modelos con su material de trabajo. Esa vía de entrenamiento supervisado y por refuerzo es distinta de un servicio general de conversación."
+        },
+        {
+          "heading": "Qué implica alojarlo",
+          "body": "Los archivos originales del repositorio ocupan aproximadamente 5,32 TB. La ficha prevé infraestructura de varias GPU y memoria del sistema para parte de los pesos. El tamaño de descarga no es una cifra universal de memoria de vídeo necesaria: depende de la distribución y de cómo se ejecute. Los pesos se ofrecen bajo la licencia propia River Open Model License."
+        }
+      ],
+      "takeaway": "Es una novedad para equipos de investigación y organizaciones que estudian modelos con pesos disponibles. No es una descarga razonable para un ordenador doméstico en su formato publicado.",
+      "caveat": "No se ha comprobado una API general de inferencia de este modelo, planes de consumo ni acceso efectivo desde España. Las métricas de entrenamiento y las comparativas del anuncio proceden de River AI, no de una prueba independiente.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-01T17:28:11.431Z",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
+      "detectedAt": "2027-01-01T17:28:11.431Z",
+      "art": "river-1-base-pesos-modelo-base-20261231",
+      "tags": [
+        "River AI",
+        "Modelos abiertos",
+        "IA local",
+        "Investigación"
+      ]
+    },
+    {
+      "slug": "agnes-31-flash-pro-pesos-20261231",
+      "dedup_key": "agnes-ai-agnes-3-1-flash-pro-publicacion-pesos",
+      "date": "2026-12-31",
+      "company": "Agnes-AI",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "label": "ACTUALIDAD",
+      "title": "Agnes 3.1 Flash y Pro publican pesos multimodales con requisitos muy distintos",
+      "summary": "Las fichas recogen la configuración de los dos modelos y cómo emplean la memoria. Pueden interpretar imágenes y fotogramas de vídeo, pero generan texto.",
+      "source": "Agnes-AI",
+      "sourceTitle": "Ficha de Agnes 3.1 Flash",
+      "sourceUrl": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "sources": [
+        {
+          "name": "Agnes-AI",
+          "title": "Ficha de Agnes 3.1 Pro",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+        },
+        {
+          "name": "Agnes-AI",
+          "title": "Ficha de Agnes 3.0 Flash",
+          "url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash"
+        }
+      ],
+      "body": [
+        "El 31 de diciembre de 2026, Agnes-AI publicó las fichas y los archivos de Agnes 3.1 Flash y Agnes 3.1 Pro. La primera versión de Flash 3.0 ofrecida como pesos de previsualización tenía 33.000 millones de parámetros y un contexto de 262.144 tokens. Flash 3.1 eleva a 42.000 millones los parámetros del modelo de lenguaje y su configuración declara 1.048.576 tokens de contexto. La comparación corresponde a los pesos publicados: el modelo 3.0 de producción y API ya tenía un contexto de un millón de tokens.",
+        "Flash activa aproximadamente 4.400 millones de parámetros del modelo de lenguaje por token e incluye módulos adicionales y una memoria de unos 20.000 millones de parámetros que se mantiene en la CPU. En Pro, el modelo completo alcanza alrededor de 198.000 millones de parámetros y activa 8.300 millones en cada token. Estas cifras no representan por sí solas la calidad de las respuestas."
+      ],
+      "sections": [
+        {
+          "heading": "Qué hardware contempla cada ficha",
+          "body": "Los pesos de Flash en BF16 ocupan unos 127 GB. En Pro, la documentación recoge unos 396 GB de pesos y una configuración de referencia con ocho GPU de 80 GB y memoria adicional del sistema. Ambos requisitos pueden variar según el motor de inferencia, la precisión y la longitud de los textos."
+        },
+        {
+          "heading": "Imagen y vídeo son entradas",
+          "body": "Las fichas describen entrada de texto, imágenes y fotogramas de vídeo, y salida de texto o llamadas a herramientas. No anuncian generación de vídeo. Flash se publica con licencia Apache 2.0 y Pro con sus condiciones específicas, disponibles en su ficha."
+        }
+      ],
+      "takeaway": "Si buscas un modelo multimodal para alojar en infraestructura propia, compara primero el formato de los pesos, sus requisitos y sus permisos de uso. No confundas el nombre Flash con un modelo pequeño.",
+      "caveat": "La publicación de los pesos no confirma el acceso general a una API comercial, un plan ni disponibilidad específica en España. Las fichas destacan inglés y chino; no contamos con una prueba independiente de castellano.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-01T17:28:11.431Z",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
+      "detectedAt": "2027-01-01T17:28:11.431Z",
+      "art": "agnes-31-flash-pro-pesos-20261231",
+      "tags": [
+        "Agnes-AI",
+        "Modelos abiertos",
+        "Multimodal",
+        "IA local"
+      ]
+    },
+    {
+      "slug": "unsloth-creative-studio-multimedia-local-20261230",
+      "dedup_key": "unsloth-desktop-0-1-944-beta-creative-studio",
+      "date": "2026-12-30",
+      "company": "Unsloth",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "label": "ACTUALIDAD",
+      "title": "Unsloth Creative Studio reúne imagen, vídeo y voz en una aplicación local",
+      "summary": "La beta de Unsloth Desktop permite editar imágenes, animarlas y trabajar con grabaciones desde el ordenador con modelos descargables.",
+      "source": "Unsloth",
+      "sourceTitle": "Versión 0.1.944 beta",
+      "sourceUrl": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+      "sources": [
+        {
+          "name": "Unsloth",
+          "title": "Creative Studio: funciones y descargas",
+          "url": "https://unsloth.ai/creative"
+        }
+      ],
+      "body": [
+        "El 30 de diciembre de 2026, Unsloth publicó una beta de su aplicación de escritorio que incorpora un espacio de creación multimedia. Creative Studio integra en la misma herramienta tareas de imagen, vídeo y audio mediante una interfaz común.",
+        "El editor permite cambiar elementos de una imagen mediante instrucciones y convertir una imagen inicial en un vídeo. El proveedor enumera modelos como MiniMax-H3 y LTX-2.5 que pueden generar también sonido, junto a opciones de edición y separación de pistas de audio."
+      ],
+      "sections": [
+        {
+          "heading": "Qué se puede ejecutar en un ordenador",
+          "body": "Unsloth ofrece la aplicación en macOS con Apple Silicon, Windows 10 o posterior y Ubuntu o distribuciones compatibles. Los modelos pequeños de síntesis de voz PocketTTS y Kokoro admiten inferencia sin tarjeta gráfica. Para imágenes y vídeo, el consumo de memoria, el rendimiento y la compatibilidad dependen del modelo y del equipo. Las descargas iniciales requieren conexión."
+        },
+        {
+          "heading": "Para quién resulta útil",
+          "body": "La aplicación es de código abierto y no exige una suscripción para usar los modelos locales. También ofrece puntos de acceso compatibles con el formato de la API de OpenAI para integrarlos en otras aplicaciones; no se trata de la API comercial de OpenAI. Si se selecciona un modelo en la nube, el tratamiento de los datos y las tarifas pueden cambiar."
+        }
+      ],
+      "takeaway": "Antes de instalar un modelo, consulta sus requisitos y licencia. Para locuciones y separación de pistas utiliza voces y grabaciones con los permisos necesarios.",
+      "caveat": "Se trata de una beta descargable, sin restricciones geográficas anunciadas para el acceso local. No hemos instalado la aplicación ni medido su rendimiento en equipos españoles. La licencia de la aplicación no sustituye las condiciones de cada modelo.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-01T17:28:11.431Z",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
+      "detectedAt": "2027-01-01T17:28:11.431Z",
+      "art": "unsloth-creative-studio-multimedia-local-20261230",
+      "tags": [
+        "IA local",
+        "Vídeo",
+        "Imagen",
+        "Voz",
+        "Unsloth"
+      ]
+    },
+    {
+      "slug": "meshy-t3-mallas-3d-20261230",
+      "dedup_key": "meshy-smart-topology-t3-preview-a-t3",
+      "date": "2026-12-30",
+      "company": "Meshy",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "label": "ACTUALIDAD",
+      "title": "Meshy T3 amplía el límite de polígonos y sustituye a T3 Preview en Smart Topology",
+      "summary": "El modelo de reconstrucción 3D permite elegir mallas de hasta 25.000 cuadriláteros o 50.000 triángulos, según lo que requiera el proyecto.",
+      "source": "Meshy",
+      "sourceTitle": "Meshy T3: especificaciones de Smart Topology",
+      "sourceUrl": "https://www.meshy.ai/es/blog/meshy-t3",
+      "sources": [
+        {
+          "name": "Meshy",
+          "title": "Meshy T3 Preview, anuncio del 9 de diciembre",
+          "url": "https://www.meshy.ai/es/blog/meshy-t3-preview"
+        }
+      ],
+      "body": [
+        "Meshy anunció el 30 de diciembre de 2026 que T3 pasa a ser el modelo predeterminado de Smart Topology, su opción para crear mallas 3D destinadas a juegos, edición y visualización en tiempo real. Sustituye a la versión de previsualización publicada el día 9.",
+        "El límite de la malla sube de 15.000 a 25.000 caras de cuatro lados y de 30.000 a 50.000 triángulos. La aplicación permite elegir el formato de malla según el uso. Una malla con cuadriláteros puede facilitar la edición posterior o la preparación para animación; una de triángulos resulta habitual en la distribución de objetos GLB."
+      ],
+      "sections": [
+        {
+          "heading": "Formatos y coste por operación",
+          "body": "La documentación distingue la exportación FBX de las mallas con cuadriláteros y la salida GLB de las triangulares. Meshy indica un consumo de diez créditos por tarea de Smart Topology. Este dato corresponde a esa función del proveedor, no a una tarifa monetaria ni al coste total de generar un objeto 3D."
+        },
+        {
+          "heading": "Dónde se incorpora",
+          "body": "El anuncio menciona la web, la aplicación de escritorio y la API. Conviene revisar qué función está habilitada en la cuenta y comprobar la malla producida en el programa de destino antes de usarla en producción."
+        }
+      ],
+      "takeaway": "Para un proyecto animado, además del número de caras, comprueba los bucles de aristas y cómo se deforma la malla. Para objetos de fondo, elige el menor número de polígonos que conserve los detalles necesarios.",
+      "caveat": "Meshy no precisa en el anuncio qué planes o países reciben cada modalidad. No se ha comprobado el acceso desde España, el consumo real de una cuenta ni la calidad comparada de las mallas.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-01T17:28:11.431Z",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
+      "detectedAt": "2027-01-01T17:28:11.431Z",
+      "art": "meshy-t3-mallas-3d-20261230",
+      "tags": [
+        "Meshy",
+        "3D",
+        "Animación",
+        "Herramientas"
+      ]
+    },
     {
       "slug": "grok-5-beta-acceso-api-20261231",
       "dedup_key": "xai-grok-5-beta-apertura-20261231",
@@ -972,6 +1187,10 @@
         {
           "heading": "Disponibilidad desde España",
           "body": "España figura en la lista oficial de países donde ChatGPT está disponible. La página de precios y la ayuda de facturación indican que el importe y la moneda que se muestran pueden depender del país y del canal de compra. La confirmación válida para cada cuenta es la oferta que aparece al abrir la página de precios con el país correcto."
+        },
+        {
+          "heading": "Actualización del 1 de enero de 2027: precios en euros y consumo de voz",
+          "body": "La ayuda de OpenAI consultada hoy muestra importes mensuales de 103 € (Pro 100), 229 € (Pro 200) y 510 € (Pro 500). En los tres niveles, la voz en el navegador, en el móvil y en escritorio se descuenta de la cuota semanal conjunta con Codex. Pro 500 amplía Ultrarrápido a GPT-6.1 Sol y, si están disponibles, GPT-6.2 Astra y GPT-6 Astra. GPT-6 Astra y GPT-6.1 Sol consumen en ese modo ocho veces la cuota incluida o seis veces los créditos comprados, comparados con Estándar. GPT-6.3 Astra admite Rápido, no Ultrarrápido. Los importes son los publicados en euros, no una comprobación de la pantalla de contratación de una cuenta española."
         }
       ],
       "takeaway": "Si usas ChatGPT y Codex con una cuenta Pro, revisa Settings > Usage para saber cuánto de la cuota semanal compartida queda disponible. Comprar créditos no activa Ultrafast en Pro 100.",
@@ -982,7 +1201,7 @@
       "format": "detailed",
       "verification": "confirmed",
       "publishedAt": "2026-12-29T18:20:00+01:00",
-      "modifiedAt": "2026-12-29T18:20:00+01:00",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
       "detectedAt": "2026-12-29T18:20:00+01:00",
       "art": "chatgpt-pro-niveles-20261229"
     },
@@ -1024,6 +1243,11 @@
           "name": "Qwen Code",
           "title": "Instalación y opciones de acceso",
           "url": "https://qwenlm.github.io/qwen-code-docs/en/users/quickstart/"
+        },
+        {
+          "name": "Qwen Code",
+          "title": "Notas de la versión 0.36.0",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
         }
       ],
       "body": [
@@ -1038,6 +1262,10 @@
         {
           "heading": "Cómo comprobar la versión",
           "body": "Quienes integran Qwen Code mediante la biblioteca para TypeScript pueden comprobar si usan la versión 0.1.64, que incluye la herramienta de línea de comandos 0.34.0. El selector de sesión descrito por el equipo pertenece a la interfaz web."
+        },
+        {
+          "heading": "Actualización del 1 de enero de 2027: Qwen Code 0.36.0",
+          "body": "La publicación del 1 de enero permite recargar las sesiones ACP existentes de Web Shell con los permisos, herramientas y configuración actualizados del espacio de trabajo. Las sesiones gestionadas incorporan el selector de intensidad de razonamiento. Incluso algunas órdenes de shell de solo lectura requieren autorización cuando contienen opciones desconocidas o acceden fuera de las rutas permitidas. Las notas no anuncian cambios de planes ni de países."
         }
       ],
       "takeaway": "La sesión nueva comparte el directorio de trabajo con la original. Si quieres comparar dos soluciones sobre copias distintas del código, separa primero los archivos.",
@@ -1048,7 +1276,7 @@
       "format": "detailed",
       "verification": "confirmed",
       "publishedAt": "2026-12-29T09:20:01.401Z",
-      "modifiedAt": "2026-12-29T09:20:01.401Z",
+      "modifiedAt": "2027-01-01T17:28:11.431Z",
       "detectedAt": "2026-12-29T09:20:01.401Z",
       "art": "qwen-code-0340-ejecutar-plan-sesion-nueva"
     },
@@ -18569,6 +18797,10 @@
     }
   ],
   "selectedSlugs": [
+    "river-1-base-pesos-modelo-base-20261231",
+    "agnes-31-flash-pro-pesos-20261231",
+    "unsloth-creative-studio-multimedia-local-20261230",
+    "meshy-t3-mallas-3d-20261230",
     "grok-5-beta-acceso-api-20261231",
     "llada-3-air-borradores-paralelos-20261230",
     "hugging-face-banyan-datos-publicos-20261230",
@@ -19012,7 +19244,7 @@
   },
   "frontPageFeatures": [
     "grok-5-beta-acceso-api-20261231",
-    "claude-desktop-calculos-numpy-20261231",
-    "qwen-audio-4-voz-transcripcion-20261230"
+    "unsloth-creative-studio-multimedia-local-20261230",
+    "agnes-31-flash-pro-pesos-20261231"
   ]
 }

@@ -1,6 +1,50 @@
 {
-  "generated": "2027-01-01T09:19:36.961Z",
+  "generated": "2027-01-01T17:28:22.516Z",
   "items": [
+    {
+      "slug": "river-1-base-pesos-modelo-base-20261231",
+      "title": "River-1-Base publica sus pesos: 2,66 billones de parámetros y qué significa esa cifra",
+      "summary": "El modelo base de River combina una gran capacidad total con una fracción de parámetros activos por token. Sus archivos originales ocupan varios terabytes.",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "source": "River AI",
+      "date": "2026-12-31",
+      "url": "/noticias/river-1-base-pesos-modelo-base-20261231.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "agnes-31-flash-pro-pesos-20261231",
+      "title": "Agnes 3.1 Flash y Pro publican pesos multimodales con requisitos muy distintos",
+      "summary": "Las fichas recogen la configuración de los dos modelos y cómo emplean la memoria. Pueden interpretar imágenes y fotogramas de vídeo, pero generan texto.",
+      "category": "Modelos",
+      "topic": "Modelos abiertos",
+      "source": "Agnes-AI",
+      "date": "2026-12-31",
+      "url": "/noticias/agnes-31-flash-pro-pesos-20261231.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "unsloth-creative-studio-multimedia-local-20261230",
+      "title": "Unsloth Creative Studio reúne imagen, vídeo y voz en una aplicación local",
+      "summary": "La beta de Unsloth Desktop permite editar imágenes, animarlas y trabajar con grabaciones desde el ordenador con modelos descargables.",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "source": "Unsloth",
+      "date": "2026-12-30",
+      "url": "/noticias/unsloth-creative-studio-multimedia-local-20261230.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "meshy-t3-mallas-3d-20261230",
+      "title": "Meshy T3 amplía el límite de polígonos y sustituye a T3 Preview en Smart Topology",
+      "summary": "El modelo de reconstrucción 3D permite elegir mallas de hasta 25.000 cuadriláteros o 50.000 triángulos, según lo que requiera el proyecto.",
+      "category": "Herramientas",
+      "topic": "Creación audiovisual",
+      "source": "Meshy",
+      "date": "2026-12-30",
+      "url": "/noticias/meshy-t3-mallas-3d-20261230.html",
+      "type": "noticia"
+    },
     {
       "slug": "grok-5-beta-acceso-api-20261231",
       "title": "Grok 5 abre su beta: quién puede probar el nuevo modelo y qué cambia en la API",
@@ -4578,6 +4622,76 @@
       "type": "tema"
     },
     {
+      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
+      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
+      "url": "/herramientas-ia-gratis.html",
+      "category": "Especiales",
+      "topic": "Herramientas de IA gratis",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "herramientas-ia-gratis"
+    },
+    {
+      "title": "ChatGPT vs. Claude vs. Gemini",
+      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
+      "url": "/chatgpt-vs-claude-vs-gemini.html",
+      "category": "Especiales",
+      "topic": "Comparativa",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "chatgpt-vs-claude-vs-gemini"
+    },
+    {
+      "title": "Inteligencia artificial en España",
+      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
+      "url": "/ia-en-espana.html",
+      "category": "Especiales",
+      "topic": "IA en España",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ia-en-espana"
+    },
+    {
+      "title": "Robótica e inteligencia artificial",
+      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
+      "url": "/robotica.html",
+      "category": "Especiales",
+      "topic": "Robótica",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "robotica"
+    },
+    {
+      "title": "Cómo ganar dinero con IA ofreciendo servicios",
+      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
+      "url": "/ingresos-con-ia.html",
+      "category": "Especiales",
+      "topic": "Ingresos con IA",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ingresos-con-ia"
+    },
+    {
+      "title": "Tutoriales de IA con ejemplos y soluciones",
+      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
+      "url": "/taller-ia.html",
+      "category": "Especiales",
+      "topic": "Taller",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "taller-ia"
+    },
+    {
+      "title": "Noticias de IA de la semana",
+      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
+      "url": "/semana-ia.html",
+      "category": "Especiales",
+      "topic": "La semana",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "semana-ia"
+    },
+    {
       "title": "Vídeos de inteligencia artificial en español",
       "url": "/videos.html",
       "summary": "Tutoriales, análisis y demostraciones de inteligencia artificial por canal",
@@ -4587,22 +4701,32 @@
       "type": "videoteca"
     },
     {
+      "title": "China presenta una gráfica con 96 GB (y nadie sabe el precio)",
+      "summary": "Análisis de la MTT S180 y del interés de sus 96 GB de memoria para ejecutar modelos en local. Presentada el 29 de diciembre; aún sin precio, fecha de venta ni disponibilidad confirmados en España. Las comparativas del fabricante no equivalen a pruebas independientes.",
+      "url": "/videos.html#video-yGKnYwNc-3I",
+      "category": "IA en vídeo",
+      "topic": "Actualidad",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2027-01-01",
+      "type": "video-ia"
+    },
+    {
+      "title": "Elon Musk repite la historia que sucedió hace 168 años",
+      "summary": "Documental que compara el primer cable transatlántico con los proyectos de infraestructura de IA de SpaceX. Es una interpretación histórica y tecnológica del autor; no una constatación de que los centros de datos orbitales ya funcionen ni una recomendación de inversión.",
+      "url": "/videos.html#video-hnalrrBxMqs",
+      "category": "IA en vídeo",
+      "topic": "Documental",
+      "source": "Xavier Mitjana - Documentando la IA",
+      "date": "2027-01-01",
+      "type": "video-ia"
+    },
+    {
       "title": "El nuevo camino para ser programador en 2027",
       "summary": "Brais Moure propone una hoja de ruta de aprendizaje de programación con IA desde el primer día. Es su enfoque formativo, no una predicción comprobada.",
       "url": "/videos.html#video-O3tV_Q3UWmg",
       "category": "IA en vídeo",
       "topic": "Programación",
       "source": "MoureDev · Brais Moure",
-      "date": "2026-12-30",
-      "type": "video-ia"
-    },
-    {
-      "title": "Lo que escondía Claude es peor de lo que crees",
-      "summary": "",
-      "url": "/videos.html#video-U0D5X1IGU9w",
-      "category": "IA en vídeo",
-      "topic": "Demostración",
-      "source": "midudev · Miguel Ángel Durán",
       "date": "2026-12-30",
       "type": "video-ia"
     },
@@ -4634,16 +4758,6 @@
       "topic": "Actualidad",
       "source": "Xavier Mitjana",
       "date": "2026-12-27",
-      "type": "video-ia"
-    },
-    {
-      "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
-      "summary": "",
-      "url": "/videos.html#video-Iomc15yAgvU",
-      "category": "IA en vídeo",
-      "topic": "Documental",
-      "source": "Xavier Mitjana - Documentando la IA",
-      "date": "2026-12-23",
       "type": "video-ia"
     },
     {
@@ -4987,74 +5101,24 @@
       "type": "video-ia"
     },
     {
-      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
-      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
-      "url": "/herramientas-ia-gratis.html",
-      "category": "Especiales",
-      "topic": "Herramientas de IA gratis",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "herramientas-ia-gratis"
+      "title": "Lo que escondía Claude es peor de lo que crees",
+      "summary": "",
+      "url": "/videos.html#video-U0D5X1IGU9w",
+      "category": "IA en vídeo",
+      "topic": "Demostración",
+      "source": "midudev · Miguel Ángel Durán",
+      "date": "2026-12-30",
+      "type": "video-ia"
     },
     {
-      "title": "ChatGPT vs. Claude vs. Gemini",
-      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
-      "url": "/chatgpt-vs-claude-vs-gemini.html",
-      "category": "Especiales",
-      "topic": "Comparativa",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "chatgpt-vs-claude-vs-gemini"
-    },
-    {
-      "title": "Inteligencia artificial en España",
-      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
-      "url": "/ia-en-espana.html",
-      "category": "Especiales",
-      "topic": "IA en España",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ia-en-espana"
-    },
-    {
-      "title": "Robótica e inteligencia artificial",
-      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
-      "url": "/robotica.html",
-      "category": "Especiales",
-      "topic": "Robótica",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "robotica"
-    },
-    {
-      "title": "Cómo ganar dinero con IA ofreciendo servicios",
-      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
-      "url": "/ingresos-con-ia.html",
-      "category": "Especiales",
-      "topic": "Ingresos con IA",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ingresos-con-ia"
-    },
-    {
-      "title": "Tutoriales de IA con ejemplos y soluciones",
-      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
-      "url": "/taller-ia.html",
-      "category": "Especiales",
-      "topic": "Taller",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "taller-ia"
-    },
-    {
-      "title": "Noticias de IA de la semana",
-      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
-      "url": "/semana-ia.html",
-      "category": "Especiales",
-      "topic": "La semana",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "semana-ia"
+      "title": "Nadie puede pagar la IA (y te la van a cobrar a ti)",
+      "summary": "",
+      "url": "/videos.html#video-Iomc15yAgvU",
+      "category": "IA en vídeo",
+      "topic": "Documental",
+      "source": "Xavier Mitjana - Documentando la IA",
+      "date": "2026-12-23",
+      "type": "video-ia"
     }
   ]
 }

@@ -4,6 +4,34 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "river-1-base-pesos-modelo-base-20261231",
+      "key": "river-1-base-pesos-modelo-base-20261231",
+      "src": "/assets/news-visuals/river-1-base-pesos-modelo-base-20261231.webp",
+      "width": 1280,
+      "height": 720,
+      "prompt": "Pasillo oscuro de un centro de datos, algunos servidores iluminados en ámbar, fotografía conceptual del uso parcial de recursos, sin texto ni logotipos.",
+      "kind": "illustration",
+      "alt": "Pasillo de servidores con una parte de los bastidores iluminada.",
+      "caption": "Ilustración conceptual de la arquitectura de expertos; no representa instalaciones de River.",
+      "attribution": "Noticias IA · Ilustración generada con la herramienta de imágenes de OpenAI y revisada por la redacción.",
+      "license": "Generada para Noticias IA, sin fotografía comercial de terceros.",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "unsloth-creative-studio-multimedia-local-20261230",
+      "key": "unsloth-creative-studio-multimedia-local-20261230",
+      "src": "/assets/news-visuals/unsloth-creative-studio-multimedia-local-20261230.webp",
+      "width": 1280,
+      "height": 720,
+      "prompt": "Estación de trabajo multimedia conceptual, monitor con imagen de una vasija, fotogramas y una onda sonora, fotografía editorial cálida sin logotipos ni texto.",
+      "kind": "illustration",
+      "alt": "Monitor con una vasija, fotogramas de vídeo y una onda sonora.",
+      "caption": "Ilustración conceptual de un flujo creativo local; no es una captura de Unsloth.",
+      "attribution": "Noticias IA · Ilustración generada con la herramienta de imágenes de OpenAI y revisada por la redacción.",
+      "license": "Generada para Noticias IA, sin fotografía comercial de terceros.",
+      "position": "50% 50%"
+    },
+    {
       "slug": "claude-desktop-calculos-numpy-20261231",
       "key": "claude-desktop-calculos-numpy-20261231",
       "src": "/assets/news-visuals/claude-desktop-calculos-numpy-20261231.webp",
