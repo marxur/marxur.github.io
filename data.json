@@ -17232,6 +17232,48 @@
   ],
   "xPosts": [
     {
+      "name": "Anthropic",
+      "handle": "@AnthropicAI",
+      "title": "Anthropic retira una prueba antifraude de Claude Desktop",
+      "summary": "Rahul Patil, responsable de ingeniería, reconoce errores en la prueba. Según Anthropic, alcanzó a menos del 10 % de las cuentas personales que usaban la aplicación y quedó desactivada. Actualizar Claude Desktop elimina el código inactivo.",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "date": "2027-01-01",
+      "type": "Privacidad",
+      "checkedAt": "2027-01-01T20:18:19.078Z",
+      "sourceDate": "2027-01-01",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor, contenido y fecha verificados mediante oEmbed. Información contrastada con la fuente primaria."
+    },
+    {
+      "name": "Satya Nadella",
+      "handle": "@satyanadella",
+      "title": "Microsoft incorpora MAI Cyber 2 Flash a MDASH",
+      "summary": "Satya Nadella anuncia que los equipos de defensa pueden usar el modelo para revisar problemas de seguridad. Microsoft limita el acceso a equipos de defensa verificados en determinadas regiones.",
+      "url": "https://x.com/satyanadella/status/2138738489374245137",
+      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "date": "2026-12-31",
+      "type": "Seguridad",
+      "checkedAt": "2027-01-01T20:18:19.078Z",
+      "sourceDate": "2026-12-31",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor, contenido y fecha verificados mediante oEmbed. Información contrastada con la fuente primaria."
+    },
+    {
+      "name": "Dario Amodei",
+      "handle": "@DarioAmodei",
+      "title": "Amodei sitúa la seguridad como primera prioridad de Anthropic para 2027",
+      "summary": "El director ejecutivo explica que ha trasladado personal de los equipos que desarrollan los modelos a tareas de seguridad. En su ensayo detalla que parte de ese trabajo consiste en vigilar los sistemas y proteger los pesos de los modelos.",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "date": "2026-12-30",
+      "type": "Estrategia",
+      "checkedAt": "2027-01-01T20:18:19.078Z",
+      "sourceDate": "2026-12-30",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor, contenido y fecha verificados mediante oEmbed. Información contrastada con la fuente primaria."
+    },
+    {
       "name": "Qwen",
       "handle": "@Alibaba_Qwen",
       "title": "Qwen presenta Image 3.5 para editar una imagen en varios pasos",
@@ -17244,6 +17286,20 @@
       "sourceDate": "2026-12-30",
       "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
       "access": "Autor y contenido verificados por oEmbed. Contraste con la fuente enlazada."
+    },
+    {
+      "name": "OpenAI Developers",
+      "handle": "@OpenAIDevs",
+      "title": "OpenAI muestra cómo dar sonido espacial a una piscina y a la estación espacial con Codex",
+      "summary": "En la piscina virtual, el eco de una salpicadura cambia al sumergirse. En la recreación de la estación espacial, los sonidos cambian de dirección y distancia al desplazarse. La guía explica cómo se construyeron ambos efectos en el navegador.",
+      "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "sourceUrl": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+      "date": "2026-12-29",
+      "type": "Demostración",
+      "checkedAt": "2027-01-01T20:18:19.078Z",
+      "sourceDate": "2026-12-29",
+      "dateBasis": "Fecha del mensaje original en X confirmada por oEmbed.",
+      "access": "Autor, contenido y fecha verificados mediante oEmbed. Información contrastada con la fuente primaria."
     },
     {
       "name": "MiniMax",
@@ -19239,8 +19295,8 @@
     }
   ],
   "xModule": {
-    "checkedAt": "2026-12-30T19:47:09.935Z",
-    "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
+    "checkedAt": "2027-01-01T20:18:19.078Z",
+    "coverage": "Revisión parcial de las 29 fuentes. Mensajes verificados con oEmbed de X y fuentes primarias. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
     "grok-5-beta-acceso-api-20261231",
