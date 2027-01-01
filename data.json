@@ -1,7 +1,69 @@
 {
-  "edition": "2026-12-31T20:54:10.733Z",
-  "reviewedAt": "2026-12-31T20:54:10.733Z",
+  "edition": "2027-01-01T09:18:56.020Z",
+  "reviewedAt": "2027-01-01T09:18:56.020Z",
   "articles": [
+    {
+      "slug": "grok-5-beta-acceso-api-20261231",
+      "dedup_key": "xai-grok-5-beta-apertura-20261231",
+      "date": "2026-12-31",
+      "company": "SpaceX Super Intelligence",
+      "category": "Modelos",
+      "topic": "Grok",
+      "label": "ACTUALIDAD",
+      "title": "Grok 5 abre su beta: quién puede probar el nuevo modelo y qué cambia en la API",
+      "summary": "SpaceX Super Intelligence abre una prueba limitada de su nuevo modelo de programación y razonamiento. Hay solicitud de acceso y una API reservada a equipos empresariales seleccionados.",
+      "source": "SpaceX Super Intelligence",
+      "sourceTitle": "Presentación de Grok 5",
+      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "sources": [
+        {
+          "name": "SpaceX Super Intelligence",
+          "title": "Documentación técnica de Grok 5 Beta",
+          "url": "https://docs.grok.com/developers/grok-5-beta"
+        },
+        {
+          "name": "SpaceX Super Intelligence",
+          "title": "Ficha de Grok 4.7",
+          "url": "https://docs.grok.com/developers/models/grok-4.7"
+        },
+        {
+          "name": "9to5Mac",
+          "title": "Condiciones de acceso y contexto de la beta",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ],
+      "body": [
+        "El 31 de diciembre de 2026, SpaceX Super Intelligence presentó oficialmente Grok 5 en fase beta. El modelo está orientado a programación, ingeniería y tareas que requieren razonamiento sostenido. La novedad respecto a las pruebas internas anunciadas anteriormente es que el proveedor documenta cómo solicitar la beta y publica las especificaciones de la API.",
+        "En comparación con Grok 4.7, la nueva API aumenta el contexto documentado de 500.000 a 576.000 tokens, contando la entrada y la salida. Admite texto e imágenes como entrada y devuelve texto. El límite de salida predeterminado es de 128.000 tokens, en los que también se contabilizan el razonamiento y las llamadas a herramientas. No es un lanzamiento de generación de imágenes o vídeo."
+      ],
+      "sections": [
+        {
+          "heading": "Acceso a la prueba desde España",
+          "body": "El anuncio invita a solicitar acceso y remite a los clientes empresariales a su equipo de cuenta. 9to5Mac informa de acceso para suscriptores Ultra, además de invitados. La comunicación oficial no detalla los países ni garantiza acceso por plan en España. No hemos comprobado la activación en una cuenta española. Solicitar la beta no equivale a ser admitido."
+        },
+        {
+          "heading": "Qué cambia para los desarrolladores",
+          "body": "La API expone el identificador grok-5-beta solo a equipos empresariales seleccionados. Durante la prueba, la documentación indica 1 dólar por millón de tokens de entrada y 3 por millón de salida cuando la petición tiene menos de 256.000 tokens de entrada; a partir de ese umbral las tarifas se duplican. Son precios promocionales de API, no una tarifa de suscripción. El contexto de un millón de tokens se anuncia para después de la beta."
+        }
+      ],
+      "takeaway": "Si necesitas probar el modelo, comprueba la admisión en la beta antes de cambiar tu aplicación. Grok 4.7 sigue siendo la referencia disponible para comparar en condiciones equivalentes.",
+      "caveat": "Las comparativas de rendimiento de ingeniería difundidas con el lanzamiento proceden del proveedor. No constituyen una prueba de superioridad general. No hemos probado el modelo ni contratado acceso. No hay fecha confirmada de disponibilidad general.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-01T09:18:56.020Z",
+      "modifiedAt": "2027-01-01T09:18:56.020Z",
+      "detectedAt": "2027-01-01T09:18:56.020Z",
+      "art": "grok-5-beta-acceso-api-20261231",
+      "tags": [
+        "Grok",
+        "xAI",
+        "Modelos",
+        "API",
+        "Beta"
+      ]
+    },
     {
       "slug": "claude-desktop-calculos-numpy-20261231",
       "dedup_key": "claude-desktop-calculos-numpy-20261231",
@@ -315,6 +377,16 @@
           "name": "Alibaba Cloud",
           "title": "Tarifas de modelos de audio",
           "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "title": "Reconocimiento de voz: modelos, duración e idiomas",
+          "url": "https://help.aliyun.com/en/model-studio/asr-model"
+        },
+        {
+          "name": "Alibaba Cloud",
+          "title": "Voces e idiomas de Qwen Audio TTS",
+          "url": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list"
         }
       ],
       "body": [
@@ -329,6 +401,10 @@
         {
           "heading": "Regiones y condiciones de acceso",
           "body": "El catálogo recoge los cuatro servicios en Singapur. La transcripción de grabaciones qwen-audio-4-asr también aparece en Fráncfort, con ámbito de despliegue de la Unión Europea. No se debe extrapolar esa cobertura a las otras tres API. El servicio Live exige credenciales y un espacio de trabajo; su tarifa depende del tiempo activo o en espera y el procesamiento del modelo de fondo puede facturarse por separado."
+        },
+        {
+          "heading": "Actualización del 1 de enero de 2027: castellano, gallego y duración de las grabaciones",
+          "body": "La documentación de Alibaba confirma 153 idiomas, entre ellos castellano, gallego, catalán y euskera, tanto para qwen-audio-4-asr-streaming como para qwen-audio-4-asr. El servicio de transcripción de archivos está recomendado para grabaciones de hasta cinco minutos. La lista de voces del 31 de diciembre incluye también castellano y gallego en qwen-audio-4-tts; es necesario elegir una voz compatible con el idioma. Es soporte documentado, no una medición de precisión o naturalidad."
         }
       ],
       "takeaway": "Cada modalidad resuelve una tarea distinta: transcribir, atribuir intervenciones, producir voz o conversar mientras una aplicación ejecuta acciones.",
@@ -338,7 +414,7 @@
       "verification": "confirmed",
       "dateBasis": "source",
       "publishedAt": "2026-12-31T09:17:11.174Z",
-      "modifiedAt": "2026-12-31T09:17:11.174Z",
+      "modifiedAt": "2027-01-01T09:18:56.020Z",
       "detectedAt": "2026-12-31T09:17:11.174Z",
       "art": "qwen-audio-4-voz-transcripcion-20261230",
       "tags": [
@@ -1009,6 +1085,11 @@
           "name": "OpenAI",
           "title": "Países con acceso a ChatGPT y a la API de OpenAI",
           "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories"
+        },
+        {
+          "name": "OpenAI · YouTube",
+          "title": "Preview iOS apps in Codex Cloud (demostración oficial, 30 de diciembre)",
+          "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
         }
       ],
       "body": [
@@ -1023,6 +1104,10 @@
         {
           "heading": "Qué cuentas pueden usarla en España",
           "body": "OpenAI incluye a España entre los países compatibles con ChatGPT. Para esta vista previa, la guía cita las cuentas Plus, Pro y Business que ya tengan acceso a Codex Cloud. La empresa no publica un calendario específico para España. En espacios gestionados, el administrador también controla el acceso a la nube."
+        },
+        {
+          "heading": "Actualización del 1 de enero de 2027: demostración oficial",
+          "body": "OpenAI publicó el 30 de diciembre una demostración de la vista previa interactiva de aplicaciones de iPhone en Codex Cloud. Se enlaza el vídeo original en las fuentes de este artículo. Es una demostración de la función ya anunciada, no un lanzamiento diferente."
         }
       ],
       "takeaway": "Comprueba que puedes seleccionar un entorno de nube en Codex. Tener acceso a Codex en los planes Free o Go no incluye Codex Cloud.",
@@ -1033,7 +1118,7 @@
       "format": "detailed",
       "verification": "confirmed",
       "publishedAt": "2026-12-29T09:20:01.401Z",
-      "modifiedAt": "2026-12-29T09:20:01.401Z",
+      "modifiedAt": "2027-01-01T09:18:56.020Z",
       "detectedAt": "2026-12-29T09:20:01.401Z",
       "art": "codex-cloud-vista-previa-iphone-ipad"
     },
@@ -18484,6 +18569,7 @@
     }
   ],
   "selectedSlugs": [
+    "grok-5-beta-acceso-api-20261231",
     "llada-3-air-borradores-paralelos-20261230",
     "hugging-face-banyan-datos-publicos-20261230",
     "bytedance-dreamlite2-movil-20261230",
@@ -18925,8 +19011,8 @@
     "coverage": "Revisión parcial de 29 fuentes. Mensajes verificados mediante oEmbed de X. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
-    "google-gemini-code-exfiltration-20261229",
-    "chatgpt-pro-niveles-20261229",
-    "qwen-code-0340-ejecutar-plan-sesion-nueva"
+    "grok-5-beta-acceso-api-20261231",
+    "claude-desktop-calculos-numpy-20261231",
+    "qwen-audio-4-voz-transcripcion-20261230"
   ]
 }

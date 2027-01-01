@@ -1,0 +1,44 @@
+{
+  "reviewedAt": "2027-01-01T09:18:56.020Z",
+  "baseCommitSha": "5dc0f2a5a653746d3987a3afad1f4570b2e17fd0",
+  "coverage": "Pase del 1 de enero de 2027, horario de Madrid; desde el pase nocturno del 31/12 y comprobación de anuncios y correcciones de los siete días anteriores. 405 artículos y 463 entradas de búsqueda al inicio.",
+  "audit": "Comparación del hecho, URL, título, slug y clave editorial con data.json, search.json, archivo y revisión nocturna. Se conserva la fecha y URL original de las dos fichas ampliadas. La pieza de rumores anterior enlaza al anuncio confirmado sin cambiar su fecha.",
+  "publishedCandidates": [
+    {"slug":"grok-5-beta-acceso-api-20261231","date":"2026-12-31","source":"https://spacexsi.com/news/grok-5","secondary":"https://9to5mac.com/2026/12/31/grok-5-beta-access/","technical":"https://docs.grok.com/developers/grok-5-beta","previous":"https://docs.grok.com/developers/models/grok-4.7","access":"Beta limitada; solicitud, API empresarial seleccionada, sin confirmación de activación en España ni lanzamiento general. Sin prueba propia ni comparativas de rendimiento."}
+  ],
+  "updated": [
+    {"slug":"qwen-audio-4-voz-transcripcion-20261230","reason":"Lista oficial de idiomas de ASR en directo y de archivos (153), duración recomendada de grabaciones y voces TTS en castellano y gallego.","sources":["https://help.aliyun.com/en/model-studio/asr-model","https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list"]},
+    {"slug":"codex-cloud-vista-previa-iphone-ipad","reason":"Enlace original a la demostración publicada el 30/12, sin ficha separada ni reestreno.","source":"https://www.youtube.com/watch?v=jL8TOX4IxLQ"}
+  ],
+  "otherSources": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://openai.com/news/",
+    "https://www.anthropic.com/news",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://gemini.google/release-notes/",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://api-docs.deepseek.com/updates/",
+    "https://github.com/deepseek-ai/DeepSeek-Harness/releases",
+    "https://github.com/QwenLM/qwen-code/releases"
+  ],
+  "discarded": [
+    ["ChatGPT", "Las notas oficiales consultadas no aportaron cambios importantes nuevos respecto a la cronología vigente."],
+    ["Kimi K3.2 Flash, DeepSeek Harness, DeepSeek Image Search, Qwen Code, MAGI-2", "Ya cubiertos. Sin cambio incremental confirmado que justifique nueva pieza."],
+    ["LastKV y Xiaomi", "Trabajo experimental o información insuficiente para una pieza de utilidad general."],
+    ["Runway y Artlist", "No se fuerza una modificación de guía ni noticia de lanzamiento por información de proveedor antigua."]
+  ],
+  "radar": {"latest":"2026-12-30 19:33 Madrid","coverage":"Inventario de Dropbox revisado; sin informe posterior. Se usó como pista la revisión nocturna vigente y se recurrió a fuentes directas."},
+  "x": "Cobertura parcial de fuentes públicas, sin acceso completo a cronologías. No se publica ni se modifica el radar de X.",
+  "youtube": {
+    "feedsVerified":13,
+    "featured":8,
+    "archive":32,
+    "registry":"Identidades de Jon Hernández y de los dos canales de Xavier Mitjana comprobadas por ID y nombre visible; sin necesidad de modificar el registro.",
+    "rejectedAlreadyArchived":["RufVNkfHYsU","0R96QvzoPfI"],
+    "linkedInExistingArticle":"jL8TOX4IxLQ",
+    "validation":"Selección de origen conservada sin cambios ni sellos de comprobación; 40 IDs únicos, cero solapamientos, ocho destacados con oEmbed, título, miniatura y acceso verificados. El vídeo de OpenAI se enlaza en su artículo existente. No se visionaron completos todos los vídeos ni se descargó material."
+  },
+  "visuals":"La nueva noticia utiliza tarjeta de texto en ausencia de imagen aprobada; solicitud local preparada conforme al protocolo. Las imágenes anteriores se conservan.",
+  "validation":"Generadores editoriales, comprobación de 406 artículos frente a 464 resultados de búsqueda, claves y títulos únicos; enlace de noticias en archivo y RSS/sitemap; enlaces y anclas de páginas cambiadas revisados. verify-news-visuals: 232 imágenes revisadas, 2001 tarjetas, sin fondo genérico. git diff --check correcto. Portada, Grok, Qwen, Codex y vídeos revisados en navegador local a 1440 y 390 píxeles: HTTP 200, sin desbordamientos ni recursos locales rotos; vistas comprobadas visualmente. Las solicitudes externas se omitieron en la prueba local."
+}

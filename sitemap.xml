@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.ianoticias.org/</loc><lastmod>2026-12-31T20:54:12.059Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/</loc><lastmod>2027-01-01T09:19:36.961Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/sobre.html</loc><lastmod>2026-12-31T00:54:51.835Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/editorial.html</loc><lastmod>2026-10-27T22:17:01Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/privacidad.html</loc><lastmod>2026-10-17T19:31:15Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/contacto.html</loc><lastmod>2026-12-14T21:39:56Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/archivo.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/openai.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/anthropic.html</loc><lastmod>2026-12-31T20:54:12.059Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/google.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/temas/xai.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
+  <url><loc>https://www.ianoticias.org/temas/xai.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/agentes-ia.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/china.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/temas/deepseek.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
@@ -407,7 +407,7 @@
   <url><loc>https://www.ianoticias.org/noticias/duo-12-pesos-video-conversacion.html</loc><lastmod>2026-12-28T20:44:37.450Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/llama-cpp-cache-alternar-conversaciones.html</loc><lastmod>2026-12-28T20:44:37.450Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-code-0340-ejecutar-plan-sesion-nueva.html</loc><lastmod>2026-12-29T09:20:01.401Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/noticias/codex-cloud-vista-previa-iphone-ipad.html</loc><lastmod>2026-12-29T09:20:01.401Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/codex-cloud-vista-previa-iphone-ipad.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/videos.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/chatgpt-pro-niveles-20261229.html</loc><lastmod>2026-12-29T18:20:00+01:00</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/sand-ai-magi-2-video-sonido.html</loc><lastmod>2026-12-30T18:05:00+01:00</lastmod></url>
@@ -425,11 +425,12 @@
   <url><loc>https://www.ianoticias.org/ia-en-espana.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/robotica.html</loc><lastmod>2026-12-30T21:09:31.610Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/taller-ia.html</loc><lastmod>2026-12-30T21:10:21.433Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/semana-ia.html</loc><lastmod>2026-12-31T20:54:12.059Z</lastmod></url>
-  <url><loc>https://www.ianoticias.org/noticias/qwen-audio-4-voz-transcripcion-20261230.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/semana-ia.html</loc><lastmod>2027-01-01T09:19:36.961Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/qwen-audio-4-voz-transcripcion-20261230.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/qwen-image-35-edicion-iterativa-20261230.html</loc><lastmod>2026-12-31T09:17:11.174Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/llada-3-air-borradores-paralelos-20261230.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/hugging-face-banyan-datos-publicos-20261230.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/bytedance-dreamlite2-movil-20261230.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
   <url><loc>https://www.ianoticias.org/noticias/claude-desktop-calculos-numpy-20261231.html</loc><lastmod>2026-12-31T20:54:10.733Z</lastmod></url>
+  <url><loc>https://www.ianoticias.org/noticias/grok-5-beta-acceso-api-20261231.html</loc><lastmod>2027-01-01T09:18:56.020Z</lastmod></url>
 </urlset>
