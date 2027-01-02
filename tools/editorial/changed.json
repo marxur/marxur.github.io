@@ -1,8 +1,5 @@
 [
-  "hermes-agent-113-transcripcion-local-agentes-20270101",
-  "arcee-neo-flash-lite-pesos-20270101",
-  "deepseek-harness-busqueda-por-imagen-20270101",
-  "meta-spacetimer-camara-tiempo-video-20261231",
-  "realtime-venus-omni-15-turnos-voz-20261231",
-  "xiaomi-robotics-2-cajas-fabrica-20261230"
+  "google-gemini-api-flash-tts-tarifas-20270101",
+  "anthropic-claude-sift-titulos-localizacion-20261231",
+  "inclusionai-llada3-live-gguf-voz-local-20261230"
 ]

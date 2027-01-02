@@ -1,0 +1,108 @@
+{
+  "reviewedAt": "2027-01-02T09:22:35.939Z",
+  "baseCommitSha": "b11c3daea16b4d5c8630438439899b466b055447",
+  "coverage": "Pase de la mañana del 2 de enero de 2027, Madrid. Desde revisión nocturna (1 de enero 22:04 local) y comprobación de los siete días anteriores para recuperar novedades y correcciones. 416 artículos, 477 entradas de búsqueda y 43 vídeos únicos al inicio.",
+  "audit": "Comparación por hecho, título normalizado, clave, URL canónica e ID con todo data.json, search.json, archivo y commits recientes. Las 416 piezas previas conservan contenido, URL y fechas. Se mantienen los módulos X, libro destacado, herramientas y selección de vídeo.",
+  "publishedCandidates": [
+    {
+      "slug": "google-gemini-api-flash-tts-tarifas-20270101",
+      "date": "2027-01-01",
+      "source": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+        "https://aistudio.google.com/docs/pricing#gemini-3.8-flash-tts",
+        "https://aistudio.google.com/docs/pricing#gemini-3.8-flash-lite-tts",
+        "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2",
+        "https://aistudio.google.com/docs/available-regions"
+      ],
+      "access": "Google incluye España entre las regiones admitidas de AI Studio y Gemini API. La tabla distingue nivel gratuito y de pago, conserva la indicación de gratuidad de Standard cuando existe y no anuncia aquí un cambio de prestaciones ni un incremento de la suscripción Gemini. No se ha probado una cuenta española ni se han realizado llamadas de pago."
+    },
+    {
+      "slug": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "date": "2026-12-31",
+      "source": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "sources": [
+        "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633"
+      ],
+      "access": "El aviso no ofrece un recuento de cuentas afectadas ni un desglose por países, de modo que no confirma casos concretos en España. La eliminación de datos sigue en curso según Anthropic; la empresa afirma que Sift no usó los títulos para entrenar sus modelos. No se ha comprobado este último punto de forma independiente."
+    },
+    {
+      "slug": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "date": "2026-12-30",
+      "source": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+      "sources": [
+        "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+        "https://github.com/inclusionAI/LLaDA3.0-Live/blob/main/docs/cookbook/llada_live_gguf.md",
+        "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+        "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live-GUFF"
+      ],
+      "access": "La ficha original declara licencia Apache 2.0 y el paquete GGUF enlaza al modelo base. No se anuncian planes de suscripción ni regiones específicas para los archivos públicos; tampoco se ha comprobado una descarga desde España, compatibilidad con el castellano o rendimiento real en un equipo concreto. No reproducimos cifras de pruebas del fabricante como resultados independientes."
+    }
+  ],
+  "updated": [],
+  "otherSources": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://openai.com/news/",
+    "https://www.anthropic.com/news",
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://gemini.google/release-notes/",
+    "https://aistudio.google.com/docs/release-notes",
+    "https://x.ai/news",
+    "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "https://platform.kimi.ai/docs/pricing/chat",
+    "https://api-docs.deepseek.com/updates/",
+    "https://github.com/deepseek-ai/DeepSeek-Harness/releases",
+    "https://github.com/QwenLM/qwen-code/releases",
+    "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+  ],
+  "discarded": [
+    [
+      "ChatGPT",
+      "Sin cambio importante adicional en notas de lanzamiento o ayuda respecto a la cronología existente; no se modifica."
+    ],
+    [
+      "Kimi K3.2 Flash",
+      "Artículo existente del 22/12 y guía de API revisados; sin novedad incremental, no se afirma disponibilidad general en España."
+    ],
+    [
+      "DeepSeek Harness, Qwen Code, Hermes, Arcee, Meta Spacetimer, Venus Omni, Xiaomi",
+      "Anuncios ya cubiertos, incluidos los seis de la revisión concurrente de anoche. No duplicar."
+    ],
+    [
+      "MAGI-2",
+      "La aclaración de memoria y licencia ya figura en la pieza existente."
+    ],
+    [
+      "Artlist, Runway",
+      "No se identificó una ficha o revisión útil de guía que requiriera la nota incremental; no se abre noticia ni alerta."
+    ],
+    [
+      "TinyASR, Ajax9B GGUF, Xing4.1-Flash, GR00T2 Robodojo",
+      "Sin novedad reciente o datos verificables suficientes para publicar."
+    ],
+    [
+      "Vídeos de 30/12–1/1",
+      "Nuevas publicaciones pertinentes ya están destacadas o archivadas; promoción repetida, shorts sin contexto, contenido no centrado en IA, titular sensacionalista o demostración ya enlazada en artículo."
+    ]
+  ],
+  "radar": {
+    "latest": "2026-12-30 19:33 Madrid según inventario anterior",
+    "coverage": "Búsqueda Dropbox por nombre radar y modificación posterior a esa fecha no devolvió resultados. Investigación directa."
+  },
+  "x": "Búsqueda de fuentes públicas de X para cuentas prioritarias, sin cronologías completas ni nuevas publicaciones originales verificables que añadir. Conservados los mensajes validados el 1 de enero. No se publica en redes.",
+  "youtube": {
+    "feedsVerified": 13,
+    "featured": 8,
+    "archive": 35,
+    "registry": "IDs oficiales y nombres visibles cotejados: Jon Hernández (Inteligencia Artificial), Xavier Mitjana principal y Xavier Mitjana - Documentando la IA. Alias y registro existentes correctos; no se deduce renombre.",
+    "rejectedAlreadyArchived": [
+      "U0D5X1IGU9w",
+      "RufVNkfHYsU",
+      "Iomc15yAgvU"
+    ],
+    "linkedInExistingArticle": "jL8TOX4IxLQ",
+    "validation": "Revisión independiente de noticias: 13 feeds oficiales OK, selección automática descartada porque proponía reapariciones del archivo y desplazaba piezas nuevas. 8/8 destacados con título, autor, oEmbed, miniatura HTTP 200 y ruta de inserción. 43 identificadores únicos, sin solapamientos, no cambia videos.json, videos.html ni sellos. No se descargan ni se simula visionado completo."
+  },
+  "visuals": "Dos ilustraciones generadas para los artículos de Claude y LLaDA, revisadas y atribuidas como conceptuales. Gemini API permanece en tarjeta de texto; solicitud local preparada conforme a protocolo. Recursos previos preservados.",
+  "validation": "Generador editorial, estatizar, render-youtube y especiales correctos. 419 artículos, 480 entradas en buscador, 446 URL de sitemap, RSS con 50 piezas, 43 vídeos únicos. Todas las entradas anteriores de búsqueda conservadas. 242 imágenes y 2062 tarjetas verificadas por verify-news-visuals, sin fondo genérico. git diff --check correcto. Sin nuevos enlaces o anclas internos rotos (10 HTML nuevos/modificados). Enlaces primarios HTTP 200 y anclas de Google contrastadas en las tablas; Reuters original leído por buscador, devuelve 401 al acceso directo, se enlaza la sindicación Reuters en Investing.com con HTTP 200. Portada, tres noticias, temas Claude/Gemini/Voz y vídeos verificados a 1440 y 390 píxeles mediante navegador local: HTTP 200, sin desbordamientos ni imágenes locales rotas. Solicitudes externas omitidas en prueba local; validación YouTube separada. Revisión visual de capturas. No se prueba una cuenta ni se contratan servicios."
+}

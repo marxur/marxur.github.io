@@ -1,7 +1,207 @@
 {
-  "edition": "2027-01-01T21:00:20.977Z",
-  "reviewedAt": "2027-01-01T21:00:20.977Z",
+  "edition": "2027-01-02T09:22:35.939Z",
+  "reviewedAt": "2027-01-02T09:22:35.939Z",
   "articles": [
+    {
+      "slug": "google-gemini-api-flash-tts-tarifas-20270101",
+      "dedup_key": "google-gemini-api-flash-tts-robotics-paid-pricing-effective-20270101",
+      "date": "2027-01-01",
+      "company": "Google",
+      "category": "Herramientas",
+      "topic": "Gemini",
+      "label": "ACTUALIDAD",
+      "title": "Google duplica determinadas tarifas de la API de Gemini Flash y de síntesis de voz desde el 1 de enero",
+      "summary": "Las modalidades de pago de Gemini 3.8 y 3.6 Flash pasan de 0,75 a 1,50 dólares por millón de tokens de entrada y de 3,75 a 7,50 por millón de salida. También cambian las tarifas de TTS y Robotics ER 2.",
+      "source": "Google",
+      "sourceTitle": "Tarifas de la API de Gemini",
+      "sourceUrl": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Precios de Gemini 3.6 Flash",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash"
+        },
+        {
+          "name": "Google",
+          "title": "Tarifas de Gemini 3.8 Flash TTS",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash-tts"
+        },
+        {
+          "name": "Google",
+          "title": "Tarifas de Gemini 3.8 Flash-Lite TTS",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash-lite-tts"
+        },
+        {
+          "name": "Google",
+          "title": "Tarifas de Gemini Robotics ER 2 Preview",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2"
+        },
+        {
+          "name": "Google",
+          "title": "Regiones con acceso a Google AI Studio y Gemini API",
+          "url": "https://aistudio.google.com/docs/available-regions"
+        }
+      ],
+      "body": [
+        "Desde el 1 de enero de 2027, las tablas de Google AI Studio aplican nuevos importes a determinados modelos de Gemini API. Google mantiene visibles las tarifas anteriores, válidas hasta el 31 de diciembre de 2026, junto a las que empiezan a aplicarse con el nuevo año. Estos cambios afectan al consumo de API, no a las suscripciones de la aplicación Gemini.",
+        "En la modalidad Standard de pago, tanto Gemini 3.8 Flash como Gemini 3.6 Flash pasan de 0,75 a 1,50 USD por millón de tokens de entrada, y de 3,75 a 7,50 USD por millón de salida, incluidos los tokens de razonamiento. Las tarifas publicadas de procesamiento Batch y Flex también duplican sus importes de entrada y salida, de 0,375 a 0,75 y de 1,875 a 3,75 USD respectivamente."
+      ],
+      "sections": [
+        {
+          "heading": "Síntesis de voz y robótica",
+          "body": "La modalidad Standard de Gemini 3.8 Flash TTS pasa de 0,50 a 1 USD por millón de tokens de texto y de 9 a 18 USD por millón de tokens de audio de salida. Flash-Lite TTS aplica el mismo cambio a la entrada de texto y pasa de 6 a 12 USD por millón de tokens de audio. En Gemini Robotics ER 2 Preview y su modalidad Streaming Preview, la entrada Standard sube de 1 a 2 USD y la salida de 5 a 10 USD por millón de tokens."
+        },
+        {
+          "heading": "Un ejemplo para calcular el impacto",
+          "body": "Una carga hipotética de un millón de tokens de entrada y 200.000 de salida con uno de los dos Flash en Standard costaría 3 USD con la tarifa nueva, frente a 1,50 USD con la anterior. Es un cálculo de consumo de modelo sin caché, impuestos, búsquedas ni otros servicios. El coste real dependerá del uso y de los conceptos adicionales facturados."
+        }
+      ],
+      "takeaway": "Si mantienes una aplicación que usa alguno de estos identificadores, revisa el presupuesto y los límites de gasto del proyecto. Consulta la modalidad de procesamiento concreta: la tarifa de una integración externa puede ser diferente.",
+      "caveat": "Google incluye España entre las regiones admitidas de AI Studio y Gemini API. La tabla distingue nivel gratuito y de pago, conserva la indicación de gratuidad de Standard cuando existe y no anuncia aquí un cambio de prestaciones ni un incremento de la suscripción Gemini. No se ha probado una cuenta española ni se han realizado llamadas de pago.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "Fecha de entrada en vigor indicada en la tabla de precios oficial, no fecha del anuncio.",
+      "publishedAt": "2027-01-02T09:22:35.939Z",
+      "modifiedAt": "2027-01-02T09:22:35.939Z",
+      "detectedAt": "2027-01-02T09:22:35.939Z",
+      "art": "google-gemini-api-flash-tts-tarifas-20270101",
+      "tags": [
+        "Gemini",
+        "Google",
+        "API",
+        "Tarifas",
+        "Voz",
+        "Robótica",
+        "Voz y teclado"
+      ]
+    },
+    {
+      "slug": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "dedup_key": "anthropic-claude-sift-chat-titles-location-20261231",
+      "date": "2026-12-31",
+      "company": "Anthropic",
+      "category": "Seguridad",
+      "topic": "Claude",
+      "label": "ACTUALIDAD",
+      "title": "Anthropic reconoce que envió datos de Claude a Sift por error y pide actualizar las aplicaciones",
+      "summary": "La compañía confirma que transmitió títulos de chats, proyectos y artefactos a su proveedor antifraude, y en casos limitados datos de ubicación. Explica qué versiones y entornos están afectados.",
+      "source": "Anthropic",
+      "sourceTitle": "Aviso sobre los datos compartidos por error con Sift",
+      "sourceUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "sources": [
+        {
+          "name": "Reuters · Investing.com",
+          "title": "Anthropic anuncia una auditoría de sus prácticas de datos y de proveedores",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633"
+        }
+      ],
+      "body": [
+        "El 31 de diciembre de 2026 Anthropic reconoció que había remitido a Sift, un servicio externo de prevención del fraude, información que este no necesitaba para cumplir su función. Los datos incluían títulos de conversaciones, proyectos y artefactos de Claude. En determinados casos, también pudo recibir la ubicación del dispositivo móvil.",
+        "Los títulos suelen ser resúmenes automáticos, aunque pueden reproducir partes de una petición o incluir texto escrito directamente por el usuario. La compañía sostiene que no envió conversaciones completas. Reuters confirmó el aviso y recogió el compromiso de revisar las prácticas de datos con los proveedores."
+      ],
+      "sections": [
+        {
+          "heading": "Qué versiones y planes abarca el aviso",
+          "body": "La comunicación incluye Claude web y Claude Desktop en todos los planes, desde junio de 2024 hasta diciembre de 2026. Para Claude Code web el periodo indicado va de enero a mayo de 2026; para Code en Desktop, de enero a diciembre; y para Claude Duet web y Desktop, de septiembre a diciembre de 2026. No implica que todos los usuarios de esos productos hayan enviado cada tipo de dato."
+        },
+        {
+          "heading": "Qué ocurre con la API y el móvil",
+          "body": "Anthropic excluye del envío de títulos la API de Claude, Claude Code en terminal, Desktop en modo de terceros, Claude for Government y los servicios Bedrock, Vertex AI y Foundry. Advierte, en cambio, de que ciertas direcciones de páginas de Claude o Claude Console podían contener texto de una petición, búsqueda o enlace compartido; no se enviaron las peticiones y respuestas de la API. La ubicación se pudo recoger si se había concedido el permiso a la aplicación móvil en versiones publicadas entre septiembre de 2025 y julio de 2026."
+        },
+        {
+          "heading": "Qué recomienda hacer ahora",
+          "body": "En iOS y Android, comprobar que Claude esté actualizado a la versión 1.260709 o posterior. En la web, recargar las pestañas abiertas; si se utiliza Claude Desktop, reiniciarlo, también cuando se usa Duet. Anthropic afirma que está corrigiendo el problema y que Sift colabora para eliminar la información pertinente de sus sistemas."
+        }
+      ],
+      "takeaway": "Actualiza las aplicaciones y revisa los permisos de ubicación. Si utilizas Claude para trabajo sensible, consulta el aviso original antes de valorar qué información pudo estar incluida en títulos o enlaces.",
+      "caveat": "El aviso no ofrece un recuento de cuentas afectadas ni un desglose por países, de modo que no confirma casos concretos en España. La eliminación de datos sigue en curso según Anthropic; la empresa afirma que Sift no usó los títulos para entrenar sus modelos. No se ha comprobado este último punto de forma independiente.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-02T09:22:35.939Z",
+      "modifiedAt": "2027-01-02T09:22:35.939Z",
+      "detectedAt": "2027-01-02T09:22:35.939Z",
+      "art": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Privacidad",
+        "Seguridad",
+        "Claude Code"
+      ]
+    },
+    {
+      "slug": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "dedup_key": "inclusionai-llada3-live-gguf-local-duplex-release-20261230",
+      "date": "2026-12-30",
+      "company": "Inclusion AI",
+      "category": "Modelos",
+      "topic": "IA local",
+      "label": "ACTUALIDAD",
+      "title": "LLaDA3.0-Live publica pesos GGUF para mantener conversaciones de voz en local",
+      "summary": "El modelo de voz de Ant Group admite interrupciones mientras habla. Los archivos cuantizados y su guía permiten preparar una conversación local en inglés o chino sin instalar el modelo original de Transformers.",
+      "source": "Inclusion AI",
+      "sourceTitle": "Ficha de los pesos GGUF de LLaDA3.0-Live",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+      "sources": [
+        {
+          "name": "Inclusion AI",
+          "title": "Presentación de LLaDA3.0-Live, del 28 de diciembre",
+          "url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+        },
+        {
+          "name": "Inclusion AI",
+          "title": "Guía oficial de ejecución GGUF",
+          "url": "https://github.com/inclusionAI/LLaDA3.0-Live/blob/main/docs/cookbook/llada_live_gguf.md"
+        },
+        {
+          "name": "Inclusion AI",
+          "title": "Ficha del modelo original y licencia",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Metadatos y fecha de creación del repositorio GGUF",
+          "url": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live-GUFF"
+        }
+      ],
+      "body": [
+        "El 30 de diciembre de 2026 se creó el repositorio de pesos GGUF de LLaDA3.0-Live, dos días después de que Inclusion AI, de Ant Group, presentara el modelo original. Live está concebido para escuchar y hablar simultáneamente: el interlocutor puede interrumpir una respuesta para corregir una instrucción. La novedad del paquete cuantizado es otra vía de ejecución para quien quiera experimentar en su propio ordenador.",
+        "El modelo divide el trabajo entre un componente que interpreta la voz y genera la respuesta textual (Thinker) y otro que convierte el texto en audio (Talker). La guía local combina llama.cpp con una biblioteca GGML específica para los componentes de audio. Descargar únicamente el archivo Thinker y abrirlo en un programa de chat de texto no basta para conversar por voz."
+      ],
+      "sections": [
+        {
+          "heading": "Cuánto espacio requiere la descarga",
+          "body": "El perfil que propone el equipo para una primera llamada combina Thinker Q4_K_M, codificador de audio original y Talker Q5_0, unos 9,4 GB de archivos en total. También documenta una combinación experimental reducida de 8,1 GB. Estas cifras corresponden al almacenamiento; la memoria de trabajo, el contexto y las cachés se consumen aparte. La guía describe compilaciones para CUDA, Metal, Vulkan y CPU, sin garantizar la misma velocidad en todos los equipos."
+        },
+        {
+          "heading": "Qué permite hacer la demostración local",
+          "body": "La interfaz de prueba permite hablar por micrófono o reproducir una grabación; está documentada en chino e inglés. Puede generar una propuesta de tarea, pero no navega por internet ni ejecuta esa tarea por sí misma. Para conectar un agente externo o usar otras funciones del modelo original hace falta otro entorno de ejecución."
+        }
+      ],
+      "takeaway": "Es una opción de experimentación para desarrollar interfaces de voz locales. Antes de descargar, comprueba los requisitos de compilación y memoria y el idioma que necesitas.",
+      "caveat": "La ficha original declara licencia Apache 2.0 y el paquete GGUF enlaza al modelo base. No se anuncian planes de suscripción ni regiones específicas para los archivos públicos; tampoco se ha comprobado una descarga desde España, compatibilidad con el castellano o rendimiento real en un equipo concreto. No reproducimos cifras de pruebas del fabricante como resultados independientes.",
+      "kind": "news",
+      "format": "detailed",
+      "verification": "confirmed",
+      "dateBasis": "source",
+      "publishedAt": "2027-01-02T09:22:35.939Z",
+      "modifiedAt": "2027-01-02T09:22:35.939Z",
+      "detectedAt": "2027-01-02T09:22:35.939Z",
+      "art": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "tags": [
+        "LLaDA",
+        "Inclusion AI",
+        "GGUF",
+        "llama.cpp",
+        "Voz",
+        "IA local",
+        "China",
+        "Voz y teclado"
+      ]
+    },
     {
       "slug": "hermes-agent-113-transcripcion-local-agentes-20270101",
       "dedup_key": "hermes-agent-113-transcripcion-local-agentes",
@@ -19163,6 +19363,9 @@
     }
   ],
   "selectedSlugs": [
+    "google-gemini-api-flash-tts-tarifas-20270101",
+    "anthropic-claude-sift-titulos-localizacion-20261231",
+    "inclusionai-llada3-live-gguf-voz-local-20261230",
     "hermes-agent-113-transcripcion-local-agentes-20270101",
     "arcee-neo-flash-lite-pesos-20270101",
     "deepseek-harness-busqueda-por-imagen-20270101",
@@ -19615,8 +19818,8 @@
     "coverage": "Revisión parcial de las 29 fuentes. Mensajes verificados con oEmbed de X y fuentes primarias. Sin acceso completo a las cronologías."
   },
   "frontPageFeatures": [
-    "grok-5-beta-acceso-api-20261231",
-    "unsloth-creative-studio-multimedia-local-20261230",
-    "agnes-31-flash-pro-pesos-20261231"
+    "anthropic-claude-sift-titulos-localizacion-20261231",
+    "google-gemini-api-flash-tts-tarifas-20270101",
+    "grok-5-beta-acceso-api-20261231"
   ]
 }

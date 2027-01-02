@@ -1,71 +1,104 @@
 {
-  "generated": "2027-01-01T21:00:20.977Z",
+  "generated": "2027-01-02T09:25:35.573Z",
   "items": [
     {
+      "slug": "google-gemini-api-flash-tts-tarifas-20270101",
+      "title": "Google duplica determinadas tarifas de la API de Gemini Flash y de síntesis de voz desde el 1 de enero",
+      "summary": "Las modalidades de pago de Gemini 3.8 y 3.6 Flash pasan de 0,75 a 1,50 dólares por millón de tokens de entrada y de 3,75 a 7,50 por millón de salida. También cambian las tarifas de TTS y Robotics ER 2.",
+      "category": "Herramientas",
+      "topic": "Gemini",
+      "source": "Google",
+      "date": "2027-01-01",
+      "url": "/noticias/google-gemini-api-flash-tts-tarifas-20270101.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "title": "Anthropic reconoce que envió datos de Claude a Sift por error y pide actualizar las aplicaciones",
+      "summary": "La compañía confirma que transmitió títulos de chats, proyectos y artefactos a su proveedor antifraude, y en casos limitados datos de ubicación. Explica qué versiones y entornos están afectados.",
+      "category": "Seguridad",
+      "topic": "Claude",
+      "source": "Anthropic",
+      "date": "2026-12-31",
+      "url": "/noticias/anthropic-claude-sift-titulos-localizacion-20261231.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "title": "LLaDA3.0-Live publica pesos GGUF para mantener conversaciones de voz en local",
+      "summary": "El modelo de voz de Ant Group admite interrupciones mientras habla. Los archivos cuantizados y su guía permiten preparar una conversación local en inglés o chino sin instalar el modelo original de Transformers.",
+      "category": "Modelos",
+      "topic": "IA local",
+      "source": "Inclusion AI",
+      "date": "2026-12-30",
+      "url": "/noticias/inclusionai-llada3-live-gguf-voz-local-20261230.html",
+      "type": "noticia"
+    },
+    {
+      "slug": "hermes-agent-113-transcripcion-local-agentes-20270101",
       "title": "Hermes Agent incorpora 13 asistentes y pasa a transcribir la voz en el ordenador",
       "summary": "La versión 1.1.3 permite añadir un tutor o un gestor de correo con sus propios chats. El nuevo motor de dictado descarga el modelo del idioma que necesita.",
-      "url": "/noticias/hermes-agent-113-transcripcion-local-agentes-20270101.html",
       "category": "Agentes",
       "topic": "Agentes IA",
-      "date": "2027-01-01",
-      "type": "noticia",
       "source": "Nous Research",
-      "slug": "hermes-agent-113-transcripcion-local-agentes-20270101"
+      "date": "2027-01-01",
+      "url": "/noticias/hermes-agent-113-transcripcion-local-agentes-20270101.html",
+      "type": "noticia"
     },
     {
+      "slug": "arcee-neo-flash-lite-pesos-20270101",
       "title": "Arcee publica Neo Flash y Lite. ¿Cómo consigue Flash 96 pasos con 48 capas?",
       "summary": "Neo Flash recorre tres veces el mismo bloque central. Arcee también ha publicado los pesos de Neo Lite, que activa 4.070 millones de parámetros por cada unidad de texto.",
-      "url": "/noticias/arcee-neo-flash-lite-pesos-20270101.html",
       "category": "Modelos",
       "topic": "Modelos abiertos",
-      "date": "2027-01-01",
-      "type": "noticia",
       "source": "Arcee AI",
-      "slug": "arcee-neo-flash-lite-pesos-20270101"
+      "date": "2027-01-01",
+      "url": "/noticias/arcee-neo-flash-lite-pesos-20270101.html",
+      "type": "noticia"
     },
     {
+      "slug": "deepseek-harness-busqueda-por-imagen-20270101",
       "title": "DeepSeek Harness ya permite buscar en la web a partir de una imagen en su versión alfa",
       "summary": "La actualización muestra miniaturas de los resultados y permite editar archivos de texto en el panel lateral. También cambia qué se borra al eliminar una sesión.",
-      "url": "/noticias/deepseek-harness-busqueda-por-imagen-20270101.html",
       "category": "Herramientas",
       "topic": "Búsqueda visual",
-      "date": "2027-01-01",
-      "type": "noticia",
       "source": "DeepSeek",
-      "slug": "deepseek-harness-busqueda-por-imagen-20270101"
+      "date": "2027-01-01",
+      "url": "/noticias/deepseek-harness-busqueda-por-imagen-20270101.html",
+      "type": "noticia"
     },
     {
+      "slug": "meta-spacetimer-camara-tiempo-video-20261231",
       "title": "Meta publica Spacetimer para mover la cámara mientras se congela la acción en un vídeo",
       "summary": "El sistema genera otra perspectiva a partir de una sola toma. Las dos versiones publicadas necesitan modelos de NVIDIA y tienen licencia de investigación no comercial.",
-      "url": "/noticias/meta-spacetimer-camara-tiempo-video-20261231.html",
       "category": "Investigación",
       "topic": "Vídeo generativo",
-      "date": "2026-12-31",
-      "type": "noticia",
       "source": "Meta AI",
-      "slug": "meta-spacetimer-camara-tiempo-video-20261231"
+      "date": "2026-12-31",
+      "url": "/noticias/meta-spacetimer-camara-tiempo-video-20261231.html",
+      "type": "noticia"
     },
     {
+      "slug": "realtime-venus-omni-15-turnos-voz-20261231",
       "title": "Venus Omni 1.5 decide cada medio segundo si debe hablar, escuchar o ceder la palabra",
       "summary": "El modelo de Ant Group y Tsinghua puede consultar herramientas durante una videollamada. Sus autores distinguen la velocidad del modelo de la espera real al teléfono.",
-      "url": "/noticias/realtime-venus-omni-15-turnos-voz-20261231.html",
       "category": "Modelos",
       "topic": "Voz en tiempo real",
-      "date": "2026-12-31",
-      "type": "noticia",
       "source": "Equipo Venus",
-      "slug": "realtime-venus-omni-15-turnos-voz-20261231"
+      "date": "2026-12-31",
+      "url": "/noticias/realtime-venus-omni-15-turnos-voz-20261231.html",
+      "type": "noticia"
     },
     {
+      "slug": "xiaomi-robotics-2-cajas-fabrica-20261230",
       "title": "Xiaomi pone a sus robots a plegar cajas durante 20 horas con Robotics-2",
       "summary": "La compañía presenta una prueba de resistencia en fábrica y otra de adaptación a más de 200 tareas. Cada ensayo responde a una pregunta distinta sobre la utilidad de los robots.",
-      "url": "/noticias/xiaomi-robotics-2-cajas-fabrica-20261230.html",
       "category": "Tecnología",
       "topic": "Robótica",
-      "date": "2026-12-30",
-      "type": "noticia",
       "source": "Xiaomi Robotics",
-      "slug": "xiaomi-robotics-2-cajas-fabrica-20261230"
+      "date": "2026-12-30",
+      "url": "/noticias/xiaomi-robotics-2-cajas-fabrica-20261230.html",
+      "type": "noticia"
     },
     {
       "slug": "river-1-base-pesos-modelo-base-20261231",
@@ -4688,76 +4721,6 @@
       "type": "tema"
     },
     {
-      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
-      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
-      "url": "/herramientas-ia-gratis.html",
-      "category": "Especiales",
-      "topic": "Herramientas de IA gratis",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "herramientas-ia-gratis"
-    },
-    {
-      "title": "ChatGPT vs. Claude vs. Gemini",
-      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
-      "url": "/chatgpt-vs-claude-vs-gemini.html",
-      "category": "Especiales",
-      "topic": "Comparativa",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "chatgpt-vs-claude-vs-gemini"
-    },
-    {
-      "title": "Inteligencia artificial en España",
-      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
-      "url": "/ia-en-espana.html",
-      "category": "Especiales",
-      "topic": "IA en España",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ia-en-espana"
-    },
-    {
-      "title": "Robótica e inteligencia artificial",
-      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
-      "url": "/robotica.html",
-      "category": "Especiales",
-      "topic": "Robótica",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "robotica"
-    },
-    {
-      "title": "Cómo ganar dinero con IA ofreciendo servicios",
-      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
-      "url": "/ingresos-con-ia.html",
-      "category": "Especiales",
-      "topic": "Ingresos con IA",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "ingresos-con-ia"
-    },
-    {
-      "title": "Tutoriales de IA con ejemplos y soluciones",
-      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
-      "url": "/taller-ia.html",
-      "category": "Especiales",
-      "topic": "Taller",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "taller-ia"
-    },
-    {
-      "title": "Noticias de IA de la semana",
-      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
-      "url": "/semana-ia.html",
-      "category": "Especiales",
-      "topic": "La semana",
-      "type": "especial",
-      "source": "Noticias IA",
-      "slug": "semana-ia"
-    },
-    {
       "title": "Vídeos de inteligencia artificial en español",
       "url": "/videos.html",
       "summary": "Tutoriales, análisis y demostraciones de inteligencia artificial por canal",
@@ -5195,6 +5158,76 @@
       "source": "Xavier Mitjana - Documentando la IA",
       "date": "2026-12-23",
       "type": "video-ia"
+    },
+    {
+      "title": "Cinco herramientas de IA gratuitas para trabajar y estudiar",
+      "summary": "Elige la tarea que quieres resolver. Cada ficha incluye una primera prueba, el límite que conviene vigilar y la documentación del proveedor. Herramientas de IA gratis ChatGPT Claude Gemini NotebookLM Copilot",
+      "url": "/herramientas-ia-gratis.html",
+      "category": "Especiales",
+      "topic": "Herramientas de IA gratis",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "herramientas-ia-gratis"
+    },
+    {
+      "title": "ChatGPT vs. Claude vs. Gemini",
+      "summary": "Compara los planes gratuitos y prueba los tres asistentes con el mismo encargo en español. Comprueba qué datos conservan, qué omiten y cuánto tardas en corregirlos. Comparar asistentes de IA",
+      "url": "/chatgpt-vs-claude-vs-gemini.html",
+      "category": "Especiales",
+      "topic": "Comparativa",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "chatgpt-vs-claude-vs-gemini"
+    },
+    {
+      "title": "Inteligencia artificial en España",
+      "summary": "Proyectos desarrollados en España, infraestructura de cálculo y servicios que llegan al mercado español. IA en España",
+      "url": "/ia-en-espana.html",
+      "category": "Especiales",
+      "topic": "IA en España",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ia-en-espana"
+    },
+    {
+      "title": "Robótica e inteligencia artificial",
+      "summary": "Robots humanoides, simulación y pruebas físicas. Qué se ha demostrado en un laboratorio y qué se puede utilizar fuera de él. Nuevos robots humanoides",
+      "url": "/robotica.html",
+      "category": "Especiales",
+      "topic": "Robótica",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "robotica"
+    },
+    {
+      "title": "Cómo ganar dinero con IA ofreciendo servicios",
+      "summary": "Guías para autónomos y pequeñas empresas. Define una entrega, prepara una muestra y mide el trabajo de revisión antes de aceptar un encargo. Ingresos con IA",
+      "url": "/ingresos-con-ia.html",
+      "category": "Especiales",
+      "topic": "Ingresos con IA",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "ingresos-con-ia"
+    },
+    {
+      "title": "Tutoriales de IA con ejemplos y soluciones",
+      "summary": "Practica con pedidos, avisos y consultas de clientes. Descarga los datos, compara resultados y descubre cómo convertir cada ejercicio en un encargo. Tutoriales pedidos ejemplos soluciones IA para autónomos",
+      "url": "/taller-ia.html",
+      "category": "Especiales",
+      "topic": "Taller",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "taller-ia"
+    },
+    {
+      "title": "Noticias de IA de la semana",
+      "summary": "Recupera lo publicado en los siete días de la última edición, sin perder el contexto ni las fuentes originales. Resumen semanal actualidad IA",
+      "url": "/semana-ia.html",
+      "category": "Especiales",
+      "topic": "La semana",
+      "type": "especial",
+      "source": "Noticias IA",
+      "slug": "semana-ia"
     }
   ]
 }

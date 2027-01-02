@@ -4,6 +4,34 @@
   "notice": "Ilustraciones conceptuales generadas con IA. No son fotografías de los anuncios ni capturas de los productos.",
   "entries": [
     {
+      "slug": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "key": "inclusionai-llada3-live-gguf-voz-local-20261230",
+      "src": "/assets/news-visuals/inclusionai-llada3-live-gguf-voz-local-20261230.webp",
+      "width": 1280,
+      "height": 720,
+      "prompt": "Micrófono, pequeño ordenador y altavoz unidos por dos ondas de sonido, ilustración conceptual de voz bidireccional.",
+      "kind": "illustration",
+      "alt": "Micrófono y altavoz unidos por dos ondas sonoras sobre un pequeño ordenador.",
+      "caption": "Ilustración conceptual de la escucha y el habla simultáneas; no representa un equipo probado con LLaDA.",
+      "attribution": "Noticias IA · Ilustración generada con la herramienta de imágenes de OpenAI y revisada por la redacción.",
+      "license": "Generada para Noticias IA, sin fotografía comercial de terceros.",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "key": "anthropic-claude-sift-titulos-localizacion-20261231",
+      "src": "/assets/news-visuals/anthropic-claude-sift-titulos-localizacion-20261231.webp",
+      "width": 1280,
+      "height": 720,
+      "prompt": "Lista abstracta de chats sin texto legible y un escudo de privacidad translúcido, ilustración editorial.",
+      "kind": "illustration",
+      "alt": "Monitor con títulos de conversación abstractos y un escudo de privacidad.",
+      "caption": "Ilustración conceptual sobre la privacidad de los títulos de conversación; no es una captura de Claude.",
+      "attribution": "Noticias IA · Ilustración generada con la herramienta de imágenes de OpenAI y revisada por la redacción.",
+      "license": "Generada para Noticias IA, sin fotografía comercial de terceros.",
+      "position": "50% 50%"
+    },
+    {
       "slug": "hermes-agent-113-transcripcion-local-agentes-20270101",
       "key": "hermes-agent-113-transcripcion-local-agentes-20270101",
       "src": "/assets/news-visuals/hermes-agent-113-transcripcion-local-agentes-20270101.webp",
